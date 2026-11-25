@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48740",
+  "candidate": {
+    "name": "성낙인",
+    "party_id": "gungminui-him",
+    "person_id": "seong-nakin-1958",
+    "nec_huboid": "100161575"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48740-01",
+      "title": "사통팔달 교통망 구축 및 미래모빌리티 부품소재산업 허브 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48740-02",
+      "title": "아동·청년·어르신 전 세대 맞춤‘통합형 정주 플랫폼' 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48740-03",
+      "title": "AI 기반 '창녕형 스마트 영농모델' 구축",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48740-04",
+      "title": "생활인구 500만 시대 ‘유네스코 세계유산 실크로드' 구축",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48740-05",
+      "title": "군민 삶을 바꾸는 'AI 행정 혁신' 및 예산 1조 원 시대 달성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4813/001_100161575_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 창녕군 당선인 성낙인 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

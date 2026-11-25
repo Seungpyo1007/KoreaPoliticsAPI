@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43720",
+  "candidate": {
+    "name": "최재형",
+    "party_id": "gungminui-him",
+    "person_id": "choe-jaehyeong-1964",
+    "nec_huboid": "100162213"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43720-01",
+      "title": "제3산업단지 완료 및 제4 AI기반산업단지 준비",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43720-02",
+      "title": "AI방산 클러스터 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43720-03",
+      "title": "스마트 농업으로의 농업 대전환",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43720-04",
+      "title": "속리산 비룡호수 관광단지 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43720-05",
+      "title": "삶이 행복한 보은교육",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4308/001_100162213_20260525_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 보은군 당선인 최재형 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

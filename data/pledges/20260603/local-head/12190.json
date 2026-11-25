@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/12190",
+  "candidate": {
+    "name": "박성현",
+    "party_id": null,
+    "person_id": "bak-seonghyeon-1965",
+    "nec_huboid": "100154755"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-12190-01",
+      "title": "북극항로 시대, 동북아 거점항 육성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-12190-02",
+      "title": "광양 AI 실전 창업 프로그램",
+      "page": 2
+    },
+    {
+      "id": "l9-local-12190-03",
+      "title": "공인 파크골프장 확충 및 파크골프 메카 육성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-12190-04",
+      "title": "광양시민 생활 안심 48시간 보장제",
+      "page": 4
+    },
+    {
+      "id": "l9-local-12190-05",
+      "title": "도심형 아이 가족 캠핑장 개설",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4607/001_100154755_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전남광주통합특별시 광양시 당선인 박성현 (무소속). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

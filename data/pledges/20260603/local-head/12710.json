@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/12710",
+  "candidate": {
+    "name": "박종원",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-jongwon-1968",
+    "nec_huboid": "100159766"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-12710-01",
+      "title": "AI스마트 농업 전환을 위한 농업 분야 공약",
+      "page": 1
+    },
+    {
+      "id": "l9-local-12710-02",
+      "title": "지역경제 활성화와 정주분야 개발을 공약",
+      "page": 2
+    },
+    {
+      "id": "l9-local-12710-03",
+      "title": "촘촘한 복지 시행과 생태 환경 분야 공약",
+      "page": 3
+    },
+    {
+      "id": "l9-local-12710-04",
+      "title": "글로벌 문화/관광 및 자치행정 분야 공약",
+      "page": 4
+    },
+    {
+      "id": "l9-local-12710-05",
+      "title": "학력담양을 위한 교육과 건강담양을 위한 체육 분야 공약",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4608/001_100159766_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전남광주통합특별시 담양군 당선인 박종원 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

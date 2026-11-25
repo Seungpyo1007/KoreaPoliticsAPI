@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47850",
+  "candidate": {
+    "name": "김재욱",
+    "party_id": "gungminui-him",
+    "person_id": "gim-jaeuk-1963",
+    "nec_huboid": "100162448"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47850-01",
+      "title": "더 큰 칠곡을 위한 설계",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47850-02",
+      "title": "주민이 살기 좋은 럭키칠곡",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47850-03",
+      "title": "꿀잼아이가 칠곡아이가",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47850-04",
+      "title": "칠곡농업 대전환",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47850-05",
+      "title": "칠곡에서 살고, 꿈꾸고 사랑하라!",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4717/001_100162448_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 칠곡군 당선인 김재욱 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

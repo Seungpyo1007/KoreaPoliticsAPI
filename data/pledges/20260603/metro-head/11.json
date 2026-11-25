@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/11",
+  "candidate": {
+    "name": "오세훈",
+    "party_id": "gungminui-him",
+    "person_id": "o-sehun-1961",
+    "nec_huboid": "100162984"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-11-01",
+      "title": "(주택1) 멈췄던 공급에 속도를! 압도적 주택공급",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-11-02",
+      "title": "(주택2) 무너진 주거이동 안전망을 복원하겠습니다",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-11-03",
+      "title": "(교통) 이동의 답답함을 풀어내는 서울 교통 대전환",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-11-04",
+      "title": "(복지) 더 따뜻한 서울, 약자와의 동행 시즌 2",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-11-05",
+      "title": "(산업일자리) 매년 100만 기회, 내일이 더 기대되는 서울",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1100/001_100162984_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 서울특별시 당선인 오세훈 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

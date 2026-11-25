@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/31710",
+  "candidate": {
+    "name": "이순걸",
+    "party_id": "gungminui-him",
+    "person_id": "i-sungeol-1961",
+    "nec_huboid": "100163313"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-31710-01",
+      "title": "울주청년성장펀드 1천억원 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-31710-02",
+      "title": "권역별 돌봄센터 조성으로 아이 낳고 키우기 좋은 울주",
+      "page": 2
+    },
+    {
+      "id": "l9-local-31710-03",
+      "title": "중고등학생 천원의 아침밥, 초등학생 건강 간식 지원",
+      "page": 3
+    },
+    {
+      "id": "l9-local-31710-04",
+      "title": "기후변화·고령화에 따른 농업·농촌 경쟁력 강화",
+      "page": 4
+    },
+    {
+      "id": "l9-local-31710-05",
+      "title": "AI 기반, 버스형 콜택시(DRT) 도입",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3105/001_100163313_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 울산광역시 울주군 당선인 이순걸 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

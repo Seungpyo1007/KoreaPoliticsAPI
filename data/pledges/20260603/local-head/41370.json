@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41370",
+  "candidate": {
+    "name": "조용호",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jo-yongho-1964",
+    "nec_huboid": "100158921"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41370-01",
+      "title": "K-AI 스마트시티 조성으로 AI·반도체 기업 유치",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41370-02",
+      "title": "광역 교통망 확충 및 교통체계 개편으로 출퇴근시간 단축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41370-03",
+      "title": "명품 교육도시 조성을 위한 교육도시 강화",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41370-04",
+      "title": "맞춤형 책임돌봄, 아이 키우기 좋은 미래교육도시 오산",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41370-05",
+      "title": "축제로 머무는 오산, 체류형 관광코스 개발",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4127/001_100158921_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 오산시 당선인 조용호 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

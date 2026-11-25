@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11500",
+  "candidate": {
+    "name": "진교훈",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jin-gyohun-1967",
+    "nec_huboid": "100162985"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11500-01",
+      "title": "모두가 살기좋고 상생하는 균형성장을 이루어내겠습니다.",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11500-02",
+      "title": "일자리가 넘쳐나는 글로벌 혁신경제도시를 만들겠습니다.",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11500-03",
+      "title": "사통팔달 교통망을 확충하고 안전한 일상생활을 지키겠습니다.",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11500-04",
+      "title": "출산에서 노년까지 든든한 생애복지를 실현하겠습니다.",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11500-05",
+      "title": "품격있고 지속가능한 교육문화도시를 만들겠습니다.",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1116/001_100162985_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 강서구 당선인 진교훈 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48860",
+  "candidate": {
+    "name": "유명현",
+    "party_id": "gungminui-him",
+    "person_id": "yu-myeonghyeon-1967",
+    "nec_huboid": "100158967"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48860-01",
+      "title": "농어촌 기본소득 시범사업 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48860-02",
+      "title": "그린바이오-우주항공 기업유치 및 창업 활성화",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48860-03",
+      "title": "농업예산 2배 확대 강소농 육성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48860-04",
+      "title": "환지리산권 관광벨트 구축사업",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48860-05",
+      "title": "세계적인 휴양도시(웰니스 리트리트)조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4818/001_100158967_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 산청군 당선인 유명현 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

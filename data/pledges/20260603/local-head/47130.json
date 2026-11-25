@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47130",
+  "candidate": {
+    "name": "주낙영",
+    "party_id": "gungminui-him",
+    "person_id": "ju-nakyeong-1961",
+    "nec_huboid": "100158547"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47130-01",
+      "title": "관광객 6천만명 시대, 세계 100대 관광도시 도약",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47130-02",
+      "title": "차세대 원전 및 미래차 산업의 혁신거점으로 육성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47130-03",
+      "title": "미래 도시 발전 기반 구축과 동남권 허브도시로 도약",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47130-04",
+      "title": "온(溫, ALL)가족이 행복한 살기 좋은 복지도시 건설",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47130-05",
+      "title": "살기 좋은 농어촌 조성과 경쟁력 있는 농어업 기반 구축",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4704/001_100158547_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 경주시 당선인 주낙영 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

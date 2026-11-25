@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43740",
+  "candidate": {
+    "name": "정영철",
+    "party_id": "gungminui-him",
+    "person_id": "jeong-yeongcheol-1964",
+    "nec_huboid": "100161763"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43740-01",
+      "title": "영동형 농어촌기본소득 지급(월 최대15만원 +@)",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43740-02",
+      "title": "힐링 온 허브센터 (군립목욕탕) 건립",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43740-03",
+      "title": "과수거점 산지유통센터(APC) 건립(경매기능포함)",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43740-04",
+      "title": "소상공인 발전기금 200억원 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43740-05",
+      "title": "농업예산 2000억원 달성 목표",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4307/001_100161763_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 영동군 당선인 정영철 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/27",
+  "candidate": {
+    "name": "추경호",
+    "party_id": "gungminui-him",
+    "person_id": "chu-gyeongho-1960",
+    "nec_huboid": "100163199"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-27-01",
+      "title": "반도체 산업단지 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-27-02",
+      "title": "대구를 국가대표 창업도시로 도약·발전",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-27-03",
+      "title": "대구경북 통합신공항 국가사업 전환",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-27-04",
+      "title": "도시철도망 및 도로망 확충",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-27-05",
+      "title": "행정 대혁신으로 공공서비스의 질 개선",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2700/001_100163199_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 대구광역시 당선인 추경호 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

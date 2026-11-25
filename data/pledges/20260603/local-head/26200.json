@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26200",
+  "candidate": {
+    "name": "김철훈",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-cheolhun-1959",
+    "nec_huboid": "100154799"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26200-01",
+      "title": "해양신산업 복합단지 조속추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26200-02",
+      "title": "도심 속 명품 힐링지: 태종대권 해양관광레저 거점 도시 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26200-03",
+      "title": "바다 위의 정원도시 조성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26200-04",
+      "title": "빈집해결을 위한 영도형 ‘어반 캔버스(Urban Canvas)’프로젝트",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26200-05",
+      "title": "영도형 촘촘한 복지체계 구축",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2604/001_100154799_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 영도구 당선인 김철훈 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

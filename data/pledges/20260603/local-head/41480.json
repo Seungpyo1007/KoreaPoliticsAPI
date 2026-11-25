@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41480",
+  "candidate": {
+    "name": "손배찬",
+    "party_id": "deobureo-minjudang",
+    "person_id": "son-baechan-1962",
+    "nec_huboid": "100154507"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41480-01",
+      "title": "지하철 3호선(일산선) 파주 연장사업 임기 내 확정",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41480-02",
+      "title": "대형 종합병원 유치 및 24시간 응급의료체계 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41480-03",
+      "title": "금촌·금릉 역세권 콤팩트시티 개발 및 문화·복지 인프라 구축",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41480-04",
+      "title": "GTX-H 문산출발 및 KTX 파주연장 조기 실현",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41480-05",
+      "title": "미군 반환 공여지 개발 대전환 및 렛츠런파크 파주 유치",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4132/001_100154507_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 파주시 당선인 손배찬 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

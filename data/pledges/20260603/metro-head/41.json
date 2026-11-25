@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/41",
+  "candidate": {
+    "name": "추미애",
+    "party_id": "deobureo-minjudang",
+    "person_id": "chu-miae-1958",
+    "nec_huboid": "100163148"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-41-01",
+      "title": "수도권 30분 출근 대전환",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-41-02",
+      "title": "교통생활권 주거",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-41-03",
+      "title": "함께 성장하는 대한민국 경제 1번지",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-41-04",
+      "title": "든든한 안심·복지 및 문화 향유",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-41-05",
+      "title": "안심생활·안전일터 및 혁신행정",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4100/001_100163148_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 경기도 당선인 추미애 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

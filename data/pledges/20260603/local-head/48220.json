@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48220",
+  "candidate": {
+    "name": "강석주",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gang-seokju-1964",
+    "nec_huboid": "100157697"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48220-01",
+      "title": "시민 1인당 33만원 민생지원금 지원",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48220-02",
+      "title": "한산대첩교 조기착공 및 통영KTX 임기내 개통",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48220-03",
+      "title": "친환경 스마트 선박 클러스터 조성(안정산단)",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48220-04",
+      "title": "대학등록금 전액지원+ 학생기본소득+ 저소득 대학생 생활비 지원",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48220-05",
+      "title": "신아조선소 부지 컨벤션형 LH연수원 유치",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4805/001_100157697_20260515_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 통영시 당선인 강석주 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

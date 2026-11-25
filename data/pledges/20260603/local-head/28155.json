@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28155",
+  "candidate": {
+    "name": "손화정",
+    "party_id": "deobureo-minjudang",
+    "person_id": "son-hwajeong-1970",
+    "nec_huboid": "100157153"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28155-01",
+      "title": "GTX-D·GTX-E 영종 직결 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28155-02",
+      "title": "영종 공공종합병원 추진",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28155-03",
+      "title": "공항경제권 미래일자리 확대",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28155-04",
+      "title": "환승관광·관광특구 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28155-05",
+      "title": "영종 행정타운 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2811/001_100157153_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 영종구 당선인 손화정 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

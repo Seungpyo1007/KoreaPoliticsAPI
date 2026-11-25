@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41430",
+  "candidate": {
+    "name": "김성제",
+    "party_id": "gungminui-him",
+    "person_id": "gim-seongje-1960",
+    "nec_huboid": "100162723"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41430-01",
+      "title": "명품 대규모 도시개발사업 완성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41430-02",
+      "title": "첨단 자족도시 구현",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41430-03",
+      "title": "광역 교통체계로 혁신",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41430-04",
+      "title": "양질의 교육 및 보육환경 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41430-05",
+      "title": "시민이 행복한 문화·체육·복지도시 구축",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4124/001_100162723_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 의왕시 당선인 김성제 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

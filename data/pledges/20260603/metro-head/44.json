@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/44",
+  "candidate": {
+    "name": "박수현",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-suhyeon-1964",
+    "nec_huboid": "100163153"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-44-01",
+      "title": "대한민국 AI수도, 충남!",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-44-02",
+      "title": "충남·대전 통합특별시 완성!",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-44-03",
+      "title": "역사문화관광을 통(通)한 야간경제 활성화!",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-44-04",
+      "title": "생태환경이 통(通)하는, 정의로운 에너지 전환을 선도하는 충남!",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-44-05",
+      "title": "하늘길·바닷길·도로·철도가 모두 통(通)하는 충남!",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4400/001_100163153_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 충청남도 당선인 박수현 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

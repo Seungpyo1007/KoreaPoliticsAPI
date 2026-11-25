@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51750",
+  "candidate": {
+    "name": "김길수",
+    "party_id": "gungminui-him",
+    "person_id": "gim-gilsu-1960",
+    "nec_huboid": "100159127"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51750-01",
+      "title": "군민통합 「힘있는 영월」",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51750-02",
+      "title": "핵심소재 산업의 중심도시 영월",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51750-03",
+      "title": "100세 시대의 선도 도시 영월",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51750-04",
+      "title": "1천만 관광객이 찾는 특별관광 도시",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51750-05",
+      "title": "전국 최고의 농업경쟁력과 기후변화 대응",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5214/001_100159127_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 영월군 당선인 김길수 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

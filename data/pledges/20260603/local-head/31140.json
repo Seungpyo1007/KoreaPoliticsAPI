@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/31140",
+  "candidate": {
+    "name": "임현철",
+    "party_id": "gungminui-him",
+    "person_id": "im-hyeoncheol-1967",
+    "nec_huboid": "100154806"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-31140-01",
+      "title": "남구 대개조 3대 권역별 개발 프로젝트",
+      "page": 1
+    },
+    {
+      "id": "l9-local-31140-02",
+      "title": "3대 성장 벨트 구축 통한 미래 100년 설계",
+      "page": 2
+    },
+    {
+      "id": "l9-local-31140-03",
+      "title": "전 세대 맞춤형 ‘4대 행복 케어’ 복지 확충",
+      "page": 3
+    },
+    {
+      "id": "l9-local-31140-04",
+      "title": "임신부터 보육까지 ‘4대 혁신 보육 혁신’",
+      "page": 4
+    },
+    {
+      "id": "l9-local-31140-05",
+      "title": "소상공인‧시니어 상생 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3102/001_100154806_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 울산광역시 남구 당선인 임현철 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

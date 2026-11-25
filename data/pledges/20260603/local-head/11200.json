@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11200",
+  "candidate": {
+    "name": "유보화",
+    "party_id": "deobureo-minjudang",
+    "person_id": "yu-bohwa-1965",
+    "nec_huboid": "100154364"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11200-01",
+      "title": "(경제) 동북권 글로벌 비즈니스 허브",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11200-02",
+      "title": "신속하고 투명한 정비사업 추진",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11200-03",
+      "title": "(교통) 구민의 시간을 아끼는 성동 교통",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11200-04",
+      "title": "(교육) 이제 교육도 성동입니다.",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11200-05",
+      "title": "(문화·체육) 도보 10분안에 체육·문화 향유공간 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1104/001_100154364_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 성동구 당선인 유보화 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

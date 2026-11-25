@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/26",
+  "candidate": {
+    "name": "전재수",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeon-jaesu-1971",
+    "nec_huboid": "100163192"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-26-01",
+      "title": "행정·사법·금융·기업이 함께 완성하는 해양수도 부산",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-26-02",
+      "title": "미래로 가는 AI 선도도시 부산",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-26-03",
+      "title": "동행하는 돌봄·상생하는 복지, 바로 돌봄 도시 부산",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-26-04",
+      "title": "좋은 일자리가 넘쳐나는 부산",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-26-05",
+      "title": "동서를 잇고 남북을 열고 세계로 뻗어가는 부산",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2600/001_100163192_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 부산광역시 당선인 전재수 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/27110",
+  "candidate": {
+    "name": "류규하",
+    "party_id": "gungminui-him",
+    "person_id": "ryu-gyuha-1956",
+    "nec_huboid": "100160346"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-27110-01",
+      "title": "스마트 시티 중구 완성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-27110-02",
+      "title": "역사·문화·관광으로 역동의 중구 건설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-27110-03",
+      "title": "청년의 도전 지원",
+      "page": 3
+    },
+    {
+      "id": "l9-local-27110-04",
+      "title": "교육인프라 확대로 아이키우기 좋은 중구 만들기",
+      "page": 4
+    },
+    {
+      "id": "l9-local-27110-05",
+      "title": "따뜻한 복지 인프라 확충",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2701/001_100160346_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 대구광역시 중구 당선인 류규하 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

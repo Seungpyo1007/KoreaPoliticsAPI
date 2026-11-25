@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41410",
+  "candidate": {
+    "name": "한대희",
+    "party_id": "deobureo-minjudang",
+    "person_id": "han-daehui-1962",
+    "nec_huboid": "100154482"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41410-01",
+      "title": "막힘없는 공간혁신, 살아나는 ‘미래도시’",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41410-02",
+      "title": "민생먹거리로 더하는 ‘민생경제’ 활력찾기",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41410-03",
+      "title": "청년이 곧 군포! ‘청년주권도시’ 구현",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41410-04",
+      "title": "생애주기별 든든한 ‘복지 안전망’ 구축",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41410-05",
+      "title": "사람이 모이고 문화가 숨쉬는 ‘매력도시’",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4130/001_100154482_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 군포시 당선인 한대희 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

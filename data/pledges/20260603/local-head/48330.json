@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48330",
+  "candidate": {
+    "name": "나동연",
+    "party_id": "gungminui-him",
+    "person_id": "na-dongyeon-1955",
+    "nec_huboid": "100162067"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48330-01",
+      "title": "부울경 광역철도 조기착공",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48330-02",
+      "title": "부울경 행정통합청사 양산 유치",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48330-03",
+      "title": "황산공원 국가정원 승격 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48330-04",
+      "title": "증산신도시 조기 착공",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48330-05",
+      "title": "도시철도개통·원도심 상권 활성화",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4814/001_100162067_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 양산시 당선인 나동연 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

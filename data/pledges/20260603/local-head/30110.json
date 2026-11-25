@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/30110",
+  "candidate": {
+    "name": "황인호",
+    "party_id": "deobureo-minjudang",
+    "person_id": "hwang-inho-1958",
+    "nec_huboid": "100154226"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-30110-01",
+      "title": "대전역세권 개발사업 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-30110-02",
+      "title": "시립병원 조기착공 및 중입자 암치료 센터 유치 검토",
+      "page": 2
+    },
+    {
+      "id": "l9-local-30110-03",
+      "title": "관광벨트 조성 및 빵타워",
+      "page": 3
+    },
+    {
+      "id": "l9-local-30110-04",
+      "title": "교육격차해소 및 성남동 중학교 이전 설립",
+      "page": 4
+    },
+    {
+      "id": "l9-local-30110-05",
+      "title": "생활편의시설 및 체육시설 확충",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3001/001_100154226_20260517_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 대전광역시 동구 당선인 황인호 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

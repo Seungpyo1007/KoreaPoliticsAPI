@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11590",
+  "candidate": {
+    "name": "류삼영",
+    "party_id": "deobureo-minjudang",
+    "person_id": "ryu-samyeong-1964",
+    "nec_huboid": "100155877"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11590-01",
+      "title": "최고의 속도로 주민이 원하는 도시정비 사업 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11590-02",
+      "title": "한강변 랜드마크 및 수변공원 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11590-03",
+      "title": "동작타워 건립 및 동작8경 명소화 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11590-04",
+      "title": "어르신이 행복한 동작! 권역별 시니어 문화센터 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11590-05",
+      "title": "역세권 용도지역 상향 및 상업기능지역 확대",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1120/001_100155877_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 동작구 당선인 류삼영 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

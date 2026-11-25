@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/44760",
+  "candidate": {
+    "name": "이용우",
+    "party_id": "gungminui-him",
+    "person_id": "i-yongu-1961",
+    "nec_huboid": "100158308"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-44760-01",
+      "title": "[공간·관광혁신] 부여의 지도를 다시 그리다.",
+      "page": 1
+    },
+    {
+      "id": "l9-local-44760-02",
+      "title": "[민생·산업 통합대책] 전세대를 아우르는 미래설계",
+      "page": 2
+    },
+    {
+      "id": "l9-local-44760-03",
+      "title": "[체감형 보건.복지] 삶의 질을 높이는 든든한 일상",
+      "page": 3
+    },
+    {
+      "id": "l9-local-44760-04",
+      "title": "[미래 자산 경영] 보존과 개발의 조화로운 공존",
+      "page": 4
+    },
+    {
+      "id": "l9-local-44760-05",
+      "title": "[행정혁신] 군민중심 효율적 조직 운영",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4411/001_100158308_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청남도 부여군 당선인 이용우 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

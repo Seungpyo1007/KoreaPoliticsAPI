@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41670",
+  "candidate": {
+    "name": "이충우",
+    "party_id": "gungminui-him",
+    "person_id": "i-chungu-1960",
+    "nec_huboid": "100162573"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41670-01",
+      "title": "함께 잘사는 도농복합도시 여주",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41670-02",
+      "title": "신바람 나는 경제도시 여주",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41670-03",
+      "title": "아이키우기 좋은 여주",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41670-04",
+      "title": "어르신 섬기는 충효 도시 여주",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41670-05",
+      "title": "남한강레저.스포츠 도시여주",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4133/001_100162573_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 여주시 당선인 이충우 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}
