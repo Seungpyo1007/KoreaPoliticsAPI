@@ -1,79 +1,80 @@
 # KoreaPoliticsAPI
 
-한국 정치 기록을 출처와 같이 모아 둔 공개 데이터셋입니다. 레코드 하나가 JSON 파일 하나입니다. 지금은
-[DEMOCRACY](https://github.com/Seungpyo1007/DEMOCRACY) 앱이 가져다 쓰고 있습니다.
+[DEMOCRACY](https://github.com/Seungpyo1007/DEMOCRACY) 앱을 만들면서 직접 확인한 정치 데이터를 따로
+떼어 놓은 저장소입니다. 누가 언제 국회의원이었고 그때 어느 당이었는지는 국회나 선관위 API에 다 있을
+것 같지만, 막상 써 보니 아니었습니다. 같은 사람의 생년이 자료마다 다르고, 이름만 같은 다른 정당이 한
+줄에 섞여 있고, 임기 날짜가 서로 겹치기도 합니다. 그런 곳을 하나씩 대조해서 고친 결과를 출처 주소와
+같이 JSON으로 적어 뒀습니다. 레코드 하나가 파일 하나입니다.
 
-## 들어 있는 것
+## 지금 있는 것
 
-- **정치인**: 이름, 출생연도, 경력·학력
-- **사진 메타데이터**: 원본 주소, 라이선스, 저작자. 사진 파일은 넣지 않습니다
-- **정당**: 이름, 이전 이름, 있던 기간, 색과 그 색의 출처
-- **여당 기간**
-- **자리**: 국회의원 선거구, 시·도지사, 구청장·시장·군수
-- **임기**: 누가 어느 자리에 언제부터 언제까지 있었는지. 국회의원과 국회의장단은 제헌 국회부터
-  있습니다
-- **대수별 국회**: 개원일, 종료일, 의원정수, 선거일, 정당별 득표율과 의석
-- **국회 연표**: 헌법 제정·개정, 대통령 탄핵소추 가결, 국회 해산과 임기 단축
-- **공약**: 선거공보에 실린 공약 제목
-- **용어 설명과 로딩 화면 팁**: 여당·야당, 비례대표, 가결 같은 말 풀이. 법령 조문이나
-  표준국어대사전에서 가져왔습니다
+2026년 11월 기준입니다.
 
-법안, 표결, 출석, 선거구별 개표 결과는 넣지 않습니다. 국회와 선관위 API가 원본이라 그쪽을 바로 쓰면
-됩니다. 대수별 정당 의석은 국회 자료를 요약한 것이라 넣었습니다.
+- 제헌 국회부터 22대까지 국회의원과 국회의장단, 그리고 임기 6,400여 건
+- 2026년 지방선거에서 뽑힌 시·도지사와 구청장·시장·군수
+- 정당 159개. 이름을 바꾼 정당은 따로 두고 앞뒤를 이어 놨습니다
+- 대수별 국회 22개 (개원일, 의원정수, 정당별 득표율과 의석)
+- 20대부터 22대까지 당선인 선거공보의 공약 제목
+- 헌법 개정, 탄핵소추, 국회 해산 같은 연표 19건
+- 2013년부터의 여당 기간
+- 사진 주소와 라이선스 3,200여 건. 사진 파일은 없습니다
+- 앱 로딩 화면에 쓰는 용어 풀이 16개 법안, 표결, 출석, 선거구별 개표는 없습니다. 이건 국회와 선관위
+  API에서 바로 받는 편이 정확합니다. 레코드는 이렇게 생겼습니다. 서울시장 임기입니다.
 
-## 폴더 구성
-
-```text
-data/
-  people/<id>.json
-  photos/<person-id>.json
-  parties/<id>.json
-  ruling_periods.json
-  assemblies/<number>.json
-  events/<date>_<slug>.json
-  offices/<type>/<code>.json
-  terms/<type>/<code>/<starts-on>.json
-  pledges/<election-id>/<type>/<code>.json
-  tips/<id>.json
-  _verify/status.json
-schema/      타입별 JSON Schema
-scripts/     검증기
+```json
+{
+  "office": "metro-head/11",
+  "person_id": "o-sehun-1961",
+  "party_id": "gungminui-him",
+  "starts_on": "2026-07-01",
+  "ends_on": null,
+  "how": "elected",
+  "election_id": "20260603",
+  "source_urls": ["https://www.data.go.kr/data/15000864/openapi.do"],
+  "verified": false,
+  "checked_at": "2026-11-01"
+}
 ```
 
-## 출처
+## 폴더
 
-값마다 `source_urls`가 하나 이상 붙어 있습니다. 출처에서 확인이 안 되는 값은 `null`로 둡니다.
+```text data/
+people/<id>.json
+photos/<person-id>.json
+parties/<id>.json
+ruling_periods.json
+assemblies/<number>.json
+events/<date>_<slug>.json
+offices/<type>/<code>.json
+terms/<type>/<code>/<starts-on>.json
+pledges/<election-id>/<type>/<code>.json
+tips/<id>.json
+_verify/status.json schema/      타입별 JSON Schema scripts/     검증기
+```
 
-출처 등급은 `scripts/tiers.json`에 있습니다.
+## 출처를 보는 기준
 
-- **T1**: 국회, 선관위, 정부·지자체, 정당 공식 사이트. 하나만 있어도 됩니다
-- **T2**: 언론 보도, 위키백과, 대한민국헌정회 회원 프로필. 서로 다른 곳 두 개가 있어야 합니다.
-  하나뿐이면 yellow로 남습니다
-- **T3**: 블로그 같은 곳. 참고만 하고 근거로는 쓰지 않습니다
-- 나무위키와 커뮤니티 게시판은 출처로 쓸 수 없습니다. CI에서 걸립니다
+값에는 전부 `source_urls`가 붙어 있고, 출처에서 확인하지 못한 값은 채우지 않고 `null`로 둡니다.
+국회, 선관위, 정부와 지자체, 정당 공식 사이트는 하나만 있어도 인정합니다. 언론 보도나 위키백과는
+서로 다른 곳 두 개가 있어야 하고, 하나뿐이면 yellow로 표시해 둡니다. 블로그는 근거로 쓰지 않고,
+나무위키와 커뮤니티 글은 주소를 넣는 순간 CI가 막습니다. 어느 사이트가 어느 등급인지는
+`scripts/tiers.json`에, 타입별로 yellow가 몇 개 남았는지는 `data/_verify/status.json`에 있습니다.
 
-타입별 green/yellow/red 개수는 `data/_verify/status.json`에 있습니다.
+## 받는 법
 
-## 쓰는 법
-
-[Releases](https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases)에서 받으면 됩니다. 릴리스마다
-타입별 JSON 배열과 `manifest.json`(파일별 sha256)이 붙어 있습니다.
-
-- 태그는 날짜입니다 (`vYYYY.MM.DD`). 같은 날 또 내면 `vYYYY.MM.DD.2`가 됩니다
-- manifest의 `schema_version`은 필드 이름을 바꾸거나 뺄 때만 올라갑니다
-- 아직 릴리스되지 않은 최신 상태는 `develop`의 `data/`에 있습니다
+[Releases](https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases)에 날짜 태그(`v2026.11.04`
+같은)로 올라옵니다. 타입별로 JSON 배열 하나씩이고, 파일별 sha256이 적힌 `manifest.json`이 같이 들어
+있습니다. 필드 이름을 바꾸거나 없앨 때는 manifest의 `schema_version`을 올립니다. 릴리스 전 상태가
+필요하면 `develop` 브랜치의 `data/`를 보면 됩니다.
 
 ## 라이선스
 
-- 코드(`schema/`, `scripts/`): MIT. [LICENSE](LICENSE)
-- 데이터(`data/`): CC BY 4.0. [LICENSE-DATA](LICENSE-DATA)
+코드(`schema/`, `scripts/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
+가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요. 사진은 주소만
+적어 둔 것이라 사진의 저작권과 초상권은 원 권리자에게 그대로 있습니다. 선거공보 공약은 본문을 실어도
+되는지 아직 확인하지 못해서 제목만 넣었습니다.
 
-데이터를 쓸 때는 "Data from KoreaPoliticsAPI"와 각 레코드의 원 출처를 같이 적어 주세요.
+## 틀린 곳을 찾았다면
 
-사진 메타데이터도 데이터 라이선스를 따릅니다. 사진 자체는 여기서 배포하지 않고, 저작권과 초상권은 원
-권리자에게 있습니다. 선거공보 공약은 본문 라이선스를 아직 확인하지 못해서 제목만 넣었습니다.
-
-## 정정·삭제 요청
-
-틀린 값은 이슈로 알려 주세요. 권리 침해나 개인정보 문제는 rush94434@gmail.com 으로 보내 주시면
-확인하고 다음 릴리스에서 그 레코드를 빼겠습니다.
+이슈로 알려 주세요. 권리 침해나 개인정보 문제라면 이슈 대신 rush94434@gmail.com 으로 보내 주시고요.
+확인한 뒤 다음 릴리스에서 뺍니다.
