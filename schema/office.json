@@ -10,6 +10,19 @@
     "name": { "$ref": "common.json#/$defs/text" },
     "sido": { "$ref": "common.json#/$defs/text" },
     "seats": { "type": "integer", "minimum": 2 },
+    "period": {
+      "type": "object",
+      "required": ["starts_on", "ends_on", "source_urls", "checked_at"],
+      "additionalProperties": false,
+      "properties": {
+        "starts_on": { "oneOf": [{ "$ref": "common.json#/$defs/date" }, { "type": "null" }] },
+        "ends_on": { "oneOf": [{ "$ref": "common.json#/$defs/date" }, { "type": "null" }] },
+        "source_urls": { "$ref": "common.json#/$defs/source_urls" },
+        "checked_at": { "$ref": "common.json#/$defs/checked_at" },
+        "note": { "$ref": "common.json#/$defs/note" }
+      }
+    },
+    "successor": { "oneOf": [{ "$ref": "common.json#/$defs/id" }, { "type": "null" }] },
     "source_urls": { "$ref": "common.json#/$defs/source_urls" },
     "verified": { "$ref": "common.json#/$defs/verified" },
     "checked_at": { "$ref": "common.json#/$defs/checked_at" },

@@ -247,6 +247,11 @@ export function checkRefs(recs: Rec[]): Problem[] {
       case "party":
         need(r.path, "predecessor", d.predecessor, parties);
         break;
+      case "office":
+        if (typeof d.successor === "string") {
+          need(r.path, "successor", `${d.type}/${d.successor}`, offices);
+        }
+        break;
       case "ruling_periods":
         d.periods.forEach((p: Json, i: number) =>
           need(r.path, `periods[${i}].party_id`, p.party_id, parties)
@@ -274,6 +279,7 @@ const electionDay = (id: string) => `${id.slice(0, 4)}-${id.slice(4, 6)}-${id.sl
 
 // Terms of one office must not overlap, except an acting holder. A term never starts
 // before the election that produced it, and its party existed on that day.
+// An office that carries a period holds terms only inside it.
 // Ruling periods are half-open and leave no gap.
 export function checkTime(recs: Rec[]): Problem[] {
   const out: Problem[] = [];
@@ -281,8 +287,25 @@ export function checkTime(recs: Rec[]): Problem[] {
   const periods = new Map<string, Json>(
     recs.filter((r) => r.kind === "party" && r.data.period).map((r) => [r.data.id, r.data.period]),
   );
+  const lifetimes = new Map<string, Json>(
+    recs.filter((r) => r.kind === "office" && r.data.period).map((
+      r,
+    ) => [`${r.data.type}/${r.data.id}`, r.data.period]),
+  );
   for (const r of recs.filter((r) => r.kind === "term")) {
     const d = r.data;
+    const life = lifetimes.get(d.office);
+    if (life) {
+      const early = life.starts_on !== null && d.starts_on < life.starts_on;
+      const late = life.ends_on !== null &&
+        (d.starts_on >= life.ends_on || d.ends_on === null || d.ends_on > life.ends_on);
+      if (early || late) {
+        out.push({
+          path: r.path,
+          message: `office ${d.office} existed from ${life.starts_on} to ${life.ends_on}`,
+        });
+      }
+    }
     if (d.election_id && d.starts_on < electionDay(d.election_id)) {
       out.push({
         path: r.path,
