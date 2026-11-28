@@ -1,0 +1,99 @@
+{
+  "id": "16-045",
+  "assembly": 16,
+  "name": "민생정치연구회",
+  "field": "사회/복지",
+  "purpose": "각종 법률 및 제도의 모순으로 인한 민생 불편사항을 해소하기 위한 법률의 제ㆍ개정 등에 관한 연구.",
+  "members": [
+    {
+      "name": "김문수",
+      "party_name": "한나라당",
+      "person_id": "gim-munsu-1951",
+      "role": "representative"
+    },
+    {
+      "name": "조성준",
+      "party_name": "열린우리당",
+      "person_id": "jo-seongjun-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영춘",
+      "party_name": "열린우리당",
+      "person_id": "gim-yeongchun-1962",
+      "role": "member"
+    },
+    {
+      "name": "남경필",
+      "party_name": "한나라당",
+      "person_id": "nam-gyeongpil-1965",
+      "role": "member"
+    },
+    {
+      "name": "박종우",
+      "party_name": "새천년민주당",
+      "person_id": "bak-jongu-1938",
+      "role": "member"
+    },
+    {
+      "name": "서상섭",
+      "party_name": "한나라당",
+      "person_id": "seo-sangseop-1950",
+      "role": "member"
+    },
+    {
+      "name": "심규철",
+      "party_name": "한나라당",
+      "person_id": "sim-gyucheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "한나라당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "유용태",
+      "party_name": "새천년민주당",
+      "person_id": "yu-yongtae-1938",
+      "role": "member"
+    },
+    {
+      "name": "이규택",
+      "party_name": "한나라당",
+      "person_id": "i-gyutaek-1942",
+      "role": "member"
+    },
+    {
+      "name": "이승철",
+      "party_name": "한나라당",
+      "person_id": "i-seungcheol-1964",
+      "role": "member"
+    },
+    {
+      "name": "이재오",
+      "party_name": "한나라당",
+      "person_id": "i-jaeo-1945",
+      "role": "member"
+    },
+    {
+      "name": "전용원",
+      "party_name": "한나라당",
+      "person_id": "jeon-yongwon-1944",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "한나라당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 한나라당 10, 새천년민주당 2, 열린우리당 2"
+}

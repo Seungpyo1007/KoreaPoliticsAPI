@@ -1,0 +1,69 @@
+{
+  "id": "17-027",
+  "assembly": 17,
+  "name": "국회재정·조세연구회",
+  "field": "재정/경제",
+  "purpose": "국가재정 및 조세제도와 관련한 경제정책 전반에 걸쳐 정책과제를 연구하고, 합리적인 대안과 비판을 제시하며, 그 연구성과를 입법과정에 적극 반영하기 위함.",
+  "members": [
+    {
+      "name": "김진표",
+      "party_name": "통합민주당",
+      "person_id": "gim-jinpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "이상민",
+      "party_name": "자유선진당",
+      "person_id": "i-sangmin-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강봉균",
+      "party_name": "통합민주당",
+      "person_id": "gang-bonggyun-1943",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "한나라당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "우제창",
+      "party_name": "통합민주당",
+      "person_id": "u-jechang-1963",
+      "role": "member"
+    },
+    {
+      "name": "우제항",
+      "party_name": "통합민주당",
+      "person_id": "u-jehang-1948",
+      "role": "member"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "한나라당",
+      "person_id": "yun-geonyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "이기우",
+      "party_name": "통합민주당",
+      "person_id": "i-giu-1966",
+      "role": "member"
+    },
+    {
+      "name": "이종구",
+      "party_name": "한나라당",
+      "person_id": "i-jonggu-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 통합민주당 5, 한나라당 3, 자유선진당 1"
+}

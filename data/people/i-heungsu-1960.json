@@ -1,0 +1,43 @@
+{
+  "id": "i-heungsu-1960",
+  "name": "이흥수",
+  "birth_year": 1960,
+  "external_ids": {
+    "nec_huboids": [
+      "100103552"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)새누리당 인천시당 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 제5회 지방선거 한나라당 동구청장 후보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인하대학교 행정대학원 정책학과 졸업 (행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

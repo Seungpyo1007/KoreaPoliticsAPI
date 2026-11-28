@@ -1,0 +1,43 @@
+{
+  "id": "jeong-sangcheol-1945",
+  "name": "정상철",
+  "birth_year": 1945,
+  "external_ids": {
+    "nec_huboids": [
+      "100025158"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)현남농협장 재선",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)강원도의회 3, 4대 의원(4대 부의장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "강원도립대학교 수산개발과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

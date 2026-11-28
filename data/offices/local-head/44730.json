@@ -1,0 +1,23 @@
+{
+  "id": "44730",
+  "type": "local-head",
+  "name": "연기군",
+  "sido": "충청남도",
+  "period": {
+    "starts_on": null,
+    "ends_on": "2012-07-01",
+    "source_urls": [
+      "https://www.code.go.kr/stdcode/regCodeL.do"
+    ],
+    "checked_at": "2026-11-28"
+  },
+  "successor": null,
+  "source_urls": [
+    "https://www.code.go.kr/stdcode/regCodeL.do",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4",
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "법정동코드 44730. 2012-07-01 세종특별자치시(시·도, metro-head/36)가 생기면서 없어짐. 이어받은 기초자치단체가 없어 successor는 비움"
+}

@@ -1,0 +1,28 @@
+{
+  "person_id": "im-chungsik-1922",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "교통체신위원회",
+      "from": "1971-07-28",
+      "to": "1972-09-18"
+    },
+    {
+      "assembly": 8,
+      "committee": "내무위원회",
+      "from": "1972-09-18",
+      "to": "1972-09-26"
+    },
+    {
+      "assembly": 8,
+      "committee": "교통체신위원회",
+      "from": "1972-09-26",
+      "to": "1972-10-17"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

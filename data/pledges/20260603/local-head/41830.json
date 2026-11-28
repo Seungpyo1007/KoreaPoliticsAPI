@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41830",
+  "candidate": {
+    "name": "전진선",
+    "party_id": "gungminui-him",
+    "person_id": "jeon-jinseon-1959",
+    "nec_huboid": "100162432"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41830-01",
+      "title": "강하IC 포함 서울~양평고속도로(개군~용문으로 연장) 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41830-02",
+      "title": "군민 건강을 위한 군립병원 설립",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41830-03",
+      "title": "용문산 사격장 부지에 경마테마공원 유치를 통한 친환경 생태ž레저 복합지역 도약",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41830-04",
+      "title": "군 기관 용문 이전, 양평 동부권 발전의 초석",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41830-05",
+      "title": "임기 중 양평군 내 화장장 설치",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4143/001_100162432_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 양평군 당선인 전진선 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

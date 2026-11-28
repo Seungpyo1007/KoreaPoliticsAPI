@@ -1,0 +1,99 @@
+{
+  "id": "18-058",
+  "assembly": 18,
+  "name": "한·중문화연구회",
+  "field": "통일·외교·안보",
+  "purpose": "미래지향적인 한·중관계 발전의 기틀을 마련하고 나아가 한반도와 동북아시아의 공동평화번영에 기여하고자 함. 이를 위해 한·중간 정치, 외교, 안보, 경제, 통상, 문화 등 제 분야의 교류활성화 방안 연구 및 지원, 입법·정책제안 활동을 펼치고자 함.",
+  "members": [
+    {
+      "name": "구상찬",
+      "party_name": "새누리당",
+      "person_id": "gu-sangchan-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "새누리당",
+      "person_id": "i-hyehun-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성식",
+      "party_name": "무소속",
+      "person_id": "gim-seongsik-1958",
+      "role": "member"
+    },
+    {
+      "name": "김세연",
+      "party_name": "새누리당",
+      "person_id": "gim-seyeon-1972",
+      "role": "member"
+    },
+    {
+      "name": "김장수",
+      "party_name": "새누리당",
+      "person_id": "gim-jangsu-1948",
+      "role": "member"
+    },
+    {
+      "name": "박근혜",
+      "party_name": "새누리당",
+      "person_id": "bak-geunhye-1952",
+      "role": "member"
+    },
+    {
+      "name": "박선영",
+      "party_name": "자유선진당",
+      "person_id": "bak-seonyeong-1956",
+      "role": "member"
+    },
+    {
+      "name": "안형환",
+      "party_name": "새누리당",
+      "person_id": "an-hyeonghwan-1963",
+      "role": "member"
+    },
+    {
+      "name": "이범래",
+      "party_name": "새누리당",
+      "person_id": "i-beomrae-1959",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "새누리당",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    },
+    {
+      "name": "전여옥",
+      "party_name": "국민생각",
+      "person_id": "jeon-yeook-1959",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "새누리당",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "민주통합당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "새누리당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 10, 국민생각 1, 무소속 1, 민주통합당 1, 자유선진당 1"
+}

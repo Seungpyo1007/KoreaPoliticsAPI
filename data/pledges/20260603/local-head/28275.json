@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28275",
+  "candidate": {
+    "name": "구재용",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gu-jaeyong-1965",
+    "nec_huboid": "100158205"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28275-01",
+      "title": "서해구의 새로운 미래를 활짝 열겠습니다.",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28275-02",
+      "title": "전국으로 이어지는 교통망을 확대하겠습니다.",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28275-03",
+      "title": "아이를 함께 키우고 청년에게 희망을 드리겠습니다.",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28275-04",
+      "title": "어르신 잘 모시고 약자와 동행하겠습니다.",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28275-05",
+      "title": "다함께 잘사는 서해구를 만들겠습니다.",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2813/001_100158205_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 서해구 당선인 구재용 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

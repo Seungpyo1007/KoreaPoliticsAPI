@@ -1,0 +1,93 @@
+{
+  "id": "18-001",
+  "assembly": 18,
+  "name": "국가균형발전연구포럼",
+  "field": "정치·행정",
+  "purpose": "국가균형발전에 관한 연구를 통해 법제도적 개혁정책을 수립하고 관련 입법을 추진하며, 이를 통해 국가발전의 기초를 확보하는데 기여하기 위함.",
+  "members": [
+    {
+      "name": "배영식",
+      "party_name": "무소속",
+      "person_id": "bae-yeongsik-1949",
+      "role": "representative"
+    },
+    {
+      "name": "이용섭",
+      "party_name": "민주통합당",
+      "person_id": "i-yongseop-1951",
+      "role": "representative"
+    },
+    {
+      "name": "김진애",
+      "party_name": "민주통합당",
+      "person_id": "gim-jinae-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강성천",
+      "party_name": "새누리당",
+      "person_id": "gang-seongcheon-1940",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "민주통합당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김영록",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeongrok-1955",
+      "role": "member"
+    },
+    {
+      "name": "김재윤",
+      "party_name": "민주통합당",
+      "person_id": "gim-jaeyun-1965",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "민주통합당",
+      "person_id": "bak-jiwon-1942",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "민주통합당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "이미경",
+      "party_name": "민주통합당",
+      "person_id": "i-migyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "이정현",
+      "party_name": "새누리당",
+      "person_id": "i-jeonghyeon-1958",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "새누리당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "민주통합당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 민주통합당 9, 새누리당 3, 무소속 1"
+}

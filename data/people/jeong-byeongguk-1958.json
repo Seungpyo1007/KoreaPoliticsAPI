@@ -2,6 +2,9 @@
   "id": "jeong-byeongguk-1958",
   "name": "정병국",
   "birth_year": 1958,
+  "name_hanja": "鄭柄國",
+  "name_en": "CHOUNG BYOUNGGUG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "P303213F"
   },
@@ -123,7 +126,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

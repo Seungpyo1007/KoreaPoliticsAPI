@@ -1,0 +1,93 @@
+{
+  "id": "21-042",
+  "assembly": 21,
+  "name": "미래경제연구회",
+  "field": "정치·행정",
+  "purpose": "국가경쟁력과 성장잠재력을 높이기 위한 정책과 위기상황 대응방안 모색",
+  "members": [
+    {
+      "name": "조응천",
+      "party_name": "더불어민주당",
+      "person_id": "jo-eungcheon-1962",
+      "role": "representative"
+    },
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강준현",
+      "party_name": "더불어민주당",
+      "person_id": "gang-junhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김영진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongjin-1967",
+      "role": "member"
+    },
+    {
+      "name": "박용진",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yongjin-1971",
+      "role": "member"
+    },
+    {
+      "name": "박재호",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이양수",
+      "party_name": "국민의힘",
+      "person_id": "i-yangsu-1967",
+      "role": "member"
+    },
+    {
+      "name": "이용우",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongu-1964",
+      "role": "member"
+    },
+    {
+      "name": "정춘숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-chunsuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "허은아",
+      "party_name": "국민의힘",
+      "person_id": "heo-euna-1972",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 11, 국민의힘 2"
+}

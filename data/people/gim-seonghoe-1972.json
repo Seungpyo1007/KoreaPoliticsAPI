@@ -2,6 +2,11 @@
   "id": "gim-seonghoe-1972",
   "name": "김성회",
   "birth_year": 1972,
+  "links": {
+    "facebook": "https://web.facebook.com/sunghoiseankim",
+    "youtube": "https://www.youtube.com/@김성회의옳은소리",
+    "blog": "https://blog.naver.com/kshoi72"
+  },
   "external_ids": {
     "assembly_mona_cd": "88O1334C",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

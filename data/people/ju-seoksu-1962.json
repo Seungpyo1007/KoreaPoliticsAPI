@@ -4,6 +4,7 @@
   "birth_year": 1962,
   "external_ids": {
     "nec_huboids": [
+      "100139978",
       "100161507"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)연제구의회의장(7대 전,후반기)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)(사)부산광역시 연제구 체육회 부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "부산대학교 행정대학원 행정학 석사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부산대학교 행정대학원 졸업(행정학석사)",
       "from": null,
       "to": null,
       "source_urls": [

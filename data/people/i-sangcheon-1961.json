@@ -4,6 +4,7 @@
   "birth_year": 1961,
   "external_ids": {
     "nec_huboids": [
+      "100121313",
       "100153952"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전) 더불어민주당 정책위원회 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제천시 행정복지국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 충북도당 부위원장",
       "from": null,
       "to": null,
       "source_urls": [

@@ -2,6 +2,8 @@
   "id": "gim-jewon-1913",
   "name": "김제원",
   "birth_year": 1913,
+  "name_hanja": "金濟源",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WA756150"
   },
@@ -50,7 +52,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

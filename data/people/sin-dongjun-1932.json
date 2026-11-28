@@ -2,6 +2,8 @@
   "id": "sin-dongjun-1932",
   "name": "신동준",
   "birth_year": 1932,
+  "name_hanja": "申東峻",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "QK66999H"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

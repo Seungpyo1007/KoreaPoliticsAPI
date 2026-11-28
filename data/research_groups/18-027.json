@@ -1,0 +1,93 @@
+{
+  "id": "18-027",
+  "assembly": 18,
+  "name": "미디어정치2.0",
+  "field": "문화·관광",
+  "purpose": "한국사회에서 전개되는 중요한 이슈에 대하여 언론의 시각과 정치권의 생각을 서로 공유하며 ''언론과 정치의 소통''을 통해 가장 바람직한 대안을 마련하기 위함.",
+  "members": [
+    {
+      "name": "전여옥",
+      "party_name": "국민생각",
+      "person_id": "jeon-yeook-1959",
+      "role": "representative"
+    },
+    {
+      "name": "김세연",
+      "party_name": "새누리당",
+      "person_id": "gim-seyeon-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "구상찬",
+      "party_name": "새누리당",
+      "person_id": "gu-sangchan-1957",
+      "role": "member"
+    },
+    {
+      "name": "권영세",
+      "party_name": "새누리당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "권택기",
+      "party_name": "새누리당",
+      "person_id": "gwon-taekgi-1965",
+      "role": "member"
+    },
+    {
+      "name": "김성동",
+      "party_name": "새누리당",
+      "person_id": "gim-seongdong-1954",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "새누리당",
+      "person_id": "gim-yongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "박순자",
+      "party_name": "새누리당",
+      "person_id": "bak-sunja-1958",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "새누리당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "이영애",
+      "party_name": "자유선진당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "새누리당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    },
+    {
+      "name": "진성호",
+      "party_name": "무소속",
+      "person_id": "jin-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "최연희",
+      "party_name": "무소속",
+      "person_id": "choe-yeonhui-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 9, 무소속 2, 국민생각 1, 자유선진당 1"
+}

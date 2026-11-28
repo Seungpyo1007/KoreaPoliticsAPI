@@ -2,6 +2,9 @@
   "id": "jeong-seokmo-1929",
   "name": "정석모",
   "birth_year": 1929,
+  "name_hanja": "鄭石謨",
+  "name_en": "Chung, Suk-mo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8OR4908W"
   },
@@ -140,7 +143,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

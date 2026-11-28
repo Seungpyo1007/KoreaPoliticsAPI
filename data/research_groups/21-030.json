@@ -1,0 +1,117 @@
+{
+  "id": "21-030",
+  "assembly": 21,
+  "name": "국회기후변화포럼",
+  "field": "사회·문화",
+  "purpose": "기후변화 대응을 위한 국가정책 발전 도모 및 범국민적 실천 증진",
+  "members": [
+    {
+      "name": "유의동",
+      "party_name": "국민의힘",
+      "person_id": "yu-uidong-1971",
+      "role": "representative"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "representative"
+    },
+    {
+      "name": "이용우",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongu-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "임종성",
+      "party_name": "더불어민주당",
+      "person_id": "im-jongseong-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강선우",
+      "party_name": "더불어민주당",
+      "person_id": "gang-seonu-1978",
+      "role": "member"
+    },
+    {
+      "name": "고용진",
+      "party_name": "더불어민주당",
+      "person_id": "go-yongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "기동민",
+      "party_name": "더불어민주당",
+      "person_id": "gi-dongmin-1966",
+      "role": "member"
+    },
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "박영순",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongsun-1964",
+      "role": "member"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "윤재옥",
+      "party_name": "국민의힘",
+      "person_id": "yun-jaeok-1961",
+      "role": "member"
+    },
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "이형석",
+      "party_name": "더불어민주당",
+      "person_id": "i-hyeongseok-1961",
+      "role": "member"
+    },
+    {
+      "name": "황보승희",
+      "party_name": "무소속",
+      "person_id": "hwangbo-seunghui-1976",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 더불어민주당 15, 국민의힘 2, 무소속 1"
+}

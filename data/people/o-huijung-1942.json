@@ -1,0 +1,77 @@
+{
+  "id": "o-huijung-1942",
+  "name": "오희중",
+  "birth_year": 1942,
+  "external_ids": {
+    "nec_huboids": [
+      "10042624"
+    ]
+  },
+  "career": [
+    {
+      "text": "1대 대덕구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 대덕구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "대전광역시의회 산업건설위원장 (현)대덕구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19980604&electionCode=4&cityCode=30&x=0&y=0"
+      ]
+    },
+    {
+      "text": "대전광역시의회의원 충남대문과대총동창회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19950627&electionCode=4&cityCode=30&x=0&y=0"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "충남대학교영어영문학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충남대 영어영문과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19980604&electionCode=4&cityCode=30&x=0&y=0"
+      ]
+    },
+    {
+      "text": "충남대졸",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19950627&electionCode=4&cityCode=30&x=0&y=0"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19980604&electionCode=4&cityCode=30&x=0&y=0",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19950627&electionCode=4&cityCode=30&x=0&y=0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

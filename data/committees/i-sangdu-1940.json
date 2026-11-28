@@ -1,0 +1,46 @@
+{
+  "person_id": "i-sangdu-1940",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "교통위원회",
+      "from": "1994-08-08",
+      "to": "1995-01-11"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1995-01-11",
+      "to": "1995-01-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "교통위원회",
+      "from": "1995-01-14",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설교통위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "국회운영위원회",
+      "from": "1995-09-13",
+      "to": "1995-12-11"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1995-09-19",
+      "to": "1995-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

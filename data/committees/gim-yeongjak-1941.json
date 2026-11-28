@@ -1,0 +1,16 @@
+{
+  "person_id": "gim-yeongjak-1941",
+  "memberships": [
+    {
+      "assembly": 12,
+      "committee": "외무위원회",
+      "from": "1985-05-15",
+      "to": "1985-09-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

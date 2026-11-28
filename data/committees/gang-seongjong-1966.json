@@ -1,0 +1,130 @@
+{
+  "person_id": "gang-seongjong-1966",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2004-07-05",
+      "to": "2006-04-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "장애인특별위원회",
+      "from": "2005-03-30",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2006-04-28",
+      "to": "2006-05-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-05-16",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-08-31",
+      "to": "2007-04-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "방송통신특별위원회",
+      "from": "2007-02-08",
+      "to": "2007-02-12"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-10-02",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "2012년 여수세계박람회지원특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2010-06-08",
+      "to": "2010-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "여성가족위원회",
+      "from": "2010-06-08",
+      "to": "2010-09-09"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2010-08-25",
+      "to": "2010-09-02"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2010-09-02",
+      "to": "2011-05-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2011-05-16",
+      "to": "2011-06-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2011-06-01",
+      "to": "2012-01-30"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-12-21",
+      "to": "2012-04-24"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2012-01-30",
+      "to": "2012-02-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2012-02-01",
+      "to": "2012-05-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

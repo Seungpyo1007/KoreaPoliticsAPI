@@ -1,0 +1,99 @@
+{
+  "id": "20-057",
+  "assembly": 20,
+  "name": "자유민주포럼 '대한민국, 어떻게 바꿀 것인가'",
+  "field": "재정·경제",
+  "purpose": "대기업 간과 중소기업의 양극화 현상은 대표적인 시장 실패 사례임. 대기업의 우월적 지위를 남용하여 문어발식 대기업의 골목상권 진입으로 중소상공인은 막대한 피해를 받음. 또한, 대기업과 중소기업의 갈등으로 많은 경제적 비용이 소모되고 있기에 정부의 책임 있는 역할이 필요함. 이에 본 연구단체에서는 우리 경제가 앞으로 나아갈 방향을 모색하는 한편, 공정하고 투명한 기업 경쟁 문화를 제시하면서 경제 후생적인 정책을 연구하고자 함.",
+  "members": [
+    {
+      "name": "김영우",
+      "party_name": "미래통합당",
+      "person_id": "gim-yeongu-1967",
+      "role": "representative"
+    },
+    {
+      "name": "이언주",
+      "party_name": "미래통합당",
+      "person_id": "i-eonju-1972",
+      "role": "representative"
+    },
+    {
+      "name": "백승주",
+      "party_name": "미래통합당",
+      "person_id": "baek-seungju-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강효상",
+      "party_name": "미래통합당",
+      "person_id": "gang-hyosang-1961",
+      "role": "member"
+    },
+    {
+      "name": "곽대훈",
+      "party_name": "미래통합당",
+      "person_id": "gwak-daehun-1955",
+      "role": "member"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "미래통합당",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "바른미래당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김진태",
+      "party_name": "미래통합당",
+      "person_id": "gim-jintae-1964",
+      "role": "member"
+    },
+    {
+      "name": "송언석",
+      "party_name": "미래통합당",
+      "person_id": "song-eonseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "송희경",
+      "party_name": "미래통합당",
+      "person_id": "song-huigyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이학재",
+      "party_name": "미래통합당",
+      "person_id": "i-hakjae-1964",
+      "role": "member"
+    },
+    {
+      "name": "장병완",
+      "party_name": "대안신당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "미래통합당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "미래통합당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 미래통합당 12, 대안신당 1, 바른미래당 1"
+}

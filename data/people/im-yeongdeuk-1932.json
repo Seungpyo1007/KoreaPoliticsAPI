@@ -2,6 +2,8 @@
   "id": "im-yeongdeuk-1932",
   "name": "임영득",
   "birth_year": 1932,
+  "name_hanja": "任煐得",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "X1689725"
   },
@@ -58,7 +60,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

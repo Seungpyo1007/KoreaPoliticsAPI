@@ -1,0 +1,94 @@
+{
+  "person_id": "song-seokchan-1952",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2000-06-16",
+      "to": "2001-11-26"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-07-03",
+      "to": "2000-08-02"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-08-03",
+      "to": "2001-01-08"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2000-10-10",
+      "to": "2001-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2001-02-01",
+      "to": "2001-11-14"
+    },
+    {
+      "assembly": 16,
+      "committee": "2002년월드컵등국제경기대회지원특별위원회",
+      "from": "2001-02-09",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-06-25",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2001-11-26",
+      "to": "2001-11-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2001-11-28",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-07-11",
+      "to": "2003-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2002-07-11",
+      "to": "2002-08-13"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2002-08-13",
+      "to": "2002-08-13"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2002-08-13",
+      "to": "2004-05-14"
+    },
+    {
+      "assembly": 16,
+      "committee": "대법관(고현철)임명동의에관한인사청문특별위원회",
+      "from": "2003-02-04",
+      "to": "2003-02-17"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

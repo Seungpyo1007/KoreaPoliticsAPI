@@ -1,0 +1,87 @@
+{
+  "id": "19-017",
+  "assembly": 19,
+  "name": "국회미래여성가족포럼",
+  "field": "복지·노동·인권",
+  "purpose": "미래지향적이고 통합적인 여성정책 및 가족정책의 지향점을 모색하고 그 대안을 마련하는 것은 물론 현장의 생생한 목소리를 청취하여 문제들을 해결하는 데 기여하고자 함.",
+  "members": [
+    {
+      "name": "류지영",
+      "party_name": "새누리당",
+      "person_id": "ryu-jiyeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "신의진",
+      "party_name": "새누리당",
+      "person_id": "sin-uijin-1964",
+      "role": "representative"
+    },
+    {
+      "name": "신경림",
+      "party_name": "새누리당",
+      "person_id": "sin-gyeongrim-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "민현주",
+      "party_name": "새누리당",
+      "person_id": "min-hyeonju-1969",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "새누리당",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "손인춘",
+      "party_name": "새누리당",
+      "person_id": "son-inchun-1959",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "유기홍",
+      "party_name": "더불어민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "새누리당",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "윤명희",
+      "party_name": "새누리당",
+      "person_id": "yun-myeonghui-1956",
+      "role": "member"
+    },
+    {
+      "name": "이자스민",
+      "party_name": "새누리당",
+      "person_id": "i-jaseumin-1977",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "새누리당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 10, 더불어민주당 2"
+}

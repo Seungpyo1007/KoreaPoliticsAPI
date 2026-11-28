@@ -1,0 +1,129 @@
+{
+  "id": "20-004",
+  "assembly": 20,
+  "name": "경제재정연구포럼",
+  "field": "재정·경제",
+  "purpose": "한국경제 현안과 재정에 대한 연구를 통해 국민들이 공감하는 입법과 정책과제 제시",
+  "members": [
+    {
+      "name": "김광림",
+      "party_name": "미래통합당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "representative"
+    },
+    {
+      "name": "장병완",
+      "party_name": "대안신당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김정우",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongu-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "윤영일",
+      "party_name": "대안신당",
+      "person_id": "yun-yeongil-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "추경호",
+      "party_name": "미래통합당",
+      "person_id": "chu-gyeongho-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "김종석",
+      "party_name": "미래통합당",
+      "person_id": "gim-jongseok-1955",
+      "role": "member"
+    },
+    {
+      "name": "김진표",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jinpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "박명재",
+      "party_name": "미래통합당",
+      "person_id": "bak-myeongjae-1947",
+      "role": "member"
+    },
+    {
+      "name": "손금주",
+      "party_name": "더불어민주당",
+      "person_id": "son-geumju-1971",
+      "role": "member"
+    },
+    {
+      "name": "송석준",
+      "party_name": "미래통합당",
+      "person_id": "song-seokjun-1964",
+      "role": "member"
+    },
+    {
+      "name": "송언석",
+      "party_name": "미래통합당",
+      "person_id": "song-eonseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤상직",
+      "party_name": "미래통합당",
+      "person_id": "yun-sangjik-1956",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "미래통합당",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이장우",
+      "party_name": "미래통합당",
+      "person_id": "i-jangu-1965",
+      "role": "member"
+    },
+    {
+      "name": "임이자",
+      "party_name": "미래통합당",
+      "person_id": "im-ija-1964",
+      "role": "member"
+    },
+    {
+      "name": "장석춘",
+      "party_name": "미래통합당",
+      "person_id": "jang-seokchun-1957",
+      "role": "member"
+    },
+    {
+      "name": "정진석",
+      "party_name": "미래통합당",
+      "person_id": "jeong-jinseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "최도자",
+      "party_name": "바른미래당",
+      "person_id": "choe-doja-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 19명 : 미래통합당 12, 더불어민주당 3, 대안신당 2, 무소속 1, 바른미래당 1"
+}

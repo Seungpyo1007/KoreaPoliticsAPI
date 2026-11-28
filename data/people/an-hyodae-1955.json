@@ -2,6 +2,9 @@
   "id": "an-hyodae-1955",
   "name": "안효대",
   "birth_year": 1955,
+  "name_hanja": "安孝大",
+  "name_en": "AHN Hyo Dae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0XK21509"
   },
@@ -51,7 +54,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

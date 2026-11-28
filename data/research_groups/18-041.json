@@ -1,0 +1,123 @@
+{
+  "id": "18-041",
+  "assembly": 18,
+  "name": "선진사회연구포럼",
+  "field": "복지·노동·인권",
+  "purpose": "선진사회 진입을 위한 정치·경제·사회·문화의 모든 분야에서 소통과 창의, 질서가 회복되고 의식수준의 향상뿐만 아니라 공감대를 형성하면서 실용적인 정책의 연구와 개발을 선도하고 이의 실천을 도모함",
+  "members": [
+    {
+      "name": "유정복",
+      "party_name": "새누리당",
+      "person_id": "yu-jeongbok-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이학재",
+      "party_name": "새누리당",
+      "person_id": "i-hakjae-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김선동",
+      "party_name": "새누리당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김성수",
+      "party_name": "새누리당",
+      "person_id": "gim-seongsu-1953",
+      "role": "member"
+    },
+    {
+      "name": "김옥이",
+      "party_name": "새누리당",
+      "person_id": "gim-oki-1947",
+      "role": "member"
+    },
+    {
+      "name": "김정",
+      "party_name": "새누리당",
+      "person_id": "gim-jeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김태원",
+      "party_name": "새누리당",
+      "person_id": "gim-taewon-1951",
+      "role": "member"
+    },
+    {
+      "name": "노철래",
+      "party_name": "새누리당",
+      "person_id": "no-cheollae-1950",
+      "role": "member"
+    },
+    {
+      "name": "성윤환",
+      "party_name": "무소속",
+      "person_id": "seong-yunhwan-1956",
+      "role": "member"
+    },
+    {
+      "name": "유재중",
+      "party_name": "새누리당",
+      "person_id": "yu-jaejung-1956",
+      "role": "member"
+    },
+    {
+      "name": "윤상일",
+      "party_name": "새누리당",
+      "person_id": "yun-sangil-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "새누리당",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "이상권",
+      "party_name": "새누리당",
+      "person_id": "i-sanggwon-1955",
+      "role": "member"
+    },
+    {
+      "name": "이정현",
+      "party_name": "새누리당",
+      "person_id": "i-jeonghyeon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이진복",
+      "party_name": "새누리당",
+      "person_id": "i-jinbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "정수성",
+      "party_name": "새누리당",
+      "person_id": "jeong-suseong-1946",
+      "role": "member"
+    },
+    {
+      "name": "조원진",
+      "party_name": "새누리당",
+      "person_id": "jo-wonjin-1959",
+      "role": "member"
+    },
+    {
+      "name": "현기환",
+      "party_name": "새누리당",
+      "person_id": "hyeon-gihwan-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 새누리당 17, 무소속 1"
+}

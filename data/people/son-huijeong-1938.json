@@ -2,6 +2,9 @@
   "id": "son-huijeong-1938",
   "name": "손희정",
   "birth_year": 1938,
+  "name_hanja": "孫希政",
+  "name_en": "Son Hi-jung",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "4PP40693"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

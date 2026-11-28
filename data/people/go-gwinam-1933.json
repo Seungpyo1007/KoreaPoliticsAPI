@@ -2,6 +2,9 @@
   "id": "go-gwinam-1933",
   "name": "고귀남",
   "birth_year": 1933,
+  "name_hanja": "高貴男",
+  "name_en": "Koh, Kwi-nam",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "BGM2305C"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

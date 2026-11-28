@@ -2,6 +2,9 @@
   "id": "jang-gyeongsu-1959",
   "name": "장경수",
   "birth_year": 1959,
+  "name_hanja": "張炅秀",
+  "name_en": "Jang, Kyung-su",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "KZA7680N"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

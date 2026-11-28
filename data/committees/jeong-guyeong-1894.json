@@ -1,0 +1,142 @@
+{
+  "person_id": "jeong-guyeong-1894",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1967-10-05",
+      "to": "1968-11-15"
+    },
+    {
+      "assembly": 7,
+      "committee": "6.8선거부정조사특별위원회법제정특별위원회",
+      "from": "1967-12-08",
+      "to": "1968-11-15"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1968-11-15",
+      "to": "1968-12-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-12-03",
+      "to": "1968-12-11"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-12-11",
+      "to": "1968-12-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-12-30",
+      "to": "1969-06-24"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-06-24",
+      "to": "1969-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-06-30",
+      "to": "1969-07-05"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-07-05",
+      "to": "1969-07-10"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-07-10",
+      "to": "1969-08-20"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-08-20",
+      "to": "1969-08-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-08-22",
+      "to": "1969-08-27"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1969-08-27",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-11-25",
+      "to": "1970-05-21"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1970-05-21",
+      "to": "1970-06-26"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1970-06-26",
+      "to": "1970-07-06"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1970-07-06",
+      "to": "1970-07-23"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1970-07-23",
+      "to": "1970-11-18"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1970-11-18",
+      "to": "1970-12-16"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1970-12-16",
+      "to": "1971-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

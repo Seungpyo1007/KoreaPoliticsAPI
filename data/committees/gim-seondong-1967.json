@@ -1,0 +1,58 @@
+{
+  "person_id": "gim-seondong-1967",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "외교통상통일위원회",
+      "from": "2011-06-01",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2011-08-11",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "대법관(김용덕·박보영) 임명동의에 관한 인사청문특별위원회",
+      "from": "2011-11-03",
+      "to": "2012-01-01"
+    },
+    {
+      "assembly": 19,
+      "committee": "대법관(고영한·김병화·김신·김창석)임명동의에 관한 인사청문특별위원회",
+      "from": "2012-07-04",
+      "to": "2012-08-01"
+    },
+    {
+      "assembly": 19,
+      "committee": "농림수산식품위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2012-07-09",
+      "to": "2013-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2013-03-22",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "통상관계대책 특별위원회",
+      "from": "2014-02-14",
+      "to": "2014-06-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

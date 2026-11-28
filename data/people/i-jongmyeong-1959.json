@@ -2,6 +2,9 @@
   "id": "i-jongmyeong-1959",
   "name": "이종명",
   "birth_year": 1959,
+  "name_hanja": "李鍾明",
+  "name_en": "LEE JONGMYEONG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "11N7618M"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

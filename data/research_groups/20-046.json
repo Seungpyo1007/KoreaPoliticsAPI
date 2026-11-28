@@ -1,0 +1,75 @@
+{
+  "id": "20-046",
+  "assembly": 20,
+  "name": "비정규직차별해소포럼",
+  "field": "복지·노동·인권",
+  "purpose": "비정규직 근로자들의 열악한 임금조건과 근로환경 개선을 위한 사회안전망을 확충하여 사회양극화 및 갈등의 근원을 해소하기 위한 제반 정책과 제도의 개혁, 각종 법안에 대한 연구를 실시",
+  "members": [
+    {
+      "name": "김성식",
+      "party_name": "무소속",
+      "person_id": "gim-seongsik-1958",
+      "role": "representative"
+    },
+    {
+      "name": "김성태-지",
+      "party_name": "미래통합당",
+      "person_id": null,
+      "role": "representative"
+    },
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "representative"
+    },
+    {
+      "name": "장석춘",
+      "party_name": "미래통합당",
+      "person_id": "jang-seokchun-1957",
+      "role": "representative"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "representative"
+    },
+    {
+      "name": "강효상",
+      "party_name": "미래통합당",
+      "person_id": "gang-hyosang-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강석호",
+      "party_name": "미래통합당",
+      "person_id": "gang-seokho-1955",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "미래통합당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김학용",
+      "party_name": "미래통합당",
+      "person_id": "gim-hakyong-1961",
+      "role": "member"
+    },
+    {
+      "name": "이은재",
+      "party_name": "미래통합당",
+      "person_id": "i-eunjae-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 7, 더불어민주당 1, 무소속 1, 정의당 1"
+}

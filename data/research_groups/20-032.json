@@ -1,0 +1,69 @@
+{
+  "id": "20-032",
+  "assembly": 20,
+  "name": "나무심는사람들",
+  "field": "교육·과학기술·환경",
+  "purpose": "지구환경의 지속가능성 확보를 위해 나무심기와 숲 조성사업과 같은 자연과 사람이 공존하기 위한 정책연구",
+  "members": [
+    {
+      "name": "박완주",
+      "party_name": "더불어민주당",
+      "person_id": "bak-wanju-1966",
+      "role": "representative"
+    },
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "미래통합당",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "미래통합당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김철민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-cheolmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "송갑석",
+      "party_name": "더불어민주당",
+      "person_id": "song-gapseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 7, 미래통합당 2"
+}

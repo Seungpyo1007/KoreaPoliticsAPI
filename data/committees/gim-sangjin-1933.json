@@ -1,0 +1,70 @@
+{
+  "person_id": "gim-sangjin-1933",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "농림위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-12-23",
+      "to": "1972-01-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1973-10-20",
+      "to": "1973-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1977-09-20",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-09-28",
+      "to": "1977-12-02"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "1979-03-19",
+      "to": "1979-03-20"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회운영위원회",
+      "from": "1979-03-20",
+      "to": "1979-07-04"
+    },
+    {
+      "assembly": 10,
+      "committee": "농수산위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

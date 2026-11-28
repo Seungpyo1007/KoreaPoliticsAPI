@@ -1,0 +1,34 @@
+{
+  "person_id": "an-sanghyeon-1963",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "과학기술정보통신위원회",
+      "from": "2003-11-03",
+      "to": "2004-01-14"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2003-11-12",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2003-11-12",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2004-01-14",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

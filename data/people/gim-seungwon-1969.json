@@ -2,6 +2,15 @@
   "id": "gim-seungwon-1969",
   "name": "김승원",
   "birth_year": 1969,
+  "name_hanja": "金勝源",
+  "name_en": "KIM SEUNGWON",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/sw_with_suwon",
+    "facebook": "https://web.facebook.com/telgasem",
+    "youtube": "https://www.youtube.com/c/김승원TV",
+    "blog": "https://blog.naver.com/sw_with_suwon"
+  },
   "external_ids": {
     "assembly_mona_cd": "ATB59635",
     "nec_huboids": [
@@ -54,7 +63,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

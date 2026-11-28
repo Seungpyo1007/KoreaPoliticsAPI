@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52720",
+  "candidate": {
+    "name": "전춘성",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeon-chunseong-1961",
+    "nec_huboid": "100159517"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52720-01",
+      "title": "진안형 기본사회 위한 군민 기본권 보장",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52720-02",
+      "title": "부자농촌 만들기로 농촌경제 도약",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52720-03",
+      "title": "경제가 돌아가는 진안",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52720-04",
+      "title": "치유 특화도시로 지역관광 활성화",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52720-05",
+      "title": "책임지는 교육 안전망 및 군민 체감 행정",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5311/001_100159517_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 진안군 당선인 전춘성 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

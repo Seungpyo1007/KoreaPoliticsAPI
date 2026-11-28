@@ -2,6 +2,9 @@
   "id": "jo-yeongjae-1942",
   "name": "조영재",
   "birth_year": 1942,
+  "name_hanja": "趙永載",
+  "name_en": "Cho, Young-jae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "HAM18666"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

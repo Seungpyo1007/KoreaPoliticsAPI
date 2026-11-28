@@ -1,0 +1,93 @@
+{
+  "id": "22-056",
+  "assembly": 22,
+  "name": "선진 외교를 위한 초당적 포럼",
+  "field": "정치·행정",
+  "purpose": "국력과 위상에 걸맞은 선진 외교를 구현하는 일은 오래된 과제로서 한국 사회 여러 영역이 힘을 합하여 대처해야 할 문제. 국회 차원에서 선진 외교를 위한 초당적 포럼을 구성하여 정책 연구와 토론을 함으로써 국익 중심의 초당적 접근 필요성을 진작하고 선진 외교로 가는 길을 모색하고자 함",
+  "members": [
+    {
+      "name": "위성락",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seongrak-1954",
+      "role": "representative"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "representative"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "더불어민주당",
+      "person_id": "yun-geonyeong-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김건",
+      "party_name": "국민의힘",
+      "person_id": "gim-geon-1966",
+      "role": "member"
+    },
+    {
+      "name": "김정호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "모경종",
+      "party_name": "더불어민주당",
+      "person_id": "mo-gyeongjong-1989",
+      "role": "member"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "이병진",
+      "party_name": "더불어민주당",
+      "person_id": "i-byeongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "인요한",
+      "party_name": "국민의힘",
+      "person_id": "in-yohan-1959",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "최혁진",
+      "party_name": "무소속",
+      "person_id": "choe-hyeokjin-1970",
+      "role": "member"
+    },
+    {
+      "name": "최형두",
+      "party_name": "국민의힘",
+      "person_id": "choe-hyeongdu-1962",
+      "role": "member"
+    },
+    {
+      "name": "홍기원",
+      "party_name": "더불어민주당",
+      "person_id": "hong-giwon-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 더불어민주당 11, 국민의힘 3, 무소속 1"
+}

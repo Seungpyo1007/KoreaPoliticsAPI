@@ -1,0 +1,81 @@
+{
+  "id": "20-001",
+  "assembly": 20,
+  "name": "Agenda2050",
+  "field": "복지·노동·인권",
+  "purpose": "기술혁명이 삶의 양식에 거대한 지각변동을 가져올 미래사회에 제대로 대비하지 못한다면 사회 각 분야의 모순과 갈등의 분출로 공동체의 지속가능성이 위협받을 수 있으므로, 국회가 중심이 되어 선제적?예방적으로 복지?노동?교육?조세?행정 제도의 근본 틀을 재설계하여 다음 세대에 더욱 안정되고 행복한 삶을 이어갈 수 있는 대한민국을 넘겨주기 위한 기반을 마련하고자 함.",
+  "members": [
+    {
+      "name": "김세연",
+      "party_name": "미래통합당",
+      "person_id": "gim-seyeon-1972",
+      "role": "representative"
+    },
+    {
+      "name": "오신환",
+      "party_name": "미래통합당",
+      "person_id": "o-sinhwan-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김관영",
+      "party_name": "무소속",
+      "person_id": "gim-gwanyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김성식",
+      "party_name": "무소속",
+      "person_id": "gim-seongsik-1958",
+      "role": "member"
+    },
+    {
+      "name": "박인숙",
+      "party_name": "미래통합당",
+      "person_id": "bak-insuk-1948",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "미래통합당",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이철희",
+      "party_name": "더불어민주당",
+      "person_id": "i-cheolhui-1966",
+      "role": "member"
+    },
+    {
+      "name": "이학재",
+      "party_name": "미래통합당",
+      "person_id": "i-hakjae-1964",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "미래통합당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    },
+    {
+      "name": "주광덕",
+      "party_name": "미래통합당",
+      "person_id": "ju-gwangdeok-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 미래통합당 7, 더불어민주당 2, 무소속 2"
+}

@@ -1,0 +1,46 @@
+{
+  "person_id": "i-yeongchang-1932",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "상공위원회",
+      "from": "1992-07-07",
+      "to": "1992-11-06"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1992-11-06",
+      "to": "1992-11-09"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공위원회",
+      "from": "1992-11-09",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1993-03-06",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

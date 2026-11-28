@@ -1,0 +1,117 @@
+{
+  "id": "17-007",
+  "assembly": 17,
+  "name": "국회21세기동북아평화포럼",
+  "field": "외교",
+  "purpose": "급변하는 동북아 국제관계 및 남북관계에 대한 정책 개발 및 합리적 대안 제시를 위한 연구활동을 통하여 통일 환경 조성과 동북아 평화 체제 구축에 기여하기 위함.",
+  "members": [
+    {
+      "name": "장영달",
+      "party_name": "통합민주당",
+      "person_id": "jang-yeongdal-1948",
+      "role": "representative"
+    },
+    {
+      "name": "원희룡",
+      "party_name": "한나라당",
+      "person_id": "won-huiryong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김근태",
+      "party_name": "통합민주당",
+      "person_id": "gim-geuntae-1947",
+      "role": "member"
+    },
+    {
+      "name": "김재홍",
+      "party_name": "통합민주당",
+      "person_id": "gim-jaehong-1950",
+      "role": "member"
+    },
+    {
+      "name": "노영민",
+      "party_name": "통합민주당",
+      "person_id": "no-yeongmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "서갑원",
+      "party_name": "통합민주당",
+      "person_id": "seo-gapwon-1962",
+      "role": "member"
+    },
+    {
+      "name": "선병렬",
+      "party_name": "통합민주당",
+      "person_id": "seon-byeongryeol-1958",
+      "role": "member"
+    },
+    {
+      "name": "안영근",
+      "party_name": "무소속",
+      "person_id": "an-yeonggeun-1958",
+      "role": "member"
+    },
+    {
+      "name": "우윤근",
+      "party_name": "통합민주당",
+      "person_id": "u-yungeun-1957",
+      "role": "member"
+    },
+    {
+      "name": "유필우",
+      "party_name": "통합민주당",
+      "person_id": "yu-pilu-1945",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "통합민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "이광철",
+      "party_name": "통합민주당",
+      "person_id": "i-gwangcheol-1956",
+      "role": "member"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "통합민주당",
+      "person_id": "i-nakyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이상열",
+      "party_name": "무소속",
+      "person_id": "i-sangyeol-1952",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "무소속",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "통합민주당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "최인기",
+      "party_name": "통합민주당",
+      "person_id": "choe-ingi-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 통합민주당 13, 무소속 3, 한나라당 1"
+}

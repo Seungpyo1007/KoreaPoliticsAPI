@@ -1,0 +1,70 @@
+{
+  "person_id": "gim-jongik-1918",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "농림위원회",
+      "from": "1968-10-11",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "농림위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-07-28",
+      "to": "1971-07-31"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1971-07-31",
+      "to": "1971-08-09"
+    },
+    {
+      "assembly": 8,
+      "committee": "국방위원회",
+      "from": "1971-08-09",
+      "to": "1972-06-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "건설위원회",
+      "from": "1972-06-29",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "교통체신위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1973-10-04",
+      "to": "1973-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1975-09-23",
+      "to": "1975-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "교통체신위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,9 @@
   "id": "sin-giha-1941",
   "name": "신기하",
   "birth_year": 1941,
+  "name_hanja": "辛基夏",
+  "name_en": "Shin, Ki-ha",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "VYI2708Q"
   },
@@ -99,7 +102,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

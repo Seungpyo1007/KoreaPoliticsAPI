@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26260",
+  "candidate": {
+    "name": "장준용",
+    "party_id": "gungminui-him",
+    "person_id": "jang-junyong-1966",
+    "nec_huboid": "100161689"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26260-01",
+      "title": "AI+자연+안전이 결합된 부산형 교육친화 공원 조성(금강공원 재정비 사업)",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26260-02",
+      "title": "부산을 뜨겁게!! 동래를 핫하게!!",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26260-03",
+      "title": "대한민국 교육 1번지 완성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26260-04",
+      "title": "글로벌 역사문화 관광 거점화로 활력 넘치는 지역 경제 생태계 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26260-05",
+      "title": "안전하고 든든한 행정으로, 모두가 행복한 생활 구현",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2606/001_100161689_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 동래구 당선인 장준용 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

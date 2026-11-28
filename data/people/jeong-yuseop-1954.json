@@ -2,6 +2,9 @@
   "id": "jeong-yuseop-1954",
   "name": "정유섭",
   "birth_year": 1954,
+  "name_hanja": "鄭有燮",
+  "name_en": "JUNG YOUSUB",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0GF6251P"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

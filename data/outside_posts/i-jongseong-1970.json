@@ -1,0 +1,24 @@
+{
+  "person_id": "i-jongseong-1970",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "한국장애인고용안정협회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 21,
+      "organization": "한국장애인문화예술단체총연합회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

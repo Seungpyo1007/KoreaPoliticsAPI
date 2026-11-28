@@ -1,0 +1,43 @@
+{
+  "id": "gim-uryong-1963",
+  "name": "김우룡",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100122021"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)더불어민주당 동래구지역위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)부경대학교 경영학부 겸임교수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경성대학교 대학원 졸업(경영학 박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

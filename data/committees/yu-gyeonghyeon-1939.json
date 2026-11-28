@@ -1,0 +1,70 @@
+{
+  "person_id": "yu-gyeonghyeon-1939",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "건설위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "1981-04-13",
+      "to": null
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-08"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-08-10",
+      "to": "1987-08-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1987-08-14",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-10-05",
+      "to": "1987-10-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

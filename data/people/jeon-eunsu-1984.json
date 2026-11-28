@@ -2,6 +2,10 @@
   "id": "jeon-eunsu-1984",
   "name": "전은수",
   "birth_year": 1984,
+  "links": {
+    "facebook": "https://web.facebook.com/Jeoneunsu84",
+    "youtube": "https://www.youtube.com/@전은수tv"
+  },
   "external_ids": {
     "assembly_mona_cd": "FYG6302V",
     "nec_huboids": [
@@ -37,7 +41,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

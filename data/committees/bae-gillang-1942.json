@@ -1,0 +1,16 @@
+{
+  "person_id": "bae-gillang-1942",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1995-11-09",
+      "to": "1996-03-05"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

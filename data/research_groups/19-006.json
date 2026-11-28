@@ -1,0 +1,75 @@
+{
+  "id": "19-006",
+  "assembly": 19,
+  "name": "국회경제민주화포럼",
+  "field": "재정·경제",
+  "purpose": "바람직한 경제민주화의 개념과 범위, 경제민주화 구현을 위한 정책과 법제도 개선방안 연구",
+  "members": [
+    {
+      "name": "유승희",
+      "party_name": "더불어민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "representative"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "더불어민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "representative"
+    },
+    {
+      "name": "홍종학",
+      "party_name": "더불어민주당",
+      "person_id": "hong-jonghak-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김무성",
+      "party_name": "새누리당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김한길",
+      "party_name": "국민의당",
+      "person_id": "gim-hangil-1953",
+      "role": "member"
+    },
+    {
+      "name": "문병호",
+      "party_name": "국민의당",
+      "person_id": "mun-byeongho-1959",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "이노근",
+      "party_name": "새누리당",
+      "person_id": "i-nogeun-1954",
+      "role": "member"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 국민의당 2, 새누리당 2"
+}

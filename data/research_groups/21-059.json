@@ -1,0 +1,75 @@
+{
+  "id": "21-059",
+  "assembly": 21,
+  "name": "철강포럼",
+  "field": "경제·산업",
+  "purpose": "상시화되는 글로벌 보호무역주의에 대응하여 국내 철강산업의 경쟁력 강화와 철강산업을 기반으로 한 지역의 경제활성화를 목적으로 함",
+  "members": [
+    {
+      "name": "김병욱",
+      "party_name": "국민의힘",
+      "person_id": null,
+      "role": "representative"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "representative"
+    },
+    {
+      "name": "서동용",
+      "party_name": "더불어민주당",
+      "person_id": "seo-dongyong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "김정재",
+      "party_name": "국민의힘",
+      "person_id": "gim-jeongjae-1966",
+      "role": "member"
+    },
+    {
+      "name": "김형동",
+      "party_name": "국민의힘",
+      "person_id": "gim-hyeongdong-1975",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "전봉민",
+      "party_name": "국민의힘",
+      "person_id": "jeon-bongmin-1972",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "허종식",
+      "party_name": "더불어민주당",
+      "person_id": "heo-jongsik-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 국민의힘 4"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "18-024",
+  "assembly": 18,
+  "name": "도시재생선진화포럼",
+  "field": "정치·행정",
+  "purpose": "국내의 노후·쇠퇴한 기존 도시를 활력있고 경쟁력 갖춘 도시로 재창조하기 위하여 친환경적이고 인간 중심적인 도시 재생의 발전방향을 모색하고, 이를 토대로 정책 대안을 수립·제시하며 학계 및 일선 관계자들과의 연구 협력 네트워크를 구축하여 효율적인 정책 추진을 도모하기 위함.",
+  "members": [
+    {
+      "name": "신영수",
+      "party_name": "새누리당",
+      "person_id": "sin-yeongsu-1951",
+      "role": "representative"
+    },
+    {
+      "name": "박민식",
+      "party_name": "새누리당",
+      "person_id": "bak-minsik-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "새누리당",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "권성동",
+      "party_name": "새누리당",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김동성",
+      "party_name": "새누리당",
+      "person_id": "gim-dongseong-1971",
+      "role": "member"
+    },
+    {
+      "name": "김성동",
+      "party_name": "새누리당",
+      "person_id": "gim-seongdong-1954",
+      "role": "member"
+    },
+    {
+      "name": "안효대",
+      "party_name": "새누리당",
+      "person_id": "an-hyodae-1955",
+      "role": "member"
+    },
+    {
+      "name": "이명수",
+      "party_name": "자유선진당",
+      "person_id": "i-myeongsu-1955",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "민주통합당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이애주",
+      "party_name": "새누리당",
+      "person_id": "i-aeju-1946",
+      "role": "member"
+    },
+    {
+      "name": "조문환",
+      "party_name": "새누리당",
+      "person_id": "jo-munhwan-1959",
+      "role": "member"
+    },
+    {
+      "name": "진수희",
+      "party_name": "새누리당",
+      "person_id": "jin-suhui-1955",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "새누리당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "허원제",
+      "party_name": "새누리당",
+      "person_id": "heo-wonje-1951",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 12, 민주통합당 1, 자유선진당 1"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "16-049",
+  "assembly": 16,
+  "name": "재정경제연구회",
+  "field": "경제/재정",
+  "purpose": "재정적자시대를 맞이하여 우리경제의 활력을 제고하고 건전 재정을 조속히 회복시키기 위한 바람직한 재정정책을 정립하고자 함.",
+  "members": [
+    {
+      "name": "장재식",
+      "party_name": "새천년민주당",
+      "person_id": "jang-jaesik-1935",
+      "role": "representative"
+    },
+    {
+      "name": "김기춘",
+      "party_name": "한나라당",
+      "person_id": "gim-gichun-1939",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이상수",
+      "party_name": "열린우리당",
+      "person_id": "i-sangsu-1946",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강인섭",
+      "party_name": "한나라당",
+      "person_id": "gang-inseop-1936",
+      "role": "member"
+    },
+    {
+      "name": "김경재",
+      "party_name": "새천년민주당",
+      "person_id": "gim-gyeongjae-1942",
+      "role": "member"
+    },
+    {
+      "name": "김덕규",
+      "party_name": "열린우리당",
+      "person_id": "gim-deokgyu-1941",
+      "role": "member"
+    },
+    {
+      "name": "김만제",
+      "party_name": "한나라당",
+      "person_id": "gim-manje-1934",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "새천년민주당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "박상규",
+      "party_name": "한나라당",
+      "person_id": "bak-sanggyu-1936",
+      "role": "member"
+    },
+    {
+      "name": "박상천",
+      "party_name": "새천년민주당",
+      "person_id": "bak-sangcheon-1938",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "새천년민주당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "배기선",
+      "party_name": "열린우리당",
+      "person_id": "bae-giseon-1950",
+      "role": "member"
+    },
+    {
+      "name": "안동선",
+      "party_name": "새천년민주당",
+      "person_id": "an-dongseon-1935",
+      "role": "member"
+    },
+    {
+      "name": "이완구",
+      "party_name": "한나라당",
+      "person_id": "i-wangu-1950",
+      "role": "member"
+    },
+    {
+      "name": "이원성",
+      "party_name": "열린우리당",
+      "person_id": "i-wonseong-1941",
+      "role": "member"
+    },
+    {
+      "name": "임채정",
+      "party_name": "열린우리당",
+      "person_id": "im-chaejeong-1941",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "열린우리당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "조재환",
+      "party_name": "새천년민주당",
+      "person_id": "jo-jaehwan-1949",
+      "role": "member"
+    },
+    {
+      "name": "최병렬",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongryeol-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 19명 : 새천년민주당 7, 열린우리당 6, 한나라당 6"
+}

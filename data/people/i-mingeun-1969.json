@@ -4,6 +4,7 @@
   "birth_year": 1969,
   "external_ids": {
     "nec_huboids": [
+      "100139819",
       "100162786"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)안산시의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제7회 안산시장선거 후보자",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한양대학교 행정ㆍ자치대학원 졸업 (지방자치학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한양대학교 행정ㆍ자치대학원 졸업(지방자치학석사)",
       "from": null,
       "to": null,
       "source_urls": [

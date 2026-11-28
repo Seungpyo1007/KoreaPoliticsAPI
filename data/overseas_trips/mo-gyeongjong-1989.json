@@ -1,0 +1,73 @@
+{
+  "person_id": "mo-gyeongjong-1989",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "인도의 재생에너지 사례 현장 시찰 등을 통한 정책협력 방안 모색",
+      "schedule": "2025. 8.17.~ 8.20.",
+      "from": "2025-08-17",
+      "to": "2025-08-20",
+      "destination": "인도",
+      "funded_by": "(사)기후솔루션",
+      "report": true,
+      "with": [
+        "김용태"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "전국청년위원회 해외 정당교류",
+      "schedule": "2025.11.18.~11.26.",
+      "from": "2025-11-18",
+      "to": "2025-11-26",
+      "destination": "영국",
+      "funded_by": "더불어민주당",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "아시아-태평양 청년 리더십 프로그램 참가 및 청년리더 간 정책 논의",
+      "schedule": "2026.2.1.~2.3.",
+      "from": "2026-02-01",
+      "to": "2026-02-03",
+      "destination": "일본",
+      "funded_by": "일본국제교류센터",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "한·중 청년단체 및 청년경제 분야 교류",
+      "schedule": "2026.4.1.~4.3.",
+      "from": "2026-04-01",
+      "to": "2026-04-03",
+      "destination": "중국",
+      "funded_by": "중국정부·자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "한·중 청년단체 및 청년경제 분야 교류",
+      "schedule": "2026. 6. 14.  ~ 6. 17.",
+      "from": "2026-06-14",
+      "to": "2026-06-17",
+      "destination": "중국",
+      "funded_by": "중국 정부 / 자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "전국청년위원회 해외 정당교류",
+      "schedule": "2026. 9. 15.~ 9. 23.",
+      "from": "2026-09-15",
+      "to": "2026-09-23",
+      "destination": "독일(베를린)",
+      "funded_by": "정당(더불어민주당)",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

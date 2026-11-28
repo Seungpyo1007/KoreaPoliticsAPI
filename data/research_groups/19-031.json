@@ -1,0 +1,105 @@
+{
+  "id": "19-031",
+  "assembly": 19,
+  "name": "국회지방살리기포럼",
+  "field": "정치·행정",
+  "purpose": "위기에 처한 지방의 정치·경제·문화적 역량을 되살려 지역 불균형을 해소하고 다함께 잘 사는 선진 대한민국 건설을 선도함을 목적으로 함.",
+  "members": [
+    {
+      "name": "김영록",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongrok-1955",
+      "role": "representative"
+    },
+    {
+      "name": "이철우",
+      "party_name": "새누리당",
+      "person_id": "i-cheolu-1955",
+      "role": "representative"
+    },
+    {
+      "name": "이장우",
+      "party_name": "새누리당",
+      "person_id": "i-jangu-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강석호",
+      "party_name": "새누리당",
+      "person_id": "gang-seokho-1955",
+      "role": "member"
+    },
+    {
+      "name": "권은희",
+      "party_name": "무소속",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "새누리당",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "김승남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungnam-1965",
+      "role": "member"
+    },
+    {
+      "name": "김종태",
+      "party_name": "새누리당",
+      "person_id": "gim-jongtae-1949",
+      "role": "member"
+    },
+    {
+      "name": "김한표",
+      "party_name": "새누리당",
+      "person_id": "gim-hanpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "김희국",
+      "party_name": "새누리당",
+      "person_id": "gim-huiguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "나성린",
+      "party_name": "새누리당",
+      "person_id": "na-seongrin-1953",
+      "role": "member"
+    },
+    {
+      "name": "박명재",
+      "party_name": "새누리당",
+      "person_id": "bak-myeongjae-1947",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "새누리당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "염동열",
+      "party_name": "새누리당",
+      "person_id": "yeom-dongyeol-1961",
+      "role": "member"
+    },
+    {
+      "name": "정용기",
+      "party_name": "새누리당",
+      "person_id": "jeong-yonggi-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새누리당 12, 더불어민주당 2, 무소속 1"
+}

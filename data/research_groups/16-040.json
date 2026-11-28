@@ -1,0 +1,81 @@
+{
+  "id": "16-040",
+  "assembly": 16,
+  "name": "국회환경포럼",
+  "field": "환경",
+  "purpose": "날로 심각해지는 환경문제 해결 및 그린라운드에 대비하기 위한 법적, 제도적 대책 수립.",
+  "members": [
+    {
+      "name": "이정일",
+      "party_name": "새천년민주당",
+      "person_id": "i-jeongil-1947",
+      "role": "representative"
+    },
+    {
+      "name": "강운태",
+      "party_name": "새천년민주당",
+      "person_id": "gang-untae-1948",
+      "role": "member"
+    },
+    {
+      "name": "김상현",
+      "party_name": "새천년민주당",
+      "person_id": "gim-sanghyeon-1935",
+      "role": "member"
+    },
+    {
+      "name": "김원길",
+      "party_name": "한나라당",
+      "person_id": "gim-wongil-1943",
+      "role": "member"
+    },
+    {
+      "name": "안동선",
+      "party_name": "새천년민주당",
+      "person_id": "an-dongseon-1935",
+      "role": "member"
+    },
+    {
+      "name": "이우재",
+      "party_name": "열린우리당",
+      "person_id": "i-ujae-1936",
+      "role": "member"
+    },
+    {
+      "name": "이재창",
+      "party_name": "한나라당",
+      "person_id": "i-jaechang-1936",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "열린우리당",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "국민통합21",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "열린우리당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "황창주",
+      "party_name": "새천년민주당",
+      "person_id": "hwang-changju-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새천년민주당 5, 열린우리당 3, 한나라당 2, 국민통합21 1"
+}

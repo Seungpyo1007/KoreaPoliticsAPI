@@ -1,0 +1,43 @@
+{
+  "id": "won-gyeonghui-1955",
+  "name": "원경희",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100103511"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현) 여주포럼 상임대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 조은세무법인 대표이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 경영대학원 졸업(경영학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

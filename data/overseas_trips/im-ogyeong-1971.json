@@ -1,0 +1,28 @@
+{
+  "person_id": "im-ogyeong-1971",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "싱가포르 여성 발전 국가전략 및 여성 가족정책 추진체계 연구",
+      "schedule": "2026. 9. 11.~ 9. 15.(의원별 상이)",
+      "from": "2026-09-11",
+      "to": "2026-09-15",
+      "destination": "싱가포르",
+      "funded_by": "정당(더불어민주당), 자부담",
+      "report": false,
+      "with": [
+        "김남희",
+        "백승아",
+        "백혜련",
+        "이수진",
+        "이재정",
+        "이주희"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

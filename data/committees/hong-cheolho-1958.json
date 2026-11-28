@@ -1,0 +1,100 @@
+{
+  "person_id": "hong-cheolho-1958",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "국방위원회",
+      "from": "2014-08-04",
+      "to": "2015-12-15"
+    },
+    {
+      "assembly": 19,
+      "committee": "군 인권개선 및 병영문화혁신 특별위원회",
+      "from": "2014-11-07",
+      "to": "2015-07-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2015-02-12",
+      "to": "2015-08-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2015-08-12",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "기획재정위원회",
+      "from": "2015-12-15",
+      "to": "2015-12-24"
+    },
+    {
+      "assembly": 19,
+      "committee": "국방위원회",
+      "from": "2015-12-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "안전행정위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "지방재정·분권 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치발전 특별위원회",
+      "from": "2017-02-21",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2017-05-30",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "재난안전 대책 특별위원회",
+      "from": "2017-12-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국토교통위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-08",
+      "to": "2019-08-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "정보위원회",
+      "from": "2020-02-27",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

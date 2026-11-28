@@ -1,0 +1,22 @@
+{
+  "person_id": "jeong-byeonghak-1927",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "보건사회위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

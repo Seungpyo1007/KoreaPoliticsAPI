@@ -1,0 +1,18 @@
+{
+  "office": "metro-head/26",
+  "person_id": "o-geodon-1948",
+  "party_id": "deobureo-minjudang",
+  "starts_on": "2018-07-01",
+  "ends_on": "2020-04-23",
+  "how": "elected",
+  "election_id": "20180613",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://m.seoul.co.kr/news/2020/04/23/20200423500068",
+    "https://www.imaeil.com/page/view/2021012611235935195"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "성추행 사실 인정 후 사퇴"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hwang-cheonmo-1957",
+  "name": "황천모",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100122083"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)자유한국당 수석부대변인",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대한석탄공사 상임감사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 대학원 법학과 박사과정 6기(3년)수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

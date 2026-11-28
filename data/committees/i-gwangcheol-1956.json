@@ -1,0 +1,46 @@
+{
+  "person_id": "i-gwangcheol-1956",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "중국의고구려사왜곡대책특별위원회",
+      "from": "2004-12-14",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "방송통신특별위원회",
+      "from": "2007-02-08",
+      "to": "2008-03-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

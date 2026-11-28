@@ -1,0 +1,75 @@
+{
+  "id": "19-035",
+  "assembly": 19,
+  "name": "국회한반도평화포럼",
+  "field": "통일·외교·안보",
+  "purpose": "평화지향적이고 미래지향적인 남북관계 비전과 우리사회 내부의 대립과 갈등을 해소하기 위한 과제를 제시하고, 한반도 평화체제 구축 과정에서의 우리 정부의 적극적이고 능동적인 역할과 자주적인 접근을 제안함과 아울러 한반도 평화와 번영에 대한 국회의 책임과 역할을 새롭게 정립함으로써 남북한 평화통일의 진전에 기여함을 목적으로 함.",
+  "members": [
+    {
+      "name": "김동철",
+      "party_name": "국민의당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "representative"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동완",
+      "party_name": "새누리당",
+      "person_id": "gim-dongwan-1958",
+      "role": "member"
+    },
+    {
+      "name": "박민수",
+      "party_name": "더불어민주당",
+      "person_id": "bak-minsu-1964",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "국민의당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "심재권",
+      "party_name": "더불어민주당",
+      "person_id": "sim-jaegwon-1946",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "더불어민주당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "임수경",
+      "party_name": "더불어민주당",
+      "person_id": "im-sugyeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "정수성",
+      "party_name": "새누리당",
+      "person_id": "jeong-suseong-1946",
+      "role": "member"
+    },
+    {
+      "name": "황주홍",
+      "party_name": "국민의당",
+      "person_id": "hwang-juhong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 5, 국민의당 3, 새누리당 2"
+}

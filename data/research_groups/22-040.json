@@ -1,0 +1,81 @@
+{
+  "id": "22-040",
+  "assembly": 22,
+  "name": "국회인구전략포럼 2.0",
+  "field": "사회·문화",
+  "purpose": "저출산·고령화 문제에 효과적으로 대응하고, 아이를 낳고, 살기 좋은 대한민국을 만드는데 역량을 집중하는 것은 물론 유아, 청년, 고령층에 이르기까지 생애주기별 다양한 수요를 반영한 맞춤형 지원 정책을 마련해 저출산·고령화 문제를 슬기롭게 극복하고자 함",
+  "members": [
+    {
+      "name": "김희정",
+      "party_name": "국민의힘",
+      "person_id": "gim-huijeong-1971",
+      "role": "representative"
+    },
+    {
+      "name": "서지영",
+      "party_name": "국민의힘",
+      "person_id": "seo-jiyeong-1975",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기현",
+      "party_name": "국민의힘",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "국민의힘",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "박상웅",
+      "party_name": "국민의힘",
+      "person_id": "bak-sangung-1960",
+      "role": "member"
+    },
+    {
+      "name": "서명옥",
+      "party_name": "국민의힘",
+      "person_id": "seo-myeongok-1960",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "국민의힘",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤종군",
+      "party_name": "더불어민주당",
+      "person_id": "yun-jonggun-1972",
+      "role": "member"
+    },
+    {
+      "name": "이성권",
+      "party_name": "국민의힘",
+      "person_id": "i-seonggwon-1968",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    },
+    {
+      "name": "조정훈",
+      "party_name": "국민의힘",
+      "person_id": "jo-jeonghun-1972",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 10, 더불어민주당 1"
+}

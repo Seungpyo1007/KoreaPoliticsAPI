@@ -1,0 +1,111 @@
+{
+  "id": "16-011",
+  "assembly": 16,
+  "name": "국회국방안보정책연구회",
+  "field": "통일/외교/안보",
+  "purpose": "국민들의 안보의식을 제고시키고 국방정책의 효율성을 높이기 위한 대책마련등 국방, 안보분야 정책개발을 위한 연구활동.",
+  "members": [
+    {
+      "name": "박세환",
+      "party_name": "한나라당",
+      "person_id": "bak-sehwan-1940",
+      "role": "representative"
+    },
+    {
+      "name": "송광호",
+      "party_name": "한나라당",
+      "person_id": "song-gwangho-1942",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창성",
+      "party_name": "한나라당",
+      "person_id": "gang-changseong-1927",
+      "role": "member"
+    },
+    {
+      "name": "김기배",
+      "party_name": "한나라당",
+      "person_id": "gim-gibae-1936",
+      "role": "member"
+    },
+    {
+      "name": "김용갑",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggap-1936",
+      "role": "member"
+    },
+    {
+      "name": "김용학",
+      "party_name": "한나라당",
+      "person_id": "gim-yonghak-1956",
+      "role": "member"
+    },
+    {
+      "name": "김정부",
+      "party_name": "한나라당",
+      "person_id": "gim-jeongbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "박승국",
+      "party_name": "열린우리당",
+      "person_id": "bak-seungguk-1940",
+      "role": "member"
+    },
+    {
+      "name": "박시균",
+      "party_name": "무소속",
+      "person_id": "bak-sigyun-1938",
+      "role": "member"
+    },
+    {
+      "name": "박헌기",
+      "party_name": "한나라당",
+      "person_id": "bak-heongi-1936",
+      "role": "member"
+    },
+    {
+      "name": "유한열",
+      "party_name": "한나라당",
+      "person_id": "yu-hanyeol-1938",
+      "role": "member"
+    },
+    {
+      "name": "이강두",
+      "party_name": "한나라당",
+      "person_id": "i-gangdu-1937",
+      "role": "member"
+    },
+    {
+      "name": "이연숙",
+      "party_name": "한나라당",
+      "person_id": "i-yeonsuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "한나라당",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "하순봉",
+      "party_name": "한나라당",
+      "person_id": "ha-sunbong-1941",
+      "role": "member"
+    },
+    {
+      "name": "현승일",
+      "party_name": "한나라당",
+      "person_id": "hyeon-seungil-1942",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 한나라당 14, 무소속 1, 열린우리당 1"
+}

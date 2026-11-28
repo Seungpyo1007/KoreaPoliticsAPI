@@ -55,9 +55,98 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "유 신 정 우 회",
+      "regions": {
+        "통일주체국민회의": 73
+      },
+      "proportional": 0,
+      "total": 73
+    },
+    {
+      "party_name": "신 민 당",
+      "regions": {
+        "서울": 8,
+        "부산": 4,
+        "경기": 6,
+        "강원": 3,
+        "충북": 2,
+        "충남": 6,
+        "전북": 4,
+        "전남": 6,
+        "경북": 5,
+        "경남": 8
+      },
+      "proportional": 0,
+      "total": 52
+    },
+    {
+      "party_name": "민 주 통 일 당",
+      "regions": {
+        "전남": 2
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "민 주 공 화 당",
+      "regions": {
+        "서울": 7,
+        "부산": 4,
+        "경기": 9,
+        "강원": 5,
+        "충북": 5,
+        "충남": 6,
+        "전북": 4,
+        "전남": 10,
+        "경북": 12,
+        "경남": 10,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 73
+    },
+    {
+      "party_name": "무 소 속",
+      "regions": {
+        "서울": 1,
+        "경기": 1,
+        "강원": 2,
+        "충북": 1,
+        "충남": 2,
+        "전북": 4,
+        "전남": 2,
+        "경북": 5,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 19
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 16,
+        "부산": 8,
+        "경기": 16,
+        "강원": 10,
+        "충북": 8,
+        "충남": 14,
+        "전북": 12,
+        "전남": 20,
+        "경북": 22,
+        "경남": 18,
+        "제주": 2,
+        "통일주체국민회의": 73
+      },
+      "proportional": 0,
+      "total": 219
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

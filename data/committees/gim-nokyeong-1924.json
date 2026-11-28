@@ -1,0 +1,46 @@
+{
+  "person_id": "gim-nokyeong-1924",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "건설위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "보건사회위원회",
+      "from": "1979-03-20",
+      "to": "1980-07-04"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1985-05-15",
+      "to": "1985-07-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

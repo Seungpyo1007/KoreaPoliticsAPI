@@ -4,6 +4,7 @@
   "birth_year": 1968,
   "external_ids": {
     "nec_huboids": [
+      "100143716",
       "100162646"
     ]
   },
@@ -18,6 +19,14 @@
     },
     {
       "text": "(전)청와대 정무수석실 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)산업통상자원부 장관정책보좌관",
       "from": null,
       "to": null,
       "source_urls": [

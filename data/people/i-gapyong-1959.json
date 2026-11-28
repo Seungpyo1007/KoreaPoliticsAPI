@@ -1,0 +1,43 @@
+{
+  "id": "i-gapyong-1959",
+  "name": "이갑용",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "10043063"
+    ]
+  },
+  "career": [
+    {
+      "text": "현대중공업 노동조합 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "민주노총 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "부산 동해중학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

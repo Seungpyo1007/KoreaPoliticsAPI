@@ -1,0 +1,30 @@
+{
+  "person_id": "gim-jongmin-1964",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "벤처투자정책 협의 등을 위한 방문",
+      "schedule": "2025.11.26.~11.28.",
+      "from": "2025-11-26",
+      "to": "2025-11-28",
+      "destination": "싱가포르",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "한국-UAE 산업협력, 아부다비 산업단지 방문, 한국기업 진출정책 협의 등",
+      "schedule": "2026. 6. 14. ~ 6. 18.",
+      "from": "2026-06-14",
+      "to": "2026-06-18",
+      "destination": "아랍에미리트",
+      "funded_by": "자부담",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,52 @@
+{
+  "person_id": "gim-haeyeong-1977",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "바르게살기운동",
+      "position": "특별고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "부산YMCA",
+      "position": "전문위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "연제경찰서 기동거리지도위원회",
+      "position": "명예회장",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "연제구 청년연합회",
+      "position": "상임고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)일제강제노역피해자정의구현전국연합회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2018-02-02"
+    },
+    {
+      "assembly": 20,
+      "organization": "일제강제징용 희생자유해봉환위원회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

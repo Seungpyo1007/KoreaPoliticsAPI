@@ -2,6 +2,9 @@
   "id": "gwon-cheolhyeon-1947",
   "name": "권철현",
   "birth_year": 1947,
+  "name_hanja": "權哲賢",
+  "name_en": "Kwon, Chul-hyun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "K4669042"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

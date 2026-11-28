@@ -1,0 +1,46 @@
+{
+  "person_id": "no-hyeonsong-1954",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2004-07-05",
+      "to": "2005-01-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-12-02",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-05-11",
+      "to": "2007-08-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "중앙선거관리위원회위원(유승삼,제갈융우)선출에관한인사청문특별위원회",
+      "from": "2008-02-19",
+      "to": "2008-02-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

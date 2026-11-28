@@ -1,0 +1,22 @@
+{
+  "person_id": "i-haemin-1973",
+  "memberships": [
+    {
+      "assembly": 22,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2024-06-10",
+      "to": "2026-05-29"
+    },
+    {
+      "assembly": 22,
+      "committee": "정무위원회",
+      "from": "2026-06-30",
+      "to": "2026-08-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

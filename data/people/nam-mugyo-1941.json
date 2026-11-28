@@ -1,0 +1,43 @@
+{
+  "id": "nam-mugyo-1941",
+  "name": "남무교",
+  "birth_year": 1941,
+  "external_ids": {
+    "nec_huboids": [
+      "10056225"
+    ]
+  },
+  "career": [
+    {
+      "text": "인천광역시 제2,3,4대 교육위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "인천광역시 지방행정동우회 부회장(현)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성광상업고등학교(현 선인고등학교)졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

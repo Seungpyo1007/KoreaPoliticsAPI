@@ -2,6 +2,8 @@
   "id": "gim-jinwon-1917",
   "name": "김진원",
   "birth_year": 1917,
+  "name_hanja": "金鎭元",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "80T5305Q"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

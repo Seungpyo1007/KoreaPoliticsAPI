@@ -1,0 +1,22 @@
+{
+  "person_id": "jo-heonsu-1923",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "농림위원회",
+      "from": "1960-10-02",
+      "to": "1961-04-13"
+    },
+    {
+      "assembly": 5,
+      "committee": "재정경제위원회",
+      "from": "1961-04-13",
+      "to": "1961-05-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

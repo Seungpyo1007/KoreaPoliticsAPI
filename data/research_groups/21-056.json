@@ -1,0 +1,87 @@
+{
+  "id": "21-056",
+  "assembly": 21,
+  "name": "정의로운 녹색 전환 국회포럼",
+  "field": "경제·산업",
+  "purpose": "정의로운 전환 원칙에 입각한 국내 그린뉴딜 정책 개발 및 학계·시민사회·산업계·노동조합과의 소통 확대를 통한 현실화 방안 마련",
+  "members": [
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "representative"
+    },
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "representative"
+    },
+    {
+      "name": "장혜영",
+      "party_name": "정의당",
+      "person_id": "jang-hyeyeong-1987",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강은미",
+      "party_name": "정의당",
+      "person_id": "gang-eunmi-1970",
+      "role": "member"
+    },
+    {
+      "name": "김민철",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mincheol-1967",
+      "role": "member"
+    },
+    {
+      "name": "류호정",
+      "party_name": "정의당",
+      "person_id": "ryu-hojeong-1992",
+      "role": "member"
+    },
+    {
+      "name": "배진교",
+      "party_name": "정의당",
+      "person_id": "bae-jingyo-1968",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "이동주",
+      "party_name": "더불어민주당",
+      "person_id": "i-dongju-1972",
+      "role": "member"
+    },
+    {
+      "name": "이은주",
+      "party_name": "정의당",
+      "person_id": "i-eunju-1969",
+      "role": "member"
+    },
+    {
+      "name": "허영",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yeong-1970",
+      "role": "member"
+    },
+    {
+      "name": "홍기원",
+      "party_name": "더불어민주당",
+      "person_id": "hong-giwon-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 6, 정의당 6"
+}

@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "i-hoechang-1935",
+  "party_id": null,
+  "starts_on": "1993-12-17",
+  "ends_on": "1994-04-21",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime49.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

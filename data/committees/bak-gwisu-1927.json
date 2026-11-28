@@ -1,0 +1,40 @@
+{
+  "person_id": "bak-gwisu-1927",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "보건사회위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "보건사회위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1976-10-16",
+      "to": "1976-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-06-24",
+      "to": "1977-07-06"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1978-01-07",
+      "to": "1979-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,9 @@
   "id": "go-jinhwa-1963",
   "name": "고진화",
   "birth_year": 1963,
+  "name_hanja": "高鎭和",
+  "name_en": "Go, Jin-hwa",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "9A03059M"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

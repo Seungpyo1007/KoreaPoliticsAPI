@@ -1,0 +1,75 @@
+{
+  "id": "20-029",
+  "assembly": 20,
+  "name": "국회통일포럼",
+  "field": "통일·외교·안보",
+  "purpose": "다가올 통일 한국의 미래를 철저하게 준비하고 통일에 대한 국민적 인식을 높이기 위해, 통일에 따르는 사회 전반 영역에서의 현실적 과제들을 구체적으로 연구·논의하고 통일에 대한 공감대를 확산하는데 국회가 앞장서기 위함",
+  "members": [
+    {
+      "name": "이학재",
+      "party_name": "미래통합당",
+      "person_id": "i-hakjae-1964",
+      "role": "representative"
+    },
+    {
+      "name": "김정재",
+      "party_name": "미래통합당",
+      "person_id": "gim-jeongjae-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김선동",
+      "party_name": "미래통합당",
+      "person_id": "gim-seondong-1963",
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "미래통합당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "문진국",
+      "party_name": "미래통합당",
+      "person_id": "mun-jinguk-1949",
+      "role": "member"
+    },
+    {
+      "name": "이언주",
+      "party_name": "미래통합당",
+      "person_id": "i-eonju-1972",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "미래통합당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    },
+    {
+      "name": "정운천",
+      "party_name": "미래한국당",
+      "person_id": "jeong-uncheon-1954",
+      "role": "member"
+    },
+    {
+      "name": "정유섭",
+      "party_name": "미래통합당",
+      "person_id": "jeong-yuseop-1954",
+      "role": "member"
+    },
+    {
+      "name": "홍철호",
+      "party_name": "미래통합당",
+      "person_id": "hong-cheolho-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 9, 미래한국당 1"
+}

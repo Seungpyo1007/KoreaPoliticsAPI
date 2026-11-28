@@ -1,0 +1,26 @@
+{
+  "person_id": "bak-sangung-1960",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "덴마크·영국 해상풍력 관련 고위급 관계자 면담 및 산업 인프라 시찰",
+      "schedule": "2025. 8. 6.~ 8.13.",
+      "from": "2025-08-06",
+      "to": "2025-08-13",
+      "destination": "영국, 덴마크",
+      "funded_by": "주한덴마크대사관, 오션에너지패스웨이",
+      "report": false,
+      "with": [
+        "김원이",
+        "김정호",
+        "박지혜",
+        "서일준"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

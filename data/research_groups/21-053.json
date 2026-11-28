@@ -1,0 +1,75 @@
+{
+  "id": "21-053",
+  "assembly": 21,
+  "name": "일치를위한정치포럼",
+  "field": "정치·행정",
+  "purpose": "정당을 초월하여 '인류의 보편적 가치'와 국익을 의정 및 입법 활동의 기준으로 삼고, 상호 이해와 협력으로 국회 내에 새로운 정치문화를 이루는데 기여하고자 함",
+  "members": [
+    {
+      "name": "박찬대",
+      "party_name": "더불어민주당",
+      "person_id": "bak-chandae-1967",
+      "role": "representative"
+    },
+    {
+      "name": "이명수",
+      "party_name": "국민의힘",
+      "person_id": "i-myeongsu-1955",
+      "role": "representative"
+    },
+    {
+      "name": "장철민",
+      "party_name": "더불어민주당",
+      "person_id": "jang-cheolmin-1983",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongho-1967",
+      "role": "member"
+    },
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "류성걸",
+      "party_name": "국민의힘",
+      "person_id": "ryu-seonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "국민의힘",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 국민의힘 3"
+}

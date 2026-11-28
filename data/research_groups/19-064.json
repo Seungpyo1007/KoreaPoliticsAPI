@@ -1,0 +1,81 @@
+{
+  "id": "19-064",
+  "assembly": 19,
+  "name": "청년플랜2.0",
+  "field": "복지·노동·인권",
+  "purpose": "청년실업 해소와 좋은 일자리 만들기, 반값등록금 실현, 아이 낳고 기르기 좋은 사회 만들기 등의 청년과 관련한 노동, 교육, 복지 등의 전반적인 문제를 연구하고자 함.",
+  "members": [
+    {
+      "name": "김상민",
+      "party_name": "새누리당",
+      "person_id": "gim-sangmin-1973",
+      "role": "representative"
+    },
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "representative"
+    },
+    {
+      "name": "정호준",
+      "party_name": "국민의당",
+      "person_id": "jeong-hojun-1971",
+      "role": "representative"
+    },
+    {
+      "name": "김광진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gwangjin-1981",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박완주",
+      "party_name": "더불어민주당",
+      "person_id": "bak-wanju-1966",
+      "role": "member"
+    },
+    {
+      "name": "유대운",
+      "party_name": "더불어민주당",
+      "person_id": "yu-daeun-1950",
+      "role": "member"
+    },
+    {
+      "name": "이재영",
+      "party_name": "새누리당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "장하나",
+      "party_name": "더불어민주당",
+      "person_id": "jang-hana-1977",
+      "role": "member"
+    },
+    {
+      "name": "전병헌",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 새누리당 2, 국민의당 1"
+}

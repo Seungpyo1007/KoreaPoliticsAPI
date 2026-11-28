@@ -1,0 +1,87 @@
+{
+  "id": "20-037",
+  "assembly": 20,
+  "name": "따뜻한미래를위한정치기획",
+  "field": "정치·행정",
+  "purpose": "복지 향상, 선거제도 개혁, 튼튼한 외교‧안보 구축 등은 오래된 우리의 시대 과제임에도 불구하고 아직까지 지지부진하기만 함. 제도적‧환경적 조건에 대한 정책적 논의는 충분히 이뤄졌으나 그것을 실현할 사회적 합의 잘 이루어지지 않고 있음. 이에 국회차원에서 이러한 필요성을 인지하고 <따뜻한 미래를 위한 정치 기획> 연구단체를 설립하여 ‘정치의 역할’에 대해 연구하고 우리나라가 나아가기 위한 방안들을 유럽 국가들의 경우에서 배우고자 함.",
+  "members": [
+    {
+      "name": "이철희",
+      "party_name": "더불어민주당",
+      "person_id": "i-cheolhui-1966",
+      "role": "representative"
+    },
+    {
+      "name": "채이배",
+      "party_name": "바른미래당",
+      "person_id": "chae-ibae-1975",
+      "role": "representative"
+    },
+    {
+      "name": "추혜선",
+      "party_name": "정의당",
+      "person_id": "chu-hyeseon-1971",
+      "role": "representative"
+    },
+    {
+      "name": "강병원",
+      "party_name": "더불어민주당",
+      "person_id": "gang-byeongwon-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "금태섭",
+      "party_name": "더불어민주당",
+      "person_id": "geum-taeseop-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "member"
+    },
+    {
+      "name": "기동민",
+      "party_name": "더불어민주당",
+      "person_id": "gi-dongmin-1966",
+      "role": "member"
+    },
+    {
+      "name": "박용진",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yongjin-1971",
+      "role": "member"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "오영훈",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeonghun-1968",
+      "role": "member"
+    },
+    {
+      "name": "이훈",
+      "party_name": "더불어민주당",
+      "person_id": "i-hun-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 바른미래당 1, 정의당 1"
+}

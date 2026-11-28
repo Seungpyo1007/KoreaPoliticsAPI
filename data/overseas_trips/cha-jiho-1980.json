@@ -1,0 +1,69 @@
+{
+  "person_id": "cha-jiho-1980",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "2025 한-호 정치차세대 지도자 교류",
+      "schedule": "2025. 8.30~ 9. 6.(의원별 상이)",
+      "from": "2025-08-30",
+      "to": "2025-09-06",
+      "destination": "호주",
+      "funded_by": "호주정치교류위원회,\n\n한국국제교류재단",
+      "report": true,
+      "with": [
+        "김용태",
+        "박지혜"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 해외순방 수행",
+      "schedule": "2025. 9.19.~ 9.25.",
+      "from": "2025-09-19",
+      "to": "2025-09-25",
+      "destination": "미국",
+      "funded_by": "외교부",
+      "report": true
+    },
+    {
+      "assembly": 22,
+      "purpose": "제30차 유엔기후변화 당사국 총회 참석 및 베를린자유대 포럼 참석",
+      "schedule": "2025.11.13.~11.23.",
+      "from": "2025-11-13",
+      "to": "2025-11-23",
+      "destination": "스위스, 브라질, 독일",
+      "funded_by": "자비(스위스, 브라질), 베를린자유대 한국학연구소(독일)",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "최종현학술원 주관 컨퍼런스 참석",
+      "schedule": "2026.2.15.~2.24.(의원별 상이)",
+      "from": "2026-02-15",
+      "to": "2026-02-24",
+      "destination": "미국",
+      "funded_by": "재단법인 최종현학술원(민간 비영리단체)",
+      "report": true,
+      "with": [
+        "김건",
+        "박지혜",
+        "최형두"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "국무총리 순방 동행(국제기구 방문)",
+      "schedule": "2026.3.15.~3.19.",
+      "from": "2026-03-15",
+      "to": "2026-03-19",
+      "destination": "미국(뉴욕), 스위스(제네바)",
+      "funded_by": "외교부",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

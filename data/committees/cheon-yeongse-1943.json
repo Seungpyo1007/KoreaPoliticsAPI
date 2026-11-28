@@ -1,0 +1,40 @@
+{
+  "person_id": "cheon-yeongse-1943",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2004-07-05",
+      "to": "2004-07-07"
+    },
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "민족화해와번영을위한남북평화통일특별위원회",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년인천아시아경기대회유치특별위원회",
+      "from": "2006-12-22",
+      "to": "2007-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

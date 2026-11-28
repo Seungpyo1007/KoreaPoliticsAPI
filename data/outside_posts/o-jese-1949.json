@@ -1,0 +1,38 @@
+{
+  "person_id": "o-jese-1949",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)국제장애인 문화교류협회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)사랑의쌀나눔운동본부",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "대한적십자 전국대의원총회",
+      "position": "대의원",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)소비자권익포럼",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

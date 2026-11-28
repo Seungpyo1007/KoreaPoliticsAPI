@@ -1,0 +1,87 @@
+{
+  "id": "16-002",
+  "assembly": 16,
+  "name": "21세기동북아연구회",
+  "field": "정치/행정",
+  "purpose": "동북아시아 지역의 역사·정치·경제·문화적 의미와 21세기 동북아가 나아갈 방향, 그리고 통일 한국의 미래상을 연구함",
+  "members": [
+    {
+      "name": "권철현",
+      "party_name": "한나라당",
+      "person_id": "gwon-cheolhyeon-1947",
+      "role": "representative"
+    },
+    {
+      "name": "정우택",
+      "party_name": "자유민주연합",
+      "person_id": "jeong-utaek-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강성구",
+      "party_name": "한나라당",
+      "person_id": "gang-seonggu-1940",
+      "role": "member"
+    },
+    {
+      "name": "김락기",
+      "party_name": "한나라당",
+      "person_id": "gim-rakgi-1941",
+      "role": "member"
+    },
+    {
+      "name": "김영일",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongil-1942",
+      "role": "member"
+    },
+    {
+      "name": "김진재",
+      "party_name": "한나라당",
+      "person_id": "gim-jinjae-1943",
+      "role": "member"
+    },
+    {
+      "name": "박관용",
+      "party_name": "무소속",
+      "person_id": "bak-gwanyong-1938",
+      "role": "member"
+    },
+    {
+      "name": "박희태",
+      "party_name": "한나라당",
+      "person_id": "bak-huitae-1938",
+      "role": "member"
+    },
+    {
+      "name": "오장섭",
+      "party_name": "무소속",
+      "person_id": "o-jangseop-1947",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "한나라당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "유흥수",
+      "party_name": "한나라당",
+      "person_id": "yu-heungsu-1937",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "한나라당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 9, 무소속 2, 자유민주연합 1"
+}

@@ -2,6 +2,8 @@
   "id": "gang-seonmyeong-1905",
   "name": "강선명",
   "birth_year": 1905,
+  "name_hanja": "姜善明",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "KAM9491G"
   },
@@ -66,7 +68,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

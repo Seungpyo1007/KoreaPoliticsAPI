@@ -2,6 +2,8 @@
   "id": "son-chiho-1907",
   "name": "손치호",
   "birth_year": 1907,
+  "name_hanja": "孫致浩",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "XI44254E"
   },
@@ -58,7 +60,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

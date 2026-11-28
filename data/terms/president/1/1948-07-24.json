@@ -1,0 +1,17 @@
+{
+  "office": "president/1",
+  "person_id": "i-seungman-1875",
+  "party_id": null,
+  "party_name": "대한독립촉성국민회",
+  "starts_on": "1948-07-24",
+  "ends_on": "1952-08-14",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history01.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president01.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회에서 선출. 취임식 날을 시작일로 둠"
+}

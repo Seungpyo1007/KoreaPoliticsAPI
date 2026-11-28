@@ -1,0 +1,28 @@
+{
+  "person_id": "an-jungi-1916",
+  "memberships": [
+    {
+      "assembly": 3,
+      "committee": "법제사법위원회",
+      "from": "1956-01-18",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "재정경제위원회",
+      "from": "1956-02-25",
+      "to": null
+    },
+    {
+      "assembly": 3,
+      "committee": "재정경제위원회",
+      "from": "1957-09-06",
+      "to": null
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

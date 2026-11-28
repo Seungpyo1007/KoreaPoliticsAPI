@@ -1,0 +1,94 @@
+{
+  "person_id": "hwang-seonggyun-1936",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1988-10-04",
+      "to": "1988-12-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1989-10-10",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-03-20",
+      "to": "1998-03-25"
+    },
+    {
+      "assembly": 15,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1998-04-30",
+      "to": "1998-05-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1998-05-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-08-20",
+      "to": "1998-09-02"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-10-16",
+      "to": "1998-12-09"
+    },
+    {
+      "assembly": 15,
+      "committee": "농어민및도시영세민대책특별위원회",
+      "from": "1998-11-23",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-04-10",
+      "to": "1999-04-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-07-27",
+      "to": "1999-08-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

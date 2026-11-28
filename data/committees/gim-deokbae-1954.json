@@ -1,0 +1,64 @@
+{
+  "person_id": "gim-deokbae-1954",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "2000-06-05",
+      "to": "2000-06-09"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-06-16",
+      "to": "2000-07-03"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2001-01-04",
+      "to": "2001-05-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "2002년월드컵등국제경기대회지원특별위원회",
+      "from": "2001-02-09",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-07-11",
+      "to": "2002-09-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "국무총리(김석수)임명동의에관한인사청문특별위원회",
+      "from": "2002-09-19",
+      "to": "2002-10-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2003-09-25",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

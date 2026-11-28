@@ -1,0 +1,20 @@
+{
+  "person_id": "jin-jongo-1979",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "베트남 문화체육관광부장관 면담 및 현지조사",
+      "schedule": "2025.2.23.~2.26.",
+      "from": "2025-02-23",
+      "to": "2025-02-26",
+      "destination": "베트남",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

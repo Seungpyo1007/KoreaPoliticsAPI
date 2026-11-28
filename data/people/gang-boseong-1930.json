@@ -2,6 +2,9 @@
   "id": "gang-boseong-1930",
   "name": "강보성",
   "birth_year": 1930,
+  "name_hanja": "姜普性",
+  "name_en": "Kang, Bo-sung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "XF75222M"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

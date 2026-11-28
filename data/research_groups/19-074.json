@@ -1,0 +1,81 @@
+{
+  "id": "19-074",
+  "assembly": 19,
+  "name": "한중차세대정치지도자포럼",
+  "field": "통일·외교·안보",
+  "purpose": "한중 차세대 청년지도자 및 정치인, 경제인 유학생들 간의 정기적인 세미나 및 현장방문을 통하여 양국 간의 발전적인 관계를 위해 선도적인 역할 등을 목적으로 함. 양국 간 정치, 경제, 사회, 문화 및 현재 직면한 문제점들을 도출하고 이를 법제화하여 양국 관계발전을 위해 노력함. 양국 차세대 청년지도자들이 한반도 통일을 위한 초석 마련을 위해 세미나 및 현장방문을 통하여 다가올 한반도 통일 시대에 대비함을 목적으로 함.",
+  "members": [
+    {
+      "name": "김용태",
+      "party_name": "새누리당",
+      "person_id": "gim-yongtae-1968",
+      "role": "representative"
+    },
+    {
+      "name": "정호준",
+      "party_name": "국민의당",
+      "person_id": "jeong-hojun-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김관영",
+      "party_name": "국민의당",
+      "person_id": "gim-gwanyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김승남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungnam-1965",
+      "role": "member"
+    },
+    {
+      "name": "민현주",
+      "party_name": "새누리당",
+      "person_id": "min-hyeonju-1969",
+      "role": "member"
+    },
+    {
+      "name": "박원석",
+      "party_name": "정의당",
+      "person_id": "bak-wonseok-1970",
+      "role": "member"
+    },
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "member"
+    },
+    {
+      "name": "서용교",
+      "party_name": "새누리당",
+      "person_id": "seo-yonggyo-1968",
+      "role": "member"
+    },
+    {
+      "name": "송호창",
+      "party_name": "더불어민주당",
+      "person_id": "song-hochang-1967",
+      "role": "member"
+    },
+    {
+      "name": "이재영",
+      "party_name": "새누리당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "하태경",
+      "party_name": "새누리당",
+      "person_id": "ha-taegyeong-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새누리당 5, 더불어민주당 3, 국민의당 2, 정의당 1"
+}

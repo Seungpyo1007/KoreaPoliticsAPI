@@ -1,0 +1,23 @@
+{
+  "person_id": "jeong-jeomsik-1965",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 해외순방 수행",
+      "schedule": "2024.9.19.~9.22.",
+      "from": "2024-09-19",
+      "to": "2024-09-22",
+      "destination": "체코",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "서일준"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

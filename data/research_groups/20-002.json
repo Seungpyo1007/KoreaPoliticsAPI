@@ -1,0 +1,75 @@
+{
+  "id": "20-002",
+  "assembly": 20,
+  "name": "경제민주화포럼",
+  "field": "재정·경제",
+  "purpose": "경제민주화 실현을 위한 정책대안 및 법제도 개선 방안을 제시하고, 국가경제 건전성 확보와 안정적 성장기반을 마련하고자 함.",
+  "members": [
+    {
+      "name": "유승희",
+      "party_name": "더불어민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "representative"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "더불어민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "representative"
+    },
+    {
+      "name": "권미혁",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-mihyeok-1959",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "미래통합당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "무소속",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 무소속 1, 미래통합당 1"
+}

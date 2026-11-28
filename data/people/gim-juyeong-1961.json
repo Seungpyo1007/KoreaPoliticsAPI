@@ -2,6 +2,15 @@
   "id": "gim-juyeong-1961",
   "name": "김주영",
   "birth_year": 1961,
+  "name_hanja": "金周暎",
+  "name_en": "KIM JUYOUNG",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/GimpoLOVE_kjy",
+    "facebook": "https://web.facebook.com/kimjuyoung60",
+    "youtube": "https://www.youtube.com/c/김주영TV",
+    "blog": "https://blog.naver.com/peoplewin60"
+  },
   "external_ids": {
     "assembly_mona_cd": "D6U6678O",
     "nec_huboids": [
@@ -54,7 +63,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,28 @@
+{
+  "person_id": "bak-yangsu-1938",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2001-02-06",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "과학기술정보통신위원회",
+      "from": "2002-07-11",
+      "to": "2002-08-14"
+    },
+    {
+      "assembly": 16,
+      "committee": "국방위원회",
+      "from": "2002-08-14",
+      "to": "2003-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

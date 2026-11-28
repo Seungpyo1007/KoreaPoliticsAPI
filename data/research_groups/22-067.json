@@ -1,0 +1,75 @@
+{
+  "id": "22-067",
+  "assembly": 22,
+  "name": "접경지역 내일포럼",
+  "field": "정치·행정",
+  "purpose": "성장 및 활용가능성이 높은 접경지역이 한반도의 신성장 동력의 기반을 제공할 수 있는 방안 연구를 통해 대한민국의 새로운 성장 모멘텀을 지원하고자 함",
+  "members": [
+    {
+      "name": "김성원",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongwon-1973",
+      "role": "representative"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이양수",
+      "party_name": "국민의힘",
+      "person_id": "i-yangsu-1967",
+      "role": "representative"
+    },
+    {
+      "name": "이기헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-giheon-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성회",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghoe-1972",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeonghwan-1971",
+      "role": "member"
+    },
+    {
+      "name": "배준영",
+      "party_name": "국민의힘",
+      "person_id": "bae-junyeong-1970",
+      "role": "member"
+    },
+    {
+      "name": "유동수",
+      "party_name": "더불어민주당",
+      "person_id": "yu-dongsu-1961",
+      "role": "member"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "member"
+    },
+    {
+      "name": "허영",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yeong-1970",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 7, 국민의힘 5"
+}

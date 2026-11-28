@@ -1,0 +1,76 @@
+{
+  "person_id": "jin-hyeongha-1907",
+  "memberships": [
+    {
+      "assembly": 4,
+      "committee": "법제사법위원회",
+      "from": "1958-06-17",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "법제사법위원회",
+      "from": "1958-09-09",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "법제사법위원회",
+      "from": "1959-10-14",
+      "to": null
+    },
+    {
+      "assembly": 5,
+      "committee": "법제사법위원회",
+      "from": "1960-10-02",
+      "to": "1961-01-14"
+    },
+    {
+      "assembly": 5,
+      "committee": "내무위원회",
+      "from": "1961-01-14",
+      "to": "1961-02-01"
+    },
+    {
+      "assembly": 5,
+      "committee": "보건사회위원회",
+      "from": "1961-02-01",
+      "to": "1961-03-13"
+    },
+    {
+      "assembly": 5,
+      "committee": "법제사법위원회",
+      "from": "1961-03-13",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "예산결산특별위원회",
+      "from": "1964-10-05",
+      "to": "1965-11-24"
+    },
+    {
+      "assembly": 6,
+      "committee": "지리산도벌사건조사특별위원회",
+      "from": "1964-12-07",
+      "to": "1965-02-25"
+    },
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1965-12-22",
+      "to": "1967-05-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

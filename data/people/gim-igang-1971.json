@@ -4,6 +4,7 @@
   "birth_year": 1971,
   "external_ids": {
     "nec_huboids": [
+      "100139960",
       "100163972"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전) 대통령직속 일자리위원회 대외협력관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)문재인정부 대통령직속 일자리위원회 대외협력관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)광주광역시청 대변인",
       "from": null,
       "to": null,
       "source_urls": [

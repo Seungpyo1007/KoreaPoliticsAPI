@@ -2,9 +2,19 @@
   "id": "yun-jongo-1963",
   "name": "윤종오",
   "birth_year": 1963,
+  "name_hanja": "尹鍾五",
+  "name_en": "YOON JONGO",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/yjongo428",
+    "facebook": "https://web.facebook.com/jongo21",
+    "youtube": "https://www.youtube.com/@jongo21",
+    "blog": "https://blog.naver.com/jongo212121"
+  },
   "external_ids": {
     "assembly_mona_cd": "3TP65086",
     "nec_huboids": [
+      "100018376",
       "100151187"
     ]
   },
@@ -40,6 +50,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "전)제3·4대 울산광역시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현)울산통일축구대회 대회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -58,10 +84,20 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "부산대학교 행정대학원 졸업(행정학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

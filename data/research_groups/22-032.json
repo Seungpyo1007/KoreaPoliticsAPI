@@ -1,0 +1,219 @@
+{
+  "id": "22-032",
+  "assembly": 22,
+  "name": "국회 인구와 기후 그리고 내일",
+  "field": "경제·산업",
+  "purpose": "대한민국의 지속가능한 성장을 위해 인구·기후·과학기술 정책 등을 중심으로 다양한 분야 연구와 정책적 대안 모색을 목적으로 함",
+  "members": [
+    {
+      "name": "나경원",
+      "party_name": "국민의힘",
+      "person_id": "na-gyeongwon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "임이자",
+      "party_name": "국민의힘",
+      "person_id": "im-ija-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강대식",
+      "party_name": "국민의힘",
+      "person_id": "gang-daesik-1959",
+      "role": "member"
+    },
+    {
+      "name": "강명구",
+      "party_name": "국민의힘",
+      "person_id": "gang-myeonggu-1977",
+      "role": "member"
+    },
+    {
+      "name": "강선영",
+      "party_name": "국민의힘",
+      "person_id": "gang-seonyeong-1966",
+      "role": "member"
+    },
+    {
+      "name": "곽규택",
+      "party_name": "국민의힘",
+      "person_id": "gwak-gyutaek-1971",
+      "role": "member"
+    },
+    {
+      "name": "구자근",
+      "party_name": "국민의힘",
+      "person_id": "gu-jageun-1967",
+      "role": "member"
+    },
+    {
+      "name": "권영진",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongjin-1962",
+      "role": "member"
+    },
+    {
+      "name": "김미애",
+      "party_name": "국민의힘",
+      "person_id": "gim-miae-1969",
+      "role": "member"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "김선교",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongyo-1960",
+      "role": "member"
+    },
+    {
+      "name": "김소희",
+      "party_name": "국민의힘",
+      "person_id": "gim-sohui-1973",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "국민의힘",
+      "person_id": "gim-yongtae-1990",
+      "role": "member"
+    },
+    {
+      "name": "김장겸",
+      "party_name": "국민의힘",
+      "person_id": "gim-janggyeom-1961",
+      "role": "member"
+    },
+    {
+      "name": "박성훈",
+      "party_name": "국민의힘",
+      "person_id": "bak-seonghun-1971",
+      "role": "member"
+    },
+    {
+      "name": "박충권",
+      "party_name": "국민의힘",
+      "person_id": "bak-chunggwon-1986",
+      "role": "member"
+    },
+    {
+      "name": "서범수",
+      "party_name": "국민의힘",
+      "person_id": "seo-beomsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "서지영",
+      "party_name": "국민의힘",
+      "person_id": "seo-jiyeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "송언석",
+      "party_name": "국민의힘",
+      "person_id": "song-eonseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "신동욱",
+      "party_name": "국민의힘",
+      "person_id": "sin-donguk-1967",
+      "role": "member"
+    },
+    {
+      "name": "안상훈",
+      "party_name": "국민의힘",
+      "person_id": "an-sanghun-1969",
+      "role": "member"
+    },
+    {
+      "name": "엄태영",
+      "party_name": "국민의힘",
+      "person_id": "eom-taeyeong-1958",
+      "role": "member"
+    },
+    {
+      "name": "우재준",
+      "party_name": "국민의힘",
+      "person_id": "u-jaejun-1988",
+      "role": "member"
+    },
+    {
+      "name": "유용원",
+      "party_name": "국민의힘",
+      "person_id": "yu-yongwon-1964",
+      "role": "member"
+    },
+    {
+      "name": "이달희",
+      "party_name": "국민의힘",
+      "person_id": "i-dalhui-1962",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "국민의힘",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이철규",
+      "party_name": "국민의힘",
+      "person_id": "i-cheolgyu-1957",
+      "role": "member"
+    },
+    {
+      "name": "정희용",
+      "party_name": "국민의힘",
+      "person_id": "jeong-huiyong-1976",
+      "role": "member"
+    },
+    {
+      "name": "주진우",
+      "party_name": "국민의힘",
+      "person_id": "ju-jinu-1975",
+      "role": "member"
+    },
+    {
+      "name": "최보윤",
+      "party_name": "국민의힘",
+      "person_id": "choe-boyun-1978",
+      "role": "member"
+    },
+    {
+      "name": "최은석",
+      "party_name": "국민의힘",
+      "person_id": "choe-eunseok-1967",
+      "role": "member"
+    },
+    {
+      "name": "한지아",
+      "party_name": "국민의힘",
+      "person_id": "han-jia-1978",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 34명 : 국민의힘 33, 더불어민주당 1"
+}

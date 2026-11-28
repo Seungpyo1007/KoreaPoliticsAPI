@@ -2,6 +2,9 @@
   "id": "i-yeongil-1939",
   "name": "이영일",
   "birth_year": 1939,
+  "name_hanja": "李榮一",
+  "name_en": "Lee, Young-Il",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "96285476"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

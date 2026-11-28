@@ -1,0 +1,142 @@
+{
+  "person_id": "bak-sunja-1958",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-11"
+    },
+    {
+      "assembly": 17,
+      "committee": "일자리창출을위한특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2005-04-04",
+      "to": "2006-01-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김황식)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-01",
+      "to": "2005-11-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2008-08-26",
+      "to": "2009-02-02"
+    },
+    {
+      "assembly": 18,
+      "committee": "국방위원회",
+      "from": "2009-02-02",
+      "to": "2009-03-06"
+    },
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2009-03-06",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2010-06-08",
+      "to": "2011-06-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "환경노동위원회",
+      "from": "2011-06-01",
+      "to": "2011-06-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-06-15",
+      "to": "2011-06-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "보건복지위원회",
+      "from": "2011-06-21",
+      "to": "2012-05-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2012-05-14",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "안전행정위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2016-06-13",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 특별위원회",
+      "from": "2017-01-03",
+      "to": "2017-01-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "청년미래 특별위원회",
+      "from": "2017-12-06",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국토교통위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "남북경제협력 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "office": "president/15",
+  "person_id": "gim-daejung-1925",
+  "party_id": "saejeongchi-gungminhoeui",
+  "starts_on": "1998-02-25",
+  "ends_on": "2003-02-24",
+  "how": "elected",
+  "election_id": "19971218",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history15.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "16-035",
+  "assembly": 16,
+  "name": "국회평화통일포럼",
+  "field": "통일/외교/안보",
+  "purpose": "본 포럼은 7.4남북공동성명과 남북기본합의서, 6.15남북공동선언 정신을 존중하면서 국회 차원에서 민족의 숙원인 평화통일을 달성하는데 주도적으로 참여하여 남북한관계 개선 및 평화통일과 동북아 평화증진을 위하여 관련 법 제·개정 및 정책개발을 통하여 평화통일에 기여하고자 함.",
+  "members": [
+    {
+      "name": "이창복",
+      "party_name": "열린우리당",
+      "person_id": "i-changbok-1938",
+      "role": "representative"
+    },
+    {
+      "name": "이강래",
+      "party_name": "열린우리당",
+      "person_id": "i-gangrae-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이재오",
+      "party_name": "한나라당",
+      "person_id": "i-jaeo-1945",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김방림",
+      "party_name": "새천년민주당",
+      "person_id": "gim-bangrim-1940",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "새천년민주당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "김옥두",
+      "party_name": "새천년민주당",
+      "person_id": "gim-okdu-1938",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "새천년민주당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "이부영",
+      "party_name": "열린우리당",
+      "person_id": "i-buyeong-1942",
+      "role": "member"
+    },
+    {
+      "name": "장태완",
+      "party_name": "새천년민주당",
+      "person_id": "jang-taewan-1931",
+      "role": "member"
+    },
+    {
+      "name": "정대철",
+      "party_name": "열린우리당",
+      "person_id": "jeong-daecheol-1944",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "열린우리당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "최재승",
+      "party_name": "새천년민주당",
+      "person_id": "choe-jaeseung-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새천년민주당 6, 열린우리당 5, 한나라당 1"
+}

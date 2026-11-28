@@ -2,6 +2,8 @@
   "id": "i-seongga-1922",
   "name": "이성가",
   "birth_year": 1922,
+  "name_hanja": "李成佳",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "QGN8245N"
   },
@@ -50,7 +52,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

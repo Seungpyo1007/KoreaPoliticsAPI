@@ -1,0 +1,31 @@
+{
+  "person_id": "jeon-yonggi-1991",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "유엔해비타트 한국위원회",
+      "position": "전문위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)대한잠수협회",
+      "position": "정책자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-03-16"
+    },
+    {
+      "assembly": 22,
+      "organization": "경기도지사직 인수위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-07-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

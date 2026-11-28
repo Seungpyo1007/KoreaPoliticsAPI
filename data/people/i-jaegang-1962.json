@@ -2,6 +2,11 @@
   "id": "i-jaegang-1962",
   "name": "이재강",
   "birth_year": 1962,
+  "links": {
+    "facebook": "https://web.facebook.com/jaeganglee",
+    "youtube": "https://www.youtube.com/@TV-xv8mw",
+    "blog": "https://blog.naver.com/jaeganglee"
+  },
   "external_ids": {
     "assembly_mona_cd": "3LP22204",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

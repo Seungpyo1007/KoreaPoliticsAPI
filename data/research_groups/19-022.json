@@ -1,0 +1,75 @@
+{
+  "id": "19-022",
+  "assembly": 19,
+  "name": "국회보건·환경포럼",
+  "field": "복지·노동·인권",
+  "purpose": "국민의 건강복지를 달성하고 보건의료산업의 발전을 도모하며, 환경 보호와 개선에 필요한 각종 법·제도 정비 및 정책대안 제시",
+  "members": [
+    {
+      "name": "안홍준",
+      "party_name": "새누리당",
+      "person_id": "an-hongjun-1951",
+      "role": "representative"
+    },
+    {
+      "name": "유재중",
+      "party_name": "새누리당",
+      "person_id": "yu-jaejung-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "문정림",
+      "party_name": "새누리당",
+      "person_id": "mun-jeongrim-1961",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "박성호",
+      "party_name": "새누리당",
+      "person_id": "bak-seongho-1957",
+      "role": "member"
+    },
+    {
+      "name": "신경림",
+      "party_name": "새누리당",
+      "person_id": "sin-gyeongrim-1954",
+      "role": "member"
+    },
+    {
+      "name": "유일호",
+      "party_name": "새누리당",
+      "person_id": "yu-ilho-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "새누리당",
+      "person_id": "yun-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "이만우",
+      "party_name": "새누리당",
+      "person_id": "i-manu-1950",
+      "role": "member"
+    },
+    {
+      "name": "최동익",
+      "party_name": "더불어민주당",
+      "person_id": "choe-dongik-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 새누리당 8, 더불어민주당 2"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "yun-yeongjo-1943",
+  "name": "윤영조",
+  "birth_year": 1943,
+  "external_ids": {
+    "nec_huboids": [
+      "10042681"
+    ]
+  },
+  "career": [
+    {
+      "text": "제3대 경상북도 교육위원회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한나라당 중앙위원회 통상산업분과상임위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "대구대학교대학원특수교육학과2년6월졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

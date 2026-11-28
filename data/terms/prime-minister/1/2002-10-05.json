@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "gim-seoksu-1932",
+  "party_id": null,
+  "starts_on": "2002-10-05",
+  "ends_on": "2003-02-26",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime62.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

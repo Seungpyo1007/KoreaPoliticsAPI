@@ -1,0 +1,112 @@
+{
+  "person_id": "gil-jeonsik-1924",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1963-12-24",
+      "to": "1964-10-05"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1964-10-05",
+      "to": "1964-10-19"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1964-10-19",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "국토통일연구원특별위원회",
+      "from": "1966-07-25",
+      "to": "1967-01-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-10-05",
+      "to": "1967-11-17"
+    },
+    {
+      "assembly": 7,
+      "committee": "외무위원회",
+      "from": "1967-11-17",
+      "to": "1967-11-27"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-11-27",
+      "to": "1968-09-06"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1968-09-06",
+      "to": "1968-09-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-09-09",
+      "to": "1968-11-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1968-11-09",
+      "to": "1968-12-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-12-03",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "보건사회위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "보건사회위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "내무위원회",
+      "from": "1979-03-20",
+      "to": "1980-08-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

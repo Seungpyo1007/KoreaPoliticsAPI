@@ -1,0 +1,43 @@
+{
+  "id": "gim-gwangyeol-1961",
+  "name": "김광열",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "100140671"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)영덕군청 기획감사실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)국민의힘 경북도당 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "포항대학교 디지털전기전공학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

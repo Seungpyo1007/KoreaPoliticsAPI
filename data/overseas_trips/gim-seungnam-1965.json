@@ -1,0 +1,30 @@
+{
+  "person_id": "gim-seungnam-1965",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "후쿠시마 핵오염수 해양투기 저지",
+      "schedule": "2023.7.10~7.12",
+      "from": "2023-07-10",
+      "to": "2023-07-12",
+      "destination": "일본",
+      "funded_by": "더불어민주당",
+      "report": false,
+      "with": [
+        "박범계",
+        "안민석",
+        "양이원영",
+        "위성곤",
+        "유정주",
+        "윤재갑",
+        "이용빈",
+        "주철현"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

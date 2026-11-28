@@ -1,0 +1,130 @@
+{
+  "person_id": "gim-ingon-1928",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-06-20",
+      "to": "1988-11-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-01-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "동력자원위원회",
+      "from": "1988-11-10",
+      "to": "1988-12-01"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-12-01",
+      "to": "1988-12-09"
+    },
+    {
+      "assembly": 13,
+      "committee": "동력자원위원회",
+      "from": "1988-12-09",
+      "to": "1988-12-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-12-14",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1990-07-03",
+      "to": "1991-01-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교체육위원회",
+      "from": "1991-01-19",
+      "to": "1991-03-22"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1991-03-22",
+      "to": "1991-05-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교체육위원회",
+      "from": "1991-05-18",
+      "to": "1991-05-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "교육체육청소년위원회",
+      "from": "1991-05-31",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "우루과이라운드대책을위한특별위원회",
+      "from": "1993-12-16",
+      "to": "1994-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "정무위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1998-08-17",
+      "to": "1998-10-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1998-10-15",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

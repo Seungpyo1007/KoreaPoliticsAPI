@@ -1,0 +1,81 @@
+{
+  "id": "21-043",
+  "assembly": 21,
+  "name": "민주주의와 복지국가 연구회",
+  "field": "정치·행정",
+  "purpose": "지속가능하고 성숙한 민주주의 시스템을 연구하여 후퇴한 민주주의를 정상 회복하고 복지국가를 통한 경제민주화를 앞당기기 위함",
+  "members": [
+    {
+      "name": "고영인",
+      "party_name": "더불어민주당",
+      "person_id": "go-yeongin-1963",
+      "role": "representative"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "최종윤",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jongyun-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권인숙",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-insuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "양이원영",
+      "party_name": "더불어민주당",
+      "person_id": "yang-iwonyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이장섭",
+      "party_name": "더불어민주당",
+      "person_id": "i-jangseop-1963",
+      "role": "member"
+    },
+    {
+      "name": "정춘숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-chunsuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "조오섭",
+      "party_name": "더불어민주당",
+      "person_id": "jo-oseop-1968",
+      "role": "member"
+    },
+    {
+      "name": "최연숙",
+      "party_name": "국민의힘",
+      "person_id": "choe-yeonsuk-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 10, 국민의힘 1"
+}

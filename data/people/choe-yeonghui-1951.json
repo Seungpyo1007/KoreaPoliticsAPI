@@ -2,6 +2,9 @@
   "id": "choe-yeonghui-1951",
   "name": "최영희",
   "birth_year": 1951,
+  "name_hanja": "崔英姬",
+  "name_en": "CHOI YOUNGHEE",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "YTA7297R",
     "nec_huboids": [
@@ -38,7 +41,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

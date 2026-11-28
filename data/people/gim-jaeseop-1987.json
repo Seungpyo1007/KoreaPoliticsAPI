@@ -2,6 +2,11 @@
   "id": "gim-jaeseop-1987",
   "name": "김재섭",
   "birth_year": 1987,
+  "links": {
+    "facebook": "https://web.facebook.com/kimjaesub2020",
+    "youtube": "https://www.youtube.com/channel/UCVcpBe7gVtBsZpNLDA9ZWEw",
+    "blog": "https://blog.naver.com/dobongstar24"
+  },
   "external_ids": {
     "assembly_mona_cd": "57B28032",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

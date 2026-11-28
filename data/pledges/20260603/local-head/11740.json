@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11740",
+  "candidate": {
+    "name": "이수희",
+    "party_id": "gungminui-him",
+    "person_id": "i-suhui-1970",
+    "nec_huboid": "100163194"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11740-01",
+      "title": "서울시 최초 IB교육 국제화특구 지정",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11740-02",
+      "title": "가속도 붙은 재개발·재건축 속도",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11740-03",
+      "title": "더 빠르게 여는 GTX-D 강동 시대",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11740-04",
+      "title": "강동 한강 그린웨이 사업으로, 강동 한강변을 주민에게",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11740-05",
+      "title": "영유아부터 어르신까지 3대가 행복한 복지 강동",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1125/001_100163194_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 강동구 당선인 이수희 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

@@ -2,6 +2,9 @@
   "id": "gim-bonguk-1929",
   "name": "김봉욱",
   "birth_year": 1929,
+  "name_hanja": "金奉旭",
+  "name_en": "Kim, Bong-wook",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NS38910H"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

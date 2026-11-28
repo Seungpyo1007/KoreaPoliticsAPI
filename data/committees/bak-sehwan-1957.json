@@ -1,0 +1,112 @@
+{
+  "person_id": "bak-sehwan-1957",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-07-05",
+      "to": "2004-07-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-08-10",
+      "to": "2005-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2005-01-05",
+      "to": "2005-01-13"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2005-04-04",
+      "to": "2005-06-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2005-06-09",
+      "to": "2006-02-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2005-07-28",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김지형)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-01",
+      "to": "2005-11-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김황식)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-01",
+      "to": "2005-11-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년평창동계올림픽유치특별위원회",
+      "from": "2006-04-12",
+      "to": "2007-07-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2007-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-08-16",
+      "to": "2006-09-06"
+    },
+    {
+      "assembly": 17,
+      "committee": "헌법재판소재판관후보자를겸하는헌법재판소장(이강국)임명동의에관한인사청문특별위원회",
+      "from": "2007-01-04",
+      "to": "2007-01-19"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-02-07",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치관계법특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-03-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국무총리후보자(한승수)에관한인사청문특별위원회",
+      "from": "2008-02-11",
+      "to": "2008-02-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

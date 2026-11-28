@@ -2,6 +2,8 @@
   "id": "hyeon-jeongju",
   "name": "현정주",
   "birth_year": 1899,
+  "name_hanja": "玄正柱",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7G51815E"
   },
@@ -68,7 +70,8 @@
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
     "https://rokps.or.kr/profile/profile_view.asp?idx=1580",
-    "https://ko.wikipedia.org/wiki/%ED%98%84%EC%A0%95%EC%A3%BC"
+    "https://ko.wikipedia.org/wiki/%ED%98%84%EC%A0%95%EC%A3%BC",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01",

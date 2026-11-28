@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48840",
+  "candidate": {
+    "name": "류경완",
+    "party_id": "deobureo-minjudang",
+    "person_id": "ryu-gyeongwan-1966",
+    "nec_huboid": "100161024"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48840-01",
+      "title": "남해섬 전체를 정원의 섬으로 만드는 정원관광산업 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48840-02",
+      "title": "남해-대전선 철도건설 사업을 2026년 제5차 국가철도망 구축계획에 반영",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48840-03",
+      "title": "광양만권 경제자유구역 편입 조속 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48840-04",
+      "title": "탄소중립, 에너지 자립도시 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48840-05",
+      "title": "농어촌 기본소득 시범사업 넘어 본 사업 정착 추진",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4816/001_100161024_20260527_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 남해군 당선인 류경완 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

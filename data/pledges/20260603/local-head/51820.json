@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51820",
+  "candidate": {
+    "name": "함명준",
+    "party_id": "deobureo-minjudang",
+    "person_id": "ham-myeongjun-1960",
+    "nec_huboid": "100160161"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51820-01",
+      "title": "고성형 기본사회 모델 구축",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51820-02",
+      "title": "‘스쳐가는 관광’에서‘머무는 관광’으로의 대전환",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51820-03",
+      "title": "해양심층수국가산단 승격 및 일자리 1,000개 창출",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51820-04",
+      "title": "글로벌 교육·외교 거점 도시",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51820-05",
+      "title": "미래 평화도시 및 SOC 구축",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5209/001_100160161_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 고성군 당선인 함명준 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

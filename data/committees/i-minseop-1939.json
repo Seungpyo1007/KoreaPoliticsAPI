@@ -1,0 +1,112 @@
+{
+  "person_id": "i-minseop-1939",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1983-04-14",
+      "to": "1984-10-15"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1984-10-15",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "문교공보위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "문교공보위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1987-06-12",
+      "to": "1987-07-16"
+    },
+    {
+      "assembly": 13,
+      "committee": "건설위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "세계잼버리지원특별위원회",
+      "from": "1989-03-02",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1990-07-03",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1992-07-07",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "윤리특별위원회",
+      "from": "1992-10-07",
+      "to": "1993-05-10"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1993-05-07",
+      "to": "1993-09-21"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1993-09-21",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동환경위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

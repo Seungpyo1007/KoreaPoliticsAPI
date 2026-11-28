@@ -1,0 +1,43 @@
+{
+  "id": "son-byeongbok-1957",
+  "name": "손병복",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100141882"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)삼성엔지니어링(주) 부사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)한국수력원자력(주) 한울원자력본부 본부장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙대학교 정경대학  경제학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

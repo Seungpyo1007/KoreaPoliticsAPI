@@ -1,0 +1,38 @@
+{
+  "person_id": "gim-yongtae-1990",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "(사)면암최익현선생 기념사업회",
+      "position": "명예이사장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "유네스코한국위원회",
+      "position": "위원",
+      "decision": "국회의장의 추천·지명",
+      "published_on": "2024-10-07"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)한국자유총연맹",
+      "position": "포천시지회고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-12-27"
+    },
+    {
+      "assembly": 22,
+      "organization": "포천시재향군인회",
+      "position": "명예고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-09-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

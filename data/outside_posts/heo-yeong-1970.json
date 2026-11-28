@@ -1,0 +1,38 @@
+{
+  "person_id": "heo-yeong-1970",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "(사)강원도독립운동기념관 건립추진위원회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)민주평화연구소",
+      "position": "사무총장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "국정기획위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-07-24"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)민주평화연구소",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-03-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

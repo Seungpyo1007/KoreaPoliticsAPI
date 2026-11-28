@@ -1,0 +1,93 @@
+{
+  "id": "17-023",
+  "assembly": 17,
+  "name": "국회언론발전연구회",
+  "field": "문화",
+  "purpose": "언론의 질을 향상시키고 자율성과 독립성, 그리고 공공성을 제고하기 위하여 우리 언론이 안고 있는 제반 문제점을 파악하고 그에 대한 개선방안을 연구하기 위함.",
+  "members": [
+    {
+      "name": "고흥길",
+      "party_name": "한나라당",
+      "person_id": "go-heunggil-1944",
+      "role": "representative"
+    },
+    {
+      "name": "류근찬",
+      "party_name": "자유선진당",
+      "person_id": "ryu-geunchan-1949",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강재섭",
+      "party_name": "한나라당",
+      "person_id": "gang-jaeseop-1948",
+      "role": "member"
+    },
+    {
+      "name": "나경원",
+      "party_name": "한나라당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "통합민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "박찬숙",
+      "party_name": "한나라당",
+      "person_id": "bak-chansuk-1945",
+      "role": "member"
+    },
+    {
+      "name": "안택수",
+      "party_name": "한나라당",
+      "person_id": "an-taeksu-1943",
+      "role": "member"
+    },
+    {
+      "name": "이계진",
+      "party_name": "한나라당",
+      "person_id": "i-gyejin-1946",
+      "role": "member"
+    },
+    {
+      "name": "임인배",
+      "party_name": "한나라당",
+      "person_id": "im-inbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "정종복",
+      "party_name": "한나라당",
+      "person_id": "jeong-jongbok-1950",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "통합민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    },
+    {
+      "name": "최구식",
+      "party_name": "무소속",
+      "person_id": "choe-gusik-1960",
+      "role": "member"
+    },
+    {
+      "name": "허태열",
+      "party_name": "한나라당",
+      "person_id": "heo-taeyeol-1945",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 9, 통합민주당 2, 무소속 1, 자유선진당 1"
+}

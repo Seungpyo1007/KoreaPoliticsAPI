@@ -1,0 +1,43 @@
+{
+  "id": "i-seunghwa-1956",
+  "name": "이승화",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100140875"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)산청군의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)산청군 체육회 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한국국제대학교 경찰행정학부 3학년 제적(2008.3.~2010.10.)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

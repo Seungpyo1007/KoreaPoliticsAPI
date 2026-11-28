@@ -1,0 +1,117 @@
+{
+  "id": "16-039",
+  "assembly": 16,
+  "name": "국회환경경제연구회",
+  "field": "환경",
+  "purpose": "지속가능한 사회의 구현과 국민의 삶의 질 향상.",
+  "members": [
+    {
+      "name": "이부영",
+      "party_name": "열린우리당",
+      "person_id": "i-buyeong-1942",
+      "role": "representative"
+    },
+    {
+      "name": "이호웅",
+      "party_name": "열린우리당",
+      "person_id": "i-houng-1949",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권기술",
+      "party_name": "한나라당",
+      "person_id": "gwon-gisul-1938",
+      "role": "member"
+    },
+    {
+      "name": "김문수",
+      "party_name": "한나라당",
+      "person_id": "gim-munsu-1951",
+      "role": "member"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "열린우리당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "김원웅",
+      "party_name": "열린우리당",
+      "person_id": "gim-wonung-1944",
+      "role": "member"
+    },
+    {
+      "name": "박원홍",
+      "party_name": "한나라당",
+      "person_id": "bak-wonhong-1942",
+      "role": "member"
+    },
+    {
+      "name": "박종희",
+      "party_name": "한나라당",
+      "person_id": "bak-jonghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "박혁규",
+      "party_name": "한나라당",
+      "person_id": "bak-hyeokgyu-1954",
+      "role": "member"
+    },
+    {
+      "name": "서상섭",
+      "party_name": "한나라당",
+      "person_id": "seo-sangseop-1950",
+      "role": "member"
+    },
+    {
+      "name": "신영국",
+      "party_name": "한나라당",
+      "person_id": "sin-yeongguk-1943",
+      "role": "member"
+    },
+    {
+      "name": "신현태",
+      "party_name": "한나라당",
+      "person_id": "sin-hyeontae-1946",
+      "role": "member"
+    },
+    {
+      "name": "엄호성",
+      "party_name": "한나라당",
+      "person_id": "eom-hoseong-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤여준",
+      "party_name": "한나라당",
+      "person_id": "yun-yeojun-1939",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "한나라당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "한나라당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "한나라당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 한나라당 13, 열린우리당 4"
+}

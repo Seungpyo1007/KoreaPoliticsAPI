@@ -2,6 +2,8 @@
   "id": "ryu-geunhwan-1928",
   "name": "류근환",
   "birth_year": 1928,
+  "name_hanja": "柳根桓",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DQV2229Y"
   },
@@ -50,7 +52,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

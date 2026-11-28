@@ -1,0 +1,43 @@
+{
+  "id": "choe-chunggyu-1961",
+  "name": "최충규",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "100139332"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)윤석열 대통령후보 대덕구 선대위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)정용기국회의원 보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 경영대학원 졸업(경영학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

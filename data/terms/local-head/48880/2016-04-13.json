@@ -1,0 +1,17 @@
+{
+  "office": "local-head/48880",
+  "person_id": "yang-dongin-1953",
+  "party_id": null,
+  "party_name": "무소속",
+  "starts_on": "2016-04-13",
+  "ends_on": "2018-06-30",
+  "how": "by-election",
+  "election_id": "20160413",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "재보궐선거 당선. 공직선거법 제14조 제3항 단서에 따라 당선이 결정된 때부터 임기가 시작돼 선거일을 시작일로 둠. 끝나는 날은 전임자의 남은 임기"
+}

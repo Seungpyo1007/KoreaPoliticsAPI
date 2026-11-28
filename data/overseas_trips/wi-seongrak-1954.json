@@ -1,0 +1,35 @@
+{
+  "person_id": "wi-seongrak-1954",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "Grandview Institution 전문가 간담회 참석으로 미중관계 한중관계 등 국제정세, \n외교안보 등 다양한 분야의 전문가 네크워크 구축과 관련 정책 논의",
+      "schedule": "2024.11.4.~11.6.",
+      "from": "2024-11-04",
+      "to": "2024-11-06",
+      "destination": "중국",
+      "funded_by": "Grandview Institution",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "Trans-Pacific Dialouge 2025 초청",
+      "schedule": "2025.2.19.~2.26.(의원별 입출국일 상이)",
+      "from": "2025-02-19",
+      "to": "2025-02-26",
+      "destination": "미국",
+      "funded_by": "(재) 최종현학술원",
+      "report": true,
+      "with": [
+        "김건",
+        "최형두",
+        "이언주"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "19-039",
+  "assembly": 19,
+  "name": "나무심는사람들",
+  "field": "환경·에너지",
+  "purpose": "나무심기와 숲 조성사업과 같은 자연과 사람이 공존하는 세상과 관련된 연구를 목적으로 함.",
+  "members": [
+    {
+      "name": "강기정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-gijeong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "김현",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeon-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권은희",
+      "party_name": "국민의당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "박완주",
+      "party_name": "더불어민주당",
+      "person_id": "bak-wanju-1966",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "새누리당",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "더불어민주당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    },
+    {
+      "name": "전병헌",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "새누리당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 새누리당 2, 국민의당 1"
+}

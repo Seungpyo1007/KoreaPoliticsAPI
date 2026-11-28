@@ -1,0 +1,43 @@
+{
+  "id": "i-seungok-1956",
+  "name": "이승옥",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100127636"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)전라남도 여수시부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 전남도당 농산물유통발전특별위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "호남대학교 대학원 행정학과 (행정학 박사) 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

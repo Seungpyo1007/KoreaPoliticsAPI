@@ -1,0 +1,22 @@
+{
+  "person_id": "yang-jeongrye-1977",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-14"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

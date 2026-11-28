@@ -2,6 +2,8 @@
   "id": "gim-gihyeong-1925",
   "name": "김기형",
   "birth_year": 1925,
+  "name_hanja": "金基衡",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "K4C2348K"
   },
@@ -74,7 +76,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

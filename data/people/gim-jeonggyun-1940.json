@@ -2,6 +2,9 @@
   "id": "gim-jeonggyun-1940",
   "name": "김정균",
   "birth_year": 1940,
+  "name_hanja": "金正均",
+  "name_en": "Kim, Chung-giun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "TYF5639Q"
   },
@@ -98,7 +101,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

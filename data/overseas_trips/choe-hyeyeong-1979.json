@@ -1,0 +1,25 @@
+{
+  "person_id": "choe-hyeyeong-1979",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "2023 한-호 정치차세대 지도자 교류사업",
+      "schedule": "2023.8.5.~8.12.",
+      "from": "2023-08-05",
+      "to": "2023-08-12",
+      "destination": "호주",
+      "funded_by": "한국국제교류재단\n\n호주정치교유연구회",
+      "report": true,
+      "with": [
+        "김예지",
+        "이용",
+        "장경태"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

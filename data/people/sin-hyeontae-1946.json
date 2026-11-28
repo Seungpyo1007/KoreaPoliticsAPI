@@ -2,6 +2,9 @@
   "id": "sin-hyeontae-1946",
   "name": "신현태",
   "birth_year": 1946,
+  "name_hanja": "申鉉泰",
+  "name_en": "Shin Hyun-tae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DAT9444X"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,75 @@
+{
+  "id": "21-001",
+  "assembly": 21,
+  "name": "1.5℃포럼",
+  "field": "사회·문화",
+  "purpose": "기후위기 시대에 가장 고통받는 취약그룹 보호를 위한 정책개발 및 관련 제도와 입법에 관한 연구를 진행하며, 지자체‧시민사회와 함께 범국민적 관심과 지지를 유도할 방안 모색",
+  "members": [
+    {
+      "name": "김병욱",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "representative"
+    },
+    {
+      "name": "이용빈",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongbin-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경만",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeongman-1962",
+      "role": "member"
+    },
+    {
+      "name": "김병주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeongju-1962",
+      "role": "member"
+    },
+    {
+      "name": "민병덕",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdeok-1970",
+      "role": "member"
+    },
+    {
+      "name": "배진교",
+      "party_name": "정의당",
+      "person_id": "bae-jingyo-1968",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "이성만",
+      "party_name": "무소속",
+      "person_id": "i-seongman-1961",
+      "role": "member"
+    },
+    {
+      "name": "정일영",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-ilyeong-1957",
+      "role": "member"
+    },
+    {
+      "name": "황운하",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-unha-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 무소속 1, 정의당 1"
+}

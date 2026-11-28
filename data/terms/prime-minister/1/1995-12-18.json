@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "i-suseong-1937",
+  "party_id": null,
+  "starts_on": "1995-12-18",
+  "ends_on": "1997-03-04",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime52.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

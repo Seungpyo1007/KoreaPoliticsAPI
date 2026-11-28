@@ -1,0 +1,75 @@
+{
+  "id": "22-008",
+  "assembly": 22,
+  "name": "국가혁신전략포럼",
+  "field": "정치·행정",
+  "purpose": "대한민국의 미래성장 동력 확보를 위해 필요한 혁신기술분야와 신산업 발굴, 4차산업 혁명에 따른 일자리와 노동, 저출산 대책과 지방소멸, 국내 정당체제와 권력구조의 문제점에 대응하는 해법 모색",
+  "members": [
+    {
+      "name": "윤상현",
+      "party_name": "국민의힘",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "representative"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "representative"
+    },
+    {
+      "name": "천하람",
+      "party_name": "개혁신당",
+      "person_id": "cheon-haram-1986",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강명구",
+      "party_name": "국민의힘",
+      "person_id": "gang-myeonggu-1977",
+      "role": "member"
+    },
+    {
+      "name": "김민전",
+      "party_name": "국민의힘",
+      "person_id": "gim-minjeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "김선교",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongyo-1960",
+      "role": "member"
+    },
+    {
+      "name": "백종헌",
+      "party_name": "국민의힘",
+      "person_id": "baek-jongheon-1962",
+      "role": "member"
+    },
+    {
+      "name": "안철수",
+      "party_name": "국민의힘",
+      "person_id": "an-cheolsu-1962",
+      "role": "member"
+    },
+    {
+      "name": "임이자",
+      "party_name": "국민의힘",
+      "person_id": "im-ija-1964",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "국민의힘",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 국민의힘 8, 개혁신당 1, 더불어민주당 1"
+}

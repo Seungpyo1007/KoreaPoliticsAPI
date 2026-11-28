@@ -13,11 +13,19 @@
     },
     "election_id": { "type": "string", "pattern": "^[0-9]{8}$" },
     "office_type": {
-      "enum": ["assembly", "speaker", "deputy-speaker", "metro-head", "local-head"]
+      "enum": [
+        "assembly",
+        "speaker",
+        "deputy-speaker",
+        "metro-head",
+        "local-head",
+        "president",
+        "prime-minister"
+      ]
     },
     "office_ref": {
       "type": "string",
-      "pattern": "^(assembly|speaker|deputy-speaker|metro-head|local-head)/[a-z0-9]+(-[a-z0-9]+)*$"
+      "pattern": "^(assembly|speaker|deputy-speaker|metro-head|local-head|president|prime-minister)/[a-z0-9]+(-[a-z0-9]+)*$"
     },
     "text": { "type": "string", "minLength": 1 },
     "verified": { "type": "boolean" },

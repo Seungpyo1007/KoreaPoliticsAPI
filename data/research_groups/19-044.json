@@ -1,0 +1,69 @@
+{
+  "id": "19-044",
+  "assembly": 19,
+  "name": "미래한국헌법연구회",
+  "field": "정치·행정",
+  "purpose": "헌법의 각 분야에 대한 전문적 연구와 토론을 통해 새로운 시대정신과 요구를 수용하고, 국민통합과 국가발전을 이뤄내는 미래 지향적인 개헌안을 마련함.",
+  "members": [
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "representative"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김세연",
+      "party_name": "새누리당",
+      "person_id": "gim-seyeon-1972",
+      "role": "member"
+    },
+    {
+      "name": "박혜자",
+      "party_name": "더불어민주당",
+      "person_id": "bak-hyeja-1956",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "더불어민주당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "유인태",
+      "party_name": "더불어민주당",
+      "person_id": "yu-intae-1948",
+      "role": "member"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "새누리당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 7, 새누리당 2"
+}

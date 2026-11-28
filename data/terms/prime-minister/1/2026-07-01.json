@@ -1,0 +1,14 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "han-seongsuk-1967",
+  "party_id": null,
+  "starts_on": "2026-07-01",
+  "ends_on": null,
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/profile.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

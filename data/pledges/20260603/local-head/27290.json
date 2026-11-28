@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/27290",
+  "candidate": {
+    "name": "김용판",
+    "party_id": "gungminui-him",
+    "person_id": "gim-yongpan-1958",
+    "nec_huboid": "100155317"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-27290-01",
+      "title": "행정문화 대혁신",
+      "page": 1
+    },
+    {
+      "id": "l9-local-27290-02",
+      "title": "성서공단을 DS밸리로 대혁신",
+      "page": 2
+    },
+    {
+      "id": "l9-local-27290-03",
+      "title": "지역축제, 경제축제로 대전환",
+      "page": 3
+    },
+    {
+      "id": "l9-local-27290-04",
+      "title": "힐링문화 대혁신",
+      "page": 4
+    },
+    {
+      "id": "l9-local-27290-05",
+      "title": "주민복지 대혁신",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2707/001_100155317_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 대구광역시 달서구 당선인 김용판 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

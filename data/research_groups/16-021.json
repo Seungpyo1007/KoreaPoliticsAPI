@@ -1,0 +1,87 @@
+{
+  "id": "16-021",
+  "assembly": 16,
+  "name": "국회사회보건복지연구회",
+  "field": "사회/복지",
+  "purpose": "국회차원에서 사회의 보건ㆍ복지문제에 관한 정책방향과 실천적 대안을 연구ㆍ검토하며 그 결과를 토대로 입법을 추진하여 궁극적으로 사회로부터 소외 받는 국민들의 보건과 복지를 위해 기여함.",
+  "members": [
+    {
+      "name": "최영희",
+      "party_name": "새천년민주당",
+      "person_id": "choe-yeonghui-1939",
+      "role": "representative"
+    },
+    {
+      "name": "김성순",
+      "party_name": "새천년민주당",
+      "person_id": "gim-seongsun-1940",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강숙자",
+      "party_name": "민주국민당",
+      "person_id": "gang-sukja-1945",
+      "role": "member"
+    },
+    {
+      "name": "고진부",
+      "party_name": "새천년민주당",
+      "person_id": "go-jinbu-1946",
+      "role": "member"
+    },
+    {
+      "name": "김경천",
+      "party_name": "새천년민주당",
+      "person_id": "gim-gyeongcheon-1941",
+      "role": "member"
+    },
+    {
+      "name": "김명섭",
+      "party_name": "열린우리당",
+      "person_id": "gim-myeongseop-1938",
+      "role": "member"
+    },
+    {
+      "name": "안상현",
+      "party_name": "새천년민주당",
+      "person_id": "an-sanghyeon-1963",
+      "role": "member"
+    },
+    {
+      "name": "유시민",
+      "party_name": "열린우리당",
+      "person_id": "yu-simin-1959",
+      "role": "member"
+    },
+    {
+      "name": "이강래",
+      "party_name": "열린우리당",
+      "person_id": "i-gangrae-1953",
+      "role": "member"
+    },
+    {
+      "name": "이원성",
+      "party_name": "열린우리당",
+      "person_id": "i-wonseong-1941",
+      "role": "member"
+    },
+    {
+      "name": "이정일",
+      "party_name": "새천년민주당",
+      "person_id": "i-jeongil-1947",
+      "role": "member"
+    },
+    {
+      "name": "이희규",
+      "party_name": "새천년민주당",
+      "person_id": "i-huigyu-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새천년민주당 7, 열린우리당 4, 민주국민당 1"
+}

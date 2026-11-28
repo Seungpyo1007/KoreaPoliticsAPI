@@ -1,0 +1,43 @@
+{
+  "id": "i-cheolhwan-1945",
+  "name": "이철환",
+  "birth_year": 1945,
+  "external_ids": {
+    "nec_huboids": [
+      "100016479"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)당진군 부군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 충청남도 농림수산국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서라벌예술초급대학 방송과 졸업(현 중앙대학교)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

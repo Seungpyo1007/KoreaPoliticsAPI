@@ -2,6 +2,8 @@
   "id": "o-jungyeol-1925",
   "name": "오중열",
   "birth_year": 1925,
+  "name_hanja": "吳重烈",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "BDL92896"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

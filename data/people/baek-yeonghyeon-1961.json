@@ -4,6 +4,7 @@
   "birth_year": 1961,
   "external_ids": {
     "nec_huboids": [
+      "100139265",
       "100162868"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전)소흘읍장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 포천시 소흘읍장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 국민의힘 경기도당 행정혁신위원장",
       "from": null,
       "to": null,
       "source_urls": [

@@ -2,6 +2,9 @@
   "id": "seo-hoseok-1936",
   "name": "서호석",
   "birth_year": 1936,
+  "name_hanja": "徐好石",
+  "name_en": "Seo Ho-seok",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DQ91254E"
   },
@@ -114,7 +117,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

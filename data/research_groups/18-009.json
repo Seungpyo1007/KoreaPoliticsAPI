@@ -1,0 +1,87 @@
+{
+  "id": "18-009",
+  "assembly": 18,
+  "name": "국회문화관광산업연구포럼",
+  "field": "문화·관광",
+  "purpose": "국가경제와 국민생활의 중심으로 급부상하고 있는 문화산업과 관광산업의 발전을 도모하기 위하여 제반 연구, 토론, 현장활동을 수행함으로써 바람직한 문화·관광정책 수립과 문화·관광산업 발전방향을 구축하는 데 기여하고자 함.",
+  "members": [
+    {
+      "name": "원혜영",
+      "party_name": "민주통합당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "새누리당",
+      "person_id": "jang-yunseok-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김재윤",
+      "party_name": "민주통합당",
+      "person_id": "gim-jaeyun-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김충조",
+      "party_name": "무소속",
+      "person_id": "gim-chungjo-1942",
+      "role": "member"
+    },
+    {
+      "name": "김효석",
+      "party_name": "민주통합당",
+      "person_id": "gim-hyoseok-1949",
+      "role": "member"
+    },
+    {
+      "name": "박상천",
+      "party_name": "민주통합당",
+      "person_id": "bak-sangcheon-1938",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "민주통합당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "유정현",
+      "party_name": "무소속",
+      "person_id": "yu-jeonghyeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "이사철",
+      "party_name": "새누리당",
+      "person_id": "i-sacheol-1952",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "새누리당",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "새누리당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "황진하",
+      "party_name": "새누리당",
+      "person_id": "hwang-jinha-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 5, 새누리당 5, 무소속 2"
+}

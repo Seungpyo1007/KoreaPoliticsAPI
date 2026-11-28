@@ -1,0 +1,93 @@
+{
+  "id": "16-017",
+  "assembly": 16,
+  "name": "국회미래산업연구회",
+  "field": "경제/재정",
+  "purpose": "미래사회에 대한 능동적 실천적 전략과 현실적 대안을 제시함으로써 정치 수요자인 국민의 관점에서 정치, 경제, 사회, 문화, 복지 등의 분야의 정책현안을 연구, 법제화 함",
+  "members": [
+    {
+      "name": "원희룡",
+      "party_name": "한나라당",
+      "person_id": "won-huiryong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "정병국",
+      "party_name": "한나라당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창희",
+      "party_name": "한나라당",
+      "person_id": "gang-changhui-1946",
+      "role": "member"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "열린우리당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "한나라당",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "김영춘",
+      "party_name": "열린우리당",
+      "person_id": "gim-yeongchun-1962",
+      "role": "member"
+    },
+    {
+      "name": "남경필",
+      "party_name": "한나라당",
+      "person_id": "nam-gyeongpil-1965",
+      "role": "member"
+    },
+    {
+      "name": "박종희",
+      "party_name": "한나라당",
+      "person_id": "bak-jonghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "한나라당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "오세훈",
+      "party_name": "한나라당",
+      "person_id": "o-sehun-1961",
+      "role": "member"
+    },
+    {
+      "name": "윤경식",
+      "party_name": "한나라당",
+      "person_id": "yun-gyeongsik-1962",
+      "role": "member"
+    },
+    {
+      "name": "이상득",
+      "party_name": "한나라당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "이성헌",
+      "party_name": "한나라당",
+      "person_id": "i-seongheon-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 11, 열린우리당 2"
+}

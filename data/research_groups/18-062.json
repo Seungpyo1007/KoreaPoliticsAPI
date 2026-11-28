@@ -1,0 +1,87 @@
+{
+  "id": "18-062",
+  "assembly": 18,
+  "name": "혁신도시건설촉진국회의원모임",
+  "field": "정치·행정",
+  "purpose": "정부의 혁신도시 건설의 발전적 방안을 모색하며, 지방균형 발전과 지방분권에 관한 정책 및 대안을 연구하기 위함.",
+  "members": [
+    {
+      "name": "최인기",
+      "party_name": "무소속",
+      "person_id": "choe-ingi-1944",
+      "role": "representative"
+    },
+    {
+      "name": "유승민",
+      "party_name": "새누리당",
+      "person_id": "yu-seungmin-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재경",
+      "party_name": "새누리당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "김재윤",
+      "party_name": "민주통합당",
+      "person_id": "gim-jaeyun-1965",
+      "role": "member"
+    },
+    {
+      "name": "박우순",
+      "party_name": "민주통합당",
+      "person_id": "bak-usun-1950",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "새누리당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "이철우",
+      "party_name": "새누리당",
+      "person_id": "i-cheolu-1955",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "새누리당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "민주통합당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "정범구",
+      "party_name": "민주통합당",
+      "person_id": "jeong-beomgu-1954",
+      "role": "member"
+    },
+    {
+      "name": "최구식",
+      "party_name": "무소속",
+      "person_id": "choe-gusik-1960",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "민주통합당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 5, 새누리당 5, 무소속 2"
+}

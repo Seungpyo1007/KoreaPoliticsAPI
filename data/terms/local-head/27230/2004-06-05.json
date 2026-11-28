@@ -1,0 +1,19 @@
+{
+  "office": "local-head/27230",
+  "person_id": "i-jonghwa-1949",
+  "party_id": "hannaradang-1997",
+  "starts_on": "2004-06-05",
+  "ends_on": "2006-06-30",
+  "how": "by-election",
+  "election_id": "20040605",
+  "source_urls": [
+    "https://www.buk.daegu.kr/mayor/index.do?menu_id=00000360",
+    "https://www.munhwa.com/news/view.html?no=2004060701010523002002",
+    "https://www.donga.com/news/Society/article/all/20040606/8069399/1",
+    "https://ko.wikipedia.org/wiki/2004%EB%85%84%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%9E%AC%EB%B3%B4%EA%B6%90%EC%84%A0%EA%B1%B0",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "재보궐선거 당선. 공직선거법 제14조 제3항 단서에 따라 선거일을 시작일로 둠. 끝나는 날은 전임자의 남은 임기"
+}

@@ -1,0 +1,148 @@
+{
+  "person_id": "hwang-nakju-1928",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-07-28",
+      "to": "1971-10-22"
+    },
+    {
+      "assembly": 8,
+      "committee": "보건사회위원회",
+      "from": "1971-10-22",
+      "to": "1971-10-27"
+    },
+    {
+      "assembly": 8,
+      "committee": "예산결산특별위원회",
+      "from": "1971-10-22",
+      "to": "1971-12-02"
+    },
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-10-27",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1973-03-16",
+      "to": "1973-09-20"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1973-09-04",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "내무위원회",
+      "from": "1973-09-20",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1976-03-15",
+      "to": "1977-03-03"
+    },
+    {
+      "assembly": 9,
+      "committee": "내무위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-09-28",
+      "to": "1977-12-02"
+    },
+    {
+      "assembly": 10,
+      "committee": "내무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회운영위원회",
+      "from": "1979-07-04",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "동력자원위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1990-06-19",
+      "to": "1991-01-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1991-01-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "동력자원위원회",
+      "from": "1992-07-07",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1993-03-22",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "국방위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "국방위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-16"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "2000-05-16",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

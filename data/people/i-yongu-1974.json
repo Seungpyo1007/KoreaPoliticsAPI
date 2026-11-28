@@ -2,6 +2,11 @@
   "id": "i-yongu-1974",
   "name": "이용우",
   "birth_year": 1974,
+  "links": {
+    "facebook": "https://web.facebook.com/lywchosim/",
+    "youtube": "https://www.youtube.com/@lywchosim",
+    "blog": "https://blog.naver.com/lywchosim"
+  },
   "external_ids": {
     "assembly_mona_cd": "6K79158C",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

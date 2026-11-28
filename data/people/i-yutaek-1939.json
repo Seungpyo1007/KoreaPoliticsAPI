@@ -1,0 +1,43 @@
+{
+  "id": "i-yutaek-1939",
+  "name": "이유택",
+  "birth_year": 1939,
+  "external_ids": {
+    "nec_huboids": [
+      "10042514"
+    ]
+  },
+  "career": [
+    {
+      "text": "제13회 행정고등고시합격",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "성북구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 사범대학 4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

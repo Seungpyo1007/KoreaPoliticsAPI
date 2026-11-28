@@ -55,9 +55,101 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "유 신 정 우 회",
+      "regions": {
+        "통일주체국민회의": 77
+      },
+      "proportional": 0,
+      "total": 77
+    },
+    {
+      "party_name": "신 민 당",
+      "regions": {
+        "서울": 11,
+        "부산": 5,
+        "경기": 7,
+        "강원": 3,
+        "충북": 4,
+        "충남": 5,
+        "전북": 4,
+        "전남": 7,
+        "경북": 8,
+        "경남": 7
+      },
+      "proportional": 0,
+      "total": 61
+    },
+    {
+      "party_name": "민 주 통 일 당",
+      "regions": {
+        "서울": 1,
+        "충북": 1,
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 3
+    },
+    {
+      "party_name": "민 주 공 화 당",
+      "regions": {
+        "서울": 9,
+        "부산": 4,
+        "경기": 8,
+        "강원": 5,
+        "충북": 3,
+        "충남": 7,
+        "전북": 6,
+        "전남": 8,
+        "경북": 9,
+        "경남": 8,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 68
+    },
+    {
+      "party_name": "무 소 속",
+      "regions": {
+        "서울": 1,
+        "부산": 1,
+        "경기": 1,
+        "강원": 2,
+        "충남": 2,
+        "전북": 2,
+        "전남": 4,
+        "경북": 5,
+        "경남": 3,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 22
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 22,
+        "부산": 10,
+        "경기": 16,
+        "강원": 10,
+        "충북": 8,
+        "충남": 14,
+        "전북": 12,
+        "전남": 20,
+        "경북": 22,
+        "경남": 18,
+        "제주": 2,
+        "통일주체국민회의": 77
+      },
+      "proportional": 0,
+      "total": 231
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

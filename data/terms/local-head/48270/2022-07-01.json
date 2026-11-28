@@ -1,0 +1,18 @@
+{
+  "office": "local-head/48270",
+  "person_id": "bak-ilho-1962",
+  "party_id": "gungminui-him",
+  "starts_on": "2022-07-01",
+  "ends_on": "2023-12-12",
+  "how": "elected",
+  "election_id": "20220601",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002983002",
+    "https://www.imaeil.com/page/view/2023121112292192149"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회의원 선거 출마로 사퇴"
+}

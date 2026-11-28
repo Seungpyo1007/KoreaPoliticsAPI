@@ -2,6 +2,9 @@
   "id": "bak-jiwon-1942",
   "name": "박지원",
   "birth_year": 1942,
+  "name_hanja": "朴智元",
+  "name_en": "PARK JIEWON",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8BF5855P",
     "nec_huboids": [
@@ -118,7 +121,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

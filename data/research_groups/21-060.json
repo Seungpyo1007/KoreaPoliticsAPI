@@ -1,0 +1,87 @@
+{
+  "id": "21-060",
+  "assembly": 21,
+  "name": "통일을 넘어 유라시아로",
+  "field": "경제·산업",
+  "purpose": "(1) 한반도 평화안정과 남북한 통일을 위한 여건 조성을 위해 입법적, 정책적 공론의 장을 마련하고자 함\n\n(2) 다가오는 통일시대와 동북아 물류중심시대를 맞이하여 철도운송 기반 확대를 통한 범유라시아 통합·교류 확대 추진\n\n(3) 남북한 접경지 개발 가속화 및 물류, 유통, 운송, 교통 등 국내 인프라 활성화 방안 연구",
+  "members": [
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "representative"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "국민의힘",
+      "person_id": "hong-munpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "양기대",
+      "party_name": "더불어민주당",
+      "person_id": "yang-gidae-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고용진",
+      "party_name": "더불어민주당",
+      "person_id": "go-yongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김수흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-suheung-1961",
+      "role": "member"
+    },
+    {
+      "name": "김승남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungnam-1965",
+      "role": "member"
+    },
+    {
+      "name": "김영호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongho-1967",
+      "role": "member"
+    },
+    {
+      "name": "김정호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "member"
+    },
+    {
+      "name": "양경숙",
+      "party_name": "더불어민주당",
+      "person_id": "yang-gyeongsuk-1962",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 11, 국민의힘 1"
+}

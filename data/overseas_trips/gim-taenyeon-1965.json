@@ -1,0 +1,57 @@
+{
+  "person_id": "gim-taenyeon-1965",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한-중 경제외교 및 싱크탱크 간담회",
+      "schedule": "2023.6.12.~6.15.",
+      "from": "2023-06-12",
+      "to": "2023-06-15",
+      "destination": "중국",
+      "funded_by": "중국 외교부(외국정부)",
+      "report": false,
+      "with": [
+        "고용진",
+        "홍익표",
+        "홍기원",
+        "홍성국"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "몽골과 교류협력 강화 및 우호친선 관계 증진",
+      "schedule": "2023.8.11.~8.14.",
+      "from": "2023-08-11",
+      "to": "2023-08-14",
+      "destination": "몽골",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "김두관",
+        "김회재",
+        "진선미",
+        "홍성국",
+        "윤상현",
+        "최승재"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 8.24~ 8.27.",
+      "from": "2025-08-24",
+      "to": "2025-08-27",
+      "destination": "중국",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "박정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

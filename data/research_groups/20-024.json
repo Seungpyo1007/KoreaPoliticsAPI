@@ -1,0 +1,69 @@
+{
+  "id": "20-024",
+  "assembly": 20,
+  "name": "국회인권포럼",
+  "field": "복지·노동·인권",
+  "purpose": "국내외 인권의 사각지대에 놓여있는 구성원들의 구성원들의 인권보호 및 권익증진을 도모하고, 우리사회 내 인권의식 확립에 이바지하고자 함.",
+  "members": [
+    {
+      "name": "홍일표",
+      "party_name": "미래통합당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "representative"
+    },
+    {
+      "name": "하태경",
+      "party_name": "미래통합당",
+      "person_id": "ha-taegyeong-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성원",
+      "party_name": "미래통합당",
+      "person_id": "gim-seongwon-1973",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "미래통합당",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "미래통합당",
+      "person_id": "an-sangsu-1946-2",
+      "role": "member"
+    },
+    {
+      "name": "오신환",
+      "party_name": "미래통합당",
+      "person_id": "o-sinhwan-1971",
+      "role": "member"
+    },
+    {
+      "name": "정양석",
+      "party_name": "미래통합당",
+      "person_id": "jeong-yangseok-1958",
+      "role": "member"
+    },
+    {
+      "name": "정유섭",
+      "party_name": "미래통합당",
+      "person_id": "jeong-yuseop-1954",
+      "role": "member"
+    },
+    {
+      "name": "정재호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-jaeho-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 미래통합당 8, 더불어민주당 1"
+}

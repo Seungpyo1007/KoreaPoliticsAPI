@@ -2,6 +2,14 @@
   "id": "bae-hyeonjin-1983",
   "name": "배현진",
   "birth_year": 1983,
+  "name_hanja": "裵賢鎭",
+  "name_en": "BAE HYUNJIN",
+  "gender": "female",
+  "links": {
+    "facebook": "https://web.facebook.com/trustbae83",
+    "youtube": "https://www.youtube.com/배현진",
+    "blog": "https://blog.naver.com/trustbhj"
+  },
   "external_ids": {
     "assembly_mona_cd": "4X525582",
     "nec_huboids": [
@@ -54,7 +62,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

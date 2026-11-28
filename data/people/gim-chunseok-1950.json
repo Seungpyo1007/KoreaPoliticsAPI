@@ -1,0 +1,43 @@
+{
+  "id": "gim-chunseok-1950",
+  "name": "김춘석",
+  "birth_year": 1950,
+  "external_ids": {
+    "nec_huboids": [
+      "100016902"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)기획예산처기획예산담당관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)국무총리 국무조정실정책상황실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 사회학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

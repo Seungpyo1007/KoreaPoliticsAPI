@@ -1,0 +1,43 @@
+{
+  "id": "i-hangjin-1965",
+  "name": "이항진",
+  "birth_year": 1965,
+  "external_ids": {
+    "nec_huboids": [
+      "100125471"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)4대강 범국민대책위원회 전국 상황실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)여주시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "세종대학교 영어영문학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

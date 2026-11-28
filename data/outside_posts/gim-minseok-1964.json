@@ -1,0 +1,31 @@
+{
+  "person_id": "gim-minseok-1964",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "아시아태평양 국제보건의회포럼",
+      "position": "의장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "아시아태평양결핵퇴치 의원연맹",
+      "position": "공동의장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)한국청년회의소",
+      "position": "명예직(국회JC동우회장)",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-03-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

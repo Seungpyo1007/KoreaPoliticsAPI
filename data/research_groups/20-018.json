@@ -1,0 +1,63 @@
+{
+  "id": "20-018",
+  "assembly": 20,
+  "name": "국회미래일자리와교육포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "첨단 미래 기술로 변화할 산업구조, 고용패턴, 노동시장의 변화와 사회적 영향 등을 연구하며 이에 대응하는 교육혁명, 과학기술혁명, 창업혁명 등을 준비하고자 함",
+  "members": [
+    {
+      "name": "신용현",
+      "party_name": "무소속",
+      "person_id": "sin-yonghyeon-1961",
+      "role": "representative"
+    },
+    {
+      "name": "임재훈",
+      "party_name": "미래통합당",
+      "person_id": "im-jaehun-1966",
+      "role": "representative"
+    },
+    {
+      "name": "김성태-비",
+      "party_name": "미래통합당",
+      "person_id": null,
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경진",
+      "party_name": "무소속",
+      "person_id": "gim-gyeongjin-1966",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "바른미래당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "바른미래당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "박주현",
+      "party_name": "바른미래당",
+      "person_id": "bak-juhyeon-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 8명 : 바른미래당 3, 무소속 2, 미래통합당 2, 더불어민주당 1"
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52210",
+  "candidate": {
+    "name": "정성주",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeong-seongju-1964",
+    "nec_huboid": "100163513"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52210-01",
+      "title": "국가·지역 전략산업 기반 구)김제공항부지 대전환",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52210-02",
+      "title": "우리동네 희망설계 플랜",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52210-03",
+      "title": "새만금 중심도시 김제, 동북아 경제 허브로 비상",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52210-04",
+      "title": "요람에서 무덤까지, 시민의 삶을 함께하는 의료복지 자족도시 도약",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52210-05",
+      "title": "김제형 행복온도 100℃ 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5309/001_100163513_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 김제시 당선인 정성주 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

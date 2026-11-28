@@ -1,0 +1,99 @@
+{
+  "id": "16-036",
+  "assembly": 16,
+  "name": "국회한미포럼",
+  "field": "통일/외교/안보",
+  "purpose": "21세기 국제사회를 이끌어 가는 동반자로서 양국간의 신뢰구축과 우호증진은 물론 국가와 민족의 번영을 위해 필요한 관련입법의 공동발의와 각종 정책대안을 제시.",
+  "members": [
+    {
+      "name": "김운용",
+      "party_name": "새천년민주당",
+      "person_id": "gim-unyong-1931",
+      "role": "representative"
+    },
+    {
+      "name": "김용균",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggyun-1942",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김덕룡",
+      "party_name": "한나라당",
+      "person_id": "gim-deokryong-1941",
+      "role": "member"
+    },
+    {
+      "name": "김덕배",
+      "party_name": "열린우리당",
+      "person_id": "gim-deokbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "김일윤",
+      "party_name": "무소속",
+      "person_id": "gim-ilyun-1938",
+      "role": "member"
+    },
+    {
+      "name": "김종하",
+      "party_name": "한나라당",
+      "person_id": "gim-jongha-1934",
+      "role": "member"
+    },
+    {
+      "name": "박근혜",
+      "party_name": "한나라당",
+      "person_id": "bak-geunhye-1952",
+      "role": "member"
+    },
+    {
+      "name": "박명환",
+      "party_name": "한나라당",
+      "person_id": "bak-myeonghwan-1938",
+      "role": "member"
+    },
+    {
+      "name": "박상천",
+      "party_name": "새천년민주당",
+      "person_id": "bak-sangcheon-1938",
+      "role": "member"
+    },
+    {
+      "name": "신계륜",
+      "party_name": "열린우리당",
+      "person_id": "sin-gyeryun-1954",
+      "role": "member"
+    },
+    {
+      "name": "장태완",
+      "party_name": "새천년민주당",
+      "person_id": "jang-taewan-1931",
+      "role": "member"
+    },
+    {
+      "name": "정대철",
+      "party_name": "열린우리당",
+      "person_id": "jeong-daecheol-1944",
+      "role": "member"
+    },
+    {
+      "name": "최명헌",
+      "party_name": "새천년민주당",
+      "person_id": "choe-myeongheon-1929",
+      "role": "member"
+    },
+    {
+      "name": "최재승",
+      "party_name": "새천년민주당",
+      "person_id": "choe-jaeseung-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새천년민주당 5, 한나라당 5, 열린우리당 3, 무소속 1"
+}

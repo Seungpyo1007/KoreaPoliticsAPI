@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "gim-seoksu-1932",
+  "party_id": null,
+  "starts_on": "2002-09-10",
+  "ends_on": "2002-10-04",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime61.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리 서리"
+}

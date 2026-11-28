@@ -1,0 +1,28 @@
+{
+  "person_id": "yun-ilgyu-1950",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2018-11-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "4차 산업혁명 특별위원회",
+      "from": "2018-11-05",
+      "to": "2019-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

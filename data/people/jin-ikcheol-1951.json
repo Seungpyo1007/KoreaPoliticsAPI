@@ -1,0 +1,43 @@
+{
+  "id": "jin-ikcheol-1951",
+  "name": "진익철",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "100018279"
+    ]
+  },
+  "career": [
+    {
+      "text": "서울특별시 상수도사업본부장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "서울특별시한강시민공원사업소장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 행정대학원 행정학과 졸업 정책학 전공(행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

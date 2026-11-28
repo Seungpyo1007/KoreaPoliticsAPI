@@ -1,0 +1,88 @@
+{
+  "person_id": "i-yongju-1968",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "법제사법위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2016-06-13",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "지방재정·분권 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김재형) 임명동의에 관한 인사청문특별위원회",
+      "from": "2016-08-04",
+      "to": "2016-09-02"
+    },
+    {
+      "assembly": 20,
+      "committee": "박근혜 정부의 최순실 등 민간인에 의한 국정농단 의혹사건 진상규명을 위한 국정조사특별위원회",
+      "from": "2016-11-17",
+      "to": "2017-01-15"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2017-08-16",
+      "to": "2017-09-28"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법원장(김명수) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-08-30",
+      "to": "2017-09-21"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법재판소장(이진성) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-11-09",
+      "to": "2017-11-22"
+    },
+    {
+      "assembly": 20,
+      "committee": "재난안전 대책 특별위원회",
+      "from": "2017-12-06",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2018-05-16",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2019-04-23",
+      "to": "2019-08-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2020-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

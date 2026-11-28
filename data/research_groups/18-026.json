@@ -1,0 +1,93 @@
+{
+  "id": "18-026",
+  "assembly": 18,
+  "name": "디자인코리아국회포럼",
+  "field": "문화·관광",
+  "purpose": "문화의 시대인 21세기의 디자인의 패러다임이 생활문화의 질적도약으로 변화함에 따라 문화적 관점에서의 디자인 발전을 위한 방안을 모색하고, 디자인의 정책 환경 및 산업, 기술 환경을 분석하여 디자인 관련 제도 및 법령의 제 · 개정을 통한 ''국민의 삶의 질 향상''과 ''국가의 문화 역량 강화''를 추구하고자 함.",
+  "members": [
+    {
+      "name": "남경필",
+      "party_name": "새누리당",
+      "person_id": "nam-gyeongpil-1965",
+      "role": "representative"
+    },
+    {
+      "name": "정태근",
+      "party_name": "무소속",
+      "person_id": "jeong-taegeun-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "새누리당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "권영진",
+      "party_name": "새누리당",
+      "person_id": "gwon-yeongjin-1962",
+      "role": "member"
+    },
+    {
+      "name": "신학용",
+      "party_name": "민주통합당",
+      "person_id": "sin-hakyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "새누리당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "무소속",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "이재선",
+      "party_name": "자유선진당",
+      "person_id": "i-jaeseon-1956",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "새누리당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정미경",
+      "party_name": "무소속",
+      "person_id": "jeong-migyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "새누리당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "진성호",
+      "party_name": "무소속",
+      "person_id": "jin-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "차명진",
+      "party_name": "새누리당",
+      "person_id": "cha-myeongjin-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 7, 무소속 4, 민주통합당 1, 자유선진당 1"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jeong-cheolwon-1963",
+  "name": "정철원",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100153668"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 제7,8대 담양군의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 제9대 담양군의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "담양대학(현 전남도립대학교) 토목과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

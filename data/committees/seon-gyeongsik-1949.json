@@ -1,0 +1,16 @@
+{
+  "person_id": "seon-gyeongsik-1949",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2012-02-02",
+      "to": "2012-04-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

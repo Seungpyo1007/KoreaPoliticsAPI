@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51790",
+  "candidate": {
+    "name": "김세훈",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-sehun-1959",
+    "nec_huboid": "100158943"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51790-01",
+      "title": "화천형 연금시대 개막",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51790-02",
+      "title": "농어촌 기본소득 전면 보장",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51790-03",
+      "title": "쾌적한 정주 여건 조성 및 일자리 창출",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51790-04",
+      "title": "화천댐 물 주권 확보",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51790-05",
+      "title": "스포츠·파크골프 경제도시",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5216/001_100158943_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 화천군 당선인 김세훈 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,58 @@
+{
+  "person_id": "sin-ocheol-1938",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1988-10-04",
+      "to": "1988-12-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "조선대생이철규변사사건조사특별위원회",
+      "from": "1989-05-23",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1989-12-21",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1991-09-17",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-11-04",
+      "to": "1991-12-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "22-034",
+  "assembly": 22,
+  "name": "국회 좋은정책포럼",
+  "field": "정치·행정",
+  "purpose": "한국적 상황에 부합되는 자치분권의 현실화 방안을 심도 있게 연구하고, 개헌의 현실성과 실효성을 높이는 개혁과제를 도출하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "전현희",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "representative"
+    },
+    {
+      "name": "윤준병",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junbyeong-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강유정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-yujeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "김병기",
+      "party_name": "무소속",
+      "person_id": "gim-byeonggi-1961",
+      "role": "member"
+    },
+    {
+      "name": "박균택",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gyuntaek-1966",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "안태준",
+      "party_name": "더불어민주당",
+      "person_id": "an-taejun-1969",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이정헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongheon-1971",
+      "role": "member"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "member"
+    },
+    {
+      "name": "황운하",
+      "party_name": "조국혁신당",
+      "person_id": "hwang-unha-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 무소속 1, 조국혁신당 1"
+}

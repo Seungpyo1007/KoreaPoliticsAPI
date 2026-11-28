@@ -1,0 +1,75 @@
+{
+  "id": "20-012",
+  "assembly": 20,
+  "name": "국회노동포럼, 헌법33조 위원회",
+  "field": "복지·노동·인권",
+  "purpose": "‘모든 국민은 일할 권리가 있고, 노동3권을 가진다’ 는 헌법 32조, 33조를 국민의 이름으로 호명하고, 사회연대모델로서의 새로운 노사관계를 모색하여, 노동헌법이 실현되는 노동존중 사회를 만들어 나가는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "representative"
+    },
+    {
+      "name": "윤소하",
+      "party_name": "정의당",
+      "person_id": "yun-soha-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김병관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggwan-1973",
+      "role": "member"
+    },
+    {
+      "name": "김성태",
+      "party_name": "미래통합당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "신창현",
+      "party_name": "더불어민주당",
+      "person_id": "sin-changhyeon-1953",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "이용득",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongdeuk-1953",
+      "role": "member"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "표창원",
+      "party_name": "더불어민주당",
+      "person_id": "pyo-changwon-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 정의당 2, 미래통합당 1"
+}

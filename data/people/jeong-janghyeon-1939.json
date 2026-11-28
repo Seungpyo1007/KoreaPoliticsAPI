@@ -2,6 +2,9 @@
   "id": "jeong-janghyeon-1939",
   "name": "정장현",
   "birth_year": 1939,
+  "name_hanja": "丁璋鉉",
+  "name_en": "Chung Jang-hyun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "PB06312E"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

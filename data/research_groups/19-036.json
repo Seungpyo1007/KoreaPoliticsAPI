@@ -1,0 +1,75 @@
+{
+  "id": "19-036",
+  "assembly": 19,
+  "name": "국회혁신교육포럼",
+  "field": "교육·과학기술",
+  "purpose": "우리나라 교육의 고질적인 문제점을 극복하기 위한 대안으로 혁신교육을 제시하고 공교육의 정상화 추진",
+  "members": [
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "representative"
+    },
+    {
+      "name": "정진후",
+      "party_name": "정의당",
+      "person_id": "jeong-jinhu-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김제남",
+      "party_name": "정의당",
+      "person_id": "gim-jenam-1963",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "서상기",
+      "party_name": "새누리당",
+      "person_id": "seo-sanggi-1946",
+      "role": "member"
+    },
+    {
+      "name": "유성엽",
+      "party_name": "국민의당",
+      "person_id": "yu-seongyeop-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "더불어민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 정의당 2, 국민의당 1, 새누리당 1"
+}

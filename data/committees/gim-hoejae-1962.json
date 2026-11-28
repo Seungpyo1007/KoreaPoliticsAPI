@@ -1,0 +1,82 @@
+{
+  "person_id": "gim-hoejae-1962",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "국회상임위원회 위원 정수에 관한 규칙 개정 특별위원회",
+      "from": "2020-06-09",
+      "to": "2020-06-10"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2020-06-15",
+      "to": "2020-09-24"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(이흥구) 임명동의에 관한 인사청문특별위원회",
+      "from": "2020-08-24",
+      "to": "2020-09-07"
+    },
+    {
+      "assembly": 21,
+      "committee": "언론·미디어 제도개선 특별위원회",
+      "from": "2021-11-11",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국무총리후보자(한덕수)에 관한 인사청문특별위원회",
+      "from": "2022-04-11",
+      "to": "2022-05-20"
+    },
+    {
+      "assembly": 21,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "윤리특별위원회",
+      "from": "2022-12-28",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(권영준·서경환) 임명동의에 관한 인사청문특별위원회",
+      "from": "2023-06-27",
+      "to": "2023-07-18"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(권영준서경환)임명동의에관한인사청문특별위원회",
+      "from": "2023-06-27",
+      "to": "2023-07-18"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법원장(이균용)임명동의에관한인사청문특별위원회",
+      "from": "2023-08-31",
+      "to": "2023-10-06"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

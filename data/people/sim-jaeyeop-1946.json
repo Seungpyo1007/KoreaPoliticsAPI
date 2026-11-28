@@ -2,6 +2,9 @@
   "id": "sim-jaeyeop-1946",
   "name": "심재엽",
   "birth_year": 1946,
+  "name_hanja": "沈在曄",
+  "name_en": "Shim, Jae-yup",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "AI14411Y"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

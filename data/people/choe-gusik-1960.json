@@ -2,6 +2,9 @@
   "id": "choe-gusik-1960",
   "name": "최구식",
   "birth_year": 1960,
+  "name_hanja": "崔球植",
+  "name_en": "Choi Gu Sik",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DGA8069B"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

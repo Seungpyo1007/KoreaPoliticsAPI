@@ -2,6 +2,8 @@
   "id": "gim-taehui",
   "name": "김태희",
   "birth_year": 1899,
+  "name_hanja": "金泰熙",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UM981293"
   },

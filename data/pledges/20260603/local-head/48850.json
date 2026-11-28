@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48850",
+  "candidate": {
+    "name": "김현수",
+    "party_id": "gungminui-him",
+    "person_id": "gim-hyeonsu-1969",
+    "nec_huboid": "100160777"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48850-01",
+      "title": "제2의 경전선 시대, 간선 물류망 조기 확충",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48850-02",
+      "title": "100% 군민 체감복지 : 하동패스 & 수요응답형 버스(AI-DRT)",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48850-03",
+      "title": "진짜 부자 농·축·수산 부자 농가 1,000호 실현",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48850-04",
+      "title": "세계 수준 문화·관광·체육 특구",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48850-05",
+      "title": "하동군민지원청과 AI 행정",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4815/001_100160777_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 하동군 당선인 김현수 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

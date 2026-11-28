@@ -1,0 +1,75 @@
+{
+  "id": "20-025",
+  "assembly": 20,
+  "name": "국회저출산극복연구포럼",
+  "field": "복지·노동·인권",
+  "purpose": "대한민국을 진정한 선진국 반열에 올려놓기 위한 영유아 양육환경 개선과 저출산·고령화 문제를 해결하는 것을 목표로 하며, 보육사각 지대를 발굴·개선하며 가계부채 절감, 사교육비 절감, 공공임대주택 확보 등 저출산을 극복하는데 기여할 수 있는 다양한 방안들을 모색하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "윤소하",
+      "party_name": "정의당",
+      "person_id": "yun-soha-1961",
+      "role": "representative"
+    },
+    {
+      "name": "윤일규",
+      "party_name": "더불어민주당",
+      "person_id": "yun-ilgyu-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김정우",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongu-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "김종민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jongmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김해영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-haeyeong-1977",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "정우택",
+      "party_name": "미래통합당",
+      "person_id": "jeong-utaek-1953",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "더불어민주당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "최인호",
+      "party_name": "더불어민주당",
+      "person_id": "choe-inho-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 미래통합당 1, 정의당 1"
+}

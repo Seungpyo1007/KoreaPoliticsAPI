@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "baek-dujin-1908",
+  "party_id": null,
+  "starts_on": "1953-04-24",
+  "ends_on": "1954-06-17",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime8.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

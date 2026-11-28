@@ -2,6 +2,9 @@
   "id": "han-gwangwon-1957",
   "name": "한광원",
   "birth_year": 1957,
+  "name_hanja": "韓光元",
+  "name_en": "Han, Kwang-won",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "L4F3519L"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

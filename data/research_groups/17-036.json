@@ -1,0 +1,87 @@
+{
+  "id": "17-036",
+  "assembly": 17,
+  "name": "기업하기좋은환경만들기포럼",
+  "field": "재정/경제",
+  "purpose": "기업 환경 개선을 통해 경제 활성화와 일자리 창출에 기여하기 위함.",
+  "members": [
+    {
+      "name": "김교흥",
+      "party_name": "통합민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "representative"
+    },
+    {
+      "name": "김종률",
+      "party_name": "통합민주당",
+      "person_id": "gim-jongryul-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "김양수",
+      "party_name": "한나라당",
+      "person_id": "gim-yangsu-1960",
+      "role": "member"
+    },
+    {
+      "name": "김영대",
+      "party_name": "통합민주당",
+      "person_id": "gim-yeongdae-1960",
+      "role": "member"
+    },
+    {
+      "name": "이상열",
+      "party_name": "무소속",
+      "person_id": "i-sangyeol-1952",
+      "role": "member"
+    },
+    {
+      "name": "이시종",
+      "party_name": "통합민주당",
+      "person_id": "i-sijong-1947",
+      "role": "member"
+    },
+    {
+      "name": "장향숙",
+      "party_name": "통합민주당",
+      "person_id": "jang-hyangsuk-1961",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "한나라당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "조성래",
+      "party_name": "통합민주당",
+      "person_id": "jo-seongrae-1941",
+      "role": "member"
+    },
+    {
+      "name": "최철국",
+      "party_name": "통합민주당",
+      "person_id": "choe-cheolguk-1952",
+      "role": "member"
+    },
+    {
+      "name": "홍미영",
+      "party_name": "통합민주당",
+      "person_id": "hong-miyeong-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 8, 무소속 2, 한나라당 2"
+}

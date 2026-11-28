@@ -1,0 +1,43 @@
+{
+  "id": "gim-donggeun-1961",
+  "name": "김동근",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "100139559"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)경기도 행정2부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)의정부시부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "아주대학교대학원 응용사회학과 졸업(행정학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

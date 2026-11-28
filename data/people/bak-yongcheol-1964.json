@@ -4,6 +4,7 @@
   "birth_year": 1964,
   "external_ids": {
     "nec_huboids": [
+      "100153488",
       "100162891"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)제9대 인천광역시의회 예산결산특별위원회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제6대, 7대, 8대 강화군의회 의원(3선)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "경기대학교 경영학사(경영학전공)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "경기대학교 경영학 학사",
       "from": null,
       "to": null,
       "source_urls": [

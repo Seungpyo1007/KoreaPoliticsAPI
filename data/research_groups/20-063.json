@@ -1,0 +1,99 @@
+{
+  "id": "20-063",
+  "assembly": 20,
+  "name": "한국적제3의길",
+  "field": "복지·노동·인권",
+  "purpose": "본 연구회는 정치, 경제, 사회 현실에 적합한 새로운 패러다임의 필요성을 인식하고 경제주체간의 관계를 탄력적으로 재구성함으로써 양극화와 독점을 극복하고 부의 균등한 분배와 지속가능한 성장모델을 제시하고, 정치선진화의 길을 모색함으로써 대한민국 정치를 선진화시키기 위한 연구노력으로 한국적 제3의 길에 적용하고자 함.",
+  "members": [
+    {
+      "name": "박영선",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "representative"
+    },
+    {
+      "name": "기동민",
+      "party_name": "더불어민주당",
+      "person_id": "gi-dongmin-1966",
+      "role": "member"
+    },
+    {
+      "name": "김두관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-dugwan-1959",
+      "role": "member"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "무소속",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "민병두",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "대안신당",
+      "person_id": "bak-jiwon-1942",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이상돈",
+      "party_name": "무소속",
+      "person_id": "i-sangdon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "미래통합당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "더불어민주당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 10, 무소속 2, 대안신당 1, 미래통합당 1"
+}

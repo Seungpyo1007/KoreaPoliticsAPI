@@ -1,0 +1,60 @@
+{
+  "person_id": "tae-yeongho-1962",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한.일 미래비전대화 포럼 참석",
+      "schedule": "2022.12.14.(15)~12.17.",
+      "from": null,
+      "to": null,
+      "destination": "일본",
+      "funded_by": "국민대학교 일본학연구소",
+      "report": true,
+      "with": [
+        "조정훈"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한미동맹 및 재외동포 간담회",
+      "schedule": "2021. 9.22 ~ 9.26",
+      "from": "2021-09-22",
+      "to": "2021-09-26",
+      "destination": "미국",
+      "funded_by": "국민의힘(민간단체)",
+      "report": false,
+      "with": [
+        "정진석",
+        "김석기",
+        "서범수",
+        "조태용",
+        "허은아"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "IPAC 2022 참가 및 미국 조야 인사 면담",
+      "schedule": "2022.9.11.~9.17.",
+      "from": "2022-09-11",
+      "to": "2022-09-17",
+      "destination": "미국",
+      "funded_by": "국제공화주의 연구소(외국의 민간기관)",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "재중탈북민 강제북송 규탄 및 중단 촉구 국제활동",
+      "schedule": "2023.11. 5.~11.10.",
+      "from": "2023-11-05",
+      "to": "2023-11-10",
+      "destination": "미국",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

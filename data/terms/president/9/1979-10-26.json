@@ -1,0 +1,16 @@
+{
+  "office": "president/9",
+  "person_id": "choe-gyuha-1919",
+  "party_id": null,
+  "starts_on": "1979-10-26",
+  "ends_on": "1979-12-06",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리로 권한대행"
+}

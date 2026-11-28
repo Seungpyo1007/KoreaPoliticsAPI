@@ -1,0 +1,75 @@
+{
+  "id": "20-045",
+  "assembly": 20,
+  "name": "불평등사회·경제조사연구포럼",
+  "field": "재정·경제",
+  "purpose": "우리 시대의 불평등 문제 해소를 통한 사회 통합에 이바지하고자 함.",
+  "members": [
+    {
+      "name": "정동영",
+      "party_name": "민주평화당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "representative"
+    },
+    {
+      "name": "박주현",
+      "party_name": "바른미래당",
+      "person_id": "bak-juhyeon-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창일",
+      "party_name": "더불어민주당",
+      "person_id": "gang-changil-1952",
+      "role": "member"
+    },
+    {
+      "name": "권은희",
+      "party_name": "바른미래당",
+      "person_id": "gwon-eunhui-1974",
+      "role": "member"
+    },
+    {
+      "name": "김종회",
+      "party_name": "대안신당",
+      "person_id": "gim-jonghoe-1965",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "신창현",
+      "party_name": "더불어민주당",
+      "person_id": "sin-changhyeon-1953",
+      "role": "member"
+    },
+    {
+      "name": "이용호",
+      "party_name": "무소속",
+      "person_id": "i-yongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "정인화",
+      "party_name": "무소속",
+      "person_id": "jeong-inhwa-1957",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "민주평화당",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 3, 무소속 2, 민주평화당 2, 바른미래당 2, 대안신당 1"
+}

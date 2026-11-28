@@ -1,0 +1,17 @@
+{
+  "person_id": "i-yongu-1974",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "국정기획위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-07-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

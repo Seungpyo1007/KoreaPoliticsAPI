@@ -1,0 +1,43 @@
+{
+  "id": "gim-dongsik-1961",
+  "name": "김동식",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "10043080"
+    ]
+  },
+  "career": [
+    {
+      "text": "경기도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)경전철유치추진위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "파리8대학정치학박사8년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

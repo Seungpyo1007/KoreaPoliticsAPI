@@ -1,0 +1,52 @@
+{
+  "person_id": "seo-jongpyo-1945",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "국군부대의유엔레바논평화유지군(UNIFIL)파견연장동의안심사특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-07-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "국방위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "윤리특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-01-13"
+    },
+    {
+      "assembly": 18,
+      "committee": "천안함 침몰사건 진상조사특별위원회",
+      "from": "2010-05-12",
+      "to": "2010-06-27"
+    },
+    {
+      "assembly": 18,
+      "committee": "국방위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "윤리특별위원회",
+      "from": "2011-04-28",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2011-12-31",
+      "to": "2012-01-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,112 @@
+{
+  "person_id": "i-wonbok-1957",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1996-07-08",
+      "to": "1998-01-12"
+    },
+    {
+      "assembly": 15,
+      "committee": "통상산업위원회",
+      "from": "1996-07-08",
+      "to": "1996-11-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "재정경제위원회",
+      "from": "1996-11-15",
+      "to": "1996-11-16"
+    },
+    {
+      "assembly": 15,
+      "committee": "통상산업위원회",
+      "from": "1996-11-16",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1998-08-17",
+      "to": "1999-10-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-08-20",
+      "to": "1998-09-02"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-10-16",
+      "to": "1998-12-09"
+    },
+    {
+      "assembly": 15,
+      "committee": "2002년월드컵등국제경기대회지원특별위원회",
+      "from": "1998-11-18",
+      "to": "1998-11-23"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-04-10",
+      "to": "1999-04-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "정치개혁입법특별위원회",
+      "from": "1999-08-10",
+      "to": "1999-11-30"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1999-10-14",
+      "to": "1999-10-18"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-10-18",
+      "to": "1999-10-19"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1999-10-19",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2006-12-01",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년인천아시아경기대회유치특별위원회",
+      "from": "2006-12-22",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

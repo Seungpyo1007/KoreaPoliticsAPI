@@ -1,0 +1,40 @@
+{
+  "person_id": "gang-seonu-1978",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "3.1 기념 교민간담회 및 지원방안 모색",
+      "schedule": "2023.2.28.~3.1/2/3.",
+      "from": "2023-02-28",
+      "to": "2023-03-01",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "안민석",
+        "임종성",
+        "양정숙",
+        "윤미향"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한-일 국제보건 의원 협회의 참석",
+      "schedule": "2023.6.8.~2023.6.10.",
+      "from": "2023-06-08",
+      "to": "2023-06-10",
+      "destination": "일본",
+      "funded_by": "오픈 필란트로비(외국의 공공민간기관 등)",
+      "report": false,
+      "with": [
+        "김한정",
+        "이재정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

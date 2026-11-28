@@ -1,0 +1,40 @@
+{
+  "person_id": "sin-gukhwan-1939",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "신행정수도의건설을위한특별조치법위헌결정후속대책및지역균형발전특별위원회",
+      "from": "2004-12-21",
+      "to": "2005-05-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "투명사회협약실천특별위원회",
+      "from": "2005-06-08",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

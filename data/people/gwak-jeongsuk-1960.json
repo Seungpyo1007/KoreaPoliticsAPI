@@ -2,6 +2,9 @@
   "id": "gwak-jeongsuk-1960",
   "name": "곽정숙",
   "birth_year": 1960,
+  "name_hanja": "郭貞淑",
+  "name_en": "Kwak Jung Sook",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "C0V2172Q"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

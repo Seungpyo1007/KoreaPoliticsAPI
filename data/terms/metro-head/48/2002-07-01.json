@@ -1,0 +1,18 @@
+{
+  "office": "metro-head/48",
+  "person_id": "gim-hyeokgyu-1939",
+  "party_id": "hannaradang-1997",
+  "starts_on": "2002-07-01",
+  "ends_on": "2003-12-15",
+  "how": "elected",
+  "election_id": "20020613",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://council.gyeongnam.go.kr/cast/viewer/record.do?key=108c995b953c8a35561103e2014cf828eb654a99e310f87fab94c2f4b7d2a04f",
+    "https://ko.wikipedia.org/wiki/경상남도지사"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "총선 출마로 사퇴. 경남도의회 회의록에 12월 15일자 사임으로 나옴"
+}

@@ -1,0 +1,16 @@
+{
+  "office": "president/18",
+  "person_id": "hwang-gyoan-1957",
+  "party_id": null,
+  "starts_on": "2016-12-09",
+  "ends_on": "2017-05-10",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리로 권한대행. 한국어 위키백과는 2017년 3월 10일 파면 전후로 나눠 5월 9일까지로 적음"
+}

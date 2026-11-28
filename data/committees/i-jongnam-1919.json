@@ -1,0 +1,46 @@
+{
+  "person_id": "i-jongnam-1919",
+  "memberships": [
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1958-06-17",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1958-09-09",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1959-10-14",
+      "to": null
+    },
+    {
+      "assembly": 5,
+      "committee": "재정경제위원회",
+      "from": "1960-10-02",
+      "to": "1961-04-13"
+    },
+    {
+      "assembly": 5,
+      "committee": "농림위원회",
+      "from": "1961-04-13",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

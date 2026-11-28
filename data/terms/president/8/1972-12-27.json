@@ -1,0 +1,16 @@
+{
+  "office": "president/8",
+  "person_id": "bak-jeonghui-1917",
+  "party_id": "minju-gonghwadang",
+  "starts_on": "1972-12-27",
+  "ends_on": "1978-12-26",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history08.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president08.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "통일주체국민회의에서 선출"
+}

@@ -1,0 +1,60 @@
+{
+  "person_id": "gim-honggeol-1963",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "일본상공회의소 간부 및 콘노 유리 재단법인 21세기 위원회 위원 면담\n강제징용노동자 유골봉환 협의를 위한 안지영 나시모토노미야 재단 공동대표 면담\n재일강제연행진상조사단 관계자 면담",
+      "schedule": "2020.11.4~11.6",
+      "from": "2020-11-04",
+      "to": "2020-11-06",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "야마구치(山口) 일본 환경부 장관 면담 및 한일 경제교류 활성화를 위한 의견 교환",
+      "schedule": "2022.7.19.~7.22.",
+      "from": "2022-07-19",
+      "to": "2022-07-22",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "캄보디아 정부의 핵심 관계자인 SOK KWON 중장과의 면담을 통해 한-캄보디아 간 실질적인 교류-협력 증인 방안을 논의",
+      "schedule": "2022.9.6.~9.8.",
+      "from": "2022-09-06",
+      "to": "2022-09-08",
+      "destination": "캄보디아",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "사사카와 일본 재단 회장 면담을 통한 한일 관계 개선을 위한 정책 교류/ 콘노 유리 다이얼서비스 면담을 통한 한일 정&middot;재계 교류 촉진 등",
+      "schedule": "2023.4.13.~4.14.",
+      "from": "2023-04-13",
+      "to": "2023-04-14",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "2023한일미래비전대화 포럼 참석",
+      "schedule": "2023.11.30.~12.2.",
+      "from": "2023-11-30",
+      "to": "2023-12-02",
+      "destination": "일본",
+      "funded_by": "국민대학교 일본학연구소",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

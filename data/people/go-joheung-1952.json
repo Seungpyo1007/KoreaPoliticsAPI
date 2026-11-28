@@ -2,6 +2,9 @@
   "id": "go-joheung-1952",
   "name": "고조흥",
   "birth_year": 1952,
+  "name_hanja": "高照興",
+  "name_en": "Ko, Jeou-heung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "CSB26402"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

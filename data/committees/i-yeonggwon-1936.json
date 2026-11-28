@@ -1,0 +1,100 @@
+{
+  "person_id": "i-yeonggwon-1936",
+  "memberships": [
+    {
+      "assembly": 12,
+      "committee": "교통체신위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1986-11-06",
+      "to": "1986-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "교통체신위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1988-06-20",
+      "to": "1989-01-21"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-06",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1988-10-04",
+      "to": "1988-12-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1989-01-21",
+      "to": "1989-01-27"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1989-01-27",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경보전대책특별위원회",
+      "from": "1992-10-07",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1993-05-10",
+      "to": "1993-12-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1994-02-28",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

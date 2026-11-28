@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48890",
+  "candidate": {
+    "name": "김윤철",
+    "party_id": null,
+    "person_id": "gim-yuncheol-1964",
+    "nec_huboid": "100161711"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48890-01",
+      "title": "대한민국 1등 부자농촌 및 군민행복 합천건설",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48890-02",
+      "title": "서부경남 교통중심 및 스포츠 명품 도시 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48890-03",
+      "title": "합천형 기업 유치",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48890-04",
+      "title": "미래 50년 전략기반 구축",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48890-05",
+      "title": "신바람 나는 공직 풍토 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4820/001_100161711_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 합천군 당선인 김윤철 (무소속). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-022",
+  "assembly": 21,
+  "name": "국회 생명안전포럼",
+  "field": "사회·문화",
+  "purpose": "안전 패러다임의 대전환이 시대적 요구, 이윤을 위해 생명과 안전을 희생해온 구시대를 마감하고 안전한 나라의 초석을 다지는 국회 활동 필요, 법제도의 개선필요",
+  "members": [
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "representative"
+    },
+    {
+      "name": "오영환",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeonghwan-1988",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이탄희",
+      "party_name": "더불어민주당",
+      "person_id": "i-tanhui-1978",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강은미",
+      "party_name": "정의당",
+      "person_id": "gang-eunmi-1970",
+      "role": "member"
+    },
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "member"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "member"
+    },
+    {
+      "name": "이정문",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongmun-1973",
+      "role": "member"
+    },
+    {
+      "name": "이해식",
+      "party_name": "더불어민주당",
+      "person_id": "i-haesik-1963",
+      "role": "member"
+    },
+    {
+      "name": "임호선",
+      "party_name": "더불어민주당",
+      "person_id": "im-hoseon-1964",
+      "role": "member"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 정의당 1"
+}

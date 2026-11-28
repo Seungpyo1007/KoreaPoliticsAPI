@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52190",
+  "candidate": {
+    "name": "양충모",
+    "party_id": "deobureo-minjudang",
+    "person_id": "yang-chungmo-1963",
+    "nec_huboid": "100154499"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52190-01",
+      "title": "사람이 모이는 인구도시",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52190-02",
+      "title": "기본소득이 가능한 경제도시",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52190-03",
+      "title": "시민주권시대를 여는 참여도시",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52190-04",
+      "title": "전통과 미래가 함께 하는 문화도시",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52190-05",
+      "title": "시민이 행복한 복지도시",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5308/001_100154499_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 남원시 당선인 양충모 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

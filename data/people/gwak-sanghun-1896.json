@@ -2,6 +2,8 @@
   "id": "gwak-sanghun-1896",
   "name": "곽상훈",
   "birth_year": 1896,
+  "name_hanja": "郭尙勳",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7GP9235Q"
   },
@@ -82,7 +84,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

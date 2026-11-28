@@ -1,0 +1,99 @@
+{
+  "id": "17-037",
+  "assembly": 17,
+  "name": "남북교류협력의원모임",
+  "field": "통일",
+  "purpose": "남북교류협력 관련정책 제안, 법제개정 및 경제, 사회, 문화, 여성 등 분야의 민간차원의 남북교류협력사업을 지원하고 동참하여 남북교류사업의 활성화에 기여하고자 함.",
+  "members": [
+    {
+      "name": "최성",
+      "party_name": "통합민주당",
+      "person_id": "choe-seong-1963",
+      "role": "representative"
+    },
+    {
+      "name": "원희룡",
+      "party_name": "한나라당",
+      "person_id": "won-huiryong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강재섭",
+      "party_name": "한나라당",
+      "person_id": "gang-jaeseop-1948",
+      "role": "member"
+    },
+    {
+      "name": "강혜숙",
+      "party_name": "통합민주당",
+      "person_id": "gang-hyesuk-1947",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "통합민주당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김효석",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyoseok-1949",
+      "role": "member"
+    },
+    {
+      "name": "노현송",
+      "party_name": "통합민주당",
+      "person_id": "no-hyeonsong-1954",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "통합민주당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "배기선",
+      "party_name": "통합민주당",
+      "person_id": "bae-giseon-1950",
+      "role": "member"
+    },
+    {
+      "name": "이강래",
+      "party_name": "통합민주당",
+      "person_id": "i-gangrae-1953",
+      "role": "member"
+    },
+    {
+      "name": "이계경",
+      "party_name": "한나라당",
+      "person_id": "i-gyegyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "이성권",
+      "party_name": "한나라당",
+      "person_id": "i-seonggwon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이원영",
+      "party_name": "통합민주당",
+      "person_id": "i-wonyeong-1954",
+      "role": "member"
+    },
+    {
+      "name": "장향숙",
+      "party_name": "통합민주당",
+      "person_id": "jang-hyangsuk-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 통합민주당 10, 한나라당 4"
+}

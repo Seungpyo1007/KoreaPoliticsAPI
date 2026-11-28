@@ -1,0 +1,118 @@
+{
+  "person_id": "im-jonggi-1926",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-07-28",
+      "to": "1972-01-20"
+    },
+    {
+      "assembly": 8,
+      "committee": "농림위원회",
+      "from": "1971-07-28",
+      "to": "1972-02-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "내무위원회",
+      "from": "1972-02-16",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-02-29",
+      "to": "1972-07-06"
+    },
+    {
+      "assembly": 8,
+      "committee": "농림위원회",
+      "from": "1972-02-29",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-07-10",
+      "to": "1972-08-30"
+    },
+    {
+      "assembly": 10,
+      "committee": "농수산위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1981-04-14",
+      "to": "1982-03-06"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1981-10-08",
+      "to": "1981-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1982-02-13",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1982-03-01",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1983-04-14",
+      "to": null
+    },
+    {
+      "assembly": 11,
+      "committee": "외무위원회",
+      "from": "1983-04-14",
+      "to": "1983-11-12"
+    },
+    {
+      "assembly": 11,
+      "committee": "외무위원회",
+      "from": "1983-12-05",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1987-08-14",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-10-05",
+      "to": "1987-10-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

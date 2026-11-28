@@ -1,0 +1,43 @@
+{
+  "id": "hong-geonpyo-1945",
+  "name": "홍건표",
+  "birth_year": 1945,
+  "external_ids": {
+    "nec_huboids": [
+      "10056707"
+    ]
+  },
+  "career": [
+    {
+      "text": "제18대 부천시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부천시 공무원 근무 (32년)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인천고등학교졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

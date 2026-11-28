@@ -1,0 +1,43 @@
+{
+  "id": "gim-huisu-1955",
+  "name": "김희수",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100140656"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)진도읍장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)진도군청 농산유통과장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성화대학 건축과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

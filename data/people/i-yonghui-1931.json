@@ -2,6 +2,9 @@
   "id": "i-yonghui-1931",
   "name": "이용희",
   "birth_year": 1931,
+  "name_hanja": "李龍熙",
+  "name_en": "Lee Yong Hee",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8BY8620U"
   },
@@ -108,7 +111,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

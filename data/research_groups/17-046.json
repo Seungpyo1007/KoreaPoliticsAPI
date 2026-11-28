@@ -1,0 +1,87 @@
+{
+  "id": "17-046",
+  "assembly": 17,
+  "name": "복지사회포럼",
+  "field": "사회/복지",
+  "purpose": "빈민과 장애인 등 소외계층에 대한 복지수준 향상 및 모든 국민들이 빈곤과 질병 등 각종 삶의 위험으로부터 보호받는 보편적 복지를 실현하고자 함.",
+  "members": [
+    {
+      "name": "장복심",
+      "party_name": "통합민주당",
+      "person_id": "jang-boksim-1946",
+      "role": "representative"
+    },
+    {
+      "name": "최철국",
+      "party_name": "통합민주당",
+      "person_id": "choe-cheolguk-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강성종",
+      "party_name": "통합민주당",
+      "person_id": "gang-seongjong-1966",
+      "role": "member"
+    },
+    {
+      "name": "권선택",
+      "party_name": "자유선진당",
+      "person_id": "gwon-seontaek-1955",
+      "role": "member"
+    },
+    {
+      "name": "김영숙",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongsuk-1943",
+      "role": "member"
+    },
+    {
+      "name": "박상돈",
+      "party_name": "자유선진당",
+      "person_id": "bak-sangdon-1949",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "한나라당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "오제세",
+      "party_name": "통합민주당",
+      "person_id": "o-jese-1949",
+      "role": "member"
+    },
+    {
+      "name": "이용희",
+      "party_name": "자유선진당",
+      "person_id": "i-yonghui-1931",
+      "role": "member"
+    },
+    {
+      "name": "장경수",
+      "party_name": "통합민주당",
+      "person_id": "jang-gyeongsu-1959",
+      "role": "member"
+    },
+    {
+      "name": "제종길",
+      "party_name": "통합민주당",
+      "person_id": "je-jonggil-1955",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "통합민주당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 7, 자유선진당 3, 한나라당 2"
+}

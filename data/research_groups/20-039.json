@@ -1,0 +1,81 @@
+{
+  "id": "20-039",
+  "assembly": 20,
+  "name": "미래산업과좋은일자리포럼",
+  "field": "재정·경제",
+  "purpose": "저성장체제에 접어든 한국경제가 지속적으로 부가가치와 일자리를 창출하기 위해 키워나가야 할 새로운 산업을 구상하고 그것을 뒷받침할 산업정책과 법제도를 연구하고자 함.",
+  "members": [
+    {
+      "name": "서형수",
+      "party_name": "더불어민주당",
+      "person_id": "seo-hyeongsu-1957",
+      "role": "representative"
+    },
+    {
+      "name": "여영국",
+      "party_name": "정의당",
+      "person_id": "yeo-yeongguk-1964",
+      "role": "representative"
+    },
+    {
+      "name": "김종훈",
+      "party_name": "민중당",
+      "person_id": "gim-jonghun-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강병원",
+      "party_name": "더불어민주당",
+      "person_id": "gang-byeongwon-1971",
+      "role": "member"
+    },
+    {
+      "name": "김종대",
+      "party_name": "정의당",
+      "person_id": "gim-jongdae-1966",
+      "role": "member"
+    },
+    {
+      "name": "김현미",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "이정미",
+      "party_name": "정의당",
+      "person_id": "i-jeongmi-1966",
+      "role": "member"
+    },
+    {
+      "name": "추혜선",
+      "party_name": "정의당",
+      "person_id": "chu-hyeseon-1971",
+      "role": "member"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 6, 정의당 4, 민중당 1"
+}

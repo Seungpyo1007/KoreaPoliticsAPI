@@ -1,0 +1,93 @@
+{
+  "id": "22-028",
+  "assembly": 22,
+  "name": "국회 생명안전포럼",
+  "field": "사회·문화",
+  "purpose": "재난참사의 분석, 재발장지 대책 마련, 피해자와 국민의 인권 보장에 관한 정책연구 및 개발을 하여 한국 사회 안전 패러다임의 대전환을 모색하고자 함",
+  "members": [
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "representative"
+    },
+    {
+      "name": "용혜인",
+      "party_name": "기본소득당",
+      "person_id": "yong-hyein-1990",
+      "role": "representative"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "representative"
+    },
+    {
+      "name": "김남희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namhui-1978",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "한창민",
+      "party_name": "사회민주당",
+      "person_id": "han-changmin-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김선민",
+      "party_name": "조국혁신당",
+      "person_id": "gim-seonmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "박정현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeonghyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "서미화",
+      "party_name": "더불어민주당",
+      "person_id": "seo-mihwa-1967",
+      "role": "member"
+    },
+    {
+      "name": "손솔",
+      "party_name": "진보당",
+      "person_id": "son-sol-1995",
+      "role": "member"
+    },
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이용우",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongu-1974",
+      "role": "member"
+    },
+    {
+      "name": "임미애",
+      "party_name": "더불어민주당",
+      "person_id": "im-miae-1966",
+      "role": "member"
+    },
+    {
+      "name": "차지호",
+      "party_name": "더불어민주당",
+      "person_id": "cha-jiho-1980",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 9, 기본소득당 1, 사회민주당 1, 조국혁신당 1, 진보당 1"
+}

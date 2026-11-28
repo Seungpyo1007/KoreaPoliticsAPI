@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11320",
+  "candidate": {
+    "name": "김동욱",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-donguk-1966",
+    "nec_huboid": "100154007"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11320-01",
+      "title": "창동 경제 엔진 프로젝트",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11320-02",
+      "title": "도봉 공공부지 개발 정상화",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11320-03",
+      "title": "도봉 미래 교통과 주거 혁신 프로젝트",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11320-04",
+      "title": "도봉 스마트 동행 프로젝트",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11320-05",
+      "title": "결정권을 주민에게 – 도봉 주민주권 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1110/001_100154007_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 도봉구 당선인 김동욱 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

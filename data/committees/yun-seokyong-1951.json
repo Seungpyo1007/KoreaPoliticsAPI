@@ -1,0 +1,70 @@
+{
+  "person_id": "yun-seokyong-1951",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "민생안정대책특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-08-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "보건복지가족위원회",
+      "from": "2008-08-26",
+      "to": "2010-03-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "여성위원회",
+      "from": "2008-08-26",
+      "to": "2010-03-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2009-07-09",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "일자리만들기특별위원회",
+      "from": "2010-03-16",
+      "to": "2011-06-30"
+    },
+    {
+      "assembly": 18,
+      "committee": "보건복지위원회",
+      "from": "2010-03-19",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "여성가족위원회",
+      "from": "2010-03-19",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "보건복지위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "연금제도개선특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-12-31"
+    },
+    {
+      "assembly": 18,
+      "committee": "평창동계올림픽 및 국제경기대회지원특별위원회",
+      "from": "2011-09-08",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

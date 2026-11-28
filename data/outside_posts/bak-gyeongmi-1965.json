@@ -1,0 +1,31 @@
+{
+  "person_id": "bak-gyeongmi-1965",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "한국과학기술한림원 발전자문위원회",
+      "position": "위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "대한수학교육학회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 20,
+      "organization": "한국과학기술정책연구회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2018-08-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

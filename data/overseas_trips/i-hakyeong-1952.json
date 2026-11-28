@@ -1,0 +1,64 @@
+{
+  "person_id": "i-hakyeong-1952",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한-태 경제협력포럼(2025) 참석",
+      "schedule": "2025.11.16.~11.19.(의원별 상이)",
+      "from": "2025-11-16",
+      "to": "2025-11-19",
+      "destination": "태국",
+      "funded_by": "헤럴드미디어그룹",
+      "report": true,
+      "with": [
+        "맹성규"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "프리드리히 에버트재단 초청 ？EU South Korea Policy Dialogue 2026？ 참석",
+      "schedule": "2026. 6. 28. ~ 7. 4.",
+      "from": "2026-06-28",
+      "to": "2026-07-04",
+      "destination": "벨기에",
+      "funded_by": "프리드리히 에버트재단(FES) (해외비영리단체)",
+      "report": true,
+      "with": [
+        "정태호",
+        "서왕진"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "관동대지진 조선인·중국인 학살 100주년 희생자 추모대회 참석",
+      "schedule": "2026. 8. 31. ~ 9. 1.",
+      "from": "2026-08-31",
+      "to": "2026-09-01",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김주영",
+        "윤건영",
+        "윤후덕",
+        "이용선",
+        "정혜경"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2026 우호교류를 위한 의원 포럼 참석",
+      "schedule": "2026. 10. 10.~ 10. 15.",
+      "from": "2026-10-10",
+      "to": "2026-10-15",
+      "destination": "중국",
+      "funded_by": "중국인민대외우호협회(CPAFFC)",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

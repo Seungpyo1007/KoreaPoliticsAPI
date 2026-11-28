@@ -1,0 +1,87 @@
+{
+  "id": "18-038",
+  "assembly": 18,
+  "name": "서민경제와국가경영연구회",
+  "field": "재정·경제",
+  "purpose": "개방적 시장경제 체제하에서 국가의 보호를 필요로 하는 서민과 중소기업을 지원하는 정책을 연구하고, 대통령에게 모든 권력이 집중되어 있는 현행의 국가경제체제하에서 정치발전은 어려운 만큼 이를 개선하는 책임총리제와 내각제를 연구하기 위함.",
+  "members": [
+    {
+      "name": "강봉균",
+      "party_name": "무소속",
+      "person_id": "gang-bonggyun-1943",
+      "role": "representative"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "민주통합당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "representative"
+    },
+    {
+      "name": "변재일",
+      "party_name": "민주통합당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광림",
+      "party_name": "새누리당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "member"
+    },
+    {
+      "name": "김진표",
+      "party_name": "민주통합당",
+      "person_id": "gim-jinpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "배영식",
+      "party_name": "무소속",
+      "person_id": "bae-yeongsik-1949",
+      "role": "member"
+    },
+    {
+      "name": "백재현",
+      "party_name": "민주통합당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "우제창",
+      "party_name": "민주통합당",
+      "person_id": "u-jechang-1963",
+      "role": "member"
+    },
+    {
+      "name": "이성남",
+      "party_name": "민주통합당",
+      "person_id": "i-seongnam-1947",
+      "role": "member"
+    },
+    {
+      "name": "장세환",
+      "party_name": "민주통합당",
+      "person_id": "jang-sehwan-1953",
+      "role": "member"
+    },
+    {
+      "name": "조영택",
+      "party_name": "무소속",
+      "person_id": "jo-yeongtaek-1951",
+      "role": "member"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "민주통합당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 무소속 3, 새누리당 1"
+}

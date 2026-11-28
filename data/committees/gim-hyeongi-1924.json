@@ -1,0 +1,112 @@
+{
+  "person_id": "gim-hyeongi-1924",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-10-05",
+      "to": "1967-11-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1967-11-30",
+      "to": "1969-04-29"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1967-12-15",
+      "to": "1967-12-19"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1969-04-29",
+      "to": "1969-04-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-04-29",
+      "to": "1969-04-29"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-04-30",
+      "to": "1969-05-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1969-05-03",
+      "to": "1969-07-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-07-22",
+      "to": "1969-08-14"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1969-08-14",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1969-11-26",
+      "to": "1970-09-26"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-09-28",
+      "to": "1977-12-02"
+    },
+    {
+      "assembly": 10,
+      "committee": "재무위원회",
+      "from": "1979-03-20",
+      "to": "1979-08-15"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "20-068",
+  "assembly": 20,
+  "name": "해외동포무역경제포럼",
+  "field": "재정·경제",
+  "purpose": "전 세계에서 활동하고 있는 700만 해외동포의 경제적 역량을 극대화시키고 한민족 경제공영권 구축과 세계 속의 한민족 경제, 문화를 공유하여 대한민국의 브랜드파워와 경쟁력을 함께 갖추기 위한 정책을 연구하여 국가경제 발전에 공헌하고 재외동포 사회와 경제발전에 이바지함을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "김정훈",
+      "party_name": "미래통합당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이현재",
+      "party_name": "미래통합당",
+      "person_id": "i-hyeonjae-1949",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김석기",
+      "party_name": "미래통합당",
+      "person_id": "gim-seokgi-1954",
+      "role": "member"
+    },
+    {
+      "name": "김한표",
+      "party_name": "미래통합당",
+      "person_id": "gim-hanpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "송희경",
+      "party_name": "미래통합당",
+      "person_id": "song-huigyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "미래통합당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤상직",
+      "party_name": "미래통합당",
+      "person_id": "yun-sangjik-1956",
+      "role": "member"
+    },
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "member"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "미래통합당",
+      "person_id": "i-heonseung-1963",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "미래통합당",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    },
+    {
+      "name": "최연혜",
+      "party_name": "미래통합당",
+      "person_id": "choe-yeonhye-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 미래통합당 10, 더불어민주당 2"
+}

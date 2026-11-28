@@ -1,0 +1,81 @@
+{
+  "id": "22-009",
+  "assembly": 22,
+  "name": "국민총행복정책포럼",
+  "field": "경제·산업",
+  "purpose": "경제성장(GDP)을 넘어 국민총행복(GNH) 시대로 정부정책의 패러다임을 전환하고 이를 위한 구체적인 대안 모색과 제도화 방안을 연구하여 국민행복 증진에 기여함",
+  "members": [
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "이해식",
+      "party_name": "더불어민주당",
+      "person_id": "i-haesik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "박정현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeonghyeon-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "최혁진",
+      "party_name": "무소속",
+      "person_id": "choe-hyeokjin-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "member"
+    },
+    {
+      "name": "김한규",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hangyu-1974",
+      "role": "member"
+    },
+    {
+      "name": "박성준",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seongjun-1969",
+      "role": "member"
+    },
+    {
+      "name": "서왕진",
+      "party_name": "조국혁신당",
+      "person_id": "seo-wangjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "염태영",
+      "party_name": "더불어민주당",
+      "person_id": "yeom-taeyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "member"
+    },
+    {
+      "name": "허성무",
+      "party_name": "더불어민주당",
+      "person_id": "heo-seongmu-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 11, 무소속 2, 조국혁신당 1"
+}

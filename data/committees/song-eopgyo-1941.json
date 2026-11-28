@@ -1,0 +1,70 @@
+{
+  "person_id": "song-eopgyo-1941",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1999-04-14",
+      "to": "1999-04-30"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1999-04-30",
+      "to": "1999-05-01"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1999-05-01",
+      "to": "1999-12-30"
+    },
+    {
+      "assembly": 15,
+      "committee": "재정경제위원회",
+      "from": "1999-12-30",
+      "to": "1999-12-31"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1999-12-31",
+      "to": "2000-01-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1999-12-31",
+      "to": "1999-12-31"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "2000-01-13",
+      "to": "2000-01-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "2000-01-14",
+      "to": "2000-01-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "2000-01-15",
+      "to": "2000-01-21"
+    },
+    {
+      "assembly": 15,
+      "committee": "건설교통위원회",
+      "from": "2000-01-21",
+      "to": "2000-02-15"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

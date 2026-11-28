@@ -1,0 +1,142 @@
+{
+  "person_id": "i-sangmu-1919",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "국공유지등부정불하진상조사특별위원회",
+      "from": "1964-04-23",
+      "to": "1965-01-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "한일간조약과제협정비준동의안심사특별위원회",
+      "from": "1965-08-02",
+      "to": "1965-08-11"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1965-12-22",
+      "to": "1966-10-14"
+    },
+    {
+      "assembly": 6,
+      "committee": "내무위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "특정재벌밀수사건진상조사특별위원회",
+      "from": "1966-10-14",
+      "to": "1966-11-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "국회운영위원회",
+      "from": "1967-10-05",
+      "to": "1967-11-25"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1967-10-05",
+      "to": "1967-12-12"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-12-12",
+      "to": "1967-12-15"
+    },
+    {
+      "assembly": 7,
+      "committee": "국회운영위원회",
+      "from": "1967-12-15",
+      "to": "1968-09-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1967-12-15",
+      "to": "1968-09-06"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1968-09-06",
+      "to": "1968-09-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1968-09-09",
+      "to": "1968-11-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1968-11-09",
+      "to": "1968-12-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1968-12-03",
+      "to": "1969-06-24"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-06-24",
+      "to": "1969-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-06-30",
+      "to": "1969-07-05"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-07-05",
+      "to": "1969-07-10"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-07-10",
+      "to": "1969-08-20"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-08-20",
+      "to": "1969-08-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-08-22",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,15 @@
   "id": "seo-yeongseok-1964",
   "name": "서영석",
   "birth_year": 1964,
+  "name_hanja": "徐暎錫",
+  "name_en": "SEO YOUNGSEOK",
+  "gender": "male",
+  "links": {
+    "twitter": "https://x.com/youngseok_zip",
+    "facebook": "https://web.facebook.com/ojungvitamin",
+    "youtube": "https://www.youtube.com/@youngseok_zip",
+    "blog": "https://blog.naver.com/guseng"
+  },
   "external_ids": {
     "assembly_mona_cd": "XR24352K",
     "nec_huboids": [
@@ -61,7 +70,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -17,23 +17,72 @@
   ],
   "additionalProperties": false,
   "properties": {
-    "id": { "type": "string", "pattern": "^[0-9]+$" },
-    "number": { "type": "integer", "minimum": 1 },
-    "name": { "$ref": "common.json#/$defs/text" },
-    "starts_on": { "$ref": "common.json#/$defs/date" },
-    "ends_on": { "oneOf": [{ "$ref": "common.json#/$defs/date" }, { "type": "null" }] },
-    "seats": { "type": "integer", "minimum": 1 },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]+$"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name": {
+      "$ref": "common.json#/$defs/text"
+    },
+    "starts_on": {
+      "$ref": "common.json#/$defs/date"
+    },
+    "ends_on": {
+      "oneOf": [
+        {
+          "$ref": "common.json#/$defs/date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "seats": {
+      "type": "integer",
+      "minimum": 1
+    },
     "elections": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["kind", "date", "seats"],
+        "required": [
+          "kind",
+          "date",
+          "seats"
+        ],
         "additionalProperties": false,
         "properties": {
-          "kind": { "oneOf": [{ "$ref": "common.json#/$defs/text" }, { "type": "null" }] },
-          "date": { "$ref": "common.json#/$defs/date" },
-          "seats": { "oneOf": [{ "type": "integer", "minimum": 1 }, { "type": "null" }] },
-          "election_id": { "$ref": "common.json#/$defs/election_id" }
+          "kind": {
+            "oneOf": [
+              {
+                "$ref": "common.json#/$defs/text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "date": {
+            "$ref": "common.json#/$defs/date"
+          },
+          "seats": {
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "election_id": {
+            "$ref": "common.json#/$defs/election_id"
+          }
         }
       }
     },
@@ -41,26 +90,124 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["party_name", "vote_share", "seats", "proportional_seats"],
+        "required": [
+          "party_name",
+          "vote_share",
+          "seats",
+          "proportional_seats"
+        ],
         "additionalProperties": false,
         "properties": {
-          "chamber": { "$ref": "common.json#/$defs/text" },
-          "party_name": { "$ref": "common.json#/$defs/text" },
-          "vote_share": {
-            "oneOf": [{ "type": "number", "minimum": 0, "maximum": 100 }, { "type": "null" }]
+          "chamber": {
+            "$ref": "common.json#/$defs/text"
           },
-          "seats": { "oneOf": [{ "type": "integer", "minimum": 0 }, { "type": "null" }] },
+          "party_name": {
+            "$ref": "common.json#/$defs/text"
+          },
+          "vote_share": {
+            "oneOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "seats": {
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "proportional_seats": {
-            "oneOf": [{ "type": "integer", "minimum": 0 }, { "type": "null" }]
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
           }
         }
       }
     },
-    "source_urls": { "$ref": "common.json#/$defs/source_urls" },
-    "verified": { "$ref": "common.json#/$defs/verified" },
-    "checked_at": { "$ref": "common.json#/$defs/checked_at" },
-    "note": { "$ref": "common.json#/$defs/note" },
-    "withdrawn": { "$ref": "common.json#/$defs/withdrawn" },
-    "withdrawn_reason": { "$ref": "common.json#/$defs/withdrawn_reason" }
+    "regional_seats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "party_name",
+          "regions",
+          "proportional",
+          "total"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "party_name": {
+            "$ref": "common.json#/$defs/text"
+          },
+          "regions": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "proportional": {
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "total": {
+            "oneOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note": {
+            "$ref": "common.json#/$defs/note"
+          }
+        }
+      }
+    },
+    "source_urls": {
+      "$ref": "common.json#/$defs/source_urls"
+    },
+    "verified": {
+      "$ref": "common.json#/$defs/verified"
+    },
+    "checked_at": {
+      "$ref": "common.json#/$defs/checked_at"
+    },
+    "note": {
+      "$ref": "common.json#/$defs/note"
+    },
+    "withdrawn": {
+      "$ref": "common.json#/$defs/withdrawn"
+    },
+    "withdrawn_reason": {
+      "$ref": "common.json#/$defs/withdrawn_reason"
+    }
   }
 }

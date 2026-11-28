@@ -1,0 +1,28 @@
+{
+  "person_id": "gim-byeongyeol-1921",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-10-12",
+      "to": "1982-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

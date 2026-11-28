@@ -1,0 +1,29 @@
+{
+  "person_id": "gim-taeseon-1979",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "에너지 전환에 관한 독일연방정부 고위급 교류 프로그램 참석",
+      "schedule": "2025.7.6.~7.12.(의원별 상이)",
+      "from": "2025-07-06",
+      "to": "2025-07-12",
+      "destination": "독일",
+      "funded_by": "독일연방정부",
+      "report": false,
+      "with": [
+        "강승규",
+        "김소희",
+        "김원이",
+        "박지혜",
+        "서왕진",
+        "안호영",
+        "이철규"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

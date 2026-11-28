@@ -1,0 +1,22 @@
+{
+  "person_id": "choe-sunju-1902",
+  "memberships": [
+    {
+      "assembly": 3,
+      "committee": "외무위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "외무위원회",
+      "from": "1956-02-25",
+      "to": "1956-06-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "19-066",
+  "assembly": 19,
+  "name": "통일미래포럼",
+  "field": "통일·외교·안보",
+  "purpose": "북한이탈주민에 대한 정착지원, 북한인권 문제, 균형적인 대북정책과 통일정책에 대한 연구활동을 통하여 국회 차원의 입법적·재정적 실천과제들을 모색하고, 나아가 미래의 통일에 대비한 민족통합과 주민통합에 기여하는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "조명철",
+      "party_name": "새누리당",
+      "person_id": "jo-myeongcheol-1959",
+      "role": "representative"
+    },
+    {
+      "name": "주호영",
+      "party_name": "무소속",
+      "person_id": "ju-hoyeong-1960",
+      "role": "representative"
+    },
+    {
+      "name": "최재천",
+      "party_name": "무소속",
+      "person_id": "choe-jaecheon-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창희",
+      "party_name": "새누리당",
+      "person_id": "gang-changhui-1946",
+      "role": "member"
+    },
+    {
+      "name": "김광림",
+      "party_name": "새누리당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "송영근",
+      "party_name": "새누리당",
+      "person_id": "song-yeonggeun-1947",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "새누리당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이자스민",
+      "party_name": "새누리당",
+      "person_id": "i-jaseumin-1977",
+      "role": "member"
+    },
+    {
+      "name": "정의화",
+      "party_name": "무소속",
+      "person_id": "jeong-uihwa-1948",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 새누리당 6, 무소속 3, 더불어민주당 1"
+}

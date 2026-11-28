@@ -1,16 +1,36 @@
 {
   "person": {
-    "green": 3508,
-    "yellow": 12,
+    "green": 4469,
+    "yellow": 26,
     "red": 0
   },
   "photo": {
-    "green": 3262,
+    "green": 3474,
     "yellow": 13,
     "red": 0
   },
+  "committee": {
+    "green": 2834,
+    "yellow": 0,
+    "red": 0
+  },
+  "outside_post": {
+    "green": 273,
+    "yellow": 0,
+    "red": 0
+  },
+  "overseas_trip": {
+    "green": 204,
+    "yellow": 0,
+    "red": 0
+  },
+  "research_group": {
+    "green": 456,
+    "yellow": 0,
+    "red": 0
+  },
   "party": {
-    "green": 103,
+    "green": 107,
     "yellow": 56,
     "red": 0
   },
@@ -20,17 +40,17 @@
     "red": 0
   },
   "office": {
-    "green": 4646,
+    "green": 4685,
     "yellow": 0,
     "red": 0
   },
   "term": {
-    "green": 6458,
+    "green": 8705,
     "yellow": 0,
     "red": 0
   },
   "pledge": {
-    "green": 745,
+    "green": 987,
     "yellow": 0,
     "red": 0
   },

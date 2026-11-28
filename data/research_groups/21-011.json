@@ -1,0 +1,81 @@
+{
+  "id": "21-011",
+  "assembly": 21,
+  "name": "국회 공정사회 포럼",
+  "field": "정치·행정",
+  "purpose": "정치·행정 분야에 대한 다양한 연구활동과 삼권분립의 헌법이념을 구현할 수 있는 법, 제도적 정책을 개발하고 관련 입법을 통해 공정사회 구현에 기여하고자 함.",
+  "members": [
+    {
+      "name": "강민정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-minjeong-1961",
+      "role": "representative"
+    },
+    {
+      "name": "윤영덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-yeongdeok-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김남국",
+      "party_name": "무소속",
+      "person_id": "gim-namguk-1982",
+      "role": "member"
+    },
+    {
+      "name": "김승원",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungwon-1969",
+      "role": "member"
+    },
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "member"
+    },
+    {
+      "name": "김의겸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-uigyeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "문정복",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jeongbok-1967",
+      "role": "member"
+    },
+    {
+      "name": "민형배",
+      "party_name": "더불어민주당",
+      "person_id": "min-hyeongbae-1961",
+      "role": "member"
+    },
+    {
+      "name": "박영순",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongsun-1964",
+      "role": "member"
+    },
+    {
+      "name": "장경태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-gyeongtae-1983",
+      "role": "member"
+    },
+    {
+      "name": "황운하",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-unha-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 11, 무소속 1"
+}

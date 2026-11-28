@@ -1,0 +1,22 @@
+{
+  "person_id": "bak-jonggwan-1929",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

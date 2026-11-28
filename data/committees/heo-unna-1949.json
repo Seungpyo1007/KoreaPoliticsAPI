@@ -1,0 +1,46 @@
+{
+  "person_id": "heo-unna-1949",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "과학기술정보통신위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성특별위원회",
+      "from": "2000-06-16",
+      "to": "2001-02-26"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-06-27",
+      "to": "2000-06-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년세계박람회유치특별위원회",
+      "from": "2001-04-26",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "과학기술정보통신위원회",
+      "from": "2002-07-11",
+      "to": "2003-10-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년세계박람회유치특별위원회",
+      "from": "2002-09-24",
+      "to": "2002-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

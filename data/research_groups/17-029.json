@@ -1,0 +1,81 @@
+{
+  "id": "17-029",
+  "assembly": 17,
+  "name": "국회좋은교육연구회",
+  "field": "교육",
+  "purpose": "교육현장의 실상을 조사·연구하여 입법활동과 정책개발을 추진하고 21세기 세계화를 주도해 나갈 수 있는 창의력과 경쟁력을 갖춘 인재양성 방안을 마련하기 위함.",
+  "members": [
+    {
+      "name": "김영숙",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongsuk-1943",
+      "role": "representative"
+    },
+    {
+      "name": "박순자",
+      "party_name": "한나라당",
+      "person_id": "bak-sunja-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김선미",
+      "party_name": "무소속",
+      "person_id": "gim-seonmi-1961",
+      "role": "member"
+    },
+    {
+      "name": "심재엽",
+      "party_name": "한나라당",
+      "person_id": "sim-jaeyeop-1946",
+      "role": "member"
+    },
+    {
+      "name": "안명옥",
+      "party_name": "한나라당",
+      "person_id": "an-myeongok-1954",
+      "role": "member"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "한나라당",
+      "person_id": "yun-geonyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "이방호",
+      "party_name": "한나라당",
+      "person_id": "i-bangho-1945",
+      "role": "member"
+    },
+    {
+      "name": "이성구",
+      "party_name": "한나라당",
+      "person_id": "i-seonggu-1942",
+      "role": "member"
+    },
+    {
+      "name": "장복심",
+      "party_name": "통합민주당",
+      "person_id": "jang-boksim-1946",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "한나라당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "한나라당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 9, 무소속 1, 통합민주당 1"
+}

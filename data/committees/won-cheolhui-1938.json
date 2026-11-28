@@ -1,0 +1,100 @@
+{
+  "person_id": "won-cheolhui-1938",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2000-06-16",
+      "to": "2000-08-11"
+    },
+    {
+      "assembly": 16,
+      "committee": "인사청문특별위원회(대법관)",
+      "from": "2000-06-28",
+      "to": "2000-06-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2000-08-11",
+      "to": "2000-08-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2000-08-12",
+      "to": "2000-10-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "인사청문특별위원회(헌재소장및재판관)",
+      "from": "2000-08-25",
+      "to": "2000-09-08"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2000-10-12",
+      "to": "2002-02-25"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2000-10-12",
+      "to": "2000-10-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2001-02-23",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년세계박람회유치특별위원회",
+      "from": "2001-04-26",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-10-30",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2002-02-25",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2002-07-11",
+      "to": "2003-04-08"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-07-30",
+      "to": "2002-08-13"
+    },
+    {
+      "assembly": 16,
+      "committee": "재해대책특별위원회",
+      "from": "2002-08-22",
+      "to": "2003-04-08"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-10-24",
+      "to": "2003-04-08"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

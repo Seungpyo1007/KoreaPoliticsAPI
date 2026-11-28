@@ -1,0 +1,99 @@
+{
+  "id": "18-010",
+  "assembly": 18,
+  "name": "국회보건의료포럼",
+  "field": "복지·노동·인권",
+  "purpose": "국민의 건강복지를 달성하고 보건의료산업의 발전을 도모하는데 필요한 각종 법제도 정비 및 정책대안을 제시하기 위함",
+  "members": [
+    {
+      "name": "원희목",
+      "party_name": "새누리당",
+      "person_id": "won-huimok-1954",
+      "role": "representative"
+    },
+    {
+      "name": "이정선",
+      "party_name": "새누리당",
+      "person_id": "i-jeongseon-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강명순",
+      "party_name": "새누리당",
+      "person_id": "gang-myeongsun-1952",
+      "role": "member"
+    },
+    {
+      "name": "나성린",
+      "party_name": "새누리당",
+      "person_id": "na-seongrin-1953",
+      "role": "member"
+    },
+    {
+      "name": "손숙미",
+      "party_name": "새누리당",
+      "person_id": "son-sukmi-1954",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "새누리당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "새누리당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이애주",
+      "party_name": "새누리당",
+      "person_id": "i-aeju-1946",
+      "role": "member"
+    },
+    {
+      "name": "이용희",
+      "party_name": "민주통합당",
+      "person_id": "i-yonghui-1931",
+      "role": "member"
+    },
+    {
+      "name": "이춘식",
+      "party_name": "새누리당",
+      "person_id": "i-chunsik-1949",
+      "role": "member"
+    },
+    {
+      "name": "전혜숙",
+      "party_name": "민주통합당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "member"
+    },
+    {
+      "name": "정미경",
+      "party_name": "무소속",
+      "person_id": "jeong-migyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "정하균",
+      "party_name": "새누리당",
+      "person_id": "jeong-hagyun-1958",
+      "role": "member"
+    },
+    {
+      "name": "조문환",
+      "party_name": "새누리당",
+      "person_id": "jo-munhwan-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 11, 민주통합당 2, 무소속 1"
+}

@@ -1,0 +1,52 @@
+{
+  "person_id": "yu-pilu-1945",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "저출산및고령화사회대책특별위원회",
+      "from": "2005-06-20",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년인천아시아경기대회유치특별위원회",
+      "from": "2006-12-22",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "국제경기대회지원특별위원회",
+      "from": "2007-07-02",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "감사원장(전윤철) 임명동의에 관한 인사청문특별위원회",
+      "from": "2007-10-22",
+      "to": "2007-11-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

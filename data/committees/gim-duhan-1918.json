@@ -1,0 +1,28 @@
+{
+  "person_id": "gim-duhan-1918",
+  "memberships": [
+    {
+      "assembly": 3,
+      "committee": "보건사회위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 6,
+      "committee": "건설위원회",
+      "from": "1965-11-19",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "건설위원회",
+      "from": "1965-12-22",
+      "to": "1966-09-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

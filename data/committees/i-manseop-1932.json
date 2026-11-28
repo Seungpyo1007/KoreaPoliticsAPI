@@ -1,0 +1,202 @@
+{
+  "person_id": "i-manseop-1932",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1963-12-24",
+      "to": "1965-01-19"
+    },
+    {
+      "assembly": 6,
+      "committee": "외무위원회",
+      "from": "1963-12-24",
+      "to": "1965-11-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "국공유지등부정불하진상조사특별위원회",
+      "from": "1964-04-23",
+      "to": "1965-01-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "예산결산특별위원회",
+      "from": "1964-10-05",
+      "to": "1965-11-24"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-11-20",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "국토통일연구원특별위원회",
+      "from": "1966-07-25",
+      "to": "1967-01-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1967-10-05",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-11-25",
+      "to": "1970-11-18"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1970-11-18",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "외무위원회",
+      "from": "1970-11-18",
+      "to": "1970-12-16"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1970-11-23",
+      "to": "1970-12-19"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1970-12-16",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 10,
+      "committee": "재무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    },
+    {
+      "assembly": 11,
+      "committee": "외무위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "외무위원회",
+      "from": "1983-04-14",
+      "to": "1983-05-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1983-05-10",
+      "to": "1983-05-19"
+    },
+    {
+      "assembly": 11,
+      "committee": "외무위원회",
+      "from": "1983-05-19",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "외무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "외무위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1992-07-07",
+      "to": "1993-04-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-06-28",
+      "to": "1994-12-06"
+    },
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1994-12-06",
+      "to": "1994-12-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동환경위원회",
+      "from": "1994-12-14",
+      "to": "1994-12-19"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-12-19",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외무위원회",
+      "from": "1996-07-08",
+      "to": "1996-11-19"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1996-11-19",
+      "to": "1996-11-21"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외무위원회",
+      "from": "1996-11-21",
+      "to": "1997-10-28"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1996-11-21",
+      "to": "1997-10-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "국방위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

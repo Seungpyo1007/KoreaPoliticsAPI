@@ -1,0 +1,88 @@
+{
+  "person_id": "i-wonhyeong-1951",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "미래전략특별위원회",
+      "from": "2001-03-02",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2001-06-22",
+      "to": "2001-06-23"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2002-05-22",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2002-07-11",
+      "to": "2003-07-01"
+    },
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "윤리특별위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국무총리(장대환)임명동의에관한인사청문특별위원회",
+      "from": "2002-08-19",
+      "to": "2002-08-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "재해대책특별위원회",
+      "from": "2002-08-22",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년평창동계올림픽유치특별위원회",
+      "from": "2002-11-14",
+      "to": "2003-07-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "2003년대구하계유니버시아드대회지원특별위원회",
+      "from": "2003-04-23",
+      "to": "2003-08-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "장애인특별위원회",
+      "from": "2003-08-25",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "과거사진상규명에관한특별위원회",
+      "from": "2003-11-14",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

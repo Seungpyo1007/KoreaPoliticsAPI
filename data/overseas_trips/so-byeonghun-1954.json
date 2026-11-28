@@ -1,0 +1,24 @@
+{
+  "person_id": "so-byeonghun-1954",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "감숙성 란저우시 인민정부 한·중 교류 증진",
+      "schedule": "2026. 4. 20. ~ 4. 22.",
+      "from": "2026-04-20",
+      "to": "2026-04-22",
+      "destination": "중국 감숙성 란저우시",
+      "funded_by": "중국 감숙성 란저우시",
+      "report": false,
+      "with": [
+        "김윤",
+        "박정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "22-029",
+  "assembly": 22,
+  "name": "국회 시민정치포럼",
+  "field": "정치·행정",
+  "purpose": "새로운 정치를 갈망하는 시민들의 요구에 부응하기 위한 '시민정치 활성화'를 국회 차원에서 지원하여, 정당·시민사회·국회가 협력해 시민주도형 정책 개발 및 제도개선 방안 연구",
+  "members": [
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "representative"
+    },
+    {
+      "name": "차규근",
+      "party_name": "조국혁신당",
+      "person_id": "cha-gyugeun-1968",
+      "role": "representative"
+    },
+    {
+      "name": "송재봉",
+      "party_name": "더불어민주당",
+      "person_id": "song-jaebong-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김윤",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yun-1966",
+      "role": "member"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "박정현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeonghyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "이광희",
+      "party_name": "더불어민주당",
+      "person_id": "i-gwanghui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이주희",
+      "party_name": "더불어민주당",
+      "person_id": "i-juhui-1978",
+      "role": "member"
+    },
+    {
+      "name": "전진숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jinsuk-1969",
+      "role": "member"
+    },
+    {
+      "name": "정을호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-eulho-1971",
+      "role": "member"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 10, 조국혁신당 1"
+}

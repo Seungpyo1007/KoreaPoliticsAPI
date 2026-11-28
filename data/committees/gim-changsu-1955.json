@@ -1,0 +1,94 @@
+{
+  "person_id": "gim-changsu-1955",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "공기업관련대책특별위원회",
+      "from": "2008-07-15",
+      "to": "2008-08-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회법및국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "2008-08-11",
+      "to": "2008-08-19"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(김황식)임명동의에관한인사청문특별위원회",
+      "from": "2008-08-21",
+      "to": "2008-09-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "남북관계발전특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "쌀소득 보전 직접지불금 불법수령사건 실태규명을 위한 국정조사특별위원회",
+      "from": "2008-10-29",
+      "to": "2008-12-23"
+    },
+    {
+      "assembly": 18,
+      "committee": "사법제도개혁특별위원회",
+      "from": "2010-03-11",
+      "to": "2011-06-30"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2010-06-08",
+      "to": "2011-01-13"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2011-01-13",
+      "to": "2011-01-26"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2011-01-26",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "민생대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-08-17"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-06-01",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2011-11-14",
+      "to": "2012-01-05"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

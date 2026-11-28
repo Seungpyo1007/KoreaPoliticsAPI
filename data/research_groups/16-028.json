@@ -1,0 +1,75 @@
+{
+  "id": "16-028",
+  "assembly": 16,
+  "name": "국회인권포럼",
+  "field": "사회/복지",
+  "purpose": "국내외 인권신장의 도모와 우리사회에 인권의식을 확립, 인권의 보호와 증진에 이바지 함.",
+  "members": [
+    {
+      "name": "황우여",
+      "party_name": "한나라당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "김명섭",
+      "party_name": "열린우리당",
+      "person_id": "gim-myeongseop-1938",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고흥길",
+      "party_name": "한나라당",
+      "person_id": "go-heunggil-1944",
+      "role": "member"
+    },
+    {
+      "name": "권영세",
+      "party_name": "한나라당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김영선",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "박승국",
+      "party_name": "열린우리당",
+      "person_id": "bak-seungguk-1940",
+      "role": "member"
+    },
+    {
+      "name": "신경식",
+      "party_name": "한나라당",
+      "person_id": "sin-gyeongsik-1938",
+      "role": "member"
+    },
+    {
+      "name": "이경재",
+      "party_name": "한나라당",
+      "person_id": "i-gyeongjae-1941",
+      "role": "member"
+    },
+    {
+      "name": "이원창",
+      "party_name": "한나라당",
+      "person_id": "i-wonchang-1942",
+      "role": "member"
+    },
+    {
+      "name": "이재선",
+      "party_name": "한나라당",
+      "person_id": "i-jaeseon-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 한나라당 8, 열린우리당 2"
+}

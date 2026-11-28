@@ -1,0 +1,93 @@
+{
+  "id": "22-013",
+  "assembly": 22,
+  "name": "국회 AI와 우리의 미래",
+  "field": "경제·산업",
+  "purpose": "AI의 올바른 이용을 통한 인간의 자유와 존엄을 지키고, 민주주의와 경제안보를 수호함과 동시에 AI 기술 육성과 발전을 통해 삶을 개선시키고 산업육성과 국가 경쟁력을 제고하기 위함",
+  "members": [
+    {
+      "name": "김건",
+      "party_name": "국민의힘",
+      "person_id": "gim-geon-1966",
+      "role": "representative"
+    },
+    {
+      "name": "최보윤",
+      "party_name": "국민의힘",
+      "person_id": "choe-boyun-1978",
+      "role": "representative"
+    },
+    {
+      "name": "최수진",
+      "party_name": "국민의힘",
+      "person_id": "choe-sujin-1968",
+      "role": "representative"
+    },
+    {
+      "name": "박충권",
+      "party_name": "국민의힘",
+      "person_id": "bak-chunggwon-1986",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강선영",
+      "party_name": "국민의힘",
+      "person_id": "gang-seonyeong-1966",
+      "role": "member"
+    },
+    {
+      "name": "김민전",
+      "party_name": "국민의힘",
+      "person_id": "gim-minjeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "김장겸",
+      "party_name": "국민의힘",
+      "person_id": "gim-janggyeom-1961",
+      "role": "member"
+    },
+    {
+      "name": "위성락",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seongrak-1954",
+      "role": "member"
+    },
+    {
+      "name": "유용원",
+      "party_name": "국민의힘",
+      "person_id": "yu-yongwon-1964",
+      "role": "member"
+    },
+    {
+      "name": "이종욱",
+      "party_name": "국민의힘",
+      "person_id": "i-jonguk-1965",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "개혁신당",
+      "person_id": "i-juyeong-1982",
+      "role": "member"
+    },
+    {
+      "name": "조정훈",
+      "party_name": "국민의힘",
+      "person_id": "jo-jeonghun-1972",
+      "role": "member"
+    },
+    {
+      "name": "진종오",
+      "party_name": "국민의힘",
+      "person_id": "jin-jongo-1979",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 국민의힘 11, 개혁신당 1, 더불어민주당 1"
+}

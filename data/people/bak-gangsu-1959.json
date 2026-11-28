@@ -1,0 +1,43 @@
+{
+  "id": "bak-gangsu-1959",
+  "name": "박강수",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100139591"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제20대 대통령인수위원회 국민통합위원회 자문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)자유한국당 마포구청장 후보 ",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "건국대학교 행정대학원 석사과정 행정학과 정책학전공 졸업(행정학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "18-042",
+  "assembly": 18,
+  "name": "선진정치경제포럼",
+  "field": "재정·경제",
+  "purpose": "한국경제의 선진화를 위한 정책연구를 주목적으로 함. 잠재성장률을 높이기 위한 다양한 정책(고령화, 저출산정책, 교육제도 개혁, 규제개혁, 감세정책, 개방화, 기술개발)과 미래 신성장산업의 육성을 위한 다양한 정책을 연구함. 이와 더불어 국가선진화를 위해 필수적인 사회안전망의 실효적 강화를 연구함.",
+  "members": [
+    {
+      "name": "나성린",
+      "party_name": "새누리당",
+      "person_id": "na-seongrin-1953",
+      "role": "representative"
+    },
+    {
+      "name": "배은희",
+      "party_name": "새누리당",
+      "person_id": "bae-eunhui-1959",
+      "role": "representative"
+    },
+    {
+      "name": "신지호",
+      "party_name": "새누리당",
+      "person_id": "sin-jiho-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동성",
+      "party_name": "새누리당",
+      "person_id": "gim-dongseong-1971",
+      "role": "member"
+    },
+    {
+      "name": "김성식",
+      "party_name": "무소속",
+      "person_id": "gim-seongsik-1958",
+      "role": "member"
+    },
+    {
+      "name": "김창수",
+      "party_name": "무소속",
+      "person_id": "gim-changsu-1955",
+      "role": "member"
+    },
+    {
+      "name": "김학용",
+      "party_name": "새누리당",
+      "person_id": "gim-hakyong-1961",
+      "role": "member"
+    },
+    {
+      "name": "박영아",
+      "party_name": "새누리당",
+      "person_id": "bak-yeonga-1960",
+      "role": "member"
+    },
+    {
+      "name": "원희목",
+      "party_name": "새누리당",
+      "person_id": "won-huimok-1954",
+      "role": "member"
+    },
+    {
+      "name": "유일호",
+      "party_name": "새누리당",
+      "person_id": "yu-ilho-1955",
+      "role": "member"
+    },
+    {
+      "name": "이두아",
+      "party_name": "새누리당",
+      "person_id": "i-dua-1971",
+      "role": "member"
+    },
+    {
+      "name": "이영애",
+      "party_name": "자유선진당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "이종구",
+      "party_name": "새누리당",
+      "person_id": "i-jonggu-1950",
+      "role": "member"
+    },
+    {
+      "name": "정의화",
+      "party_name": "새누리당",
+      "person_id": "jeong-uihwa-1948",
+      "role": "member"
+    },
+    {
+      "name": "홍정욱",
+      "party_name": "새누리당",
+      "person_id": "hong-jeonguk-1970",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새누리당 12, 무소속 2, 자유선진당 1"
+}

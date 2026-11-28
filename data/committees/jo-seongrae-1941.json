@@ -1,0 +1,46 @@
+{
+  "person_id": "jo-seongrae-1941",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-01-05"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법원장(이용훈)임명동의에관한인사청문특별위원회",
+      "from": "2005-09-01",
+      "to": "2005-09-14"
+    },
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2006-06-20",
+      "to": "2007-01-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2007-01-31",
+      "to": "2007-04-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2007-04-16",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

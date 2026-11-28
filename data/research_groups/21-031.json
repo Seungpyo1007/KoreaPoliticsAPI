@@ -1,0 +1,93 @@
+{
+  "id": "21-031",
+  "assembly": 21,
+  "name": "국회세계한인경제포럼",
+  "field": "경제·산업",
+  "purpose": "본 포럼은 4차 산업혁명기를 맞아 급격한 정보통신의 발전 등 지구촌이 하나가 되는 시기에 우리나라가 세계경제강국으로 발전해 가기 위해 전 세계에 거주하고 있는 750만 해외동포의 경제적 역량을 극대화함으로써 세계 속의 한민족 경제공영권 구축하고, 한민족이 경제, 문화 강국으로 도약하기 위한 인적 네트워크를 확립하며, 한인동포사회의 경제발전을 지원하고, 관련 정책을 연구, 실현함을 목적으로 함",
+  "members": [
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김병욱",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강득구",
+      "party_name": "더불어민주당",
+      "person_id": "gang-deukgu-1963",
+      "role": "member"
+    },
+    {
+      "name": "김두관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-dugwan-1959",
+      "role": "member"
+    },
+    {
+      "name": "김석기",
+      "party_name": "국민의힘",
+      "person_id": "gim-seokgi-1954",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "김회재",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hoejae-1962",
+      "role": "member"
+    },
+    {
+      "name": "문진석",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jinseok-1962",
+      "role": "member"
+    },
+    {
+      "name": "박진",
+      "party_name": "국민의힘",
+      "person_id": "bak-jin-1956",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "유동수",
+      "party_name": "더불어민주당",
+      "person_id": "yu-dongsu-1961",
+      "role": "member"
+    },
+    {
+      "name": "한무경",
+      "party_name": "국민의힘",
+      "person_id": "han-mugyeong-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 10, 국민의힘 3"
+}

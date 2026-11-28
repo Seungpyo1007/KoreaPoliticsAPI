@@ -1,0 +1,81 @@
+{
+  "id": "20-005",
+  "assembly": 20,
+  "name": "관광한국포럼",
+  "field": "문화·관광",
+  "purpose": "주변국과의 치열한 관광객 유치전쟁에서 대한민국의 관광정책 및 관광산업을 활성화하여 미래 먹거리와 새로운 일자리를 창출하고, 관광한국의 경쟁력 제고 방안을 마련하고자 함.",
+  "members": [
+    {
+      "name": "한선교",
+      "party_name": "미래한국당",
+      "person_id": "han-seongyo-1959",
+      "role": "representative"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "미래통합당",
+      "person_id": "i-heonseung-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강석호",
+      "party_name": "미래통합당",
+      "person_id": "gang-seokho-1955",
+      "role": "member"
+    },
+    {
+      "name": "곽상도",
+      "party_name": "미래통합당",
+      "person_id": "gwak-sangdo-1959",
+      "role": "member"
+    },
+    {
+      "name": "김영우",
+      "party_name": "미래통합당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "미래통합당",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "미래통합당",
+      "person_id": "yun-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "이은재",
+      "party_name": "미래통합당",
+      "person_id": "i-eunjae-1952",
+      "role": "member"
+    },
+    {
+      "name": "이철규",
+      "party_name": "미래통합당",
+      "person_id": "i-cheolgyu-1957",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "미래통합당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 미래통합당 9, 더불어민주당 1, 미래한국당 1"
+}

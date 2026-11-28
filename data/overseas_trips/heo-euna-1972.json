@@ -1,0 +1,27 @@
+{
+  "person_id": "heo-euna-1972",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한미동맹 및 재외동포 간담회",
+      "schedule": "2021. 9.22 ~ 9.26",
+      "from": "2021-09-22",
+      "to": "2021-09-26",
+      "destination": "미국",
+      "funded_by": "국민의힘(민간단체)",
+      "report": false,
+      "with": [
+        "정진석",
+        "김석기",
+        "서범수",
+        "조태용",
+        "태영호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

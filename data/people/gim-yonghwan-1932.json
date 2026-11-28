@@ -2,6 +2,9 @@
   "id": "gim-yonghwan-1932",
   "name": "김용환",
   "birth_year": 1932,
+  "name_hanja": "金龍煥",
+  "name_en": "Kim, Yong-hwan",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GTH3618V"
   },
@@ -85,7 +88,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

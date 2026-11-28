@@ -2,6 +2,9 @@
   "id": "hwang-hui-1967",
   "name": "황희",
   "birth_year": 1967,
+  "name_hanja": "黃熙",
+  "name_en": "HWANG HEE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0VU8517U",
     "nec_huboids": [
@@ -85,7 +88,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

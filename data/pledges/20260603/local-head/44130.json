@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/44130",
+  "candidate": {
+    "name": "장기수",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jang-gisu-1968",
+    "nec_huboid": "100155038"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-44130-01",
+      "title": "365일 시민이 행복한 일상",
+      "page": 1
+    },
+    {
+      "id": "l9-local-44130-02",
+      "title": "더 나은 천안 360도 균형발전",
+      "page": 2
+    },
+    {
+      "id": "l9-local-44130-03",
+      "title": "골목경제와 첨단산업 동행",
+      "page": 3
+    },
+    {
+      "id": "l9-local-44130-04",
+      "title": "요람에서 무덤까지 '생애주기별 맞춤복지'",
+      "page": 4
+    },
+    {
+      "id": "l9-local-44130-05",
+      "title": "시민 중심의 AI 행정",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4417/001_100155038_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청남도 천안시 당선인 장기수 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

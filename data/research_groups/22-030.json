@@ -1,0 +1,99 @@
+{
+  "id": "22-030",
+  "assembly": 22,
+  "name": "국회 외평포럼",
+  "field": "정치·행정",
+  "purpose": "남북한의 평화와 공동번영, 대한민국의 국제적 역할과 위상 강화를 위해 한반도를 주변 국가들과 평화적·협력적 체계를 구축하고 동북아, 아세안, 인도, 유라시아 대륙 국가들과의 교류협력 방안 연구",
+  "members": [
+    {
+      "name": "김준형",
+      "party_name": "조국혁신당",
+      "person_id": "gim-junhyeong-1963",
+      "role": "representative"
+    },
+    {
+      "name": "부승찬",
+      "party_name": "더불어민주당",
+      "person_id": "bu-seungchan-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강경숙",
+      "party_name": "조국혁신당",
+      "person_id": "gang-gyeongsuk-1967",
+      "role": "member"
+    },
+    {
+      "name": "고민정",
+      "party_name": "더불어민주당",
+      "person_id": "go-minjeong-1979",
+      "role": "member"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "김형연",
+      "party_name": "조국혁신당",
+      "person_id": "gim-hyeongyeon-1966",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "박은정",
+      "party_name": "조국혁신당",
+      "person_id": "bak-eunjeong-1972",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "이재강",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaegang-1962",
+      "role": "member"
+    },
+    {
+      "name": "이해민",
+      "party_name": "조국혁신당",
+      "person_id": "i-haemin-1973",
+      "role": "member"
+    },
+    {
+      "name": "정혜경",
+      "party_name": "진보당",
+      "person_id": "jeong-hyegyeong-1975",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 8, 조국혁신당 5, 진보당 1"
+}

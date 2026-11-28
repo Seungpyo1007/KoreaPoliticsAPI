@@ -1,0 +1,24 @@
+{
+  "person_id": "gim-seonghwan-1965",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "대만 신생에너지, 반도체 등 주요 경제분야 시찰 및 정책협의, 한-대만 이해 증진과 협력 방안 모색",
+      "schedule": "2023.4.18.~4.22.",
+      "from": "2023-04-18",
+      "to": "2023-04-22",
+      "destination": "대만",
+      "funded_by": "대만 정부",
+      "report": false,
+      "with": [
+        "김정호",
+        "양향자"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

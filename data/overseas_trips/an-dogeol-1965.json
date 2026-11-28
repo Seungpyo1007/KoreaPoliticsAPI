@@ -1,0 +1,20 @@
+{
+  "person_id": "an-dogeol-1965",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한-중앙아시아 정상회담 문화행사 협의 및 국제교류 협력강화 중동전쟁 관련 산업핵심 물자(암모니아, 요소 등) 확보 방안 협의 등",
+      "schedule": "2026. 4. 22. ~ 4. 25.",
+      "from": "2026-04-22",
+      "to": "2026-04-25",
+      "destination": "우즈베키스탄",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "person_id": "bak-jaeho-1959",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)공공경영연구원",
+      "position": "정책고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 20,
+      "organization": "일제 강제징용 희생자 유해봉환위원회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)대한민국 해양연맹",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)민주화추진협의회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2019-01-10"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)대한민국해양연맹",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)민주화추진위원회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 21,
+      "organization": "일제강제징용희생자유해봉환위원회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 21,
+      "organization": "(재)한중우호문화교류재단",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-09-30"
+    },
+    {
+      "assembly": 21,
+      "organization": "부산항일독립운동기념관 건립추진위원회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-09-30"
+    },
+    {
+      "assembly": 21,
+      "organization": "공공기관추가이전 부산시민운동본부",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-11-12"
+    },
+    {
+      "assembly": 21,
+      "organization": "대한불교조계종",
+      "position": "지도위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-11-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

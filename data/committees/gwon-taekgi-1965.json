@@ -1,0 +1,46 @@
+{
+  "person_id": "gwon-taekgi-1965",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "미국산쇠고기수입위생조건개정관련한·미기술협의의과정등실태규명국정조사특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-09-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국무총리(김태호) 임명동의에 관한 인사청문특별위원회",
+      "from": "2010-08-13",
+      "to": "2010-09-08"
+    },
+    {
+      "assembly": 18,
+      "committee": "민생대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-08-17"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

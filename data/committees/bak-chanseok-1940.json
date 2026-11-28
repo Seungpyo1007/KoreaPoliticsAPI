@@ -1,0 +1,70 @@
+{
+  "person_id": "bak-chanseok-1940",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2004-07-05",
+      "to": "2006-01-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "독도수호및일본의역사교과서왜곡",
+      "from": "2005-04-08",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-01-31",
+      "to": "2006-02-10"
+    },
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2006-02-10",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2011년대구세계육상선수권대회유치특별위원회",
+      "from": "2006-12-22",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "국제경기대회지원특별위원회",
+      "from": "2007-07-02",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

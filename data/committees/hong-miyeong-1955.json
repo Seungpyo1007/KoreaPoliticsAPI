@@ -1,0 +1,88 @@
+{
+  "person_id": "hong-miyeong-1955",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-07-05",
+      "to": "2005-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김영란)임명동의에관한인사청문특별위원회",
+      "from": "2004-07-30",
+      "to": "2004-08-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "일자리창출을위한특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "저출산및고령화사회대책특별위원회",
+      "from": "2005-06-20",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2005-07-28",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2006-06-20",
+      "to": "2007-09-11"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국무총리(한덕수)임명동의에관한인사청문특별위원회",
+      "from": "2007-03-20",
+      "to": "2007-04-02"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-08-29",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "감사원장(전윤철) 임명동의에 관한 인사청문특별위원회",
+      "from": "2007-10-22",
+      "to": "2007-11-07"
+    },
+    {
+      "assembly": 17,
+      "committee": "중앙선거관리위원회위원(유승삼,제갈융우)선출에관한인사청문특별위원회",
+      "from": "2008-02-19",
+      "to": "2008-02-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

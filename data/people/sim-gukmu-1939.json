@@ -2,6 +2,8 @@
   "id": "sim-gukmu-1939",
   "name": "심국무",
   "birth_year": 1939,
+  "name_hanja": "沈國茂",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "JYG7602C"
   },
@@ -98,7 +100,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

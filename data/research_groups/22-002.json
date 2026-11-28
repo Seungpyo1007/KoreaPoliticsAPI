@@ -1,0 +1,105 @@
+{
+  "id": "22-002",
+  "assembly": 22,
+  "name": "K-스포츠문화포럼",
+  "field": "사회·문화",
+  "purpose": "국민건강 증진을 위한 K-스포츠 문화 확산과 K-스포츠 산업 진흥을 통해 건강한 대한민국을 만들고 나아가 ‘스포츠복지국가’로 도약할 수 있는 제도적 기반 마련",
+  "members": [
+    {
+      "name": "임오경",
+      "party_name": "더불어민주당",
+      "person_id": "im-ogyeong-1971",
+      "role": "representative"
+    },
+    {
+      "name": "한민수",
+      "party_name": "더불어민주당",
+      "person_id": "han-minsu-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권성동",
+      "party_name": "국민의힘",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김남국",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namguk-1982",
+      "role": "member"
+    },
+    {
+      "name": "김현정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonjeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "민병덕",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdeok-1970",
+      "role": "member"
+    },
+    {
+      "name": "손명수",
+      "party_name": "더불어민주당",
+      "person_id": "son-myeongsu-1966",
+      "role": "member"
+    },
+    {
+      "name": "신영대",
+      "party_name": "더불어민주당",
+      "person_id": "sin-yeongdae-1968",
+      "role": "member"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이광재",
+      "party_name": "더불어민주당",
+      "person_id": "i-gwangjae-1965",
+      "role": "member"
+    },
+    {
+      "name": "이성윤",
+      "party_name": "더불어민주당",
+      "person_id": "i-seongyun-1962",
+      "role": "member"
+    },
+    {
+      "name": "이원택",
+      "party_name": "더불어민주당",
+      "person_id": "i-wontaek-1970",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    },
+    {
+      "name": "최기상",
+      "party_name": "더불어민주당",
+      "person_id": "choe-gisang-1969",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 더불어민주당 13, 국민의힘 2"
+}

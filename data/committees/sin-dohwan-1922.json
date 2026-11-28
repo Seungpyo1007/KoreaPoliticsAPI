@@ -1,0 +1,58 @@
+{
+  "person_id": "sin-dohwan-1922",
+  "memberships": [
+    {
+      "assembly": 4,
+      "committee": "외무위원회",
+      "from": "1958-06-17",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "외무위원회",
+      "from": "1958-09-09",
+      "to": "1960-05-03"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "문교공보위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "문교공보위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "문교공보위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 12,
+      "committee": "문교공보위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "문교공보위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

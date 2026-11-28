@@ -1,0 +1,99 @@
+{
+  "id": "16-023",
+  "assembly": 16,
+  "name": "국회스포츠정책포럼",
+  "field": "교육/문화",
+  "purpose": "스포츠 문화의 교류를 통한 국가간의 신뢰 및 우호증진, 남북간의 협력과 한반도의 평화증진 실현, 바람직한 스포츠 외교 방안의 연구, 현대사회에 적합한 스포츠 정책의 입안을 목적으로 한다",
+  "members": [
+    {
+      "name": "김운용",
+      "party_name": "새천년민주당",
+      "person_id": "gim-unyong-1931",
+      "role": "representative"
+    },
+    {
+      "name": "장광근",
+      "party_name": "한나라당",
+      "person_id": "jang-gwanggeun-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "구종태",
+      "party_name": "새천년민주당",
+      "person_id": "gu-jongtae-1934",
+      "role": "member"
+    },
+    {
+      "name": "김경재",
+      "party_name": "새천년민주당",
+      "person_id": "gim-gyeongjae-1942",
+      "role": "member"
+    },
+    {
+      "name": "김용학",
+      "party_name": "한나라당",
+      "person_id": "gim-yonghak-1956",
+      "role": "member"
+    },
+    {
+      "name": "양정규",
+      "party_name": "한나라당",
+      "person_id": "yang-jeonggyu-1933",
+      "role": "member"
+    },
+    {
+      "name": "이만섭",
+      "party_name": "새천년민주당",
+      "person_id": "i-manseop-1932",
+      "role": "member"
+    },
+    {
+      "name": "이용삼",
+      "party_name": "새천년민주당",
+      "person_id": "i-yongsam-1957",
+      "role": "member"
+    },
+    {
+      "name": "이윤수",
+      "party_name": "새천년민주당",
+      "person_id": "i-yunsu-1938",
+      "role": "member"
+    },
+    {
+      "name": "장재식",
+      "party_name": "새천년민주당",
+      "person_id": "jang-jaesik-1935",
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "한나라당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    },
+    {
+      "name": "최돈웅",
+      "party_name": "한나라당",
+      "person_id": "choe-donung-1935",
+      "role": "member"
+    },
+    {
+      "name": "최명헌",
+      "party_name": "새천년민주당",
+      "person_id": "choe-myeongheon-1929",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "열린우리당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새천년민주당 8, 한나라당 5, 열린우리당 1"
+}

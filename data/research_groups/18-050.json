@@ -1,0 +1,87 @@
+{
+  "id": "18-050",
+  "assembly": 18,
+  "name": "일치를위한정치포럼",
+  "field": "정치·행정",
+  "purpose": "당론과 정치적 입장이나 이해를 넘어 인류의 보편적 가치와 국익을 의정활동과 입법활동의 우선적 기준으로 삼으며, 인류의 보편적 형제애를 지향함과 동시에 화합과 상생을 이루기 위해 정당을 초월한 회원의원 간의 상호 이해와 협력을 확산시켜 국회 안에 새로운 정치문화를 이루는데 기여함",
+  "members": [
+    {
+      "name": "김성곤",
+      "party_name": "민주통합당",
+      "person_id": "gim-seonggon-1952",
+      "role": "representative"
+    },
+    {
+      "name": "원희룡",
+      "party_name": "새누리당",
+      "person_id": "won-huiryong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기갑",
+      "party_name": "통합진보당",
+      "person_id": "gang-gigap-1953",
+      "role": "member"
+    },
+    {
+      "name": "권선택",
+      "party_name": "자유선진당",
+      "person_id": "gwon-seontaek-1955",
+      "role": "member"
+    },
+    {
+      "name": "김낙성",
+      "party_name": "자유선진당",
+      "person_id": "gim-nakseong-1942",
+      "role": "member"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "민주통합당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "심대평",
+      "party_name": "자유선진당",
+      "person_id": "sim-daepyeong-1941",
+      "role": "member"
+    },
+    {
+      "name": "이명수",
+      "party_name": "자유선진당",
+      "person_id": "i-myeongsu-1955",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "새누리당",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "임영호",
+      "party_name": "자유선진당",
+      "person_id": "im-yeongho-1955",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "새누리당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정장선",
+      "party_name": "민주통합당",
+      "person_id": "jeong-jangseon-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 자유선진당 5, 민주통합당 3, 새누리당 3, 통합진보당 1"
+}

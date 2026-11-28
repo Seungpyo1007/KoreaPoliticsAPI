@@ -1,0 +1,93 @@
+{
+  "id": "18-014",
+  "assembly": 18,
+  "name": "국회인권포럼",
+  "field": "복지·노동·인권",
+  "purpose": "모든 인간은 타고난 존엄성과 나에게 양도할 수 없는 권리를 가지고 있다는 천부인권의 정신에 기초하여, 이 정신의 확립이야말로 인류의 ''삶의 질''을 개선하는 기초임을 인식하고, 인권현장의 목소리에 귀를 기울여 정책수립과 입법에 반영함으로써 국내외 인권의 보호와 증진에 이바지함",
+  "members": [
+    {
+      "name": "황우여",
+      "party_name": "새누리당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "홍일표",
+      "party_name": "새누리당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강용석",
+      "party_name": "무소속",
+      "person_id": "gang-yongseok-1969",
+      "role": "member"
+    },
+    {
+      "name": "김동성",
+      "party_name": "새누리당",
+      "person_id": "gim-dongseong-1971",
+      "role": "member"
+    },
+    {
+      "name": "김영선",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "박상은",
+      "party_name": "새누리당",
+      "person_id": "bak-sangeun-1949",
+      "role": "member"
+    },
+    {
+      "name": "송영선",
+      "party_name": "새누리당",
+      "person_id": "song-yeongseon-1953",
+      "role": "member"
+    },
+    {
+      "name": "유기준",
+      "party_name": "새누리당",
+      "person_id": "yu-gijun-1959",
+      "role": "member"
+    },
+    {
+      "name": "이정선",
+      "party_name": "새누리당",
+      "person_id": "i-jeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "임영호",
+      "party_name": "자유선진당",
+      "person_id": "im-yeongho-1955",
+      "role": "member"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "새누리당",
+      "person_id": "jang-yunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "무소속",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "새누리당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 10, 무소속 2, 자유선진당 1"
+}

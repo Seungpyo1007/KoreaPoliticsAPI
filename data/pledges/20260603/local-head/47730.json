@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47730",
+  "candidate": {
+    "name": "최유철",
+    "party_id": "gungminui-him",
+    "person_id": "choe-yucheol-1954",
+    "nec_huboid": "100159421"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47730-01",
+      "title": "AI기반 스마트경로당",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47730-02",
+      "title": "사회적 배려대상자 맞춤형 복지 강화",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47730-03",
+      "title": "AI 기반 미래농업 육성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47730-04",
+      "title": "스마트 항공물류 거점도시 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47730-05",
+      "title": "재생에너지 이익공유 모델 도입",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4719/001_100159421_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 의성군 당선인 최유철 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

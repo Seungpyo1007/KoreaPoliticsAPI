@@ -1,0 +1,23 @@
+{
+  "person_id": "cheon-junho-1971",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.15.~ 7.18.",
+      "from": "2025-07-15",
+      "to": "2025-07-18",
+      "destination": "프랑스",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "한병도"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,70 @@
+{
+  "person_id": "seo-hyeseok-1953",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2005-01-28",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2005-03-30",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김지형)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-01",
+      "to": "2005-11-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년평창동계올림픽유치특별위원회",
+      "from": "2006-04-12",
+      "to": "2007-07-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "한·미자유무역협정(FTA)체결대책특별위",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-02-01",
+      "to": "2007-03-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "국제경기대회지원특별위원회",
+      "from": "2007-07-02",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "서해안유류오염사고대책특별위원회",
+      "from": "2008-02-11",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "방송통신특별위원회",
+      "from": "2008-03-07",
+      "to": "2008-03-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

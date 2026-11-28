@@ -1,0 +1,81 @@
+{
+  "id": "22-033",
+  "assembly": 22,
+  "name": "국회 재난안전정책포럼",
+  "field": "정치·행정",
+  "purpose": "산업화·도시화, 급속한 기후변화 등으로 대형재난 등 각종 재난이 빈발하는 가운데 국가의 재난안전 예방·대비 및 관리역량 강화를 위한 국민안전 정책 및 법안 연구 추진",
+  "members": [
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "representative"
+    },
+    {
+      "name": "이종배",
+      "party_name": "국민의힘",
+      "person_id": "i-jongbae-1957",
+      "role": "representative"
+    },
+    {
+      "name": "정희용",
+      "party_name": "국민의힘",
+      "person_id": "jeong-huiyong-1976",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "김예지",
+      "party_name": "국민의힘",
+      "person_id": "gim-yeji-1980",
+      "role": "member"
+    },
+    {
+      "name": "김은혜",
+      "party_name": "국민의힘",
+      "person_id": "gim-eunhye-1971",
+      "role": "member"
+    },
+    {
+      "name": "김태규",
+      "party_name": "국민의힘",
+      "person_id": "gim-taegyu-1967",
+      "role": "member"
+    },
+    {
+      "name": "박성훈",
+      "party_name": "국민의힘",
+      "person_id": "bak-seonghun-1971",
+      "role": "member"
+    },
+    {
+      "name": "박용갑",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yonggap-1957",
+      "role": "member"
+    },
+    {
+      "name": "엄태영",
+      "party_name": "국민의힘",
+      "person_id": "eom-taeyeong-1958",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "국민의힘",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 9, 더불어민주당 2"
+}

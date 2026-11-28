@@ -1,0 +1,154 @@
+{
+  "person_id": "hong-ikpyo-1910",
+  "memberships": [
+    {
+      "assembly": 1,
+      "committee": "법제사법위원회",
+      "from": "1948-06-18",
+      "to": "1949-12-19"
+    },
+    {
+      "assembly": 1,
+      "committee": "교통체신위원회",
+      "from": "1949-12-21",
+      "to": "1950-05-30"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1950-07-28",
+      "to": "1951-03-08"
+    },
+    {
+      "assembly": 2,
+      "committee": "국방위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 4,
+      "committee": "농림위원회",
+      "from": "1958-09-09",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "농림위원회",
+      "from": "1959-10-14",
+      "to": null
+    },
+    {
+      "assembly": 5,
+      "committee": "내무위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1963-12-24",
+      "to": "1964-05-22"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1963-12-24",
+      "to": "1964-10-05"
+    },
+    {
+      "assembly": 6,
+      "committee": "농림위원회",
+      "from": "1964-10-05",
+      "to": "1964-10-19"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1964-10-19",
+      "to": "1964-11-23"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1964-11-23",
+      "to": "1964-12-01"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1964-12-01",
+      "to": "1965-11-25"
+    },
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1965-11-25",
+      "to": "1965-12-08"
+    },
+    {
+      "assembly": 6,
+      "committee": "교통체신위원회",
+      "from": "1965-12-09",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1965-12-09",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "정당법및선거관계법중개정법률안심사특별위원회",
+      "from": "1966-09-26",
+      "to": "1966-12-01"
+    },
+    {
+      "assembly": 8,
+      "committee": "국방위원회",
+      "from": "1971-07-28",
+      "to": "1971-12-20"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1971-12-20",
+      "to": "1972-01-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국방위원회",
+      "from": "1972-01-17",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-01-20",
+      "to": "1972-01-22"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

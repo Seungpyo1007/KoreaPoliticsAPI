@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/44230",
+  "candidate": {
+    "name": "백성현",
+    "party_id": "gungminui-him",
+    "person_id": "baek-seonghyeon-1960",
+    "nec_huboid": "100162268"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-44230-01",
+      "title": "국가방위산업 자립 경제도시 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-44230-02",
+      "title": "체류형 관광.문화도시 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-44230-03",
+      "title": "교육.청년.복지 통합도시 구축",
+      "page": 3
+    },
+    {
+      "id": "l9-local-44230-04",
+      "title": "스마트 농업. 역경제 활성화",
+      "page": 4
+    },
+    {
+      "id": "l9-local-44230-05",
+      "title": "안전.균형 발전 도시 인프라 구축",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4409/001_100162268_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청남도 논산시 당선인 백성현 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

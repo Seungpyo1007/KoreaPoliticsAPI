@@ -1,0 +1,70 @@
+{
+  "person_id": "bak-jaewan-1955",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2004-07-05",
+      "to": "2004-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2004-07-27",
+      "to": "2004-08-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2004-08-09",
+      "to": "2004-12-23"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-12-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "투명사회협약실천특별위원회",
+      "from": "2005-06-08",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국민연금제도개선특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2006-06-20",
+      "to": "2008-03-01"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2006-08-04"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,64 @@
+{
+  "person_id": "an-sangsu-1946-2",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-06-09",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2015-06-18",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2015-06-18",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 특별위원회",
+      "from": "2017-01-04",
+      "to": "2017-02-07"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2019-07-08"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

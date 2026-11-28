@@ -1,0 +1,40 @@
+{
+  "person_id": "yun-hudeok-1957",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.28.~ 7.30.",
+      "from": "2025-07-28",
+      "to": "2025-07-30",
+      "destination": "베트남",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "백혜련"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "관동대지진 조선인·중국인 학살 100주년 희생자 추모대회 참석",
+      "schedule": "2026. 8. 31. ~ 9. 1.",
+      "from": "2026-08-31",
+      "to": "2026-09-01",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김주영",
+        "윤건영",
+        "이용선",
+        "이학영",
+        "정혜경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

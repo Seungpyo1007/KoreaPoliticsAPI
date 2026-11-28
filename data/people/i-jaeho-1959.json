@@ -4,6 +4,8 @@
   "birth_year": 1959,
   "external_ids": {
     "nec_huboids": [
+      "100107048",
+      "100139252",
       "100163000"
     ]
   },
@@ -18,6 +20,38 @@
     },
     {
       "text": "(전) 민선6기 인천광역시 연수구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)인천광역시 연수구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)자유한국당 연수갑 당협위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제4대 연수구 구의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제5,6대 인천광역시 시의회의원",
       "from": null,
       "to": null,
       "source_urls": [

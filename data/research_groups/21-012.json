@@ -1,0 +1,75 @@
+{
+  "id": "21-012",
+  "assembly": 21,
+  "name": "국회 교육문화포럼",
+  "field": "사회·문화",
+  "purpose": "교육·문화 분야 연구활동을 통해 법·제도적 정책을 개발하고 관련 입법을 추진하며 이를 통해 교육·문화 발전에 기여하고자 함",
+  "members": [
+    {
+      "name": "김승원",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungwon-1969",
+      "role": "representative"
+    },
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "representative"
+    },
+    {
+      "name": "강민정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-minjeong-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "member"
+    },
+    {
+      "name": "배준영",
+      "party_name": "국민의힘",
+      "person_id": "bae-junyeong-1970",
+      "role": "member"
+    },
+    {
+      "name": "서동용",
+      "party_name": "더불어민주당",
+      "person_id": "seo-dongyong-1964",
+      "role": "member"
+    },
+    {
+      "name": "송재호",
+      "party_name": "더불어민주당",
+      "person_id": "song-jaeho-1960",
+      "role": "member"
+    },
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "임오경",
+      "party_name": "더불어민주당",
+      "person_id": "im-ogyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "홍기원",
+      "party_name": "더불어민주당",
+      "person_id": "hong-giwon-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 국민의힘 1"
+}

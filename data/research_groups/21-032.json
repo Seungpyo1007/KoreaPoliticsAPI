@@ -1,0 +1,105 @@
+{
+  "id": "21-032",
+  "assembly": 21,
+  "name": "국회수소경제포럼",
+  "field": "경제·산업",
+  "purpose": "4차산업혁명 시대에 수소경제를 미래 대한민국 성장동력으로 발돋움",
+  "members": [
+    {
+      "name": "이종배",
+      "party_name": "국민의힘",
+      "person_id": "i-jongbae-1957",
+      "role": "representative"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "representative"
+    },
+    {
+      "name": "김정재",
+      "party_name": "국민의힘",
+      "person_id": "gim-jeongjae-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이정문",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongmun-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "정태호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-taeho-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강병원",
+      "party_name": "더불어민주당",
+      "person_id": "gang-byeongwon-1971",
+      "role": "member"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김종민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jongmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "서동용",
+      "party_name": "더불어민주당",
+      "person_id": "seo-dongyong-1964",
+      "role": "member"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "양정숙",
+      "party_name": "무소속",
+      "person_id": "yang-jeongsuk-1965",
+      "role": "member"
+    },
+    {
+      "name": "윤창현",
+      "party_name": "국민의힘",
+      "person_id": "yun-changhyeon-1960",
+      "role": "member"
+    },
+    {
+      "name": "이상헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangheon-1954",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "국민의힘",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 더불어민주당 10, 국민의힘 4, 무소속 1"
+}

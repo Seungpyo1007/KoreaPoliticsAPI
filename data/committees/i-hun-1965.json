@@ -1,0 +1,70 @@
+{
+  "person_id": "i-hun-1965",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "국회상임위원회 위원정수에 관한 규칙 개정 특별위원회",
+      "from": "2016-06-13",
+      "to": "2016-06-13"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "민생경제 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "가습기살균제 사고 진상규명과 피해구제 및 재발방지 대책마련을 위한 국정조사특별위원회",
+      "from": "2016-07-15",
+      "to": "2016-10-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "에너지 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "공공부문 채용비리 의혹과 관련된 국정조사특별위원회",
+      "from": "2018-12-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-10-29",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

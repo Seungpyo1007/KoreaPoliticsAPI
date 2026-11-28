@@ -2,6 +2,12 @@
   "id": "jeon-jongdeok-1971",
   "name": "전종덕",
   "birth_year": 1971,
+  "links": {
+    "twitter": "https://twitter.com/jjd7877do",
+    "facebook": "https://web.facebook.com/jjd7877",
+    "youtube": "https://www.youtube.com/@jjd4090",
+    "blog": "https://blog.naver.com/jjdjinbo"
+  },
   "external_ids": {
     "assembly_mona_cd": "P8A4624C",
     "nec_huboids": [
@@ -40,7 +46,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

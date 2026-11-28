@@ -2,6 +2,11 @@
   "id": "jeong-jinuk-1964",
   "name": "정진욱",
   "birth_year": 1964,
+  "links": {
+    "facebook": "https://web.facebook.com/chungchinook/about/?id=100089680003518&amp;sk=about",
+    "youtube": "https://www.youtube.com/@user-ow6cv9bk3i",
+    "blog": "https://blog.naver.com/chungchinookofficial"
+  },
   "external_ids": {
     "assembly_mona_cd": "9HE7226N",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,87 @@
+{
+  "id": "18-034",
+  "assembly": 18,
+  "name": "빈곤퇴치연구포럼",
+  "field": "복지·노동·인권",
+  "purpose": "빈곤퇴치 정책에 관한 연구, 현장활동과 정책보고서 발간 등을 통해 현장밀착형 정책을 개발하고 이를 입법화하기 위함.",
+  "members": [
+    {
+      "name": "강명순",
+      "party_name": "새누리당",
+      "person_id": "gang-myeongsun-1952",
+      "role": "representative"
+    },
+    {
+      "name": "심재철",
+      "party_name": "새누리당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "representative"
+    },
+    {
+      "name": "손숙미",
+      "party_name": "새누리당",
+      "person_id": "son-sukmi-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "새누리당",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "김상희",
+      "party_name": "민주통합당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "김성회",
+      "party_name": "새누리당",
+      "person_id": "gim-seonghoe-1956",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "새누리당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "원희목",
+      "party_name": "새누리당",
+      "person_id": "won-huimok-1954",
+      "role": "member"
+    },
+    {
+      "name": "이애주",
+      "party_name": "새누리당",
+      "person_id": "i-aeju-1946",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "새누리당",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "민주통합당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "진수희",
+      "party_name": "새누리당",
+      "person_id": "jin-suhui-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 10, 민주통합당 2"
+}

@@ -2,6 +2,9 @@
   "id": "yeo-yeongguk-1964",
   "name": "여영국",
   "birth_year": 1964,
+  "name_hanja": "余永國",
+  "name_en": "Yeo young kug",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "B751170H",
     "nec_huboids": [
@@ -38,7 +41,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

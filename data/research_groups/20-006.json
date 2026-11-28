@@ -1,0 +1,117 @@
+{
+  "id": "20-006",
+  "assembly": 20,
+  "name": "국가혁신을위한연구모임",
+  "field": "정치·행정",
+  "purpose": "대한민국의 미래 발전을 위하여 국가의 전 영역에 요구되는 혁신 과제를 연구하고, 그 결과를 입법화하기 위해 노력하는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "정종섭",
+      "party_name": "미래통합당",
+      "person_id": "jeong-jongseop-1957",
+      "role": "representative"
+    },
+    {
+      "name": "강효상",
+      "party_name": "미래통합당",
+      "person_id": "gang-hyosang-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김규환",
+      "party_name": "미래통합당",
+      "person_id": "gim-gyuhwan-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "유민봉",
+      "party_name": "미래통합당",
+      "person_id": "yu-minbong-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "미래통합당",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "김성원",
+      "party_name": "미래통합당",
+      "person_id": "gim-seongwon-1973",
+      "role": "member"
+    },
+    {
+      "name": "김승희",
+      "party_name": "미래통합당",
+      "person_id": "gim-seunghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "문진국",
+      "party_name": "미래통합당",
+      "person_id": "mun-jinguk-1949",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "무소속",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "신보라",
+      "party_name": "미래통합당",
+      "person_id": "sin-bora-1983",
+      "role": "member"
+    },
+    {
+      "name": "유성엽",
+      "party_name": "대안신당",
+      "person_id": "yu-seongyeop-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤상직",
+      "party_name": "미래통합당",
+      "person_id": "yun-sangjik-1956",
+      "role": "member"
+    },
+    {
+      "name": "윤종필",
+      "party_name": "미래통합당",
+      "person_id": "yun-jongpil-1953",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "미래통합당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "전희경",
+      "party_name": "미래통합당",
+      "person_id": "jeon-huigyeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "정태옥",
+      "party_name": "미래통합당",
+      "person_id": "jeong-taeok-1961",
+      "role": "member"
+    },
+    {
+      "name": "함진규",
+      "party_name": "미래통합당",
+      "person_id": "ham-jingyu-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 미래통합당 15, 대안신당 1, 무소속 1"
+}

@@ -2,6 +2,9 @@
   "id": "gim-haksong-1952",
   "name": "김학송",
   "birth_year": 1952,
+  "name_hanja": "金鶴松",
+  "name_en": "KIM HAK SONG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "KDL4367Q"
   },
@@ -75,7 +78,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

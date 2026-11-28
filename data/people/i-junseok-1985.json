@@ -2,6 +2,10 @@
   "id": "i-junseok-1985",
   "name": "이준석",
   "birth_year": 1985,
+  "links": {
+    "youtube": "https://www.youtube.com/@dongtanman_Official",
+    "blog": "https://blog.naver.com/futurejslee"
+  },
   "external_ids": {
     "assembly_mona_cd": "QWL7778X",
     "nec_huboids": [
@@ -37,7 +41,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

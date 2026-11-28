@@ -2,6 +2,14 @@
   "id": "jeon-yonggi-1991",
   "name": "전용기",
   "birth_year": 1991,
+  "name_hanja": "田溶冀",
+  "name_en": "JEON YONGGI",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/jeun.younggi",
+    "youtube": "https://www.youtube.com/@braveplane",
+    "blog": "https://blog.naver.com/braveplane91"
+  },
   "external_ids": {
     "assembly_mona_cd": "TJW93720",
     "nec_huboids": [
@@ -61,7 +69,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

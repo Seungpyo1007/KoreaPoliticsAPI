@@ -1,0 +1,43 @@
+{
+  "id": "choe-myeonghyeon-1951",
+  "name": "최명현",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "100010710"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제천시기획담당관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)한나라당충북도당자문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "대원대학 토목과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

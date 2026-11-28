@@ -1,0 +1,30 @@
+{
+  "person_id": "gim-daesik-1962",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "2024 한-몽 미래전략포럼 참석",
+      "schedule": "2024.8.26.~8.29.",
+      "from": "2024-08-26",
+      "to": "2024-08-29",
+      "destination": "몽골",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "일본 리츠메이칸아시아 태평양대학교 APU 방문",
+      "schedule": "2024.9.12.~9.13.",
+      "from": "2024-09-12",
+      "to": "2024-09-13",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

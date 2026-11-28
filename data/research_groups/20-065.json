@@ -1,0 +1,123 @@
+{
+  "id": "20-065",
+  "assembly": 20,
+  "name": "한반도경제전략연구회",
+  "field": "통일·외교·안보",
+  "purpose": "한반도 통합과 번영을 위한 통일비전과 미래발전전략인 ‘한반도경제전략’의 추진을 위하여 구체적인 입법적·제도적·사회적 준비를 체계적으로 연구하는 것을 목적으로 한다.",
+  "members": [
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "박완주",
+      "party_name": "더불어민주당",
+      "person_id": "bak-wanju-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "member"
+    },
+    {
+      "name": "기동민",
+      "party_name": "더불어민주당",
+      "person_id": "gi-dongmin-1966",
+      "role": "member"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "김영진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongjin-1967",
+      "role": "member"
+    },
+    {
+      "name": "김영호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongho-1967",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "미래통합당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김종훈",
+      "party_name": "민중당",
+      "person_id": "gim-jonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "나경원",
+      "party_name": "미래통합당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "송갑석",
+      "party_name": "더불어민주당",
+      "person_id": "song-gapseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "member"
+    },
+    {
+      "name": "유은혜",
+      "party_name": "더불어민주당",
+      "person_id": "yu-eunhye-1962",
+      "role": "member"
+    },
+    {
+      "name": "이후삼",
+      "party_name": "더불어민주당",
+      "person_id": "i-husam-1969",
+      "role": "member"
+    },
+    {
+      "name": "정춘숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-chunsuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "추경호",
+      "party_name": "미래통합당",
+      "person_id": "chu-gyeongho-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 더불어민주당 14, 미래통합당 3, 민중당 1"
+}

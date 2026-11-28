@@ -2,11 +2,19 @@
   "id": "sin-jeonghun-1964",
   "name": "신정훈",
   "birth_year": 1964,
+  "name_hanja": "辛正勳",
+  "name_en": "SHIN JEONGHOON",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/newnaju21"
+  },
   "external_ids": {
     "assembly_mona_cd": "M7O7878U",
     "nec_huboids": [
       "100117960",
-      "100152309"
+      "100152309",
+      "10043116",
+      "10056592"
     ]
   },
   "career": [
@@ -41,6 +49,30 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "제5, 6대 전남도의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "자치와 분권 실현을 위한 전국연대 상임대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "제 5.6대 전남도의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -52,10 +84,20 @@
         "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4600&proportionalRepresentationCode=-1&townCode=-1&sggCityCode=-1&x=0&y=0",
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "고려대학교신문방송학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

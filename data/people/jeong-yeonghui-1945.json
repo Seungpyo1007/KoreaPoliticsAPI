@@ -2,6 +2,9 @@
   "id": "jeong-yeonghui-1945",
   "name": "정영희",
   "birth_year": 1945,
+  "name_hanja": "丁英姬",
+  "name_en": "Jung Young Hee",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "ZB494869"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

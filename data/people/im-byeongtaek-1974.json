@@ -4,6 +4,8 @@
   "birth_year": 1974,
   "external_ids": {
     "nec_huboids": [
+      "100126297",
+      "100147788",
       "100161693"
     ]
   },
@@ -18,6 +20,22 @@
     },
     {
       "text": "(전)노무현 대통령비서실 청와대 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)노무현대통령 청와대 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경기도의회의원",
       "from": null,
       "to": null,
       "source_urls": [

@@ -2,6 +2,10 @@
   "id": "bak-haecheol-1965",
   "name": "박해철",
   "birth_year": 1965,
+  "links": {
+    "facebook": "https://web.facebook.com/newansan0410/",
+    "blog": "https://blog.naver.com/new_ansan"
+  },
   "external_ids": {
     "assembly_mona_cd": "E2B3753X",
     "nec_huboids": [
@@ -37,7 +41,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

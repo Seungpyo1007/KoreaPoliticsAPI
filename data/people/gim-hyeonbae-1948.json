@@ -2,6 +2,9 @@
   "id": "gim-hyeonbae-1948",
   "name": "김현배",
   "birth_year": 1948,
+  "name_hanja": "金玄培",
+  "name_en": "Kim Hyun-bae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5BM4796J"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

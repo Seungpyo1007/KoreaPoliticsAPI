@@ -4,6 +4,7 @@
   "birth_year": 1965,
   "external_ids": {
     "nec_huboids": [
+      "100139786",
       "100163860"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전)국정기획자문위원회 전문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)수원시 제2부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)더불어민주당 정책위원회 부의장",
       "from": null,
       "to": null,
       "source_urls": [

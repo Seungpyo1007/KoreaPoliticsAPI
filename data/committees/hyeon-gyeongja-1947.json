@@ -1,0 +1,22 @@
+{
+  "person_id": "hyeon-gyeongja-1947",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1994-08-08",
+      "to": "1995-03-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

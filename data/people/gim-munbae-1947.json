@@ -1,0 +1,35 @@
+{
+  "id": "gim-munbae-1947",
+  "name": "김문배",
+  "birth_year": 1947,
+  "external_ids": {
+    "nec_huboids": [
+      "10042802"
+    ]
+  },
+  "career": [
+    {
+      "text": "충청북도 가정복지과장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "충북대학교행정대학원3년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

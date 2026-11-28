@@ -1,0 +1,22 @@
+{
+  "person_id": "ma-dalcheon-1929",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1978-01-06",
+      "to": "1978-02-07"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1978-02-07",
+      "to": "1979-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

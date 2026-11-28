@@ -1,0 +1,39 @@
+{
+  "person_id": "bak-suyeong-1964",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "對 EU 대통령 특사단 파견",
+      "schedule": "2022.6.5.~6.11.",
+      "from": "2022-06-05",
+      "to": "2022-06-11",
+      "destination": "벨기에, 프랑스",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "김기현",
+        "임이자",
+        "배현진"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "해외공무출장",
+      "schedule": "2026. 6. 7. ~ 6. 10.",
+      "from": "2026-06-07",
+      "to": "2026-06-10",
+      "destination": "대만",
+      "funded_by": "대만 정부",
+      "report": false,
+      "with": [
+        "김재원",
+        "곽상언"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

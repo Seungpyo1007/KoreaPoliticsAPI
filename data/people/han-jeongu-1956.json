@@ -1,0 +1,43 @@
+{
+  "id": "han-jeongu-1956",
+  "name": "한정우",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100126834"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)창녕군법원 조정위원회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)창녕행정발전 위원회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경남대학교 행정대학원 행정학석사 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,8 @@
   "id": "han-taeyeon-1916",
   "name": "한태연",
   "birth_year": 1916,
+  "name_hanja": "韓泰淵",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RU086118"
   },
@@ -59,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

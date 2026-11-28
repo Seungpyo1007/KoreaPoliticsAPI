@@ -63,9 +63,128 @@
       "proportional_seats": 2
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "한나라당",
+      "regions": {
+        "서울": 40,
+        "부산": 11,
+        "대구": 8,
+        "인천": 9,
+        "울산": 5,
+        "경기": 32,
+        "강원": 3,
+        "충북": 1,
+        "경북": 9,
+        "경남": 13
+      },
+      "proportional": 22,
+      "total": 153
+    },
+    {
+      "party_name": "통합민주당",
+      "regions": {
+        "서울": 7,
+        "부산": 1,
+        "인천": 2,
+        "광주": 7,
+        "대전": 1,
+        "경기": 17,
+        "강원": 2,
+        "충북": 6,
+        "충남": 1,
+        "전북": 9,
+        "전남": 9,
+        "경남": 1,
+        "제주": 3
+      },
+      "proportional": 15,
+      "total": 81
+    },
+    {
+      "party_name": "친박연대",
+      "regions": {
+        "부산": 1,
+        "대구": 3,
+        "경기": 1,
+        "경북": 1
+      },
+      "proportional": 8,
+      "total": 14
+    },
+    {
+      "party_name": "창조한국당",
+      "regions": {
+        "서울": 1
+      },
+      "proportional": 2,
+      "total": 3
+    },
+    {
+      "party_name": "자유선진당",
+      "regions": {
+        "대전": 5,
+        "충북": 1,
+        "충남": 8
+      },
+      "proportional": 4,
+      "total": 18
+    },
+    {
+      "party_name": "민주노동당",
+      "regions": {
+        "경남": 2
+      },
+      "proportional": 3,
+      "total": 5
+    },
+    {
+      "party_name": "무소속",
+      "regions": {
+        "부산": 5,
+        "대구": 1,
+        "인천": 1,
+        "광주": 1,
+        "울산": 1,
+        "경기": 1,
+        "강원": 3,
+        "충남": 1,
+        "전북": 2,
+        "전남": 3,
+        "경북": 5,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 25
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 48,
+        "부산": 18,
+        "대구": 12,
+        "인천": 12,
+        "광주": 8,
+        "대전": 6,
+        "울산": 6,
+        "경기": 51,
+        "강원": 8,
+        "충북": 8,
+        "충남": 10,
+        "전북": 11,
+        "전남": 12,
+        "경북": 15,
+        "경남": 17,
+        "제주": 3
+      },
+      "proportional": 54,
+      "total": 299
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

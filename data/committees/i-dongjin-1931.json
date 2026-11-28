@@ -1,0 +1,82 @@
+{
+  "person_id": "i-dongjin-1931",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "국방위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "국방위원회",
+      "from": "1965-12-22",
+      "to": "1967-05-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1981-04-14",
+      "to": "1982-04-20"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1982-04-20",
+      "to": "1982-04-30"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1982-04-30",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1983-04-14",
+      "to": "1983-08-30"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "양대부정선거조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "대전국제무역산업박람회지원특별위원회",
+      "from": "1990-11-20",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

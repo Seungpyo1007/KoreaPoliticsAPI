@@ -1,0 +1,43 @@
+{
+  "id": "jang-seokhyeon-1955",
+  "name": "장석현",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100103544"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)박근혜 대통령후보 중앙선대위 국민소통본부 희망네트워크 본부장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)새누리당 인천시당 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인하대학교 행정대학원 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

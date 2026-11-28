@@ -1,0 +1,75 @@
+{
+  "id": "20-010",
+  "assembly": 20,
+  "name": "국회교육희망포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "한국교육의 위기 극복을 위한 공교육 정상화 방안을 연구함. 아울러 새로운 교육체제의 지향과 방향성을 설정하고 구체적인 정책과제를 모색하고자 함.",
+  "members": [
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "representative"
+    },
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "representative"
+    },
+    {
+      "name": "박경미",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gyeongmi-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김병욱",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonguk-1965",
+      "role": "member"
+    },
+    {
+      "name": "손혜원",
+      "party_name": "무소속",
+      "person_id": "son-hyewon-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤소하",
+      "party_name": "정의당",
+      "person_id": "yun-soha-1961",
+      "role": "member"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "더불어민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "더불어민주당",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "전재수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jaesu-1971",
+      "role": "member"
+    },
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 무소속 1, 정의당 1"
+}

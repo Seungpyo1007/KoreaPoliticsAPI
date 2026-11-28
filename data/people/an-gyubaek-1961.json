@@ -2,6 +2,14 @@
   "id": "an-gyubaek-1961",
   "name": "안규백",
   "birth_year": 1961,
+  "name_hanja": "安圭伯",
+  "name_en": "AHN GYUBACK",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/agbhope",
+    "youtube": "https://www.youtube.com/user/intoan429",
+    "blog": "https://blog.naver.com/agbhope"
+  },
   "external_ids": {
     "assembly_mona_cd": "TST4507I",
     "nec_huboids": [
@@ -118,7 +126,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

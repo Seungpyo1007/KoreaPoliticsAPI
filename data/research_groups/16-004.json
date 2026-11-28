@@ -1,0 +1,111 @@
+{
+  "id": "16-004",
+  "assembly": 16,
+  "name": "갑오동학농민혁명연구회",
+  "field": "정치/행정",
+  "purpose": "국회차원에서 갑오동학농민혁명으로 희생된 애국선열들에 대한 사회적 편견을 바로잡아 명예회복은 물론 역사적 재평가를 위한 다양한 연구활동으로 후손들의 애국정신 함양에 이바지하고, 그 연구 성과를 통해 관련 입법 개정을 추진함으로써 희생자들과 그 유족들에게 법률적인 보상이나 혜택 등 예우가 이루어질 수 있도록 함.",
+  "members": [
+    {
+      "name": "윤철상",
+      "party_name": "새천년민주당",
+      "person_id": "yun-cheolsang-1952",
+      "role": "representative"
+    },
+    {
+      "name": "권오을",
+      "party_name": "한나라당",
+      "person_id": "gwon-oeul-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김덕배",
+      "party_name": "열린우리당",
+      "person_id": "gim-deokbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "김옥두",
+      "party_name": "새천년민주당",
+      "person_id": "gim-okdu-1938",
+      "role": "member"
+    },
+    {
+      "name": "김태식",
+      "party_name": "새천년민주당",
+      "person_id": "gim-taesik-1939",
+      "role": "member"
+    },
+    {
+      "name": "김홍일",
+      "party_name": "새천년민주당",
+      "person_id": "gim-hongil-1948",
+      "role": "member"
+    },
+    {
+      "name": "설송웅",
+      "party_name": "열린우리당",
+      "person_id": "seol-songung-1942",
+      "role": "member"
+    },
+    {
+      "name": "신계륜",
+      "party_name": "열린우리당",
+      "person_id": "sin-gyeryun-1954",
+      "role": "member"
+    },
+    {
+      "name": "이상배",
+      "party_name": "한나라당",
+      "person_id": "i-sangbae-1939",
+      "role": "member"
+    },
+    {
+      "name": "이훈평",
+      "party_name": "새천년민주당",
+      "person_id": "i-hunpyeong-1943",
+      "role": "member"
+    },
+    {
+      "name": "전갑길",
+      "party_name": "새천년민주당",
+      "person_id": "jeon-gapgil-1957",
+      "role": "member"
+    },
+    {
+      "name": "정균환",
+      "party_name": "새천년민주당",
+      "person_id": "jeong-gyunhwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "정동채",
+      "party_name": "열린우리당",
+      "person_id": "jeong-dongchae-1950",
+      "role": "member"
+    },
+    {
+      "name": "조순형",
+      "party_name": "새천년민주당",
+      "person_id": "jo-sunhyeong-1935",
+      "role": "member"
+    },
+    {
+      "name": "조재환",
+      "party_name": "새천년민주당",
+      "person_id": "jo-jaehwan-1949",
+      "role": "member"
+    },
+    {
+      "name": "함승희",
+      "party_name": "새천년민주당",
+      "person_id": "ham-seunghui-1951",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 새천년민주당 10, 열린우리당 4, 한나라당 2"
+}

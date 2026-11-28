@@ -1,0 +1,24 @@
+{
+  "person_id": "won-hyeyeong-1951",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)생활정치연구소",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2018-02-02"
+    },
+    {
+      "assembly": 20,
+      "organization": "(재)부천육영재단",
+      "position": "이사",
+      "decision": "사직권고",
+      "published_on": "2018-02-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

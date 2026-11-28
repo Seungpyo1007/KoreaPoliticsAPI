@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28290",
+  "candidate": {
+    "name": "김진규",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-jingyu-1966",
+    "nec_huboid": "100154634"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28290-01",
+      "title": "어디서나 빠르게, 교통혁명 검단",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28290-02",
+      "title": "다니고 싶은 학교, 배움이 충족되는 검단",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28290-03",
+      "title": "튼튼한 의료체계, 즐거운 문화복지 검단",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28290-04",
+      "title": "행정부터 환경까지 살기 좋은 검단",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28290-05",
+      "title": "청년사업가들이 이끌어가는 자족도시 검단",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2814/001_100154634_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 검단구 당선인 김진규 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

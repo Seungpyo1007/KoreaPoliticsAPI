@@ -1,0 +1,22 @@
+{
+  "person_id": "jang-changguk-1924",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1975-09-23",
+      "to": "1975-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gim-jinhong-1957",
+  "name": "김진홍",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100141827"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 제5대 동구의회 구의원(부의장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 제7, 8대 부산시의회 시의원(제8대 부의장, 원내대표)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동의대학교 행정대학원 부동산학과 졸업(행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

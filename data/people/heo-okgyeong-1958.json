@@ -1,0 +1,43 @@
+{
+  "id": "heo-okgyeong-1958",
+  "name": "허옥경",
+  "birth_year": 1958,
+  "external_ids": {
+    "nec_huboids": [
+      "10043045"
+    ]
+  },
+  "career": [
+    {
+      "text": "부산광역시정책개발실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부산정책개발포럼 공동회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "미국위스콘신대학교대학원5년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

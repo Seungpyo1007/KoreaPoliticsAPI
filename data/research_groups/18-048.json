@@ -1,0 +1,87 @@
+{
+  "id": "18-048",
+  "assembly": 18,
+  "name": "언론발전연구회",
+  "field": "문화·관광",
+  "purpose": "우리 언론의 질을 향상시키고 언론의 자율성과 독립성, 그리고 공공성을 제고하기 위하여 우리 언론계가 안고 있는 제반 문제점을 파악하고 그에 대한 개선 방안과 법적·제도적 대안을 연구하여 제시함으로써 언론발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "고흥길",
+      "party_name": "새누리당",
+      "person_id": "go-heunggil-1944",
+      "role": "representative"
+    },
+    {
+      "name": "류근찬",
+      "party_name": "자유선진당",
+      "person_id": "ryu-geunchan-1949",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김을동",
+      "party_name": "새누리당",
+      "person_id": "gim-euldong-1945",
+      "role": "member"
+    },
+    {
+      "name": "백성운",
+      "party_name": "새누리당",
+      "person_id": "baek-seongun-1949",
+      "role": "member"
+    },
+    {
+      "name": "손숙미",
+      "party_name": "새누리당",
+      "person_id": "son-sukmi-1954",
+      "role": "member"
+    },
+    {
+      "name": "안경률",
+      "party_name": "새누리당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "member"
+    },
+    {
+      "name": "이상득",
+      "party_name": "새누리당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "새누리당",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    },
+    {
+      "name": "진수희",
+      "party_name": "새누리당",
+      "person_id": "jin-suhui-1955",
+      "role": "member"
+    },
+    {
+      "name": "차명진",
+      "party_name": "새누리당",
+      "person_id": "cha-myeongjin-1959",
+      "role": "member"
+    },
+    {
+      "name": "최구식",
+      "party_name": "무소속",
+      "person_id": "choe-gusik-1960",
+      "role": "member"
+    },
+    {
+      "name": "홍사덕",
+      "party_name": "새누리당",
+      "person_id": "hong-sadeok-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 10, 무소속 1, 자유선진당 1"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "21-006",
+  "assembly": 21,
+  "name": "국부포럼",
+  "field": "정치·행정",
+  "purpose": "예산집행과 행정실무에 대한 풍부한 경험과 노하우를 갖춘 지방자치단체장 출신 국회의원들이 모여 국회의 본 기능을 실현하는 새로운 협치의 길을 모색하고자 함",
+  "members": [
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "representative"
+    },
+    {
+      "name": "엄태영",
+      "party_name": "국민의힘",
+      "person_id": "eom-taeyeong-1958",
+      "role": "representative"
+    },
+    {
+      "name": "양기대",
+      "party_name": "더불어민주당",
+      "person_id": "yang-gidae-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강대식",
+      "party_name": "국민의힘",
+      "person_id": "gang-daesik-1959",
+      "role": "member"
+    },
+    {
+      "name": "김영배",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongbae-1967",
+      "role": "member"
+    },
+    {
+      "name": "김철민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-cheolmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "박성민",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongmin-1959",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "이종배",
+      "party_name": "국민의힘",
+      "person_id": "i-jongbae-1957",
+      "role": "member"
+    },
+    {
+      "name": "임병헌",
+      "party_name": "국민의힘",
+      "person_id": "im-byeongheon-1953",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 6, 더불어민주당 5"
+}

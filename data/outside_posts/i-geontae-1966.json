@@ -1,0 +1,31 @@
+{
+  "person_id": "i-geontae-1966",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "(사)자연보호중앙연맹 경기도부천시협의회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "부천시지체장애인협회",
+      "position": "상임고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(재)한국교화복지재단",
+      "position": "운영고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-03-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

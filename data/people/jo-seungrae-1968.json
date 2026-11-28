@@ -2,6 +2,15 @@
   "id": "jo-seungrae-1968",
   "name": "조승래",
   "birth_year": 1968,
+  "name_hanja": "趙承來",
+  "name_en": "JO SEOUNGLAE",
+  "gender": "male",
+  "links": {
+    "twitter": "https://x.com/gasiri",
+    "facebook": "https://web.facebook.com/gasiri7",
+    "youtube": "https://www.youtube.com/gasiri7",
+    "blog": "https://blog.naver.com/yuseong0413"
+  },
   "external_ids": {
     "assembly_mona_cd": "FYI20317",
     "nec_huboids": [
@@ -78,7 +87,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

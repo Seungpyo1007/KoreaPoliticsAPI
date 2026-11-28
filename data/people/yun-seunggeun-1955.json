@@ -1,0 +1,43 @@
+{
+  "id": "yun-seunggeun-1955",
+  "name": "윤승근",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100115808"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제4대 강원도의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)새누리당 강원도당 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경동대학교 사회복지경영학부 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

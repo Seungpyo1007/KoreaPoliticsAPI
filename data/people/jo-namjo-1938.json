@@ -2,6 +2,9 @@
   "id": "jo-namjo-1938",
   "name": "조남조",
   "birth_year": 1938,
+  "name_hanja": "趙南照",
+  "name_en": "Cho, Nam-jo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "PFS1899I"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,43 @@
+{
+  "id": "i-hyoseon-1955",
+  "name": "이효선",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "10056462"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)경기도의회  광명역 활성화 대책특위 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)한나라당 경기도당 노동위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 정책대학원 도시 및 지방행정학과 2년 수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

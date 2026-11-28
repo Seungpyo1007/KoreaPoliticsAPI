@@ -1,0 +1,87 @@
+{
+  "id": "18-012",
+  "assembly": 18,
+  "name": "국회신성장산업포럼",
+  "field": "교육·과학기술",
+  "purpose": "반도체산업을 중심으로 하는 IT산업과 디스플레이, 플랜트, 부품소재산업 등의 경쟁력을 강화하고 미래전략산업과 관련한 고부가가치의 신산업 창출을 위한 활동을 전개하여 국민경쟁 활성화를 도모하고 국가경쟁력 향상에 기여하고자 함.",
+  "members": [
+    {
+      "name": "김진표",
+      "party_name": "민주통합당",
+      "person_id": "gim-jinpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "노영민",
+      "party_name": "민주통합당",
+      "person_id": "no-yeongmin-1957",
+      "role": "representative"
+    },
+    {
+      "name": "김창수",
+      "party_name": "무소속",
+      "person_id": "gim-changsu-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강봉균",
+      "party_name": "무소속",
+      "person_id": "gang-bonggyun-1943",
+      "role": "member"
+    },
+    {
+      "name": "김광림",
+      "party_name": "새누리당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "민주통합당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이강래",
+      "party_name": "민주통합당",
+      "person_id": "i-gangrae-1953",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "새누리당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이용희",
+      "party_name": "민주통합당",
+      "person_id": "i-yonghui-1931",
+      "role": "member"
+    },
+    {
+      "name": "전병헌",
+      "party_name": "민주통합당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "민주통합당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 무소속 2, 새누리당 2"
+}

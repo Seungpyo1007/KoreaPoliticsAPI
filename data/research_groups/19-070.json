@@ -1,0 +1,105 @@
+{
+  "id": "19-070",
+  "assembly": 19,
+  "name": "한국적제3의길",
+  "field": "복지·노동·인권",
+  "purpose": "사회주의의 경직성과 자본주의의 불평등을 극복하려는 새로운 경제 패러다임을 한국적 현실에 맞추어 제시하자는 취지로 정치적인 좌우이념의 물리적 타협이 아니라 사회 경제학적 관점에서의 변화를 모색하여 대한민국의 장래에 희망을 줄 수 있는 대안을 연구하고자 함.",
+  "members": [
+    {
+      "name": "박영선",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "representative"
+    },
+    {
+      "name": "김현미",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기식",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gisik-1966",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "민병두",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "서기호",
+      "party_name": "정의당",
+      "person_id": "seo-giho-1970",
+      "role": "member"
+    },
+    {
+      "name": "신경민",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeongmin-1953",
+      "role": "member"
+    },
+    {
+      "name": "우윤근",
+      "party_name": "더불어민주당",
+      "person_id": "u-yungeun-1957",
+      "role": "member"
+    },
+    {
+      "name": "유은혜",
+      "party_name": "더불어민주당",
+      "person_id": "yu-eunhye-1962",
+      "role": "member"
+    },
+    {
+      "name": "이목희",
+      "party_name": "더불어민주당",
+      "person_id": "i-mokhui-1953",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이한성",
+      "party_name": "새누리당",
+      "person_id": "i-hanseong-1957",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "무소속",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    },
+    {
+      "name": "홍종학",
+      "party_name": "더불어민주당",
+      "person_id": "hong-jonghak-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 더불어민주당 12, 무소속 1, 새누리당 1, 정의당 1"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "22-066",
+  "assembly": 22,
+  "name": "저출생·축소사회 대응 포럼",
+  "field": "사회·문화",
+  "purpose": "저출생·축소사회에 효과적으로 대응하기 위해 일·가정 양립을 위한 인프라 구축, 인구구조 변화 대응 및 삶의 질 개선방안 마련, 국가 책임 강화 등을 위한 입법 및 정책 마련을 위한 연구 목적",
+  "members": [
+    {
+      "name": "김정재",
+      "party_name": "국민의힘",
+      "person_id": "gim-jeongjae-1966",
+      "role": "representative"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "representative"
+    },
+    {
+      "name": "박상혁",
+      "party_name": "더불어민주당",
+      "person_id": "bak-sanghyeok-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박정하",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeongha-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeonghwan-1971",
+      "role": "member"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "백선희",
+      "party_name": "조국혁신당",
+      "person_id": "baek-seonhui-1968",
+      "role": "member"
+    },
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "member"
+    },
+    {
+      "name": "손솔",
+      "party_name": "진보당",
+      "person_id": "son-sol-1995",
+      "role": "member"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "member"
+    },
+    {
+      "name": "한준호",
+      "party_name": "더불어민주당",
+      "person_id": "han-junho-1974",
+      "role": "member"
+    },
+    {
+      "name": "홍기원",
+      "party_name": "더불어민주당",
+      "person_id": "hong-giwon-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 8, 국민의힘 2, 조국혁신당 1, 진보당 1"
+}

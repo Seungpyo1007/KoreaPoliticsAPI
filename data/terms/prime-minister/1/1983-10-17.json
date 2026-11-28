@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "jin-uijong-1921",
+  "party_id": null,
+  "starts_on": "1983-10-17",
+  "ends_on": "1985-02-18",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime32.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

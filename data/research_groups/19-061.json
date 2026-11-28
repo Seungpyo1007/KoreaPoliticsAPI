@@ -1,0 +1,75 @@
+{
+  "id": "19-061",
+  "assembly": 19,
+  "name": "지방3정(재정·행정·의정)발전연구회",
+  "field": "정치·행정",
+  "purpose": "지방 의정, 행정, 재정에 관한 정책 및 입법활동 단체로서 국회의원만이 아니라 지방자치 운영 및 정책결정자, 지방의회 구성원, 전문가 등이 함께 참여하여 지방의 경쟁력 향상과 지방자치의 창조적 발전을 선도적으로 견인해 나가는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "박기춘",
+      "party_name": "무소속",
+      "person_id": "bak-gichun-1956",
+      "role": "representative"
+    },
+    {
+      "name": "이윤석",
+      "party_name": "무소속",
+      "person_id": "i-yunseok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "김우남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "백재현",
+      "party_name": "더불어민주당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "부좌현",
+      "party_name": "국민의당",
+      "person_id": "bu-jwahyeon-1956",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "새누리당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "이우현",
+      "party_name": "새누리당",
+      "person_id": "i-uhyeon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "새누리당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "국민의당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 3, 새누리당 3, 국민의당 2, 무소속 2"
+}

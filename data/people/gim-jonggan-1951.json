@@ -1,0 +1,43 @@
+{
+  "id": "gim-jonggan-1951",
+  "name": "김종간",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "10056103"
+    ]
+  },
+  "career": [
+    {
+      "text": "김해향토문화연구소 소장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "제5대 경남도의회 내무환경위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "김해농업고등학교(현 김해생명과학고등학교) 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

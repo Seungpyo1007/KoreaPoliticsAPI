@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11440",
+  "candidate": {
+    "name": "유동균",
+    "party_id": "deobureo-minjudang",
+    "person_id": "yu-donggyun-1962",
+    "nec_huboid": "100154576"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11440-01",
+      "title": "AI로 똑똑한 행정, 안전은 미리미리 - 행정시스템·안전·도시관리 혁신",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11440-02",
+      "title": "사는 동네가 달라집니다. 주거환경·생활인프라 개선",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11440-03",
+      "title": "돌봄은 제도가 아니라 일상! 생애주기형 복지 실현",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11440-04",
+      "title": "공부도, 시작도 마포에서, 교육·청년 지원 강화",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11440-05",
+      "title": "사람이 모이고 다시 찾는 마포, 환경·관광도시 브랜드 구축",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1114/001_100154576_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 마포구 당선인 유동균 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

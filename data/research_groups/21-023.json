@@ -1,0 +1,75 @@
+{
+  "id": "21-023",
+  "assembly": 21,
+  "name": "국회 섬발전연구회",
+  "field": "정치·행정",
+  "purpose": "섬주민의 삶의 질 향상과 섬지역의 종합적인 발전",
+  "members": [
+    {
+      "name": "김원이",
+      "party_name": "더불어민주당",
+      "person_id": "gim-woni-1968",
+      "role": "representative"
+    },
+    {
+      "name": "윤영덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-yeongdeok-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김승남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungnam-1965",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "member"
+    },
+    {
+      "name": "송재호",
+      "party_name": "더불어민주당",
+      "person_id": "song-jaeho-1960",
+      "role": "member"
+    },
+    {
+      "name": "이달곤",
+      "party_name": "국민의힘",
+      "person_id": "i-dalgon-1953",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "주철현",
+      "party_name": "더불어민주당",
+      "person_id": "ju-cheolhyeon-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 국민의힘 1"
+}

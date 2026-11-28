@@ -1,0 +1,69 @@
+{
+  "id": "19-024",
+  "assembly": 19,
+  "name": "국회스마트컨버전스연구회",
+  "field": "문화·관광",
+  "purpose": "21세기 핵심 성장동력인 스마트 컨버전스 산업에 대한 연구를 통해 정책개발 및 입법화로 스마트 컨버전스 산업의 발전과 국가경쟁력 제고",
+  "members": [
+    {
+      "name": "심재철",
+      "party_name": "새누리당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "representative"
+    },
+    {
+      "name": "권성동",
+      "party_name": "새누리당",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "권은희",
+      "party_name": "무소속",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김정록",
+      "party_name": "새누리당",
+      "person_id": "gim-jeongrok-1951",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "더불어민주당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "신계륜",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeryun-1954",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "무소속",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "새누리당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "새누리당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 새누리당 5, 더불어민주당 2, 무소속 2"
+}

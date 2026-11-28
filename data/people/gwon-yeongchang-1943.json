@@ -1,0 +1,43 @@
+{
+  "id": "gwon-yeongchang-1943",
+  "name": "권영창",
+  "birth_year": 1943,
+  "external_ids": {
+    "nec_huboids": [
+      "10042668"
+    ]
+  },
+  "career": [
+    {
+      "text": "(합자)고려레미콘 대표사원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "영주연탄(주)대표이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동양대 정보대학원경영정보학과 2년6월졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

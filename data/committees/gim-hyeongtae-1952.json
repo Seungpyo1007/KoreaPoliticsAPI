@@ -1,0 +1,16 @@
+{
+  "person_id": "gim-hyeongtae-1952",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "국방위원회",
+      "from": "2012-07-09",
+      "to": "2013-07-25"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

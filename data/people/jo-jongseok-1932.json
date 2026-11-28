@@ -2,6 +2,9 @@
   "id": "jo-jongseok-1932",
   "name": "조종석",
   "birth_year": 1932,
+  "name_hanja": "趙鍾奭",
+  "name_en": "Cho, Jong-souk",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "MTA2810Z"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,9 +2,17 @@
   "id": "gim-gihyeon-1959",
   "name": "김기현",
   "birth_year": 1959,
+  "name_hanja": "金起炫",
+  "name_en": "KIM GIHYEON",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/eutface",
+    "youtube": "https://www.youtube.com/channel/UCHBN4fWr8xsqjg7MVKx8mDg?view_as=subscriber"
+  },
   "external_ids": {
     "assembly_mona_cd": "X7I4680R",
     "nec_huboids": [
+      "100114841",
       "100152691"
     ]
   },
@@ -81,6 +89,14 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)새누리당 정책위 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -119,7 +135,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

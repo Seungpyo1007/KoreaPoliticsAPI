@@ -1,0 +1,77 @@
+{
+  "id": "bak-ilho-1962",
+  "name": "박일호",
+  "birth_year": 1962,
+  "external_ids": {
+    "nec_huboids": [
+      "100104121",
+      "100132177",
+      "100148365"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)대통령비서실 행정관(부이사관)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)밀양시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 청와대 부이사관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 김앤장 법률사무소 고문",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영국 이스트앵글리아대학교 환경대학원졸업 환경경제학 박사.(2000.09-2003.04)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "영국 이스트앵글리아대학교 환경대학원 졸업(환경경제학 박사)(2000.9~2003.4)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "영국 이스트앵글리아대학교 환경대학원(2000.9.~2003.4.)졸업(환경경제학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jeong-hyeontae-1963",
+  "name": "정현태",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100020247"
+    ]
+  },
+  "career": [
+    {
+      "text": "청와대NSC행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "남해군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 사범대학 국어교육과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,25 @@
+{
+  "person_id": "gim-sanguk-1980",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "2025 EAF(East Asia Foundation) 한일고위급전략대화 참석",
+      "schedule": "2025. 8.24.~ 8.26.(의원별 상이)",
+      "from": "2025-08-24",
+      "to": "2025-08-26",
+      "destination": "일본",
+      "funded_by": "(재)동아시아재단",
+      "report": true,
+      "with": [
+        "김영배",
+        "이성권",
+        "최형두"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

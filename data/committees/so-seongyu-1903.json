@@ -1,0 +1,94 @@
+{
+  "person_id": "so-seongyu-1903",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "상공위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "상공위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "상공위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1953-02-04",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 2,
+      "committee": "상공위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "국회운영위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "국회운영위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 5,
+      "committee": "재정경제위원회",
+      "from": "1960-10-07",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "한일간조약과제협정비준동의안심사특별위원회",
+      "from": "1965-08-02",
+      "to": "1965-08-11"
+    },
+    {
+      "assembly": 6,
+      "committee": "정치테러사건진상조사특별위원회",
+      "from": "1965-10-15",
+      "to": "1966-11-18"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,9 @@
   "id": "min-taegu-1934",
   "name": "민태구",
   "birth_year": 1934,
+  "name_hanja": "閔泰求",
+  "name_en": "Min, Tae-koo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "K8S19484"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

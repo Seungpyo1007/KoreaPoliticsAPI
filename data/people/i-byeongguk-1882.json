@@ -2,6 +2,8 @@
   "id": "i-byeongguk-1882",
   "name": "이병국",
   "birth_year": 1882,
+  "name_hanja": "李炳國",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "T2D85501"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

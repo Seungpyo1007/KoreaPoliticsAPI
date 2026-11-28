@@ -2,6 +2,8 @@
   "id": "i-jonggeun-1907",
   "name": "이종근",
   "birth_year": 1907,
+  "name_hanja": "李鍾根",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "LHY4158Z"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

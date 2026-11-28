@@ -1,0 +1,81 @@
+{
+  "id": "17-015",
+  "assembly": 17,
+  "name": "국회문화예술연구회",
+  "field": "문화",
+  "purpose": "의원들의 직접적인 문화예술활동을 통한 구체적인 컨텐츠연구 및 정책적 지원을 통해 우리나라 문화컨텐츠시장을 확대하고, 급변하는 동북아시장에서 핵심적인 문화리더의 역할을 할 수 있도록 하기 위함.",
+  "members": [
+    {
+      "name": "이재오",
+      "party_name": "한나라당",
+      "person_id": "i-jaeo-1945",
+      "role": "representative"
+    },
+    {
+      "name": "이군현",
+      "party_name": "한나라당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기현",
+      "party_name": "한나라당",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "남경필",
+      "party_name": "한나라당",
+      "person_id": "nam-gyeongpil-1965",
+      "role": "member"
+    },
+    {
+      "name": "박성범",
+      "party_name": "무소속",
+      "person_id": "bak-seongbeom-1940",
+      "role": "member"
+    },
+    {
+      "name": "박진",
+      "party_name": "한나라당",
+      "person_id": "bak-jin-1956",
+      "role": "member"
+    },
+    {
+      "name": "손봉숙",
+      "party_name": "통합민주당",
+      "person_id": "son-bongsuk-1944",
+      "role": "member"
+    },
+    {
+      "name": "심재엽",
+      "party_name": "한나라당",
+      "person_id": "sim-jaeyeop-1946",
+      "role": "member"
+    },
+    {
+      "name": "이방호",
+      "party_name": "한나라당",
+      "person_id": "i-bangho-1945",
+      "role": "member"
+    },
+    {
+      "name": "임해규",
+      "party_name": "한나라당",
+      "person_id": "im-haegyu-1960",
+      "role": "member"
+    },
+    {
+      "name": "주성영",
+      "party_name": "한나라당",
+      "person_id": "ju-seongyeong-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 9, 무소속 1, 통합민주당 1"
+}

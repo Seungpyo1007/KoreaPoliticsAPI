@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26110",
+  "candidate": {
+    "name": "최진봉",
+    "party_id": "gungminui-him",
+    "person_id": "choe-jinbong-1955",
+    "nec_huboid": "100162254"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26110-01",
+      "title": "용두산공영주차장 부지 복합개발",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26110-02",
+      "title": "광복로·비프광장 품격있는 거리 디자인 사업 추진",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26110-03",
+      "title": "중구문화예술회관 건립",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26110-04",
+      "title": "유라리 바다누리길 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26110-05",
+      "title": "중구 일자리통합지원센터 운영",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2601/001_100162254_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 중구 당선인 최진봉 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

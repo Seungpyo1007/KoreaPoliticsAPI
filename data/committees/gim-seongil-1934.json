@@ -1,0 +1,40 @@
+{
+  "person_id": "gim-seongil-1934",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "통신과학기술위원회",
+      "from": "1996-07-08",
+      "to": "1997-07-04"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1997-07-04",
+      "to": "1997-07-05"
+    },
+    {
+      "assembly": 15,
+      "committee": "통신과학기술위원회",
+      "from": "1997-07-05",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "과학기술정보통신위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "과학기술정보통신위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

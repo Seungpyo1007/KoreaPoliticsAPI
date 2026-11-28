@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "no-jaebong-1936",
+  "party_id": null,
+  "starts_on": "1991-01-23",
+  "ends_on": "1991-05-23",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime44.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

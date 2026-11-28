@@ -1,0 +1,19 @@
+{
+  "office": "local-head/43760",
+  "person_id": "im-gaksu-1947",
+  "party_id": null,
+  "party_name": "무소속",
+  "starts_on": "2014-07-01",
+  "ends_on": "2016-11-25",
+  "how": "elected",
+  "election_id": "20140604",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.seoul.co.kr/news/society/2016/11/26/20161126009010",
+    "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02935606612849328"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "직 상실 확정(금고 이상 형)"
+}

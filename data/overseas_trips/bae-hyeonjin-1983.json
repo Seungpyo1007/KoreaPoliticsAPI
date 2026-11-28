@@ -1,0 +1,39 @@
+{
+  "person_id": "bae-hyeonjin-1983",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "對 EU 대통령 특사단 파견",
+      "schedule": "2022.6.5.~6.11.",
+      "from": "2022-06-05",
+      "to": "2022-06-11",
+      "destination": "벨기에, 프랑스",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "김기현",
+        "임이자",
+        "박수영"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "동북아 정세 변화에 대한 한일 간 의견 교환 및 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026.9.7.~9.9.(의원별 상이)",
+      "from": "2026-09-07",
+      "to": "2026-09-09",
+      "destination": "일본",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김영배",
+        "부승찬"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

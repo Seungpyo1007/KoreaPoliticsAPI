@@ -1,0 +1,44 @@
+{
+  "id": "gim-chungseop-1954",
+  "name": "김충섭",
+  "birth_year": 1954,
+  "external_ids": {
+    "nec_huboids": [
+      "100121256",
+      "100145138"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)구미시부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)김천시부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영진전문대학 행정과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

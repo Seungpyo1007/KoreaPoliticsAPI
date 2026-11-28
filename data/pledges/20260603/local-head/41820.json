@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41820",
+  "candidate": {
+    "name": "서태원",
+    "party_id": "gungminui-him",
+    "person_id": "seo-taewon-1964",
+    "nec_huboid": "100163623"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41820-01",
+      "title": "경기도 정원박람회 성공 개최와 자라섬 국가정원 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41820-02",
+      "title": "2025년 수해복구사업의 신속하고 차질 없는 추진",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41820-03",
+      "title": "가평군 공공의료기관 건립",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41820-04",
+      "title": "인재육성 기반 조성 및 장학지원 확대",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41820-05",
+      "title": "2026년 경기도생활체육대축전의 성공적 개최",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4144/001_100163623_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 가평군 당선인 서태원 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

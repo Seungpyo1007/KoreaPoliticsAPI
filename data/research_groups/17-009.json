@@ -1,0 +1,93 @@
+{
+  "id": "17-009",
+  "assembly": 17,
+  "name": "국회과학기술연구회",
+  "field": "과학기술",
+  "purpose": "국민들의 과학기술에 대한 인식을 제고하고, 과학기술의 발전을 위한 정책 수립과 함께 법적, 제도적 뒷받침에 기여하고자 함.",
+  "members": [
+    {
+      "name": "이원복",
+      "party_name": "무소속",
+      "person_id": "i-wonbok-1957",
+      "role": "representative"
+    },
+    {
+      "name": "서상기",
+      "party_name": "한나라당",
+      "person_id": "seo-sanggi-1946",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "한나라당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김덕룡",
+      "party_name": "한나라당",
+      "person_id": "gim-deokryong-1941",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "무소속",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "한나라당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "김학원",
+      "party_name": "한나라당",
+      "person_id": "gim-hakwon-1947",
+      "role": "member"
+    },
+    {
+      "name": "박희태",
+      "party_name": "한나라당",
+      "person_id": "bak-huitae-1938",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "무소속",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "한나라당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정진섭",
+      "party_name": "한나라당",
+      "person_id": "jeong-jinseop-1952",
+      "role": "member"
+    },
+    {
+      "name": "정형근",
+      "party_name": "한나라당",
+      "person_id": "jeong-hyeonggeun-1945",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "통합민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 9, 무소속 3, 통합민주당 1"
+}

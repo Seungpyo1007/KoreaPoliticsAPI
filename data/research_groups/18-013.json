@@ -1,0 +1,87 @@
+{
+  "id": "18-013",
+  "assembly": 18,
+  "name": "국회아동청소년미래포럼",
+  "field": "복지·노동·인권",
+  "purpose": "아동청소년이 주체적이고도 능동적인 민주시민으로 성장할 수 있는 미래지향적 정책을 만들고자 함",
+  "members": [
+    {
+      "name": "최영희",
+      "party_name": "민주통합당",
+      "person_id": "choe-yeonghui-1950",
+      "role": "representative"
+    },
+    {
+      "name": "곽정숙",
+      "party_name": "통합진보당",
+      "person_id": "gwak-jeongsuk-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재균",
+      "party_name": "무소속",
+      "person_id": "gim-jaegyun-1952",
+      "role": "member"
+    },
+    {
+      "name": "박우순",
+      "party_name": "민주통합당",
+      "person_id": "bak-usun-1950",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "민주통합당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "민주통합당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "민주통합당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "장병완",
+      "party_name": "민주통합당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "member"
+    },
+    {
+      "name": "조승수",
+      "party_name": "통합진보당",
+      "person_id": "jo-seungsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "새누리당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "민주통합당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "member"
+    },
+    {
+      "name": "홍희덕",
+      "party_name": "통합진보당",
+      "person_id": "hong-huideok-1949",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 7, 통합진보당 3, 무소속 1, 새누리당 1"
+}

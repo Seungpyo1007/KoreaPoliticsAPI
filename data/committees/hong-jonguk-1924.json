@@ -1,0 +1,64 @@
+{
+  "person_id": "hong-jonguk-1924",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "제24회서울올림픽대회지원특별위원회",
+      "from": "1983-04-23",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1983-11-12",
+      "to": "1983-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1986-11-06",
+      "to": "1986-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-08-10",
+      "to": "1987-08-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-10-05",
+      "to": "1987-10-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

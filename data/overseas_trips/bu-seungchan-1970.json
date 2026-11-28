@@ -1,0 +1,54 @@
+{
+  "person_id": "bu-seungchan-1970",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "2025 EAF 한중고위급협력대화 참석을 위한 중국 방문",
+      "schedule": "2025.6.30.~7.3.(의원별 상이)",
+      "from": "2025-06-30",
+      "to": "2025-07-03",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김건",
+        "김태호",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "캔버라 펠로우십 프로그램(Canberra Fellowships Program) 참석",
+      "schedule": "2026.3.7.~3.12.",
+      "from": "2026-03-07",
+      "to": "2026-03-12",
+      "destination": "호주(캔버라, 시드니)",
+      "funded_by": "호주정부",
+      "report": false,
+      "with": [
+        "박선원",
+        "이재정",
+        "홍기원"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "동북아 정세 변화에 대한 한일 간 의견 교환 및 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026.9.7.~9.9.(의원별 상이)",
+      "from": "2026-09-07",
+      "to": "2026-09-09",
+      "destination": "일본",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김영배",
+        "배현진"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,19 @@
+{
+  "office": "local-head/52740",
+  "person_id": "jang-jaeyeong-1945",
+  "party_id": null,
+  "party_name": "무소속",
+  "starts_on": "2002-12-19",
+  "ends_on": "2006-06-30",
+  "how": "by-election",
+  "election_id": "20021219",
+  "source_urls": [
+    "https://www.jangsu.go.kr/index.jangsu?menuCd=DOM_000000305001000000",
+    "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%9E%AC%EC%98%81_%281945%EB%85%84%29",
+    "https://ko.wikipedia.org/wiki/2002%EB%85%84%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%9E%AC%EB%B3%B4%EA%B6%90%EC%84%A0%EA%B1%B0",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "재보궐선거 당선. 공직선거법 제14조 제3항 단서에 따라 선거일을 시작일로 둠. 끝나는 날은 전임자의 남은 임기. 당선 출처가 하나뿐임"
+}

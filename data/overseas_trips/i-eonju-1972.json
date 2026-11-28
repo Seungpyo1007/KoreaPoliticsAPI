@@ -1,0 +1,40 @@
+{
+  "person_id": "i-eonju-1972",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "Trans-Pacific Dialouge 2025 초청",
+      "schedule": "2025.2.19.~2.26.(의원별 입출국일 상이)",
+      "from": "2025-02-19",
+      "to": "2025-02-26",
+      "destination": "미국",
+      "funded_by": "(재) 최종현학술원",
+      "report": true,
+      "with": [
+        "김건",
+        "최형두",
+        "위성락"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "스탠퍼드대 방문 및 주요 학계·산업계 인사 면담을 위한 미국 방문",
+      "schedule": "2025.10.7.~10.12.",
+      "from": "2025-10-07",
+      "to": "2025-10-12",
+      "destination": "미국",
+      "funded_by": "Hillwood, SFR(Stock Farm Road)",
+      "report": false,
+      "with": [
+        "김용민",
+        "김준혁",
+        "전용기"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

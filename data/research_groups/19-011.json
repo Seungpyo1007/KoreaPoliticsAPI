@@ -1,0 +1,87 @@
+{
+  "id": "19-011",
+  "assembly": 19,
+  "name": "국회기후변화포럼",
+  "field": "환경·에너지",
+  "purpose": "기후변화 정책 및 입법 거버넌스를 지향하며, 국회의원만이 아니라 정책결정자, 이해당사자, 전문가 등이 함께 참여하여 기후변화 대응을 위한 국가정책의 발전을 도모하고 범국민적인 실천을 증진하는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "김성곤",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonggon-1952",
+      "role": "representative"
+    },
+    {
+      "name": "진영",
+      "party_name": "더불어민주당",
+      "person_id": "jin-yeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김제남",
+      "party_name": "정의당",
+      "person_id": "gim-jenam-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongju-1964",
+      "role": "member"
+    },
+    {
+      "name": "김을동",
+      "party_name": "새누리당",
+      "person_id": "gim-euldong-1945",
+      "role": "member"
+    },
+    {
+      "name": "김정록",
+      "party_name": "새누리당",
+      "person_id": "gim-jeongrok-1951",
+      "role": "member"
+    },
+    {
+      "name": "김태흠",
+      "party_name": "새누리당",
+      "person_id": "gim-taeheum-1963",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "새누리당",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "이이재",
+      "party_name": "새누리당",
+      "person_id": "i-ijae-1959",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "새누리당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 6, 더불어민주당 5, 정의당 1"
+}

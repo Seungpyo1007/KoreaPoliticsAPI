@@ -2,13 +2,17 @@
   "id": "bak-sangbok-1934",
   "name": "박상복",
   "birth_year": 1934,
+  "name_hanja": "朴商福",
+  "name_en": "Park,Sang-Bok",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "T1A5618F"
   },
   "career": [],
   "education": [],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

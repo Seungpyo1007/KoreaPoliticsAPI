@@ -1,0 +1,190 @@
+{
+  "person_id": "gu-taehoe-1923",
+  "memberships": [
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1958-06-17",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1958-09-09",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1959-10-14",
+      "to": null
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1963-12-24",
+      "to": "1965-11-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "외무위원회",
+      "from": "1965-11-20",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1967-10-05",
+      "to": "1967-10-17"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1967-10-17",
+      "to": "1967-10-21"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1967-10-21",
+      "to": "1967-12-12"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1967-10-21",
+      "to": "1967-12-12"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-12-12",
+      "to": "1967-12-15"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1967-12-15",
+      "to": "1968-11-15"
+    },
+    {
+      "assembly": 7,
+      "committee": "외자도입특별국정감사특별위원회",
+      "from": "1968-07-04",
+      "to": "1968-09-17"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1968-11-15",
+      "to": "1968-11-18"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1968-11-18",
+      "to": "1968-12-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1968-12-03",
+      "to": "1969-06-24"
+    },
+    {
+      "assembly": 7,
+      "committee": "건설위원회",
+      "from": "1969-06-24",
+      "to": "1969-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1969-06-30",
+      "to": "1969-07-05"
+    },
+    {
+      "assembly": 7,
+      "committee": "건설위원회",
+      "from": "1969-07-05",
+      "to": "1969-07-10"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1969-07-10",
+      "to": "1969-08-20"
+    },
+    {
+      "assembly": 7,
+      "committee": "건설위원회",
+      "from": "1969-08-20",
+      "to": "1969-08-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1969-08-22",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "국방위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1969-11-26",
+      "to": "1970-09-26"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1971-07-28",
+      "to": "1971-10-22"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-10-22",
+      "to": "1971-10-28"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1971-10-28",
+      "to": "1971-10-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "보건사회위원회",
+      "from": "1971-10-29",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "경제과학위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "법제사법위원회",
+      "from": "1979-03-20",
+      "to": "1980-08-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

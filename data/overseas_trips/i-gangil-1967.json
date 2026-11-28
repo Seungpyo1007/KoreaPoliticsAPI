@@ -1,0 +1,37 @@
+{
+  "person_id": "i-gangil-1967",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "CLSA 세계 투자자 포럼 참석",
+      "schedule": "2025. 9. 8.~ 9.11.",
+      "from": "2025-09-08",
+      "to": "2025-09-11",
+      "destination": "홍콩",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "한국 글로벌보건 리더십 확대를 위한 아프리카 방문",
+      "schedule": "2025. 9.18.~ 9.24.",
+      "from": "2025-09-18",
+      "to": "2025-09-24",
+      "destination": "우간다",
+      "funded_by": "Malaria No More",
+      "report": false,
+      "with": [
+        "김태호",
+        "박홍배",
+        "백혜련",
+        "이재정",
+        "조정식"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "22-049",
+  "assembly": 22,
+  "name": "모빌리티포럼",
+  "field": "경제·산업",
+  "purpose": "산업전환기의 미래 모빌리티 산업의 경쟁력 제고를 위한 중장기 정책방향을 모색하고 관련 법률·정책 등의 기반마련 방안을 제시하여 모빌리티 산업을 미래 먹거리 및 일자리 창출의 원동력으로 육성함을 목적으로 함",
+  "members": [
+    {
+      "name": "권성동",
+      "party_name": "국민의힘",
+      "person_id": "gwon-seongdong-1960",
+      "role": "representative"
+    },
+    {
+      "name": "윤한홍",
+      "party_name": "국민의힘",
+      "person_id": "yun-hanhong-1962",
+      "role": "representative"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "representative"
+    },
+    {
+      "name": "배준영",
+      "party_name": "국민의힘",
+      "person_id": "bae-junyeong-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "member"
+    },
+    {
+      "name": "김남준",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namjun-1979",
+      "role": "member"
+    },
+    {
+      "name": "김의겸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-uigyeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "김재섭",
+      "party_name": "국민의힘",
+      "person_id": "gim-jaeseop-1987",
+      "role": "member"
+    },
+    {
+      "name": "서일준",
+      "party_name": "국민의힘",
+      "person_id": "seo-iljun-1965",
+      "role": "member"
+    },
+    {
+      "name": "신동욱",
+      "party_name": "국민의힘",
+      "person_id": "sin-donguk-1967",
+      "role": "member"
+    },
+    {
+      "name": "유상범",
+      "party_name": "국민의힘",
+      "person_id": "yu-sangbeom-1966",
+      "role": "member"
+    },
+    {
+      "name": "이상휘",
+      "party_name": "국민의힘",
+      "person_id": "i-sanghwi-1963",
+      "role": "member"
+    },
+    {
+      "name": "임문영",
+      "party_name": "더불어민주당",
+      "person_id": "im-munyeong-1966",
+      "role": "member"
+    },
+    {
+      "name": "임오경",
+      "party_name": "더불어민주당",
+      "person_id": "im-ogyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "조지연",
+      "party_name": "국민의힘",
+      "person_id": "jo-jiyeon-1987",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 국민의힘 10, 더불어민주당 7"
+}

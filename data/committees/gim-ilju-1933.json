@@ -1,0 +1,46 @@
+{
+  "person_id": "gim-ilju-1933",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "환경노동위원회",
+      "from": "1997-09-10",
+      "to": "1997-11-22"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1997-11-22",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "2002년월드컵등국제경기대회지원특별위원회",
+      "from": "1998-11-18",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "IMF환란원인규명과경제위기진상조사를위한국정조사특별위원회",
+      "from": "1999-01-16",
+      "to": "1999-01-18"
+    },
+    {
+      "assembly": 15,
+      "committee": "한국조폐공사파업유도진상조사를위한국정조사특별위원회",
+      "from": "1999-07-30",
+      "to": "1999-08-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,51 @@
+{
+  "person_id": "an-cheolsu-1962",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "주요 국제보건 다자기구의 에티오피아 보건사업 현장 방문을 통한 공적개발원조 효과에 대한 이해 제고 및 국제보건협력 방안 모색",
+      "schedule": "2023.10.31.~11. 5.",
+      "from": "2023-10-31",
+      "to": "2023-11-05",
+      "destination": "에티오피아",
+      "funded_by": "오픈필란트로피(외국의공공. 민간기관 등)",
+      "report": false,
+      "with": [
+        "윤호중",
+        "이재정",
+        "이용선",
+        "최형두"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "고도제한완화 관련 국제민간항공기구(IACO) 방문",
+      "schedule": "2024.9.13.~9.18.",
+      "from": "2024-09-13",
+      "to": "2024-09-18",
+      "destination": "캐나다",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "국제보건에서 한국의 리더십 확대를 위한 영국과 제네바 국제보건 기구 방문",
+      "schedule": "2025.2.23~3.1.",
+      "from": "2025-02-23",
+      "to": "2025-03-01",
+      "destination": "영국, 스위스",
+      "funded_by": "Open Philanthropy",
+      "report": false,
+      "with": [
+        "이재정",
+        "조정식",
+        "김태호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28125",
+  "candidate": {
+    "name": "김찬진",
+    "party_id": "gungminui-him",
+    "person_id": "gim-chanjin-1967",
+    "nec_huboid": "100162900"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28125-01",
+      "title": "원도심 재생 및 도시 활력 제고",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28125-02",
+      "title": "지역경제 성장 동력 확보",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28125-03",
+      "title": "글로벌 교육 인프라 구축 및 경쟁력 있는 인재 양성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28125-04",
+      "title": "사통팔달 교통망 구축",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28125-05",
+      "title": "제물포구 역사·문화·관광 자원 통합 및 브랜드화",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2812/001_100162900_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 제물포구 당선인 김찬진 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

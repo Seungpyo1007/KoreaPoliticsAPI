@@ -1,0 +1,47 @@
+{
+  "person_id": "bok-giwang-1968",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "신재생 에너지 발전 사업현황 조사를 위한 방문",
+      "schedule": "2026.3.4.~3.12.",
+      "from": "2026-03-04",
+      "to": "2026-03-12",
+      "destination": "칠레",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "캄코시티 현안해결을 위한 (캄)국토부 장관 등 고위급 업무협의",
+      "schedule": "2026. 7. 18.~ 7. 22.",
+      "from": "2026-07-18",
+      "to": "2026-07-22",
+      "destination": "캄보디아",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "강준현"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "베트남 북남 고속철도사업 수주를 위한 (베)국회의장 등고위급 업무 협의",
+      "schedule": "2026. 10. 29.~ 11. 3.",
+      "from": "2026-10-29",
+      "to": "2026-11-03",
+      "destination": "베트남(하노이)",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "손명수",
+        "권영진"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,9 @@
   "id": "choe-huijun-1936",
   "name": "최희준",
   "birth_year": 1936,
+  "name_hanja": "崔喜準",
+  "name_en": "Choi, He-joon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DMN9743E"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

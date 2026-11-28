@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41130",
+  "candidate": {
+    "name": "신상진",
+    "party_id": "gungminui-him",
+    "person_id": "sin-sangjin-1956",
+    "nec_huboid": "100163411"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41130-01",
+      "title": "재건축·재개발 직접 지원 2조 원 및 10조 원 기금 조성 지원",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41130-02",
+      "title": "성남 글로벌 첨단산업 다이아몬드형 벨트 완성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41130-03",
+      "title": "청년 기초자산 쌓기 5종 세트(청년 미래 희망 프로젝트)",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41130-04",
+      "title": "존엄한 죽음을 맞이하는 성남형 「내집 생애말기 케어」및 무료접종 확대",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41130-05",
+      "title": "지하철 사각지대 해소 및 철도망 확충",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4106/001_100163411_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 성남시 당선인 신상진 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "yu-changsik-1953",
+  "name": "유창식",
+  "birth_year": 1953,
+  "external_ids": {
+    "nec_huboids": [
+      "10056498"
+    ]
+  },
+  "career": [
+    {
+      "text": "정선군남면장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "강원도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "정선농업고등학교 졸업(현 정선정보공업고등학교)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

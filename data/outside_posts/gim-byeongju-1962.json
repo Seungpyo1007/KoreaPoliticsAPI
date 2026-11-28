@@ -1,0 +1,17 @@
+{
+  "person_id": "gim-byeongju-1962",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "대통령비서실",
+      "position": "국방정책특별보좌관",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-11-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

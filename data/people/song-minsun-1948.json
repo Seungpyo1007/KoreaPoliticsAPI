@@ -2,6 +2,9 @@
   "id": "song-minsun-1948",
   "name": "송민순",
   "birth_year": 1948,
+  "name_hanja": "宋旻淳",
+  "name_en": "Song Min-soon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "A1M4510O"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

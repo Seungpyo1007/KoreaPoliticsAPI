@@ -2,6 +2,8 @@
   "id": "seo-seongdal-1892",
   "name": "서성달",
   "birth_year": 1892,
+  "name_hanja": "徐成達",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RDA3916Z"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

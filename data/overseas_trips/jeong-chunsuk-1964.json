@@ -1,0 +1,43 @@
+{
+  "person_id": "jeong-chunsuk-1964",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "필리핀 여성 정책 현황 파악 및 성평등 정책 공유 등",
+      "schedule": "2022.9.11.~9.15.",
+      "from": "2022-09-11",
+      "to": "2022-09-15",
+      "destination": "필리핀",
+      "funded_by": "더불어민주당(정당)",
+      "report": false,
+      "with": [
+        "이수진"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한국-방글라데시 보건의료분야 국제협력 강화를 위한 다카 방문",
+      "schedule": "2022.10.31~11.5.",
+      "from": "2022-10-31",
+      "to": "2022-11-05",
+      "destination": "방글라데시 다카",
+      "funded_by": "국회국제보건의료포럼(국회소관법인)",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "콘라드 아테나우의 재단 Asian Women Parliamentarian Caucus Meeting 참석/\n싱가포르 국민연금 기금 운용 본부 방문",
+      "schedule": "2022.11.23.~11.26.",
+      "from": "2022-11-23",
+      "to": "2022-11-26",
+      "destination": "싱가포르",
+      "funded_by": "콘라드 아데나우어 재단(외국의 민간기관)",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

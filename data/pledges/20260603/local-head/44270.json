@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/44270",
+  "candidate": {
+    "name": "김기재",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-gijae-1974",
+    "nec_huboid": "100154262"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-44270-01",
+      "title": "제2서해대교 국가계획 반영 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-44270-02",
+      "title": "군부대 이전 및 미래복합거점 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-44270-03",
+      "title": "해양경찰인재개발원 조기 완공",
+      "page": 3
+    },
+    {
+      "id": "l9-local-44270-04",
+      "title": "당진형 24시간 소아청소년 진료 및 돌봄 체계 구축",
+      "page": 4
+    },
+    {
+      "id": "l9-local-44270-05",
+      "title": "당진 생태호수공원 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4416/001_100154262_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청남도 당진시 당선인 김기재 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

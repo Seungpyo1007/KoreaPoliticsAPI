@@ -1,0 +1,75 @@
+{
+  "id": "19-062",
+  "assembly": 19,
+  "name": "지방자치발전연구회",
+  "field": "정치·행정",
+  "purpose": "한국 지방자치발전을 효율적으로 도모함은 물론 국회차원에서 중앙과 지방이 상생할 수 있는 정책대안 모색",
+  "members": [
+    {
+      "name": "김재경",
+      "party_name": "새누리당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "representative"
+    },
+    {
+      "name": "강기윤",
+      "party_name": "새누리당",
+      "person_id": "gang-giyun-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권성동",
+      "party_name": "새누리당",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김태호",
+      "party_name": "새누리당",
+      "person_id": "gim-taeho-1962",
+      "role": "member"
+    },
+    {
+      "name": "김태흠",
+      "party_name": "새누리당",
+      "person_id": "gim-taeheum-1963",
+      "role": "member"
+    },
+    {
+      "name": "노영민",
+      "party_name": "더불어민주당",
+      "person_id": "no-yeongmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "이철우",
+      "party_name": "새누리당",
+      "person_id": "i-cheolu-1955",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "무소속",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "국민의당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "주영순",
+      "party_name": "새누리당",
+      "person_id": "ju-yeongsun-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 새누리당 7, 국민의당 1, 더불어민주당 1, 무소속 1"
+}

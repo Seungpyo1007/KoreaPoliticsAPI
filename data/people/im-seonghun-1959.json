@@ -1,0 +1,43 @@
+{
+  "id": "im-seonghun-1959",
+  "name": "임성훈",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100011991"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)경기도벤처협회 초대 및 2대 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(주)바텍 창업주 및 대표이사(2006년 코스닥 상장)(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 대학원 제어계측공학과 졸업(공학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

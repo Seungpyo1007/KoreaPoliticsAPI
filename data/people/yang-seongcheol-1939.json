@@ -2,6 +2,9 @@
   "id": "yang-seongcheol-1939",
   "name": "양성철",
   "birth_year": 1939,
+  "name_hanja": "梁性喆",
+  "name_en": "Yang, Sung-chul",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "M2Y3879A"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

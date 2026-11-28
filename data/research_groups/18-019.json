@@ -1,0 +1,99 @@
+{
+  "id": "18-019",
+  "assembly": 18,
+  "name": "남해안시대를위한의원연구모임",
+  "field": "재정·경제",
+  "purpose": "태평양을 향해 나아가는 전진기지로서의 역동성과 진정한 국토균형발전을 위하고 천혜의 남해안을 세계적인 명소로 만들어 남해안 시대의 새로운 개막을 모색하고자 함.",
+  "members": [
+    {
+      "name": "정의화",
+      "party_name": "새누리당",
+      "person_id": "jeong-uihwa-1948",
+      "role": "representative"
+    },
+    {
+      "name": "윤영",
+      "party_name": "새누리당",
+      "person_id": "yun-yeong-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "주승용",
+      "party_name": "민주통합당",
+      "person_id": "ju-seungyong-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김선동",
+      "party_name": "통합진보당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "민주통합당",
+      "person_id": "gim-seonggon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김영록",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeongrok-1955",
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "새누리당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "나성린",
+      "party_name": "새누리당",
+      "person_id": "na-seongrin-1953",
+      "role": "member"
+    },
+    {
+      "name": "박희태",
+      "party_name": "무소속",
+      "person_id": "bak-huitae-1938",
+      "role": "member"
+    },
+    {
+      "name": "송광호",
+      "party_name": "새누리당",
+      "person_id": "song-gwangho-1942",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "새누리당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "이군현",
+      "party_name": "새누리당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이종구",
+      "party_name": "새누리당",
+      "person_id": "i-jonggu-1950",
+      "role": "member"
+    },
+    {
+      "name": "조진래",
+      "party_name": "새누리당",
+      "person_id": "jo-jinrae-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 9, 민주통합당 3, 무소속 1, 통합진보당 1"
+}

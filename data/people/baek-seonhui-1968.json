@@ -2,6 +2,11 @@
   "id": "baek-seonhui-1968",
   "name": "백선희",
   "birth_year": 1968,
+  "links": {
+    "facebook": "https://web.facebook.com/61557198895863",
+    "youtube": "https://www.youtube.com/channel/UCt1IvxeGu1fgIm6Hk6myOOA",
+    "blog": "https://blog.naver.com/sunny100_"
+  },
   "external_ids": {
     "assembly_mona_cd": "YN160848",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

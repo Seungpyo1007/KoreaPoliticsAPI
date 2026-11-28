@@ -2,6 +2,9 @@
   "id": "gim-unam-1955",
   "name": "김우남",
   "birth_year": 1955,
+  "name_hanja": "金宇南",
+  "name_en": "KIM Woo Nam",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "N3Q3468A"
   },
@@ -74,7 +77,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

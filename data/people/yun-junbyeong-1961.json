@@ -2,6 +2,14 @@
   "id": "yun-junbyeong-1961",
   "name": "윤준병",
   "birth_year": 1961,
+  "name_hanja": "尹準炳",
+  "name_en": "YOON JOONBYEONG",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/joonbyeong.yoon",
+    "youtube": "https://www.youtube.com/https://www.youtube.com/@yjb_theminjoo",
+    "blog": "https://blog.naver.com/https://blog.naver.com/jb870053"
+  },
   "external_ids": {
     "assembly_mona_cd": "JC14718Q",
     "nec_huboids": [
@@ -54,7 +62,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

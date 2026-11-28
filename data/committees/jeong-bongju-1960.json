@@ -1,0 +1,46 @@
+{
+  "person_id": "jeong-bongju-1960",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국무총리(이해찬)임명동의에관한인사청문특별위원회",
+      "from": "2004-06-12",
+      "to": "2004-06-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2006-06-20",
+      "to": "2007-09-14"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2007-09-14",
+      "to": "2008-05-02"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2008-05-02",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

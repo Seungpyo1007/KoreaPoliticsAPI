@@ -1,0 +1,43 @@
+{
+  "id": "seong-baekyeong-1951",
+  "name": "성백영",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "100012637"
+    ]
+  },
+  "career": [
+    {
+      "text": "전)대한주택공사 감사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현)충주대학교 석좌교수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중화민국(대만) 국립정치대학 대학원 졸업(법학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

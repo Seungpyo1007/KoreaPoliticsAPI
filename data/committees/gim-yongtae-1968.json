@@ -1,0 +1,112 @@
+{
+  "person_id": "gim-yongtae-1968",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "미국산쇠고기수입위생조건개정관련한·미기술협의의과정등실태규명국정조사특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-09-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2008-08-26",
+      "to": "2009-06-08"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "규제개혁특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2010-06-08",
+      "to": "2011-05-23"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(양건)임명동의에 관한 인사청문특별위원회",
+      "from": "2011-02-22",
+      "to": "2011-03-10"
+    },
+    {
+      "assembly": 18,
+      "committee": "공항·발전소·액화천연가스인수기지주변대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-06-15",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "장애인에 대한 성폭력 등 인권침해 방지대책특별위원회",
+      "from": "2012-03-26",
+      "to": "2012-04-24"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "사법제도개혁 특별위원회",
+      "from": "2013-04-08",
+      "to": "2013-06-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2013-08-06",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국무총리(이낙연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-05-16",
+      "to": "2017-05-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

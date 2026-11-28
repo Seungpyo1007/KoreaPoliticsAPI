@@ -1,0 +1,93 @@
+{
+  "id": "17-052",
+  "assembly": 17,
+  "name": "장애아이WeCan",
+  "field": "사회/복지",
+  "purpose": "장애아이들에 대한 사회차별을 해소하고 인권을 개선하는데 목적을 둠.",
+  "members": [
+    {
+      "name": "나경원",
+      "party_name": "한나라당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "한선교",
+      "party_name": "무소속",
+      "person_id": "han-seongyo-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "한나라당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "무소속",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김영춘",
+      "party_name": "창조한국당",
+      "person_id": "gim-yeongchun-1962",
+      "role": "member"
+    },
+    {
+      "name": "김희선",
+      "party_name": "통합민주당",
+      "person_id": "gim-huiseon-1943",
+      "role": "member"
+    },
+    {
+      "name": "박근혜",
+      "party_name": "한나라당",
+      "person_id": "bak-geunhye-1952",
+      "role": "member"
+    },
+    {
+      "name": "유재건",
+      "party_name": "자유선진당",
+      "person_id": "yu-jaegeon-1937",
+      "role": "member"
+    },
+    {
+      "name": "이근식",
+      "party_name": "무소속",
+      "person_id": "i-geunsik-1946",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "한나라당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "임태희",
+      "party_name": "한나라당",
+      "person_id": "im-taehui-1956",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "한나라당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "한나라당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 7, 무소속 3, 자유선진당 1, 창조한국당 1, 통합민주당 1"
+}

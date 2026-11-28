@@ -1,0 +1,40 @@
+{
+  "person_id": "i-yongbin-1964",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "폴란드 난민촌 수용시설 시찰 및 고려인 현황 파악",
+      "schedule": "2022.4.8.~4.10.",
+      "from": "2022-04-08",
+      "to": "2022-04-10",
+      "destination": "폴란드",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "후쿠시마 핵오염수 해양투기 저지",
+      "schedule": "2023.7.10~7.12",
+      "from": "2023-07-10",
+      "to": "2023-07-12",
+      "destination": "일본",
+      "funded_by": "더불어민주당",
+      "report": false,
+      "with": [
+        "김승남",
+        "박범계",
+        "안민석",
+        "양이원영",
+        "위성곤",
+        "유정주",
+        "윤재갑",
+        "주철현"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

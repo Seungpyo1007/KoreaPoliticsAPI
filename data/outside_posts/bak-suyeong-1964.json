@@ -1,0 +1,31 @@
+{
+  "person_id": "bak-suyeong-1964",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "(사)청년과미래",
+      "position": "멘토위원장",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 22,
+      "organization": "고려인/한인 이주160주년 기념사업 추진위원회",
+      "position": "공동추진위원장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-12-03"
+    },
+    {
+      "assembly": 22,
+      "organization": "부산광역시 2025년 전국체육대회 및 전국장애인체육대회 조직위원회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-03-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

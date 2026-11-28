@@ -1,0 +1,40 @@
+{
+  "person_id": "jang-boksim-1946",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "독도수호및일본의역사교과서왜곡대책특별위원회",
+      "from": "2005-04-08",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "저출산및고령화사회대책특별위원회",
+      "from": "2005-07-06",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "민족화해와번영을위한남북평화통일특별위원회",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

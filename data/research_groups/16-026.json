@@ -1,0 +1,123 @@
+{
+  "id": "16-026",
+  "assembly": 16,
+  "name": "국회언론발전연구회",
+  "field": "교육/문화",
+  "purpose": "언론의 자율성과 독립성, 그리고 공공성을 제고하기 위한 언론계 문제점 파악과 개선방안 요구.",
+  "members": [
+    {
+      "name": "고흥길",
+      "party_name": "한나라당",
+      "person_id": "go-heunggil-1944",
+      "role": "representative"
+    },
+    {
+      "name": "정진석",
+      "party_name": "자유민주연합",
+      "person_id": "jeong-jinseok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강삼재",
+      "party_name": "한나라당",
+      "person_id": "gang-samjae-1952",
+      "role": "member"
+    },
+    {
+      "name": "강신성일",
+      "party_name": "무소속",
+      "person_id": "gang-sinseongil-1937",
+      "role": "member"
+    },
+    {
+      "name": "김병호",
+      "party_name": "한나라당",
+      "person_id": "gim-byeongho-1943",
+      "role": "member"
+    },
+    {
+      "name": "김정숙",
+      "party_name": "한나라당",
+      "person_id": "gim-jeongsuk-1946",
+      "role": "member"
+    },
+    {
+      "name": "김진재",
+      "party_name": "한나라당",
+      "person_id": "gim-jinjae-1943",
+      "role": "member"
+    },
+    {
+      "name": "박상희",
+      "party_name": "새천년민주당",
+      "person_id": "bak-sanghui-1951",
+      "role": "member"
+    },
+    {
+      "name": "신영균",
+      "party_name": "한나라당",
+      "person_id": "sin-yeonggyun-1928",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "한나라당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤여준",
+      "party_name": "한나라당",
+      "person_id": "yun-yeojun-1939",
+      "role": "member"
+    },
+    {
+      "name": "이연숙",
+      "party_name": "한나라당",
+      "person_id": "i-yeonsuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "전용원",
+      "party_name": "한나라당",
+      "person_id": "jeon-yongwon-1944",
+      "role": "member"
+    },
+    {
+      "name": "조부영",
+      "party_name": "자유민주연합",
+      "person_id": "jo-buyeong-1936",
+      "role": "member"
+    },
+    {
+      "name": "허태열",
+      "party_name": "한나라당",
+      "person_id": "heo-taeyeol-1945",
+      "role": "member"
+    },
+    {
+      "name": "현경대",
+      "party_name": "한나라당",
+      "person_id": "hyeon-gyeongdae-1939",
+      "role": "member"
+    },
+    {
+      "name": "현승일",
+      "party_name": "한나라당",
+      "person_id": "hyeon-seungil-1942",
+      "role": "member"
+    },
+    {
+      "name": "홍사덕",
+      "party_name": "한나라당",
+      "person_id": "hong-sadeok-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 한나라당 14, 자유민주연합 2, 무소속 1, 새천년민주당 1"
+}

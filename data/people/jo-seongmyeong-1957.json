@@ -1,0 +1,43 @@
+{
+  "id": "jo-seongmyeong-1957",
+  "name": "조성명",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100145003"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제6대 강남구의회 전반기 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제20대 대통령직인수위원회 사회복지문화분과위원회 자문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "연세대학교 행정대학원 졸업(행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

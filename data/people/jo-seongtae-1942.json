@@ -2,6 +2,9 @@
   "id": "jo-seongtae-1942",
   "name": "조성태",
   "birth_year": 1942,
+  "name_hanja": "趙成台",
+  "name_en": "Cho, Seong-tae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "VZ33903V"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

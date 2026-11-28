@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51230",
+  "candidate": {
+    "name": "박상수",
+    "party_id": "gungminui-him",
+    "person_id": "bak-sangsu-1957",
+    "nec_huboid": "100161949"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51230-01",
+      "title": "미래산업으로 성장하는 경제도시",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51230-02",
+      "title": "전 세대 맞춤형 좋은 일자리 창출",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51230-03",
+      "title": "광역교통망 완성으로 도시경쟁력 강화",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51230-04",
+      "title": "체류형 관광기반 구축과 생활인구 확대",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51230-05",
+      "title": "소상공인 골목상권 회복과 민생경제 재건",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5205/001_100161949_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 삼척시 당선인 박상수 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

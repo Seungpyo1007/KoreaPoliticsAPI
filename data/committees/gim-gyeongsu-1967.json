@@ -1,0 +1,28 @@
+{
+  "person_id": "gim-gyeongsu-1967",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "산업통상자원위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2017-06-20",
+      "to": "2018-05-14"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-14"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

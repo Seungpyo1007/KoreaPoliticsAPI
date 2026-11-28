@@ -1,0 +1,87 @@
+{
+  "id": "20-051",
+  "assembly": 20,
+  "name": "안전한대한민국포럼",
+  "field": "정치·행정",
+  "purpose": "정책결정자, 이해당사자, 전문가 등이 다양하게 참여하여 재난·안전 정책 전반에 대한 연구를 통해 국가 정책의 발전 도모",
+  "members": [
+    {
+      "name": "강창일",
+      "party_name": "더불어민주당",
+      "person_id": "gang-changil-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김해영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-haeyeong-1977",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "미래통합당",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤준호",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junho-1967",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이상헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangheon-1954",
+      "role": "member"
+    },
+    {
+      "name": "이용호",
+      "party_name": "무소속",
+      "person_id": "i-yongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "미래통합당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    },
+    {
+      "name": "이채익",
+      "party_name": "미래통합당",
+      "person_id": "i-chaeik-1955",
+      "role": "member"
+    },
+    {
+      "name": "이훈",
+      "party_name": "더불어민주당",
+      "person_id": "i-hun-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 8, 미래통합당 3, 무소속 1"
+}

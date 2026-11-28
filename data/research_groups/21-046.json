@@ -1,0 +1,87 @@
+{
+  "id": "21-046",
+  "assembly": 21,
+  "name": "서민금융활성화 및 소상공인지원포럼",
+  "field": "정치·행정",
+  "purpose": "서민의 경제적 지원을 통한 자립 갱생을 지원하고, 이를 기반으로 지속성장을 추구한다. 또한 지역네트워크를 이용해 지역사회개발을 촉진하고, 한국형 금융협동조합 확립으로 금융 이용을 확대함",
+  "members": [
+    {
+      "name": "이명수",
+      "party_name": "국민의힘",
+      "person_id": "i-myeongsu-1955",
+      "role": "representative"
+    },
+    {
+      "name": "전혜숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "representative"
+    },
+    {
+      "name": "유동수",
+      "party_name": "더불어민주당",
+      "person_id": "yu-dongsu-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기윤",
+      "party_name": "국민의힘",
+      "person_id": "gang-giyun-1960",
+      "role": "member"
+    },
+    {
+      "name": "김용판",
+      "party_name": "국민의힘",
+      "person_id": "gim-yongpan-1958",
+      "role": "member"
+    },
+    {
+      "name": "김희곤",
+      "party_name": "국민의힘",
+      "person_id": "gim-huigon-1964",
+      "role": "member"
+    },
+    {
+      "name": "박성민",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongmin-1959",
+      "role": "member"
+    },
+    {
+      "name": "양금희",
+      "party_name": "국민의힘",
+      "person_id": "yang-geumhui-1961",
+      "role": "member"
+    },
+    {
+      "name": "이원택",
+      "party_name": "더불어민주당",
+      "person_id": "i-wontaek-1970",
+      "role": "member"
+    },
+    {
+      "name": "이채익",
+      "party_name": "국민의힘",
+      "person_id": "i-chaeik-1955",
+      "role": "member"
+    },
+    {
+      "name": "정태호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-taeho-1963",
+      "role": "member"
+    },
+    {
+      "name": "홍석준",
+      "party_name": "국민의힘",
+      "person_id": "hong-seokjun-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 국민의힘 8, 더불어민주당 4"
+}

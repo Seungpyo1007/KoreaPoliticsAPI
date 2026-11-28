@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51720",
+  "candidate": {
+    "name": "신영재",
+    "party_id": "gungminui-him",
+    "person_id": "sin-yeongjae-1965",
+    "nec_huboid": "100162136"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51720-01",
+      "title": "수도권 홍천 미래형 융합도시 기반 조성(산업과 생활 연결)",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51720-02",
+      "title": "국가항체클러스터 바이오 허브도시 도약 기반 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51720-03",
+      "title": "홍천형 농기계·농자재 산업 육성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51720-04",
+      "title": "홍천 도심 재정비, 미니뉴타운 조성 및 도시디자인 개선",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51720-05",
+      "title": "농촌 기본소득수당 도입",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5212/001_100162136_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 홍천군 당선인 신영재 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

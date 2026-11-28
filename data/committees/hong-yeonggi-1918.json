@@ -1,0 +1,154 @@
+{
+  "person_id": "hong-yeonggi-1918",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "국방위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1965-12-22",
+      "to": "1966-03-17"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1966-03-17",
+      "to": "1966-06-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1966-06-16",
+      "to": "1967-05-13"
+    },
+    {
+      "assembly": 6,
+      "committee": "박한상의원및최영철기자테러사건진상조사특별위원회",
+      "from": "1966-06-23",
+      "to": "1966-12-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "정당법및선거관계법중개정법률안심사특별위원회",
+      "from": "1966-09-26",
+      "to": "1966-12-01"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1972-02-18",
+      "to": "1972-02-18"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1988-06-20",
+      "to": "1989-09-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "민주발전을위한법률개폐특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1989-09-18",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1989-10-10",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1990-07-03",
+      "to": "1992-04-13"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1992-04-13",
+      "to": "1992-04-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1992-04-18",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1993-11-11",
+      "to": "1993-12-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1994-06-28",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동환경위원회",
+      "from": "1994-06-30",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경노동위원회",
+      "from": "1995-03-03",
+      "to": "1995-11-23"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1995-11-23",
+      "to": "1995-11-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경노동위원회",
+      "from": "1995-11-29",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

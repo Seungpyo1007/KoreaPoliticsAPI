@@ -1,0 +1,52 @@
+{
+  "person_id": "im-sabin-1935",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "교통위원회",
+      "from": "1994-06-28",
+      "to": "1994-12-01"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1994-12-01",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "교통위원회",
+      "from": "1994-12-02",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설교통위원회",
+      "from": "1995-03-03",
+      "to": "1995-06-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "22-057",
+  "assembly": 22,
+  "name": "소상공인 민생 포럼",
+  "field": "경제·산업",
+  "purpose": "국·내외적으로 어려운 경제여건 속에서 소상공인들이 겪고 있는 환경은 녹록지 않은 상황임. 이에 우리 경제 버팀목인 소상공인을 보호하고 지원하기 위해 문제를 분석하고 원인을 찾아 입법과 정책을 통해 해결방안을 모색하고자 함",
+  "members": [
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "representative"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "representative"
+    },
+    {
+      "name": "오세희",
+      "party_name": "더불어민주당",
+      "person_id": "o-sehui-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권향엽",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-hyangyeop-1968",
+      "role": "member"
+    },
+    {
+      "name": "서범수",
+      "party_name": "국민의힘",
+      "person_id": "seo-beomsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "송재봉",
+      "party_name": "더불어민주당",
+      "person_id": "song-jaebong-1969",
+      "role": "member"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "국민의힘",
+      "person_id": "yun-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "한민수",
+      "party_name": "더불어민주당",
+      "person_id": "han-minsu-1969",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 국민의힘 2"
+}

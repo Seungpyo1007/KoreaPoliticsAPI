@@ -2,6 +2,9 @@
   "id": "yang-jeongrye-1977",
   "name": "양정례",
   "birth_year": 1977,
+  "name_hanja": "梁貞禮",
+  "name_en": "Yang Jeong Lyea",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "X1E79772"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

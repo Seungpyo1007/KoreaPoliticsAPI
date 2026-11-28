@@ -2,6 +2,8 @@
   "id": "nam-sangdon-1916",
   "name": "남상돈",
   "birth_year": 1916,
+  "name_hanja": "南相敦",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "D4C2798R"
   },
@@ -42,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

@@ -1,0 +1,55 @@
+{
+  "person_id": "yun-geonyeong-1969",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "더불어민주당 한반도 TF 대표단 방미",
+      "schedule": "2020.11.16~11.20",
+      "from": "2020-11-16",
+      "to": "2020-11-20",
+      "destination": "미국",
+      "funded_by": "더불어민주당(민간단체)",
+      "report": false,
+      "with": [
+        "송영길",
+        "김한정",
+        "김병기"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.22. ~ 7.25.",
+      "from": "2025-07-22",
+      "to": "2025-07-25",
+      "destination": "말레이시아",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "남인순"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "관동대지진 조선인·중국인 학살 100주년 희생자 추모대회 참석",
+      "schedule": "2026. 8. 31. ~ 9. 1.",
+      "from": "2026-08-31",
+      "to": "2026-09-01",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김주영",
+        "윤후덕",
+        "이용선",
+        "이학영",
+        "정혜경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "yun-seokjun-1968",
+  "name": "윤석준",
+  "birth_year": 1968,
+  "external_ids": {
+    "nec_huboids": [
+      "100143686"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)국민의힘 대구시당 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대구시의회 교육위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경북대학교 행정대학원 지방자치전공 재학중",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

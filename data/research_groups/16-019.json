@@ -1,0 +1,93 @@
+{
+  "id": "16-019",
+  "assembly": 16,
+  "name": "국회바른정치실천연구회",
+  "field": "정치/행정",
+  "purpose": "바른정치실천을 위한 각종법적·제도적 대안을 모색하는 한편 선진 민주주의 국가들의 정당·의회제도 및 관행을 연구하고, 국가발전을 선도하는 생산적인 정치문화가 정착되도록 함.",
+  "members": [
+    {
+      "name": "신기남",
+      "party_name": "열린우리당",
+      "person_id": "sin-ginam-1952",
+      "role": "representative"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "열린우리당",
+      "person_id": "i-jonggeol-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태홍",
+      "party_name": "열린우리당",
+      "person_id": "gim-taehong-1942",
+      "role": "member"
+    },
+    {
+      "name": "김희선",
+      "party_name": "열린우리당",
+      "person_id": "gim-huiseon-1943",
+      "role": "member"
+    },
+    {
+      "name": "송영길",
+      "party_name": "열린우리당",
+      "person_id": "song-yeonggil-1963",
+      "role": "member"
+    },
+    {
+      "name": "이강래",
+      "party_name": "열린우리당",
+      "person_id": "i-gangrae-1953",
+      "role": "member"
+    },
+    {
+      "name": "이호웅",
+      "party_name": "열린우리당",
+      "person_id": "i-houng-1949",
+      "role": "member"
+    },
+    {
+      "name": "임종석",
+      "party_name": "열린우리당",
+      "person_id": "im-jongseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "열린우리당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "정동채",
+      "party_name": "열린우리당",
+      "person_id": "jeong-dongchae-1950",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "열린우리당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "열린우리당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "새천년민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 열린우리당 12, 새천년민주당 1"
+}

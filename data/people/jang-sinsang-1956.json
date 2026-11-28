@@ -4,6 +4,7 @@
   "birth_year": 1956,
   "external_ids": {
     "nec_huboids": [
+      "100136750",
       "100159399"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)지방공무원 38년 근무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)횡성군의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한림대학교 글로벌협력대학원 글로벌협력학과 졸업(국제학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "상지대학교 대학원 행정학과 (석사과정)수료",
       "from": null,
       "to": null,
       "source_urls": [

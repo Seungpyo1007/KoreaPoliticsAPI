@@ -2,6 +2,13 @@
   "id": "yun-jaeok-1961",
   "name": "윤재옥",
   "birth_year": 1961,
+  "name_hanja": "尹在玉",
+  "name_en": "YUN JAEOK",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/yunjaeok",
+    "facebook": "https://web.facebook.com/yunjaeok"
+  },
   "external_ids": {
     "assembly_mona_cd": "ZRF3039U",
     "nec_huboids": [
@@ -102,7 +109,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

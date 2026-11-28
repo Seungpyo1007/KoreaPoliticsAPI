@@ -1,0 +1,75 @@
+{
+  "id": "22-031",
+  "assembly": 22,
+  "name": "국회 인공지능 포럼 : 첨단기술과 사회·문화적 가치의 정립",
+  "field": "사회·문화",
+  "purpose": "인공지능 기술의 발전과 사회적, 문화적, 법적 영향을 종합적으로 고려하여 지속 가능한 발전과 사회적 가치를 올바른 방향으로 이끌기 위함",
+  "members": [
+    {
+      "name": "이인선",
+      "party_name": "국민의힘",
+      "person_id": "i-inseon-1959",
+      "role": "representative"
+    },
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강민국",
+      "party_name": "국민의힘",
+      "person_id": "gang-minguk-1971",
+      "role": "member"
+    },
+    {
+      "name": "김기웅",
+      "party_name": "국민의힘",
+      "person_id": "gim-giung-1961",
+      "role": "member"
+    },
+    {
+      "name": "김미애",
+      "party_name": "국민의힘",
+      "person_id": "gim-miae-1969",
+      "role": "member"
+    },
+    {
+      "name": "김위상",
+      "party_name": "국민의힘",
+      "person_id": "gim-wisang-1959",
+      "role": "member"
+    },
+    {
+      "name": "유영하",
+      "party_name": "국민의힘",
+      "person_id": "yu-yeongha-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤재옥",
+      "party_name": "국민의힘",
+      "person_id": "yun-jaeok-1961",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "국민의힘",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "조승환",
+      "party_name": "국민의힘",
+      "person_id": "jo-seunghwan-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 국민의힘 9, 더불어민주당 1"
+}

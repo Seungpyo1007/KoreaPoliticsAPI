@@ -2,6 +2,9 @@
   "id": "yun-myeonghui-1956",
   "name": "윤명희",
   "birth_year": 1956,
+  "name_hanja": "尹明熙",
+  "name_en": "YOON Myung Hee",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "ETV7396M"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "i-taekseok-1935",
   "name": "이택석",
   "birth_year": 1935,
+  "name_hanja": "李澤錫",
+  "name_en": "Lee, Taek-seok",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "VU95307T"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,52 @@
+{
+  "person_id": "hyeon-seungil-1942",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-06-16",
+      "to": "2001-05-21"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2001-05-21",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2001-05-21",
+      "to": "2001-05-21"
+    },
+    {
+      "assembly": 16,
+      "committee": "일본역사교과서왜곡시정을위한특별위원회",
+      "from": "2001-05-22",
+      "to": "2001-08-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-07-11",
+      "to": "2003-05-25"
+    },
+    {
+      "assembly": 16,
+      "committee": "2003년대구하계유니버시아드대회지원특별위원회",
+      "from": "2003-04-23",
+      "to": "2003-08-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,9 @@
   "id": "im-dubin-1933",
   "name": "임두빈",
   "birth_year": 1933,
+  "name_hanja": "任斗彬",
+  "name_en": "Im, Du-bin",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "Q7I5534K"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

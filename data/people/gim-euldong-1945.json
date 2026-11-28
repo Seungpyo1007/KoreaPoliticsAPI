@@ -2,6 +2,9 @@
   "id": "gim-euldong-1945",
   "name": "김을동",
   "birth_year": 1945,
+  "name_hanja": "金乙東",
+  "name_en": "KIM Eul Dong",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "3538970J"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

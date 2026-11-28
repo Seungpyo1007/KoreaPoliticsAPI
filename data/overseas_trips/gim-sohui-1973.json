@@ -1,0 +1,53 @@
+{
+  "person_id": "gim-sohui-1973",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "기후환경 개선을 통한 해외 지역혁신 우수사례 현장 방문",
+      "schedule": "2025.2.24.~2.26.",
+      "from": "2025-02-24",
+      "to": "2025-02-26",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "에너지 전환에 관한 독일연방정부 고위급 교류 프로그램 참석",
+      "schedule": "2025.7.6.~7.12.(의원별 상이)",
+      "from": "2025-07-06",
+      "to": "2025-07-12",
+      "destination": "독일",
+      "funded_by": "독일연방정부",
+      "report": false,
+      "with": [
+        "강승규",
+        "김원이",
+        "김태선",
+        "박지혜",
+        "서왕진",
+        "안호영",
+        "이철규"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "동북아 정세 변화에 대한 한중 간 의견 교환 및 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026. 7. 5. ~ 7. 8.",
+      "from": "2026-07-05",
+      "to": "2026-07-08",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김태호",
+        "이재정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "17-006",
+  "assembly": 17,
+  "name": "국제지식경제포럼",
+  "field": "과학기술",
+  "purpose": "21세기 국제정보화 시대에 따른 신기술을 수용하여 정치, 경제, 사회, 문화 수준의 향상과 미래세대의 올바른 가치관 정립을 위한 연구활동을 추진하기 위함.",
+  "members": [
+    {
+      "name": "김영선",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "representative"
+    },
+    {
+      "name": "문병호",
+      "party_name": "통합민주당",
+      "person_id": "mun-byeongho-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고조흥",
+      "party_name": "한나라당",
+      "person_id": "go-joheung-1952",
+      "role": "member"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "한나라당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "한나라당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "박계동",
+      "party_name": "한나라당",
+      "person_id": "bak-gyedong-1952",
+      "role": "member"
+    },
+    {
+      "name": "박형준",
+      "party_name": "한나라당",
+      "person_id": "bak-hyeongjun-1960",
+      "role": "member"
+    },
+    {
+      "name": "안영근",
+      "party_name": "무소속",
+      "person_id": "an-yeonggeun-1958",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "통합민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "한나라당",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "한나라당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "무소속",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 8, 무소속 2, 통합민주당 2"
+}

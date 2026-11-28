@@ -1,0 +1,60 @@
+{
+  "id": "i-donghui-1944",
+  "name": "이동희",
+  "birth_year": 1944,
+  "external_ids": {
+    "nec_huboids": [
+      "10042698",
+      "10056652"
+    ]
+  },
+  "career": [
+    {
+      "text": "2004년 제3기 농림부  중앙농정심의위원회 위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "2004년 농민신문발표 정부수립이후 우리나라 농업발전에 영향을 끼친 100인에 선정",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "럭키식품(주)대표이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)안성시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경희대학교 정치외교학과 4년 중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

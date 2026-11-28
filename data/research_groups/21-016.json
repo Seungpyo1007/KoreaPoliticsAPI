@@ -1,0 +1,75 @@
+{
+  "id": "21-016",
+  "assembly": 21,
+  "name": "국회 동북아평화미래 포럼",
+  "field": "정치·행정",
+  "purpose": "21세기 급변하는 국제질서 환경에서 한국의 국제적 역할과 위상 강화를 통한 한반도의 번영과 평화를 지향하며, 이를 위해 한반도를 둘러싼 미·일·중·러 국가들고 평화적·협력적 체계를 구축하고 동북아·아세안·인도·유라시아 대륙 국가들과의 교류협력 확대 방안을 연구·토론하고 해법을 도출함으로써 불가역적인 한반도 평화체제와 평화통일의 기틀 마련에 기여하고자 함",
+  "members": [
+    {
+      "name": "김홍걸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-honggeol-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김회재",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hoejae-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경만",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeongman-1962",
+      "role": "member"
+    },
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "member"
+    },
+    {
+      "name": "김민철",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mincheol-1967",
+      "role": "member"
+    },
+    {
+      "name": "박대출",
+      "party_name": "국민의힘",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "배진교",
+      "party_name": "정의당",
+      "person_id": "bae-jingyo-1968",
+      "role": "member"
+    },
+    {
+      "name": "윤미향",
+      "party_name": "무소속",
+      "person_id": "yun-mihyang-1965",
+      "role": "member"
+    },
+    {
+      "name": "정필모",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-pilmo-1958",
+      "role": "member"
+    },
+    {
+      "name": "최종윤",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jongyun-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 국민의힘 1, 무소속 1, 정의당 1"
+}

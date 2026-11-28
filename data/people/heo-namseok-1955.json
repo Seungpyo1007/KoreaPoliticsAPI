@@ -1,0 +1,43 @@
+{
+  "id": "heo-namseok-1955",
+  "name": "허남석",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100016328"
+    ]
+  },
+  "career": [
+    {
+      "text": "前 서울 마포경찰서장 역임",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "前 전남 곡성경찰서장 역임",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동국대학교 행정대학원 공안행정학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

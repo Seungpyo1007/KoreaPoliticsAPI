@@ -1,0 +1,70 @@
+{
+  "person_id": "son-juhang-1934",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1974-10-16",
+      "to": "1974-12-01"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "보건사회위원회",
+      "from": "1979-03-20",
+      "to": "1980-07-04"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-11-15"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1989-10-10",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1990-07-03",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

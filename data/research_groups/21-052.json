@@ -1,0 +1,81 @@
+{
+  "id": "21-052",
+  "assembly": 21,
+  "name": "유니콘팜",
+  "field": "경제·산업",
+  "purpose": "스타트업, 벤처기업의 성장지원을 위한 규제 합리화, 정책 개발 및 관련 입법방안 모색",
+  "members": [
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "representative"
+    },
+    {
+      "name": "김성원",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongwon-1973",
+      "role": "representative"
+    },
+    {
+      "name": "김한규",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hangyu-1974",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이용",
+      "party_name": "국민의힘",
+      "person_id": "i-yong-1978",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김병욱",
+      "party_name": "국민의힘",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "박상혁",
+      "party_name": "더불어민주당",
+      "person_id": "bak-sanghyeok-1973",
+      "role": "member"
+    },
+    {
+      "name": "이소영",
+      "party_name": "더불어민주당",
+      "person_id": "i-soyeong-1985",
+      "role": "member"
+    },
+    {
+      "name": "이용빈",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongbin-1964",
+      "role": "member"
+    },
+    {
+      "name": "전재수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jaesu-1971",
+      "role": "member"
+    },
+    {
+      "name": "정희용",
+      "party_name": "국민의힘",
+      "person_id": "jeong-huiyong-1976",
+      "role": "member"
+    },
+    {
+      "name": "황보승희",
+      "party_name": "무소속",
+      "person_id": "hwangbo-seunghui-1976",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 6, 국민의힘 4, 무소속 1"
+}

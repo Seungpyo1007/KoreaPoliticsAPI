@@ -2,6 +2,8 @@
   "id": "gim-hongsik-1912",
   "name": "김홍식",
   "birth_year": 1912,
+  "name_hanja": "金洪植",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8EW4343N"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

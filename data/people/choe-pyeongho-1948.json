@@ -1,0 +1,43 @@
+{
+  "id": "choe-pyeongho-1948",
+  "name": "최평호",
+  "birth_year": 1948,
+  "external_ids": {
+    "nec_huboids": [
+      "100118211"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)경남도청 공보관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)고성군 부군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "창원전문대학(현.창원문성대학)졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

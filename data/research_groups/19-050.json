@@ -1,0 +1,75 @@
+{
+  "id": "19-050",
+  "assembly": 19,
+  "name": "서민·중소기업발전포럼",
+  "field": "재정·경제",
+  "purpose": "대중소기업상생을 위한 현장의 목소리를 청취하고 전문가들과의 연구를 통하여 정책 마련 등 법적·제도적 장치를 마련하고, 서민안정을 위한 사회안전망 확충에 앞장서 국가 경제의 기반이 되는 중소기업 육성에 이바지 하고 한국경제에 보탬이 되고자 함.",
+  "members": [
+    {
+      "name": "홍지만",
+      "party_name": "새누리당",
+      "person_id": "hong-jiman-1968",
+      "role": "representative"
+    },
+    {
+      "name": "김기선",
+      "party_name": "새누리당",
+      "person_id": "gim-giseon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김희국",
+      "party_name": "새누리당",
+      "person_id": "gim-huiguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "문정림",
+      "party_name": "새누리당",
+      "person_id": "mun-jeongrim-1961",
+      "role": "member"
+    },
+    {
+      "name": "윤관석",
+      "party_name": "더불어민주당",
+      "person_id": "yun-gwanseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤재옥",
+      "party_name": "새누리당",
+      "person_id": "yun-jaeok-1961",
+      "role": "member"
+    },
+    {
+      "name": "이언주",
+      "party_name": "더불어민주당",
+      "person_id": "i-eonju-1972",
+      "role": "member"
+    },
+    {
+      "name": "이종진",
+      "party_name": "새누리당",
+      "person_id": "i-jongjin-1950",
+      "role": "member"
+    },
+    {
+      "name": "이종훈",
+      "party_name": "새누리당",
+      "person_id": "i-jonghun-1960",
+      "role": "member"
+    },
+    {
+      "name": "주영순",
+      "party_name": "새누리당",
+      "person_id": "ju-yeongsun-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 새누리당 8, 더불어민주당 2"
+}

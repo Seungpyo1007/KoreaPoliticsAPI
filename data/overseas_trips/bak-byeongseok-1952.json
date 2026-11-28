@@ -1,0 +1,50 @@
+{
+  "person_id": "bak-byeongseok-1952",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "세계 경제 및 한반도 현안관련 전문가 면담",
+      "schedule": "2022.7.23.~8.11",
+      "from": "2022-07-23",
+      "to": "2022-08-11",
+      "destination": "싱가포르",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "부산세계박람회 유치지원 대통령 특사",
+      "schedule": "2022.11.2.~11.9.",
+      "from": "2022-11-02",
+      "to": "2022-11-09",
+      "destination": "크로아티아, 슬로베니아",
+      "funded_by": "부산세계박람회 유치지원단",
+      "report": true,
+      "with": [
+        "박재호",
+        "김주영",
+        "김형동"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "부산세계박람회 유치지원 대통령 특사",
+      "schedule": "2023.3.19.~3.24.",
+      "from": "2023-03-19",
+      "to": "2023-03-24",
+      "destination": "파퓨아뉴기니",
+      "funded_by": "부산세게박람회유치지원단",
+      "report": true,
+      "with": [
+        "김원이",
+        "박상혁",
+        "박성중"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

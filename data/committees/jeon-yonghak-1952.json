@@ -1,0 +1,88 @@
+{
+  "person_id": "jeon-yonghak-1952",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "인사청문특별위원회(대법관)",
+      "from": "2000-06-26",
+      "to": "2000-07-10"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-06-28",
+      "to": "2000-06-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-07-24",
+      "to": "2000-07-25"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2001-01-08",
+      "to": "2001-04-02"
+    },
+    {
+      "assembly": 16,
+      "committee": "보훈특별위원회",
+      "from": "2001-02-23",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2002-07-11",
+      "to": "2003-02-04"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-07-11",
+      "to": "2002-10-24"
+    },
+    {
+      "assembly": 16,
+      "committee": "윤리특별위원회",
+      "from": "2002-07-11",
+      "to": "2003-05-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "국무총리(장상)임명동의에관한인사청문특별위원회",
+      "from": "2002-07-16",
+      "to": "2002-07-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2002-09-24",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2003-02-04",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2003-06-05",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

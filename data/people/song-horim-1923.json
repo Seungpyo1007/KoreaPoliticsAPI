@@ -2,6 +2,8 @@
   "id": "song-horim-1923",
   "name": "송호림",
   "birth_year": 1923,
+  "name_hanja": "宋虎林",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GE46991Y"
   },
@@ -58,7 +60,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

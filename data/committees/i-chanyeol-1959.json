@@ -1,0 +1,148 @@
+{
+  "person_id": "i-chanyeol-1959",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "환경노동위원회",
+      "from": "2009-11-09",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2010-06-08",
+      "to": "2011-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "환경노동위원회",
+      "from": "2010-06-08",
+      "to": "2011-01-28"
+    },
+    {
+      "assembly": 18,
+      "committee": "윤리특별위원회",
+      "from": "2010-07-22",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2011-01-28",
+      "to": "2012-01-04"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2012-01-04",
+      "to": "2012-02-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2012-02-01",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "행정안전위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "안전행정위원회",
+      "from": "2013-03-22",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2013-08-06",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "지방자치발전 특별위원회",
+      "from": "2014-02-14",
+      "to": "2015-06-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "국토교통위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2014-10-16",
+      "to": "2015-05-22"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "평창동계올림픽 및 국제경기대회지원 특별위원회",
+      "from": "2016-07-13",
+      "to": "2018-03-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2017-05-30",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(박정화·조재연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-06-28",
+      "to": "2017-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육위원회",
+      "from": "2018-07-18",
+      "to": "2020-02-24"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2020-02-24",
+      "to": "2020-03-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2020-03-04",
+      "to": "2020-03-10"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2020-03-10",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

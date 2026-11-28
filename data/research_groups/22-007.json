@@ -1,0 +1,87 @@
+{
+  "id": "22-007",
+  "assembly": 22,
+  "name": "국가비전2050포럼",
+  "field": "경제·산업",
+  "purpose": "우리 사회가 직면한 문제들에 대해 각 분야의 전문성을 가진 초선의원을 중심으로 새로운 시각에서 해법을 모색하고자 함",
+  "members": [
+    {
+      "name": "박수민",
+      "party_name": "국민의힘",
+      "person_id": "bak-sumin-1967",
+      "role": "representative"
+    },
+    {
+      "name": "김소희",
+      "party_name": "국민의힘",
+      "person_id": "gim-sohui-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "정성국",
+      "party_name": "국민의힘",
+      "person_id": "jeong-seongguk-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "최은석",
+      "party_name": "국민의힘",
+      "person_id": "choe-eunseok-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민전",
+      "party_name": "국민의힘",
+      "person_id": "gim-minjeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "박준태",
+      "party_name": "국민의힘",
+      "person_id": "bak-juntae-1981",
+      "role": "member"
+    },
+    {
+      "name": "우재준",
+      "party_name": "국민의힘",
+      "person_id": "u-jaejun-1988",
+      "role": "member"
+    },
+    {
+      "name": "이재관",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaegwan-1965",
+      "role": "member"
+    },
+    {
+      "name": "임종득",
+      "party_name": "국민의힘",
+      "person_id": "im-jongdeuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "진종오",
+      "party_name": "국민의힘",
+      "person_id": "jin-jongo-1979",
+      "role": "member"
+    },
+    {
+      "name": "최보윤",
+      "party_name": "국민의힘",
+      "person_id": "choe-boyun-1978",
+      "role": "member"
+    },
+    {
+      "name": "한지아",
+      "party_name": "국민의힘",
+      "person_id": "han-jia-1978",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 국민의힘 13, 더불어민주당 1"
+}

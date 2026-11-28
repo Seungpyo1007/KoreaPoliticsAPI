@@ -1,0 +1,105 @@
+{
+  "id": "18-033",
+  "assembly": 18,
+  "name": "바다와경제국회포럼",
+  "field": "환경·에너지",
+  "purpose": "국가의 해양수산 및 해운정책에 대한 비전 제시와 개선방안을 연구하여 우리나라 바다를 지속가능한 발전의 장으로 만드는 한편, 경제자유구역의 현황 및 발전 방안을 연구하여 경제자유구역의 활성화 방안을 제시하고 실천하기 위함.",
+  "members": [
+    {
+      "name": "강창일",
+      "party_name": "민주통합당",
+      "person_id": "gang-changil-1952",
+      "role": "representative"
+    },
+    {
+      "name": "박상은",
+      "party_name": "새누리당",
+      "person_id": "bak-sangeun-1949",
+      "role": "representative"
+    },
+    {
+      "name": "유기준",
+      "party_name": "새누리당",
+      "person_id": "yu-gijun-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "장세환",
+      "party_name": "민주통합당",
+      "person_id": "jang-sehwan-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기정",
+      "party_name": "민주통합당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "민주통합당",
+      "person_id": "gim-seonggon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "새누리당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "새누리당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "유선호",
+      "party_name": "민주통합당",
+      "person_id": "yu-seonho-1953",
+      "role": "member"
+    },
+    {
+      "name": "윤상일",
+      "party_name": "새누리당",
+      "person_id": "yun-sangil-1955",
+      "role": "member"
+    },
+    {
+      "name": "전혜숙",
+      "party_name": "민주통합당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "민주통합당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "무소속",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    },
+    {
+      "name": "최연희",
+      "party_name": "무소속",
+      "person_id": "choe-yeonhui-1944",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "새누리당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 민주통합당 7, 새누리당 6, 무소속 2"
+}

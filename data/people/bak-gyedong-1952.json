@@ -2,6 +2,9 @@
   "id": "bak-gyedong-1952",
   "name": "박계동",
   "birth_year": 1952,
+  "name_hanja": "朴啓東",
+  "name_en": "Park, Gye-dong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "2LX5217V"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,43 @@
+{
+  "person_id": "jeong-huiyong-1976",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "컨퍼런스 및 나가사키 위령식 참석",
+      "schedule": "2022.8.8.~8.10.",
+      "from": "2022-08-08",
+      "to": "2022-08-10",
+      "destination": "일본",
+      "funded_by": "COALITION3+3",
+      "report": false,
+      "with": [
+        "김성원"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "제27차 유엔기후변화협약 당사국총회(COP27) 대통령 특사단",
+      "schedule": "2022.11.8.~11.9.",
+      "from": "2022-11-08",
+      "to": "2022-11-09",
+      "destination": "이집트",
+      "funded_by": "외교부(국가기관)",
+      "report": true
+    },
+    {
+      "assembly": 21,
+      "purpose": "파라과이 대통령 취임식 경축특사 파견",
+      "schedule": "2023.8.13.~8.18.",
+      "from": "2023-08-13",
+      "to": "2023-08-18",
+      "destination": "파라과이",
+      "funded_by": "외교부",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

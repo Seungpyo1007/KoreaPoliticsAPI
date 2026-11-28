@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/27170",
+  "candidate": {
+    "name": "권오상",
+    "party_id": "gungminui-him",
+    "person_id": "gwon-osang-1967",
+    "nec_huboid": "100154194"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-27170-01",
+      "title": "염색산단 서대구산단 대전환 /",
+      "page": 1
+    },
+    {
+      "id": "l9-local-27170-02",
+      "title": "서대구역 부도심화",
+      "page": 2
+    },
+    {
+      "id": "l9-local-27170-03",
+      "title": "악취 해결",
+      "page": 3
+    },
+    {
+      "id": "l9-local-27170-04",
+      "title": "서구 교통 접근성 대폭 개선",
+      "page": 4
+    },
+    {
+      "id": "l9-local-27170-05",
+      "title": "도심 생활환경 변혁",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2703/001_100154194_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 대구광역시 서구 당선인 권오상 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

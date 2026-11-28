@@ -1,0 +1,43 @@
+{
+  "id": "bak-jongu-1971",
+  "name": "박종우",
+  "birth_year": 1971,
+  "external_ids": {
+    "nec_huboids": [
+      "100139074"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)거제축산협동조합 조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)미조건설주식회사 대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "거제전문대학(현 거제대학교) 전기과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

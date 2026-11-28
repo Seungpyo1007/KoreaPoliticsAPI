@@ -2,6 +2,9 @@
   "id": "baek-seungju-1961",
   "name": "백승주",
   "birth_year": 1961,
+  "name_hanja": "白承周",
+  "name_en": "BAEK SEUNGJOO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "O0G3169T"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

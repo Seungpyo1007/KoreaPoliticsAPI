@@ -1,0 +1,117 @@
+{
+  "id": "21-061",
+  "assembly": 21,
+  "name": "통합과 상생포럼",
+  "field": "사회·문화",
+  "purpose": "대한민국의 통합과 상생방안 연구",
+  "members": [
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "고용진",
+      "party_name": "더불어민주당",
+      "person_id": "go-yongjin-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고영인",
+      "party_name": "더불어민주당",
+      "person_id": "go-yeongin-1963",
+      "role": "member"
+    },
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "김영진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongjin-1967",
+      "role": "member"
+    },
+    {
+      "name": "김주영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-juyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "김회재",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hoejae-1962",
+      "role": "member"
+    },
+    {
+      "name": "박재호",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "신현영",
+      "party_name": "더불어민주당",
+      "person_id": "sin-hyeonyeong-1980",
+      "role": "member"
+    },
+    {
+      "name": "윤관석",
+      "party_name": "무소속",
+      "person_id": "yun-gwanseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "이해식",
+      "party_name": "더불어민주당",
+      "person_id": "i-haesik-1963",
+      "role": "member"
+    },
+    {
+      "name": "임종성",
+      "party_name": "더불어민주당",
+      "person_id": "im-jongseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "정태호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-taeho-1963",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "국민의힘",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "더불어민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 더불어민주당 14, 국민의힘 2, 무소속 1"
+}

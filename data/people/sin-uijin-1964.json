@@ -2,6 +2,9 @@
   "id": "sin-uijin-1964",
   "name": "신의진",
   "birth_year": 1964,
+  "name_hanja": "申宜眞",
+  "name_en": "Yee Jin Shin",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "KKD3190X"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

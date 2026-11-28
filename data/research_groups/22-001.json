@@ -1,0 +1,99 @@
+{
+  "id": "22-001",
+  "assembly": 22,
+  "name": "2040 순풍(順風) 포럼",
+  "field": "사회·문화",
+  "purpose": "청년세대의 비혼 및 저출산으로 인한 인구절벽 위기 극복을 위해 현재 시행중인 정책을 재고하고 사회 구조 및 인식 변화에 대응할 수 있는 생애주기별 지원방안을 모색하며 지속성을 담보할 수 있는 효과적 정책 마련을 목적으로 함",
+  "members": [
+    {
+      "name": "김재섭",
+      "party_name": "국민의힘",
+      "person_id": "gim-jaeseop-1987",
+      "role": "representative"
+    },
+    {
+      "name": "박준태",
+      "party_name": "국민의힘",
+      "person_id": "bak-juntae-1981",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고동진",
+      "party_name": "국민의힘",
+      "person_id": "go-dongjin-1961",
+      "role": "member"
+    },
+    {
+      "name": "권성동",
+      "party_name": "국민의힘",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "박수민",
+      "party_name": "국민의힘",
+      "person_id": "bak-sumin-1967",
+      "role": "member"
+    },
+    {
+      "name": "박충권",
+      "party_name": "국민의힘",
+      "person_id": "bak-chunggwon-1986",
+      "role": "member"
+    },
+    {
+      "name": "이상휘",
+      "party_name": "국민의힘",
+      "person_id": "i-sanghwi-1963",
+      "role": "member"
+    },
+    {
+      "name": "이소영",
+      "party_name": "더불어민주당",
+      "person_id": "i-soyeong-1985",
+      "role": "member"
+    },
+    {
+      "name": "이소희",
+      "party_name": "국민의힘",
+      "person_id": "i-sohui-1986",
+      "role": "member"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "member"
+    },
+    {
+      "name": "조지연",
+      "party_name": "국민의힘",
+      "person_id": "jo-jiyeon-1987",
+      "role": "member"
+    },
+    {
+      "name": "천하람",
+      "party_name": "개혁신당",
+      "person_id": "cheon-haram-1986",
+      "role": "member"
+    },
+    {
+      "name": "추경호",
+      "party_name": "국민의힘",
+      "person_id": "chu-gyeongho-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 국민의힘 11, 더불어민주당 2, 개혁신당 1"
+}

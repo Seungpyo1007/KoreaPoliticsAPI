@@ -1,0 +1,46 @@
+{
+  "person_id": "bak-hyeongjun-1960",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "국무총리(한명숙)임명동의에관한인사청문특별위원회",
+      "from": "2006-04-11",
+      "to": "2006-04-19"
+    },
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-12"
+    },
+    {
+      "assembly": 17,
+      "committee": "투자활성화및일자리창출을위한특별위",
+      "from": "2006-07-20",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위",
+      "from": "2007-04-12",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

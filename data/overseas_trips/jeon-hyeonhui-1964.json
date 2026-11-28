@@ -1,0 +1,23 @@
+{
+  "person_id": "jeon-hyeonhui-1964",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "이재명 대통령 EU 특사 파견",
+      "schedule": "2025. 7.14~ 7.17",
+      "from": "2025-07-14",
+      "to": "2025-07-17",
+      "destination": "벨기에",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "손명수"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

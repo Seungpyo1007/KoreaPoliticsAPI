@@ -1,0 +1,93 @@
+{
+  "id": "17-060",
+  "assembly": 17,
+  "name": "한국의원외교포럼",
+  "field": "외교",
+  "purpose": "정치∙경제∙문화∙정보 등 분야에서 각국 의회와의 교류를 증진하고 정부의 외교정책 수립과 실행에 의회차원에서 뒷받침하고자 함.",
+  "members": [
+    {
+      "name": "박진",
+      "party_name": "한나라당",
+      "person_id": "bak-jin-1956",
+      "role": "representative"
+    },
+    {
+      "name": "정문헌",
+      "party_name": "한나라당",
+      "person_id": "jeong-munheon-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고조흥",
+      "party_name": "한나라당",
+      "person_id": "go-joheung-1952",
+      "role": "member"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "한나라당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "박성범",
+      "party_name": "무소속",
+      "person_id": "bak-seongbeom-1940",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "한나라당",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "한나라당",
+      "person_id": "yun-geonyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "무소속",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "이재창",
+      "party_name": "한나라당",
+      "person_id": "i-jaechang-1936",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "한나라당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "전여옥",
+      "party_name": "한나라당",
+      "person_id": "jeon-yeook-1959",
+      "role": "member"
+    },
+    {
+      "name": "정진석",
+      "party_name": "한나라당",
+      "person_id": "jeong-jinseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "최인기",
+      "party_name": "통합민주당",
+      "person_id": "choe-ingi-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 10, 무소속 2, 통합민주당 1"
+}

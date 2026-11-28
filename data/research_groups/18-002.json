@@ -1,0 +1,87 @@
+{
+  "id": "18-002",
+  "assembly": 18,
+  "name": "국제지식경제와나눔포럼",
+  "field": "교육·과학기술",
+  "purpose": "정보통신기술의 발달로 21세기 신정보지식의 세계화추세에 발맞춰 이를 능동적으로 수용, 한국의 정치, 경제, 사회, 문화 수준을 한단계 더 높이고, 나아가 미래 세대의 올바른 가치관 정립을 위해, 국회차원에서 그 정책방향과 실천적 방안을 연구하여 이를 국가정책에 반영하고자 함.",
+  "members": [
+    {
+      "name": "김영선",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "representative"
+    },
+    {
+      "name": "박보환",
+      "party_name": "새누리당",
+      "person_id": "bak-bohwan-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "구상찬",
+      "party_name": "새누리당",
+      "person_id": "gu-sangchan-1957",
+      "role": "member"
+    },
+    {
+      "name": "김성수",
+      "party_name": "새누리당",
+      "person_id": "gim-seongsu-1953",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "새누리당",
+      "person_id": "gim-yongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "박종근",
+      "party_name": "새누리당",
+      "person_id": "bak-jonggeun-1937",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "새누리당",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "이두아",
+      "party_name": "새누리당",
+      "person_id": "i-dua-1971",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "자유선진당",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "민주통합당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "새누리당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "새누리당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 10, 민주통합당 1, 자유선진당 1"
+}

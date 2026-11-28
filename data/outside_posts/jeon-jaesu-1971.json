@@ -1,0 +1,38 @@
+{
+  "person_id": "jeon-jaesu-1971",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)거리문화예술협회",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 21,
+      "organization": "(재)사람사는세상노무현재단",
+      "position": "상임운영위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2023-10-23"
+    },
+    {
+      "assembly": 22,
+      "organization": "(재)사람사는세상 노무현재단",
+      "position": "상임운영위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "부산광역시 2025년 전국체육대회 및 전국장애인체육대회 조직위원회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-03-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

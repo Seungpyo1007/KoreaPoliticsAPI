@@ -1,0 +1,20 @@
+{
+  "person_id": "yu-uidong-1971",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "윤석열 대통령 베트남 순방 공식 수행",
+      "schedule": "2023.6.20.~6.24.",
+      "from": "2023-06-20",
+      "to": "2023-06-24",
+      "destination": "베트남",
+      "funded_by": "외교부(국가기관)",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,11 @@
   "id": "choe-hyeokjin-1970",
   "name": "최혁진",
   "birth_year": 1970,
+  "links": {
+    "twitter": "https://x.com/Hyuckjin_Choi",
+    "facebook": "https://web.facebook.com/mygaruda",
+    "youtube": "https://www.youtube.com/@최혁진TV"
+  },
   "external_ids": {
     "assembly_mona_cd": "CC78321E",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

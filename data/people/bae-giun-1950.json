@@ -2,6 +2,9 @@
   "id": "bae-giun-1950",
   "name": "배기운",
   "birth_year": 1950,
+  "name_hanja": "裵奇雲",
+  "name_en": "BAE Ki Woon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "AIP8367M"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

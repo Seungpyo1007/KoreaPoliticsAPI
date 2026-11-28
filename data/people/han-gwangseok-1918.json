@@ -2,6 +2,8 @@
   "id": "han-gwangseok-1918",
   "name": "한광석",
   "birth_year": 1918,
+  "name_hanja": "韓光錫",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "C6O5831M"
   },
@@ -50,7 +52,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

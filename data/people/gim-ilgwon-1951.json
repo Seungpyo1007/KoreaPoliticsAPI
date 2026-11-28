@@ -1,0 +1,43 @@
+{
+  "id": "gim-ilgwon-1951",
+  "name": "김일권",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "100122739"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제6회 동시지방선거 새정치민주연합(현 더불어민주당)양산시장후보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)양산시의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영산대학교 법경대학 행정전공 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

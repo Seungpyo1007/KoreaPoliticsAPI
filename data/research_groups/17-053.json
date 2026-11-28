@@ -1,0 +1,81 @@
+{
+  "id": "17-053",
+  "assembly": 17,
+  "name": "재외동포문제연구회",
+  "field": "노동/인권",
+  "purpose": "재외동포들의 현지생활 실태파악 및 국내 활동에 대한 현장방문 등 재외동포 문제에 대한 제도적·정책적 대안을 모색하고자 함.",
+  "members": [
+    {
+      "name": "박명광",
+      "party_name": "통합민주당",
+      "person_id": "bak-myeonggwang-1945",
+      "role": "representative"
+    },
+    {
+      "name": "원희룡",
+      "party_name": "한나라당",
+      "person_id": "won-huiryong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고조흥",
+      "party_name": "한나라당",
+      "person_id": "go-joheung-1952",
+      "role": "member"
+    },
+    {
+      "name": "권오을",
+      "party_name": "한나라당",
+      "person_id": "gwon-oeul-1957",
+      "role": "member"
+    },
+    {
+      "name": "김낙순",
+      "party_name": "통합민주당",
+      "person_id": "gim-naksun-1957",
+      "role": "member"
+    },
+    {
+      "name": "김충환",
+      "party_name": "한나라당",
+      "person_id": "gim-chunghwan-1954",
+      "role": "member"
+    },
+    {
+      "name": "박형준",
+      "party_name": "한나라당",
+      "person_id": "bak-hyeongjun-1960",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "한나라당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "통합민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "한나라당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    },
+    {
+      "name": "최병국",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongguk-1942",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 8, 통합민주당 3"
+}

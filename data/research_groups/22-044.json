@@ -1,0 +1,141 @@
+{
+  "id": "22-044",
+  "assembly": 22,
+  "name": "대한민국 미래혁신포럼",
+  "field": "정치·행정",
+  "purpose": "대한민국이 선진강국으로 지속 성장·발전할 수 있도록 다양한 혁신과제에 대해 심도 있는 논의를 하고, 이를 뒷받침할 국회 차원의 연구, 입법활동을 통하여 실현 가능한 대안을 제시하고자 함",
+  "members": [
+    {
+      "name": "김기현",
+      "party_name": "국민의힘",
+      "person_id": "gim-gihyeon-1959",
+      "role": "representative"
+    },
+    {
+      "name": "구자근",
+      "party_name": "국민의힘",
+      "person_id": "gu-jageun-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강민국",
+      "party_name": "국민의힘",
+      "person_id": "gang-minguk-1971",
+      "role": "member"
+    },
+    {
+      "name": "김대식",
+      "party_name": "국민의힘",
+      "person_id": "gim-daesik-1962",
+      "role": "member"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "김석기",
+      "party_name": "국민의힘",
+      "person_id": "gim-seokgi-1954",
+      "role": "member"
+    },
+    {
+      "name": "김승수",
+      "party_name": "국민의힘",
+      "person_id": "gim-seungsu-1965",
+      "role": "member"
+    },
+    {
+      "name": "김태규",
+      "party_name": "국민의힘",
+      "person_id": "gim-taegyu-1967",
+      "role": "member"
+    },
+    {
+      "name": "박수영",
+      "party_name": "국민의힘",
+      "person_id": "bak-suyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "서명옥",
+      "party_name": "국민의힘",
+      "person_id": "seo-myeongok-1960",
+      "role": "member"
+    },
+    {
+      "name": "서범수",
+      "party_name": "국민의힘",
+      "person_id": "seo-beomsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "우재준",
+      "party_name": "국민의힘",
+      "person_id": "u-jaejun-1988",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "국민의힘",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "윤용근",
+      "party_name": "국민의힘",
+      "person_id": "yun-yonggeun-1969",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "국민의힘",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이준석",
+      "party_name": "개혁신당",
+      "person_id": "i-junseok-1985",
+      "role": "member"
+    },
+    {
+      "name": "정성국",
+      "party_name": "국민의힘",
+      "person_id": "jeong-seongguk-1971",
+      "role": "member"
+    },
+    {
+      "name": "정연욱",
+      "party_name": "국민의힘",
+      "person_id": "jeong-yeonuk-1965",
+      "role": "member"
+    },
+    {
+      "name": "주진우",
+      "party_name": "국민의힘",
+      "person_id": "ju-jinu-1975",
+      "role": "member"
+    },
+    {
+      "name": "한동훈",
+      "party_name": "무소속",
+      "person_id": "han-donghun-1973",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "더불어민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 21명 : 국민의힘 18, 개혁신당 1, 더불어민주당 1, 무소속 1"
+}

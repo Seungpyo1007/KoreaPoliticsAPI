@@ -1,0 +1,81 @@
+{
+  "id": "16-012",
+  "assembly": 16,
+  "name": "국회닷포럼",
+  "field": "정보통신/과학기술",
+  "purpose": "정보화 조기구축이 21세기 국가흥망의 척도로 부상하는 국제환경에서 정보화산업의 국제경쟁력을 강화하고 국가정보화의 조기구축을 위한 전반적인 전략연구를 목적으로 함.",
+  "members": [
+    {
+      "name": "김형오",
+      "party_name": "한나라당",
+      "person_id": "gim-hyeongo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "이양희",
+      "party_name": "한나라당",
+      "person_id": "i-yanghui-1945",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강재섭",
+      "party_name": "한나라당",
+      "person_id": "gang-jaeseop-1948",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "한나라당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "목요상",
+      "party_name": "한나라당",
+      "person_id": "mok-yosang-1935",
+      "role": "member"
+    },
+    {
+      "name": "백승홍",
+      "party_name": "한나라당",
+      "person_id": "baek-seunghong-1943",
+      "role": "member"
+    },
+    {
+      "name": "서청원",
+      "party_name": "한나라당",
+      "person_id": "seo-cheongwon-1943",
+      "role": "member"
+    },
+    {
+      "name": "안경률",
+      "party_name": "한나라당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "member"
+    },
+    {
+      "name": "정형근",
+      "party_name": "한나라당",
+      "person_id": "jeong-hyeonggeun-1945",
+      "role": "member"
+    },
+    {
+      "name": "최병렬",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongryeol-1938",
+      "role": "member"
+    },
+    {
+      "name": "홍사덕",
+      "party_name": "한나라당",
+      "person_id": "hong-sadeok-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 11"
+}

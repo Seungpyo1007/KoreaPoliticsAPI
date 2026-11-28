@@ -2,6 +2,9 @@
   "id": "hwang-uyeo-1947",
   "name": "황우여",
   "birth_year": 1947,
+  "name_hanja": "黃祐呂",
+  "name_en": "HWANG Woo Yea",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "Q5X4506F"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

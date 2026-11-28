@@ -1,0 +1,81 @@
+{
+  "id": "21-009",
+  "assembly": 21,
+  "name": "국회 ICT융합포럼",
+  "field": "사회·문화",
+  "purpose": "- 포스트 코로나 시대에서 ICT를 활용한 초연결·비대면 사회의 구현은 피할 수 없으며, ICT 융합산업은 대공황 수준의 세계 경제 위기를 타개하는 미래먹거리 산업으로 성장할 것임\n\n- 이에 국회에서 일자리 창출과 국가경쟁력 확보를 위해, 여야가 힘을 모아 4차 산업혁명의 핵심동력인 ICT 및 과학기술 혁신방안을 논의하고자 함. \n\n- ICT 및 기초과학 기술, 융합산업, 미래 신산업 생태계 조성, ICT 전문인력 및 융합형 인재 양성, 산학연 연계 활성화 등과 관련된 법·제도를 개선하고, 연구자 중심의 R&D 연구환경 혁신으로 과학계 최초 한국인 노벨상 수상을 위한 기틀을 마련하고자 함",
+  "members": [
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "representative"
+    },
+    {
+      "name": "조명희",
+      "party_name": "국민의힘",
+      "person_id": "jo-myeonghui-1955",
+      "role": "representative"
+    },
+    {
+      "name": "김영식",
+      "party_name": "국민의힘",
+      "person_id": "gim-yeongsik-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권은희",
+      "party_name": "국민의힘",
+      "person_id": "gwon-eunhui-1974",
+      "role": "member"
+    },
+    {
+      "name": "류성걸",
+      "party_name": "국민의힘",
+      "person_id": "ryu-seonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "박광온",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gwangon-1957",
+      "role": "member"
+    },
+    {
+      "name": "성일종",
+      "party_name": "국민의힘",
+      "person_id": "seong-iljong-1963",
+      "role": "member"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "국민의힘",
+      "person_id": "yun-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "정경희",
+      "party_name": "국민의힘",
+      "person_id": "jeong-gyeonghui-1958",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    },
+    {
+      "name": "지성호",
+      "party_name": "국민의힘",
+      "person_id": "ji-seongho-1982",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 9, 더불어민주당 2"
+}

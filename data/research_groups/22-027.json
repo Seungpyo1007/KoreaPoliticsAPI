@@ -1,0 +1,87 @@
+{
+  "id": "22-027",
+  "assembly": 22,
+  "name": "국회 사회혁신포럼",
+  "field": "경제·산업",
+  "purpose": "ESG, 사회적 가치 실현, 도시재생, 마을공동체 활성화, 사회적 경제, 임팩트 금융 등 사회혁신 개념에 포괄되는 다양한 의제 탐구를 통한 분야별 ‘입법 로드맵’ 마련",
+  "members": [
+    {
+      "name": "김영배",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongbae-1967",
+      "role": "representative"
+    },
+    {
+      "name": "복기왕",
+      "party_name": "더불어민주당",
+      "person_id": "bok-giwang-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "member"
+    },
+    {
+      "name": "박민규",
+      "party_name": "더불어민주당",
+      "person_id": "bak-mingyu-1973",
+      "role": "member"
+    },
+    {
+      "name": "박홍배",
+      "party_name": "더불어민주당",
+      "person_id": "bak-hongbae-1972",
+      "role": "member"
+    },
+    {
+      "name": "윤종오",
+      "party_name": "진보당",
+      "person_id": "yun-jongo-1963",
+      "role": "member"
+    },
+    {
+      "name": "이광재",
+      "party_name": "더불어민주당",
+      "person_id": "i-gwangjae-1965",
+      "role": "member"
+    },
+    {
+      "name": "이광희",
+      "party_name": "더불어민주당",
+      "person_id": "i-gwanghui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이원택",
+      "party_name": "더불어민주당",
+      "person_id": "i-wontaek-1970",
+      "role": "member"
+    },
+    {
+      "name": "전진숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jinsuk-1969",
+      "role": "member"
+    },
+    {
+      "name": "채현일",
+      "party_name": "더불어민주당",
+      "person_id": "chae-hyeonil-1970",
+      "role": "member"
+    },
+    {
+      "name": "최혁진",
+      "party_name": "무소속",
+      "person_id": "choe-hyeokjin-1970",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 무소속 1, 진보당 1"
+}

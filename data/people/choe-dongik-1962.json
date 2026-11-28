@@ -2,6 +2,9 @@
   "id": "choe-dongik-1962",
   "name": "최동익",
   "birth_year": 1962,
+  "name_hanja": "崔東益",
+  "name_en": "CHOI Dong-ic",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "KM010870"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

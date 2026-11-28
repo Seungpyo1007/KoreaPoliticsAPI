@@ -1,0 +1,75 @@
+{
+  "id": "20-030",
+  "assembly": 20,
+  "name": "국회포럼자치·분권·균형발전",
+  "field": "정치·행정",
+  "purpose": "현행 지방자치 체제의 문제, 해법, 개혁효과 및 지방자치 개혁의 조건과 방안을 모색함으로써 지방자치와 분권, 균형발전을 위한 대안 제시",
+  "members": [
+    {
+      "name": "백재현",
+      "party_name": "더불어민주당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "representative"
+    },
+    {
+      "name": "이명수",
+      "party_name": "미래통합당",
+      "person_id": "i-myeongsu-1955",
+      "role": "representative"
+    },
+    {
+      "name": "황주홍",
+      "party_name": "민주평화당",
+      "person_id": "hwang-juhong-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김광수",
+      "party_name": "민주평화당",
+      "person_id": "gim-gwangsu-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박맹우",
+      "party_name": "미래통합당",
+      "person_id": "bak-maengu-1951",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "임종성",
+      "party_name": "더불어민주당",
+      "person_id": "im-jongseong-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "김철민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-cheolmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "member"
+    },
+    {
+      "name": "유성엽",
+      "party_name": "대안신당",
+      "person_id": "yu-seongyeop-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 5, 미래통합당 2, 민주평화당 2, 대안신당 1"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "nam-sangu-1945",
+  "name": "남상우",
+  "birth_year": 1945,
+  "external_ids": {
+    "nec_huboids": [
+      "10055911"
+    ]
+  },
+  "career": [
+    {
+      "text": "충청북도 정무부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 행정대학원 도시및지역계획과 졸업(석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

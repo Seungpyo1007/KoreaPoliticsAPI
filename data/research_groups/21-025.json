@@ -1,0 +1,105 @@
+{
+  "id": "21-025",
+  "assembly": 21,
+  "name": "국회 신성장산업포럼",
+  "field": "경제·산업",
+  "purpose": "본 포럼은 반도체산업을 중심으로 하는 IT산업과 디스플레이, 플랜트, 부품소재산업 등의 경쟁력을 강화하고 코로나 19 이후를 대비하여 미래전략산업과 관련한 고부가가치 신산업 창출을 위한 활동을 전개하여 국민경제 활성화를 도모하고 국가경쟁력 향상에 기여하고자 함",
+  "members": [
+    {
+      "name": "김진표",
+      "party_name": "무소속",
+      "person_id": "gim-jinpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "representative"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongju-1964",
+      "role": "member"
+    },
+    {
+      "name": "김수흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-suheung-1961",
+      "role": "member"
+    },
+    {
+      "name": "김주영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-juyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "송언석",
+      "party_name": "국민의힘",
+      "person_id": "song-eonseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "신동근",
+      "party_name": "더불어민주당",
+      "person_id": "sin-donggeun-1961",
+      "role": "member"
+    },
+    {
+      "name": "오기형",
+      "party_name": "더불어민주당",
+      "person_id": "o-gihyeong-1966",
+      "role": "member"
+    },
+    {
+      "name": "장철민",
+      "party_name": "더불어민주당",
+      "person_id": "jang-cheolmin-1983",
+      "role": "member"
+    },
+    {
+      "name": "정일영",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-ilyeong-1957",
+      "role": "member"
+    },
+    {
+      "name": "추경호",
+      "party_name": "국민의힘",
+      "person_id": "chu-gyeongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "더불어민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 더불어민주당 12, 국민의힘 2, 무소속 1"
+}

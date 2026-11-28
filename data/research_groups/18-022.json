@@ -1,0 +1,99 @@
+{
+  "id": "18-022",
+  "assembly": 18,
+  "name": "대마도포럼",
+  "field": "통일·외교·안보",
+  "purpose": "대마도에 대한 국민인식 개선과 역사적 고찰 그리고 국제적 영유권 문제를 논의하고 현실적 접근방식을 제시함으로써 가변적인 국제정세에 능동적으로 대처할 수 있는 근거를 마련하고자 함",
+  "members": [
+    {
+      "name": "허태열",
+      "party_name": "새누리당",
+      "person_id": "heo-taeyeol-1945",
+      "role": "representative"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "새누리당",
+      "person_id": "an-hongjun-1951",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성동",
+      "party_name": "새누리당",
+      "person_id": "gim-seongdong-1954",
+      "role": "member"
+    },
+    {
+      "name": "김용구",
+      "party_name": "자유선진당",
+      "person_id": "gim-yonggu-1940",
+      "role": "member"
+    },
+    {
+      "name": "김혜성",
+      "party_name": "새누리당",
+      "person_id": "gim-hyeseong-1955",
+      "role": "member"
+    },
+    {
+      "name": "김호연",
+      "party_name": "새누리당",
+      "person_id": "gim-hoyeon-1955",
+      "role": "member"
+    },
+    {
+      "name": "박민식",
+      "party_name": "새누리당",
+      "person_id": "bak-minsik-1965",
+      "role": "member"
+    },
+    {
+      "name": "백재현",
+      "party_name": "민주통합당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "송광호",
+      "party_name": "새누리당",
+      "person_id": "song-gwangho-1942",
+      "role": "member"
+    },
+    {
+      "name": "이상권",
+      "party_name": "새누리당",
+      "person_id": "i-sanggwon-1955",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "새누리당",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "새누리당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "최경희",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghui-1947",
+      "role": "member"
+    },
+    {
+      "name": "한기호",
+      "party_name": "새누리당",
+      "person_id": "han-giho-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 12, 민주통합당 1, 자유선진당 1"
+}

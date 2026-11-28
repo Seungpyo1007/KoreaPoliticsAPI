@@ -2,6 +2,9 @@
   "id": "bae-seongdong-1936",
   "name": "배성동",
   "birth_year": 1936,
+  "name_hanja": "裵成東",
+  "name_en": "Bae, Seong-tong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8O68998V"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

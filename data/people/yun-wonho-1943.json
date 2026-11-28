@@ -2,6 +2,9 @@
   "id": "yun-wonho-1943",
   "name": "윤원호",
   "birth_year": 1943,
+  "name_hanja": "尹元昊",
+  "name_en": "Yoon, Won-ho",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "TQS1780I"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

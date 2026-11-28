@@ -2,6 +2,8 @@
   "id": "yang-ildong-1912",
   "name": "양일동",
   "birth_year": 1912,
+  "name_hanja": "梁一東",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7ZS40934"
   },
@@ -91,7 +93,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

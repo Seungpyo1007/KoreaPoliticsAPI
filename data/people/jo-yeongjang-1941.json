@@ -2,6 +2,9 @@
   "id": "jo-yeongjang-1941",
   "name": "조영장",
   "birth_year": 1941,
+  "name_hanja": "趙榮藏",
+  "name_en": "Cho Young-jang",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NBE5106U"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

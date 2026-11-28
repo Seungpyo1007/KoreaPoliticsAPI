@@ -1,0 +1,40 @@
+{
+  "person_id": "gim-duseop-1930",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1992-10-02",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "윤리특별위원회",
+      "from": "1992-10-07",
+      "to": "1993-05-10"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1993-05-07",
+      "to": "1993-11-10"
+    },
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-11-10",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

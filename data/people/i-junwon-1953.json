@@ -1,0 +1,43 @@
+{
+  "id": "i-junwon-1953",
+  "name": "이준원",
+  "birth_year": 1953,
+  "external_ids": {
+    "nec_huboids": [
+      "10042940"
+    ]
+  },
+  "career": [
+    {
+      "text": "현대자동차 상무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "인천제철(INISTEEL)전무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "텍사스주립대대학원졸업(1985년)경제학박사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

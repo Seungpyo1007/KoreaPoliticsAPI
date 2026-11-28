@@ -1,0 +1,70 @@
+{
+  "person_id": "seo-iljun-1965",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "필리핀 신임대통령 취임식 경축 특사",
+      "schedule": "2022.6.28.~7.2.",
+      "from": "2022-06-28",
+      "to": "2022-07-02",
+      "destination": "필리핀",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "권성동",
+        "김선교",
+        "박형수",
+        "배준영",
+        "양금희",
+        "이주환"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "브라질 대통령 취임식 경축 특사",
+      "schedule": "2022.12.30.~1.6.",
+      "from": "2022-12-30",
+      "to": "2023-01-06",
+      "destination": "브라질",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "정진석"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 해외순방 수행",
+      "schedule": "2024.9.19.~9.22.",
+      "from": "2024-09-19",
+      "to": "2024-09-22",
+      "destination": "체코",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "정점식"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "덴마크·영국 해상풍력 관련 고위급 관계자 면담 및 산업 인프라 시찰",
+      "schedule": "2025. 8. 6.~ 8.13.",
+      "from": "2025-08-06",
+      "to": "2025-08-13",
+      "destination": "영국, 덴마크",
+      "funded_by": "주한덴마크대사관, 오션에너지패스웨이",
+      "report": false,
+      "with": [
+        "김원이",
+        "김정호",
+        "박지혜",
+        "박상웅"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

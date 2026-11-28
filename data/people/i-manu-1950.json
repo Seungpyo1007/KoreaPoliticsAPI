@@ -2,6 +2,9 @@
   "id": "i-manu-1950",
   "name": "이만우",
   "birth_year": 1950,
+  "name_hanja": "李萬雨",
+  "name_en": "LEE Man-woo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "SBQ65245"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,43 @@
+{
+  "id": "hong-sunheon-1963",
+  "name": "홍순헌",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100124337"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 대통령자문 국가균형발전위원회 자문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 부산대학교 건설융합학부 (토목공학전공) 정교수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동아대학교 토목공학과 박사과정 졸업 (공학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

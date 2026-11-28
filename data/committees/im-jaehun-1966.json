@@ -1,0 +1,28 @@
+{
+  "person_id": "im-jaehun-1966",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "교육위원회",
+      "from": "2018-10-02",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "윤리특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁 특별위원회",
+      "from": "2019-04-25",
+      "to": "2019-05-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

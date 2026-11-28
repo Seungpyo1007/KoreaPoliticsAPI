@@ -1,0 +1,52 @@
+{
+  "person_id": "gu-nonhoe-1960",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2004-07-05",
+      "to": "2006-04-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "신행정수도의건설을위한특별조치법위헌결정후속대책및지역균형발전특별위원회",
+      "from": "2004-12-21",
+      "to": "2005-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2005-01-28",
+      "to": "2006-01-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-04-28",
+      "to": "2006-05-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2006-05-16",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2006-11-05"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

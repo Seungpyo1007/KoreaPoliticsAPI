@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/44810",
+  "candidate": {
+    "name": "최재구",
+    "party_id": "gungminui-him",
+    "person_id": "choe-jaegu-1969",
+    "nec_huboid": "100162827"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-44810-01",
+      "title": "미래산업 기업과 일자리 증가로 도약하는 예산",
+      "page": 1
+    },
+    {
+      "id": "l9-local-44810-02",
+      "title": "군민 모두를 위한 복지서비스로 행복하고 따뜻한 예산",
+      "page": 2
+    },
+    {
+      "id": "l9-local-44810-03",
+      "title": "경쟁력 있는 농업・농촌과 살기좋은 정주 환경 조성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-44810-04",
+      "title": "건강한 힐링관광 시설 확충으로 체류형 관광도시 도약",
+      "page": 4
+    },
+    {
+      "id": "l9-local-44810-05",
+      "title": "군민이 만족하는 편리하고 안전한 예산건설",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4415/001_100162827_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청남도 예산군 당선인 최재구 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

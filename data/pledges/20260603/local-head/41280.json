@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41280",
+  "candidate": {
+    "name": "민경선",
+    "party_id": "deobureo-minjudang",
+    "person_id": "min-gyeongseon-1971",
+    "nec_huboid": "100155611"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41280-01",
+      "title": "출퇴근 30분 단축",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41280-02",
+      "title": "연 1조 원 규모의 지역순환경제체계 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41280-03",
+      "title": "기업 유치 기반 강화",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41280-04",
+      "title": "시민을 행복하게(복지‧교육‧문화)",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41280-05",
+      "title": "시민을 행복하게(주거‧환경‧안전‧행정)",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4120/001_100155611_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 고양시 당선인 민경선 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

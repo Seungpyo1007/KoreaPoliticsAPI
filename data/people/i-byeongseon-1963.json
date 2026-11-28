@@ -4,6 +4,8 @@
   "birth_year": 1963,
   "external_ids": {
     "nec_huboids": [
+      "100103718",
+      "100139259",
       "100162392"
     ]
   },
@@ -18,6 +20,30 @@
     },
     {
       "text": "(전)강원도의회 의원(2선)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)속초시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)강원도의회의원(2선)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경동대학교 교수",
       "from": null,
       "to": null,
       "source_urls": [

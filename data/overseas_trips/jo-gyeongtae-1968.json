@@ -1,0 +1,25 @@
+{
+  "person_id": "jo-gyeongtae-1968",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "상호교류 및 주요현안 논의 등을 통하여 정치,경제,사회, 문화 드으 여러분야에 있어 양국 간의 이해증진과 협력 강화",
+      "schedule": "2022.12.28.~12.31.",
+      "from": "2022-12-28",
+      "to": "2022-12-31",
+      "destination": "대만",
+      "funded_by": "대만 외교부",
+      "report": false,
+      "with": [
+        "정우택",
+        "이달곤",
+        "이원욱"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -4,6 +4,7 @@
   "birth_year": 1962,
   "external_ids": {
     "nec_huboids": [
+      "100123007",
       "100154482"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)문재인정부 대통령직속 지역발전위원회 위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)노무현재단 기획위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한국외국어대학교 독일어과 3년 중퇴(1981.3.~1991.4.)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한국외국어대학교 서양어대학 독일어과 3학년 중퇴(1981.03~1991.04)",
       "from": null,
       "to": null,
       "source_urls": [

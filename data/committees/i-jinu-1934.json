@@ -1,0 +1,106 @@
+{
+  "person_id": "i-jinu-1934",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1981-04-14",
+      "to": "1981-09-22"
+    },
+    {
+      "assembly": 11,
+      "committee": "내무위원회",
+      "from": "1981-09-22",
+      "to": "1982-05-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "교통체신위원회",
+      "from": "1982-05-27",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1983-04-14",
+      "to": "1984-11-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1988-06-20",
+      "to": "1988-08-26"
+    },
+    {
+      "assembly": 13,
+      "committee": "민주발전을위한법률개폐특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1988-08-26",
+      "to": "1988-09-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1988-09-10",
+      "to": "1989-08-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "조선대생이철규변사사건조사특별위원회",
+      "from": "1989-05-23",
+      "to": "1989-06-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1989-08-07",
+      "to": "1989-08-11"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1989-08-11",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-06-19",
+      "to": "1990-08-16"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1990-08-16",
+      "to": "1990-08-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-08-30",
+      "to": "1990-10-08"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1990-10-08",
+      "to": "1990-10-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-10-10",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

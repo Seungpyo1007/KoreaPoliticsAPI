@@ -2,6 +2,9 @@
   "id": "gim-taesik-1939",
   "name": "김태식",
   "birth_year": 1939,
+  "name_hanja": "金台植",
+  "name_en": "Kim, Tai-shik",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UWR1927I"
   },
@@ -130,7 +133,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

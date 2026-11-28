@@ -1,0 +1,19 @@
+{
+  "office": "local-head/28200",
+  "person_id": "i-heonbok-1943",
+  "party_id": "jayu-minju-yeonhap",
+  "starts_on": "1998-07-01",
+  "ends_on": "1999-11-27",
+  "how": "elected",
+  "election_id": "19980604",
+  "source_urls": [
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19980604&electionCode=4&cityCode=28&x=0&y=0",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.namdong.go.kr/main/introduction/present/generations.jsp",
+    "https://ko.wikipedia.org/wiki/이헌복",
+    "https://ko.wikipedia.org/wiki/남동구청장"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "수뢰 사건으로 사직"
+}
