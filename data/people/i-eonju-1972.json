@@ -2,6 +2,14 @@
   "id": "i-eonju-1972",
   "name": "이언주",
   "birth_year": 1972,
+  "name_hanja": "李彦周",
+  "name_en": "LEE UNJU",
+  "gender": "female",
+  "links": {
+    "facebook": "https://web.facebook.com/leeuj72",
+    "youtube": "https://www.youtube.com/@언중유골",
+    "blog": "https://blog.naver.com/k041036"
+  },
   "external_ids": {
     "assembly_mona_cd": "JG77046J",
     "nec_huboids": [
@@ -85,7 +93,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

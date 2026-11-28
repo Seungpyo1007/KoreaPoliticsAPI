@@ -2,6 +2,9 @@
   "id": "an-daeryun-1940",
   "name": "안대륜",
   "birth_year": 1940,
+  "name_hanja": "安大崙",
+  "name_en": "Aha Dae-R.",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "BAR6880D"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

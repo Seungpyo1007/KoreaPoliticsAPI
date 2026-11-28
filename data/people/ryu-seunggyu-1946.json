@@ -2,6 +2,9 @@
   "id": "ryu-seunggyu-1946",
   "name": "류승규",
   "birth_year": 1946,
+  "name_hanja": "柳昇珪",
+  "name_en": "Ryu, Seung-kyu",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "JMC44351"
   },
@@ -51,7 +54,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

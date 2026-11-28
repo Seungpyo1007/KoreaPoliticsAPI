@@ -2,6 +2,9 @@
   "id": "hong-seongguk-1963",
   "name": "홍성국",
   "birth_year": 1963,
+  "name_hanja": "洪性國",
+  "name_en": "HONG SUNGKOOK",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "2N793392"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "i-jangu-1965",
   "name": "이장우",
   "birth_year": 1965,
+  "name_hanja": "李莊雨",
+  "name_en": "LEE JANGWOO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "2SE64657",
     "nec_huboids": [
@@ -103,7 +106,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

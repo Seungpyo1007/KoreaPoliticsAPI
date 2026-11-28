@@ -2,6 +2,15 @@
   "id": "jeong-taeho-1963",
   "name": "정태호",
   "birth_year": 1963,
+  "name_hanja": "鄭泰浩",
+  "name_en": "JUNG TAEHO",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/Jung_Taeho?form=MY01SV&amp;OCID=MY01SV",
+    "facebook": "https://web.facebook.com/JungTaeHo",
+    "youtube": "https://www.youtube.com/channel/UCGrIqmBh85ToDm8qthbDKlA",
+    "blog": "https://blog.naver.com/2000jth"
+  },
   "external_ids": {
     "assembly_mona_cd": "UHB5553T",
     "nec_huboids": [
@@ -47,7 +56,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

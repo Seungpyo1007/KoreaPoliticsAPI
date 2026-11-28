@@ -2,6 +2,11 @@
   "id": "sin-jangsik-1971",
   "name": "신장식",
   "birth_year": 1971,
+  "links": {
+    "facebook": "https://web.facebook.com/shinjs6411/?locale=ko_KR",
+    "youtube": "https://www.youtube.com/@신장식shinjs6411",
+    "blog": "https://blog.naver.com/shinjs6411"
+  },
   "external_ids": {
     "assembly_mona_cd": "NPD75153",
     "nec_huboids": [
@@ -40,7 +45,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

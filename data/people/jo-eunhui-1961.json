@@ -2,6 +2,14 @@
   "id": "jo-eunhui-1961",
   "name": "조은희",
   "birth_year": 1961,
+  "name_hanja": "趙恩禧",
+  "name_en": "CHO EUNHEE",
+  "gender": "female",
+  "links": {
+    "facebook": "https://web.facebook.com/gracecho1127",
+    "youtube": "https://www.youtube.com/channel/UCeDCV1lNqEE9aKmn43RNxeA",
+    "blog": "https://blog.naver.com/gracecho1"
+  },
   "external_ids": {
     "assembly_mona_cd": "MQU41854",
     "nec_huboids": [
@@ -88,7 +96,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

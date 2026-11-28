@@ -2,6 +2,9 @@
   "id": "i-juyeong-1951",
   "name": "이주영",
   "birth_year": 1951,
+  "name_hanja": "李柱榮",
+  "name_en": "LEE JUYOUNG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8IN46764"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

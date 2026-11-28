@@ -2,6 +2,9 @@
   "id": "o-yeonghun-1968",
   "name": "오영훈",
   "birth_year": 1968,
+  "name_hanja": "吳怜勳",
+  "name_en": "OH YOUNGHUN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "21N57758",
     "nec_huboids": [
@@ -86,7 +89,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

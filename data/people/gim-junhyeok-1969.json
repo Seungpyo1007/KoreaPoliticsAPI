@@ -2,6 +2,12 @@
   "id": "gim-junhyeok-1969",
   "name": "김준혁",
   "birth_year": 1969,
+  "links": {
+    "twitter": "https://x.com/kimjunhyuk1789",
+    "facebook": "https://web.facebook.com/jhkim1789",
+    "youtube": "https://www.youtube.com/@haksankim",
+    "blog": "https://blog.naver.com/jhkim1789"
+  },
   "external_ids": {
     "assembly_mona_cd": "YM42715P",
     "nec_huboids": [
@@ -37,7 +43,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

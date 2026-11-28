@@ -2,6 +2,9 @@
   "id": "gim-geumrae-1952",
   "name": "김금래",
   "birth_year": 1952,
+  "name_hanja": "金錦來",
+  "name_en": "Kim, Kum Lae",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "J1G1329F"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

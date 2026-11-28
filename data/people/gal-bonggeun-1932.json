@@ -2,6 +2,8 @@
   "id": "gal-bonggeun-1932",
   "name": "갈봉근",
   "birth_year": 1932,
+  "name_hanja": "葛奉根",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "D2V1479C"
   },
@@ -75,7 +77,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

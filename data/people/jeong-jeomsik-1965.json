@@ -2,6 +2,12 @@
   "id": "jeong-jeomsik-1965",
   "name": "정점식",
   "birth_year": 1965,
+  "name_hanja": "鄭点植",
+  "name_en": "JEONG JEOMSIG",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/jjs0403"
+  },
   "external_ids": {
     "assembly_mona_cd": "LJK4960Z",
     "nec_huboids": [
@@ -62,7 +68,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

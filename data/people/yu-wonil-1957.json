@@ -2,6 +2,8 @@
   "id": "yu-wonil-1957",
   "name": "유원일",
   "birth_year": 1957,
+  "name_hanja": "柳元一",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UCD59119",
     "nec_huboids": [
@@ -38,7 +40,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "i-cheol-1948",
   "name": "이철",
   "birth_year": 1948,
+  "name_hanja": "李哲",
+  "name_en": "Lee Chul",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "9X386624"
   },
@@ -74,7 +77,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

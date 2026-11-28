@@ -2,6 +2,12 @@
   "id": "gim-jeongjae-1966",
   "name": "김정재",
   "birth_year": 1966,
+  "name_hanja": "金汀才",
+  "name_en": "KIM JUNGJAE",
+  "gender": "female",
+  "links": {
+    "facebook": "https://web.facebook.com/lawjj909"
+  },
   "external_ids": {
     "assembly_mona_cd": "E1J8836Y",
     "nec_huboids": [
@@ -85,7 +91,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

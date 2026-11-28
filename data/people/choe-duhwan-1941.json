@@ -2,6 +2,9 @@
   "id": "choe-duhwan-1941",
   "name": "최두환",
   "birth_year": 1941,
+  "name_hanja": "崔斗煥",
+  "name_en": "Chol Doo-hwan",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "I0R88909"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "i-sangmin-1942",
   "name": "이상민",
   "birth_year": 1942,
+  "name_hanja": "李尙玟",
+  "name_en": "Lee, Sang-min",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "EX53824S"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

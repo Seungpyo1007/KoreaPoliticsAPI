@@ -2,6 +2,9 @@
   "id": "gim-hoil-1942",
   "name": "김호일",
   "birth_year": 1942,
+  "name_hanja": "金浩一",
+  "name_en": "Kim, Ho-il",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "X9Z79695"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

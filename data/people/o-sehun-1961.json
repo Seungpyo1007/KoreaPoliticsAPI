@@ -2,6 +2,9 @@
   "id": "o-sehun-1961",
   "name": "오세훈",
   "birth_year": 1961,
+  "name_hanja": "吳世勳",
+  "name_en": "Oh Se-hoon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "LB24097N",
     "nec_huboids": [
@@ -146,7 +149,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

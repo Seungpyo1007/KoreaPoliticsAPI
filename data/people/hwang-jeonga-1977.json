@@ -2,6 +2,12 @@
   "id": "hwang-jeonga-1977",
   "name": "황정아",
   "birth_year": 1977,
+  "links": {
+    "twitter": "https://x.com/jungaHwangSpace",
+    "facebook": "https://web.facebook.com/hwangspace/",
+    "youtube": "https://www.youtube.com/channel/UCE5VagVuegulPQjsszy-OYA",
+    "blog": "https://blog.naver.com/k0heaven"
+  },
   "external_ids": {
     "assembly_mona_cd": "T6A6557F",
     "nec_huboids": [
@@ -37,7 +43,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

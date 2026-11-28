@@ -2,6 +2,9 @@
   "id": "jeong-uiyong-1946",
   "name": "정의용",
   "birth_year": 1946,
+  "name_hanja": "鄭義溶",
+  "name_en": "Chung, Eui-yong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DTO5670Y"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

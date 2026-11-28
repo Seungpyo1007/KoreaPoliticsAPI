@@ -2,6 +2,11 @@
   "id": "i-juhui-1978",
   "name": "이주희",
   "birth_year": 1978,
+  "links": {
+    "facebook": "https://web.facebook.com/share/1CxP2VnHUW",
+    "youtube": "https://www.youtube.com/@이주희_TV",
+    "blog": "https://blog.naver.com/juhee2024"
+  },
   "external_ids": {
     "assembly_mona_cd": "RBM5454A",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

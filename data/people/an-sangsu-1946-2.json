@@ -2,6 +2,9 @@
   "id": "an-sangsu-1946-2",
   "name": "안상수",
   "birth_year": 1946,
+  "name_hanja": "安相洙",
+  "name_en": "AHN SANGSOO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "A486635H",
     "nec_huboids": [
@@ -80,7 +83,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

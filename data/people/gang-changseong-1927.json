@@ -2,6 +2,9 @@
   "id": "gang-changseong-1927",
   "name": "강창성",
   "birth_year": 1927,
+  "name_hanja": "姜昌成",
+  "name_en": "Kang, Chang-sung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "MFE1178B"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

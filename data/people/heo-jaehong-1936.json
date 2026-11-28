@@ -2,6 +2,9 @@
   "id": "heo-jaehong-1936",
   "name": "허재홍",
   "birth_year": 1936,
+  "name_hanja": "許在弘",
+  "name_en": "Hur Jae-hong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "MEE6240E"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

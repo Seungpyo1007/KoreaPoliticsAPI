@@ -2,6 +2,9 @@
   "id": "hyeon-gyeongdae-1939",
   "name": "현경대",
   "birth_year": 1939,
+  "name_hanja": "玄敬大",
+  "name_en": "Hyun, Kyung-dae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WZK3380B"
   },
@@ -130,7 +133,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,11 @@
   "id": "i-hungi-1965",
   "name": "이훈기",
   "birth_year": 1965,
+  "links": {
+    "twitter": "https://twitter.com//hoongihoongi",
+    "youtube": "https://www.youtube.com/@hoongihoongi_official",
+    "blog": "https://blog.naver.com/sunhklee4862"
+  },
   "external_ids": {
     "assembly_mona_cd": "2S73768V",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

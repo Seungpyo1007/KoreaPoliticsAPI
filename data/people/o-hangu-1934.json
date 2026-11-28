@@ -2,6 +2,9 @@
   "id": "o-hangu-1934",
   "name": "오한구",
   "birth_year": 1934,
+  "name_hanja": "吳漢九",
+  "name_en": "Oh, Han-koo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "Y771224V"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

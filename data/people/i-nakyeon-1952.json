@@ -2,6 +2,9 @@
   "id": "i-nakyeon-1952",
   "name": "이낙연",
   "birth_year": 1952,
+  "name_hanja": "李洛淵",
+  "name_en": "LEE NAKYON",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0767470D",
     "nec_huboids": [
@@ -136,7 +139,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

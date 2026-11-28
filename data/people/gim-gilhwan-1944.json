@@ -2,6 +2,9 @@
   "id": "gim-gilhwan-1944",
   "name": "김길환",
   "birth_year": 1944,
+  "name_hanja": "金佶煥",
+  "name_en": "Kim, Kil-hwan",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "S874727Q"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

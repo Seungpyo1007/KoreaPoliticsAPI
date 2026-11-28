@@ -2,6 +2,15 @@
   "id": "min-byeongdeok-1970",
   "name": "민병덕",
   "birth_year": 1970,
+  "name_hanja": "閔炳德",
+  "name_en": "MIN BYOUNGDUG",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/anyangmin",
+    "facebook": "https://web.facebook.com/anyangmin",
+    "youtube": "https://www.youtube.com/user/MrAnyangmin",
+    "blog": "https://blog.naver.com/anyangmin"
+  },
   "external_ids": {
     "assembly_mona_cd": "TZ228122",
     "nec_huboids": [
@@ -54,7 +63,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

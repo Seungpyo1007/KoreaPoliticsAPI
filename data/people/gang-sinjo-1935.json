@@ -2,6 +2,9 @@
   "id": "gang-sinjo-1935",
   "name": "강신조",
   "birth_year": 1935,
+  "name_hanja": "姜信祚",
+  "name_en": "Kang, Shin-joe",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "L8X15139"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

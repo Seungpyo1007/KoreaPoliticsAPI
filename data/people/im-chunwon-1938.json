@@ -2,6 +2,9 @@
   "id": "im-chunwon-1938",
   "name": "임춘원",
   "birth_year": 1938,
+  "name_hanja": "林春元",
+  "name_en": "Lim Choon-won",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "EWB4602W"
   },
@@ -75,7 +78,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "bak-yeongsun-1964",
   "name": "박영순",
   "birth_year": 1964,
+  "name_hanja": "朴英淳",
+  "name_en": "PARK YOUNGSOON",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "40S1959J"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

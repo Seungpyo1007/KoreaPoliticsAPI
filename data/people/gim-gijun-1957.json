@@ -2,6 +2,9 @@
   "id": "gim-gijun-1957",
   "name": "김기준",
   "birth_year": 1957,
+  "name_hanja": "金基俊",
+  "name_en": "KIM Gi Juhn",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "YNC4052A"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "i-dongseop-1956",
   "name": "이동섭",
   "birth_year": 1956,
+  "name_hanja": "李銅燮",
+  "name_en": "LEE DONGSUP",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "OQO34632"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

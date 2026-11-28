@@ -2,6 +2,8 @@
   "id": "i-yangho-1918",
   "name": "이양호",
   "birth_year": 1918,
+  "name_hanja": "李良鎬",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GD386467"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

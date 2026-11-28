@@ -2,6 +2,8 @@
   "id": "min-gisik-1921",
   "name": "민기식",
   "birth_year": 1921,
+  "name_hanja": "閔機植",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "VEL92627"
   },
@@ -60,7 +62,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

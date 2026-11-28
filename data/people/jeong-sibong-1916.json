@@ -2,6 +2,9 @@
   "id": "jeong-sibong-1916",
   "name": "정시봉",
   "birth_year": 1916,
+  "name_hanja": "鄭始鳳",
+  "name_en": "Chung, Si-bong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UUT73651"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

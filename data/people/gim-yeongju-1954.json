@@ -2,6 +2,9 @@
   "id": "gim-yeongju-1954",
   "name": "김영주",
   "birth_year": 1954,
+  "name_hanja": "金永柱",
+  "name_en": "KIM Young Joo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "E6S73230"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

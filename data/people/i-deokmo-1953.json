@@ -2,6 +2,9 @@
   "id": "i-deokmo-1953",
   "name": "이덕모",
   "birth_year": 1953,
+  "name_hanja": "李德模",
+  "name_en": "LEE DUK MO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RRD80903"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

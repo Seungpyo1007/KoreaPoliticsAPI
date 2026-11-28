@@ -2,6 +2,14 @@
   "id": "gim-byeonggi-1961",
   "name": "김병기",
   "birth_year": 1961,
+  "name_hanja": "金炳基",
+  "name_en": "KIM BYUNGKEE",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/the.kim.weapon",
+    "youtube": "https://www.youtube.com/@BK_kim",
+    "blog": "https://blog.naver.com/kim-weapon"
+  },
   "external_ids": {
     "assembly_mona_cd": "8Q88373R",
     "nec_huboids": [
@@ -78,7 +86,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

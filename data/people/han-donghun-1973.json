@@ -2,6 +2,10 @@
   "id": "han-donghun-1973",
   "name": "한동훈",
   "birth_year": 1973,
+  "links": {
+    "facebook": "https://web.facebook.com/dh.han.3",
+    "youtube": "https://www.youtube.com/channel/UCris9QMbviXz-Zh__wA4JFA"
+  },
   "external_ids": {
     "assembly_mona_cd": "5DC8083A",
     "nec_huboids": [
@@ -37,7 +41,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

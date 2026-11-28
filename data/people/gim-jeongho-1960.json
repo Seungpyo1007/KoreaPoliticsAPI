@@ -2,6 +2,15 @@
   "id": "gim-jeongho-1960",
   "name": "김정호",
   "birth_year": 1960,
+  "name_hanja": "金禎鎬",
+  "name_en": "KIM JUNGHO",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/kimjungho3359",
+    "facebook": "https://web.facebook.com/kimjungho3359",
+    "youtube": "https://www.youtube.com/channel/UCXEu8xyS1u7POLvhhxq0fTA",
+    "blog": "https://blog.naver.com/bongha4rang"
+  },
   "external_ids": {
     "assembly_mona_cd": "9LD2641Q",
     "nec_huboids": [
@@ -55,7 +64,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

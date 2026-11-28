@@ -2,6 +2,9 @@
   "id": "jang-gyeongu-1942",
   "name": "장경우",
   "birth_year": 1942,
+  "name_hanja": "張慶宇",
+  "name_en": "Chang, Kyung-woo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "3W52243S"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

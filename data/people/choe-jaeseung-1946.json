@@ -2,6 +2,9 @@
   "id": "choe-jaeseung-1946",
   "name": "최재승",
   "birth_year": 1946,
+  "name_hanja": "崔在昇",
+  "name_en": "Choi, Jae-seung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "LIE6050F"
   },
@@ -74,7 +77,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

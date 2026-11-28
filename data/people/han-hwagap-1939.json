@@ -2,6 +2,9 @@
   "id": "han-hwagap-1939",
   "name": "한화갑",
   "birth_year": 1939,
+  "name_hanja": "韓和甲",
+  "name_en": "Hahn, Hwa-kap",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7TU84910"
   },
@@ -99,7 +102,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

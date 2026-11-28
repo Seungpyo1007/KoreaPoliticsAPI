@@ -2,6 +2,9 @@
   "id": "gang-yeonghun-1922",
   "name": "강영훈",
   "birth_year": 1922,
+  "name_hanja": "姜英勳",
+  "name_en": "Kang Young-hoon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "1MY6092K"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,13 @@
   "id": "seo-iljun-1965",
   "name": "서일준",
   "birth_year": 1965,
+  "name_hanja": "徐一俊",
+  "name_en": "SEO ILJUN",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/greatgeoje",
+    "youtube": "https://www.youtube.com/@greatgeoje"
+  },
   "external_ids": {
     "assembly_mona_cd": "MR210505",
     "nec_huboids": [
@@ -61,7 +68,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "im-cheolsun-1937",
   "name": "임철순",
   "birth_year": 1937,
+  "name_hanja": "任哲淳",
+  "name_en": "Yim, Churl-soon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0EN6806A"
   },
@@ -51,7 +54,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

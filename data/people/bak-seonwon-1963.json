@@ -2,6 +2,11 @@
   "id": "bak-seonwon-1963",
   "name": "박선원",
   "birth_year": 1963,
+  "links": {
+    "facebook": "https://web.facebook.com/parksw63",
+    "youtube": "https://www.youtube.com/channel/UCvHHrZ8QNVSkPC3YGHHoU2A",
+    "blog": "https://blog.naver.com/qkrsw20"
+  },
   "external_ids": {
     "assembly_mona_cd": "VZA76236",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

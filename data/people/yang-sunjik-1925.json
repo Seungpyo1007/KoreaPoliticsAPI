@@ -2,6 +2,9 @@
   "id": "yang-sunjik-1925",
   "name": "양순직",
   "birth_year": 1925,
+  "name_hanja": "楊淳稙",
+  "name_en": "Yang Soon-jik",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "ZQO33825"
   },
@@ -66,7 +69,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

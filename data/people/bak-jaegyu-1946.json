@@ -2,6 +2,9 @@
   "id": "bak-jaegyu-1946",
   "name": "박재규",
   "birth_year": 1946,
+  "name_hanja": "朴載圭",
+  "name_en": "Park Jae-kyu",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WOX9384I"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,8 @@
   "id": "choe-wonsu-1912",
   "name": "최원수",
   "birth_year": 1912,
+  "name_hanja": "崔遠壽",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "63O72988"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

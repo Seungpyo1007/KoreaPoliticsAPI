@@ -2,6 +2,9 @@
   "id": "gim-maenggon-1945",
   "name": "김맹곤",
   "birth_year": 1945,
+  "name_hanja": "金孟坤",
+  "name_en": "KIm Maeng Gon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "XY451321",
     "nec_huboids": [
@@ -79,7 +82,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "gim-hakjae-1945",
   "name": "김학재",
   "birth_year": 1945,
+  "name_hanja": "金鶴在",
+  "name_en": "KIM HAK JAE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "CRW93712",
     "nec_huboids": [
@@ -30,7 +33,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

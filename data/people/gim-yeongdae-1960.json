@@ -2,6 +2,9 @@
   "id": "gim-yeongdae-1960",
   "name": "김영대",
   "birth_year": 1960,
+  "name_hanja": "金榮大",
+  "name_en": "Kim, Young-dae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "K2813994",
     "nec_huboids": [
@@ -30,7 +33,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "bak-seongtae-1939",
   "name": "박성태",
   "birth_year": 1939,
+  "name_hanja": "朴聖泰",
+  "name_en": "Paek, Sung-tae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "1Y37123B"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

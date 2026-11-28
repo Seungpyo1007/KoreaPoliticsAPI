@@ -2,6 +2,9 @@
   "id": "gim-taesu",
   "name": "김태수",
   "birth_year": 1937,
+  "name_hanja": "金泰守",
+  "name_en": "Kim, Tae-soo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NTX2814J"
   },
@@ -188,7 +191,8 @@
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
     "https://rokps.or.kr/profile/profile_view.asp?idx=525",
-    "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%83%9C%EC%88%98_%281937%EB%85%84%29"
+    "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%83%9C%EC%88%98_%281937%EB%85%84%29",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01",

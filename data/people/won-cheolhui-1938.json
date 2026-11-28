@@ -2,6 +2,9 @@
   "id": "won-cheolhui-1938",
   "name": "원철희",
   "birth_year": 1938,
+  "name_hanja": "元喆喜",
+  "name_en": "Won Churll-hee",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "T7P8695T"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

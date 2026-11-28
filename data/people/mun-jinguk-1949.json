@@ -2,6 +2,9 @@
   "id": "mun-jinguk-1949",
   "name": "문진국",
   "birth_year": 1949,
+  "name_hanja": "文鎭國",
+  "name_en": "MOON JINKOOK",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WV97281W"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

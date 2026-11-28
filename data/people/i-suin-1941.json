@@ -2,6 +2,9 @@
   "id": "i-suin-1941",
   "name": "이수인",
   "birth_year": 1941,
+  "name_hanja": "李壽仁",
+  "name_en": "Lee, Soo-in",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "66U24346"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

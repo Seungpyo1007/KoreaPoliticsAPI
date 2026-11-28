@@ -2,6 +2,10 @@
   "id": "bak-chunggwon-1986",
   "name": "박충권",
   "birth_year": 1986,
+  "links": {
+    "facebook": "https://web.facebook.com/parkchoongkwon",
+    "youtube": "https://www.youtube.com/@2guaman_park_chk"
+  },
   "external_ids": {
     "assembly_mona_cd": "GP21946O",
     "nec_huboids": [
@@ -40,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

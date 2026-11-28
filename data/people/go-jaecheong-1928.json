@@ -2,6 +2,9 @@
   "id": "go-jaecheong-1928",
   "name": "고재청",
   "birth_year": 1928,
+  "name_hanja": "高在淸",
+  "name_en": "Koh, Jae-chung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "YRL9094E"
   },
@@ -98,7 +101,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

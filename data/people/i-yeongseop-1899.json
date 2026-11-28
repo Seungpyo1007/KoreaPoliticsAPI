@@ -2,6 +2,8 @@
   "id": "i-yeongseop-1899",
   "name": "이영섭",
   "birth_year": 1899,
+  "name_hanja": "李英燮",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "F9L1467L"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

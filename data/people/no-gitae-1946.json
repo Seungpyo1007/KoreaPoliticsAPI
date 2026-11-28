@@ -2,6 +2,9 @@
   "id": "no-gitae-1946",
   "name": "노기태",
   "birth_year": 1946,
+  "name_hanja": "盧基太",
+  "name_en": "Roh, Ki-tae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "E4F9377R",
     "nec_huboids": [
@@ -79,7 +82,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

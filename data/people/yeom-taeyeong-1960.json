@@ -2,6 +2,12 @@
   "id": "yeom-taeyeong-1960",
   "name": "염태영",
   "birth_year": 1960,
+  "links": {
+    "twitter": "https://twitter.com/all4thepeople21",
+    "facebook": "https://web.facebook.com/suwon.mayor",
+    "youtube": "https://www.youtube.com/channel/UCztG1F1kQjH3WNfnPrfmvtQ",
+    "blog": "https://blog.naver.com/ytysuwon"
+  },
   "external_ids": {
     "assembly_mona_cd": "URX8075K",
     "nec_huboids": [
@@ -96,7 +102,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

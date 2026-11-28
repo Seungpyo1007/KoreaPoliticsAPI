@@ -2,6 +2,9 @@
   "id": "gang-jaeseop-1948",
   "name": "강재섭",
   "birth_year": 1948,
+  "name_hanja": "姜在涉",
+  "name_en": "Kang, Jae-sup",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "IU67432G"
   },
@@ -130,7 +133,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

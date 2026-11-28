@@ -2,6 +2,9 @@
   "id": "na-seokho-1934",
   "name": "나석호",
   "birth_year": 1934,
+  "name_hanja": "羅碩昊",
+  "name_en": "Na, Sok-ho",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "S1380205"
   },
@@ -75,7 +78,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,8 @@
   "id": "son-junhyeon-1901",
   "name": "손준현",
   "birth_year": 1901,
+  "name_hanja": "孫俊鉉",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "HFC76443"
   },
@@ -74,7 +76,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

@@ -2,6 +2,9 @@
   "id": "son-geumju-1971",
   "name": "손금주",
   "birth_year": 1971,
+  "name_hanja": "孫今柱",
+  "name_en": "SON KUMJU",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "A8O42480"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

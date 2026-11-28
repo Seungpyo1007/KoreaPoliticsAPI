@@ -2,6 +2,9 @@
   "id": "gang-hyesuk-1947",
   "name": "강혜숙",
   "birth_year": 1947,
+  "name_hanja": "姜惠淑",
+  "name_en": "Kang, Hye-sook",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "IUR8211H"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

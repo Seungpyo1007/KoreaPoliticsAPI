@@ -2,6 +2,9 @@
   "id": "gim-taewon-1951",
   "name": "김태원",
   "birth_year": 1951,
+  "name_hanja": "金兌原",
+  "name_en": "KIM Tae Won",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "LXP1076C"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

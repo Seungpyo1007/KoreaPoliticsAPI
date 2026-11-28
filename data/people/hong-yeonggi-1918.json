@@ -2,6 +2,9 @@
   "id": "hong-yeonggi-1918",
   "name": "홍영기",
   "birth_year": 1918,
+  "name_hanja": "洪英基",
+  "name_en": "Hong Young-kee",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "9U97658K"
   },
@@ -90,7 +93,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

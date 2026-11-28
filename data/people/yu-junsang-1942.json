@@ -2,6 +2,9 @@
   "id": "yu-junsang-1942",
   "name": "유준상",
   "birth_year": 1942,
+  "name_hanja": "柳晙相",
+  "name_en": "Yoo, Joon-sang",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "TZQ65416"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

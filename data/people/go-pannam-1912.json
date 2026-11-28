@@ -2,6 +2,8 @@
   "id": "go-pannam-1912",
   "name": "고판남",
   "birth_year": 1912,
+  "name_hanja": "高判南",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "HE428990"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

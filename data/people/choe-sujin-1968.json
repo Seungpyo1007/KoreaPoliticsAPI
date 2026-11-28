@@ -2,6 +2,11 @@
   "id": "choe-sujin-1968",
   "name": "최수진",
   "birth_year": 1968,
+  "links": {
+    "facebook": "https://web.facebook.com/profile.php?id=61557956860339",
+    "youtube": "https://www.youtube.com/@choisoojin0530",
+    "blog": "https://blog.naver.com/mp_sj322"
+  },
   "external_ids": {
     "assembly_mona_cd": "WJG74792",
     "nec_huboids": [
@@ -40,7 +45,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "sin-yeongdae-1968",
   "name": "신영대",
   "birth_year": 1968,
+  "name_hanja": "申榮大",
+  "name_en": "SHIN YEONGDAE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "AFH96856",
     "nec_huboids": [
@@ -54,7 +57,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

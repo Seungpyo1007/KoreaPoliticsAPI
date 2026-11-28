@@ -2,6 +2,9 @@
   "id": "i-wonyeong-1954",
   "name": "이원영",
   "birth_year": 1954,
+  "name_hanja": "李源榮",
+  "name_en": "Lee, Won-young",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "F0P9129B"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

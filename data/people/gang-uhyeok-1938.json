@@ -2,6 +2,9 @@
   "id": "gang-uhyeok-1938",
   "name": "강우혁",
   "birth_year": 1938,
+  "name_hanja": "康祐赫",
+  "name_en": "Kang, Woo-hyuk",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GZS38403"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

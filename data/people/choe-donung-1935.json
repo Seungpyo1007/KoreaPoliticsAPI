@@ -2,6 +2,9 @@
   "id": "choe-donung-1935",
   "name": "최돈웅",
   "birth_year": 1935,
+  "name_hanja": "崔燉雄",
+  "name_en": "Chol Don-woung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NQL1515T"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

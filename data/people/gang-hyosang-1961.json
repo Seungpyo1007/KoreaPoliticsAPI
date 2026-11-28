@@ -2,6 +2,9 @@
   "id": "gang-hyosang-1961",
   "name": "강효상",
   "birth_year": 1961,
+  "name_hanja": "姜孝祥",
+  "name_en": "KHANG HYOSHANG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "9WQ7845Z"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

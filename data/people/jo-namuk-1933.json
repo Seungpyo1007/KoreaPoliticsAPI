@@ -2,6 +2,9 @@
   "id": "jo-namuk-1933",
   "name": "조남욱",
   "birth_year": 1933,
+  "name_hanja": "趙南煜",
+  "name_en": "Cho Nam Wook",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "71F9857P"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

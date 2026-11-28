@@ -2,6 +2,9 @@
   "id": "jo-myeonghui-1955",
   "name": "조명희",
   "birth_year": 1955,
+  "name_hanja": "曺明姬",
+  "name_en": "JO MYUNGHEE",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "S741317G"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

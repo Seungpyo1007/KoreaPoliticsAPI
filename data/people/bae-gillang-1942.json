@@ -2,6 +2,9 @@
   "id": "bae-gillang-1942",
   "name": "배길랑",
   "birth_year": 1942,
+  "name_hanja": "裵桔瑯",
+  "name_en": "Bae kil-lang",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "SW81313V"
   },
@@ -122,7 +125,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

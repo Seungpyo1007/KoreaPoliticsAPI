@@ -2,6 +2,8 @@
   "id": "i-wonyeong-1910",
   "name": "이원영",
   "birth_year": 1910,
+  "name_hanja": "李元榮",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8QD51451"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

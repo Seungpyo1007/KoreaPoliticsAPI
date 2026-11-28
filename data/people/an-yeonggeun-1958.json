@@ -2,6 +2,9 @@
   "id": "an-yeonggeun-1958",
   "name": "안영근",
   "birth_year": 1958,
+  "name_hanja": "安泳根",
+  "name_en": "Ahn, Young-keun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "IH33403A"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

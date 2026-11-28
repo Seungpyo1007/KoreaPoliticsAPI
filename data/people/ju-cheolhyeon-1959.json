@@ -2,6 +2,13 @@
   "id": "ju-cheolhyeon-1959",
   "name": "주철현",
   "birth_year": 1959,
+  "name_hanja": "朱哲鉉",
+  "name_en": "JU CHULHYUN",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/yeosuJCH",
+    "youtube": "https://www.youtube.com/juuutv"
+  },
   "external_ids": {
     "assembly_mona_cd": "T465023H",
     "nec_huboids": [
@@ -78,7 +85,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

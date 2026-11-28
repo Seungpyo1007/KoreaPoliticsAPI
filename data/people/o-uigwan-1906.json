@@ -2,6 +2,8 @@
   "id": "o-uigwan-1906",
   "name": "오의관",
   "birth_year": 1906,
+  "name_hanja": "吳誼寬",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "91P86922"
   },
@@ -42,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

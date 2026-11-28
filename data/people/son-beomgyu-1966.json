@@ -2,6 +2,9 @@
   "id": "son-beomgyu-1966",
   "name": "손범규",
   "birth_year": 1966,
+  "name_hanja": "孫範奎",
+  "name_en": "Son, Beom Gyu",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "PVV68260"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

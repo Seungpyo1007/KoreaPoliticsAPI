@@ -2,6 +2,8 @@
   "id": "gim-jonghwan-1906",
   "name": "김종환",
   "birth_year": 1906,
+  "name_hanja": "金鍾煥",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7BK95965"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

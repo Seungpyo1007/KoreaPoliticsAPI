@@ -2,6 +2,15 @@
   "id": "yun-sanghyeon-1962",
   "name": "윤상현",
   "birth_year": 1962,
+  "name_hanja": "尹相現",
+  "name_en": "YOON SANGHYUN",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/together_ysh",
+    "facebook": "https://web.facebook.com/yoonsanghyun1962",
+    "youtube": "https://www.youtube.com/@윤상현TV",
+    "blog": "https://blog.naver.com/shoon1962"
+  },
   "external_ids": {
     "assembly_mona_cd": "MSY7784L",
     "nec_huboids": [
@@ -133,7 +142,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

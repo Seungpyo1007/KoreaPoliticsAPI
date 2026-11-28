@@ -2,6 +2,13 @@
   "id": "im-ogyeong-1971",
   "name": "임오경",
   "birth_year": 1971,
+  "name_hanja": "林五卿",
+  "name_en": "LIM OKYEONG",
+  "gender": "female",
+  "links": {
+    "facebook": "https://web.facebook.com/okyeong.lim",
+    "blog": "https://blog.naver.com/oklim777"
+  },
   "external_ids": {
     "assembly_mona_cd": "4T026790",
     "nec_huboids": [
@@ -54,7 +61,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

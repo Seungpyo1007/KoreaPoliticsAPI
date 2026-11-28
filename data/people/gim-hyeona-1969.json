@@ -2,6 +2,9 @@
   "id": "gim-hyeona-1969",
   "name": "김현아",
   "birth_year": 1969,
+  "name_hanja": "金炫我",
+  "name_en": "KIM HYUNAH",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "CXA6162I"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

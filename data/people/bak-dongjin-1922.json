@@ -2,6 +2,9 @@
   "id": "bak-dongjin-1922",
   "name": "박동진",
   "birth_year": 1922,
+  "name_hanja": "朴東鎭",
+  "name_en": "Park, Dong-jin",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RMX6485X"
   },
@@ -44,7 +47,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

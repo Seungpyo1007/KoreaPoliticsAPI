@@ -2,6 +2,15 @@
   "id": "gim-yongmin-1976",
   "name": "김용민",
   "birth_year": 1976,
+  "name_hanja": "金容民",
+  "name_en": "KIM YONGMIN",
+  "gender": "male",
+  "links": {
+    "twitter": "https://x.com/fopeopler",
+    "facebook": "https://web.facebook.com/fopeople",
+    "youtube": "https://www.youtube.com/@kim-yongmin",
+    "blog": "https://blog.naver.com/fopeopler"
+  },
   "external_ids": {
     "assembly_mona_cd": "OFE45081",
     "nec_huboids": [
@@ -61,7 +70,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

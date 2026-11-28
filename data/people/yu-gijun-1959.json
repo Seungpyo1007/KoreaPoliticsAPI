@@ -2,6 +2,9 @@
   "id": "yu-gijun-1959",
   "name": "유기준",
   "birth_year": 1959,
+  "name_hanja": "兪奇濬",
+  "name_en": "YOO KIJUNE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "CAL85655"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

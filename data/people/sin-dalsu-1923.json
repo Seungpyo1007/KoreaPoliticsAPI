@@ -2,6 +2,9 @@
   "id": "sin-dalsu-1923",
   "name": "신달수",
   "birth_year": 1923,
+  "name_hanja": "辛達洙",
+  "name_en": "Shin, Dal-soo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "QDD3349L"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

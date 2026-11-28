@@ -2,6 +2,9 @@
   "id": "bak-wonseok-1970",
   "name": "박원석",
   "birth_year": 1970,
+  "name_hanja": "朴元錫",
+  "name_en": "PARK Wonsuk",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RO47676W"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

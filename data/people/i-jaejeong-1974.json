@@ -2,6 +2,15 @@
   "id": "i-jaejeong-1974",
   "name": "이재정",
   "birth_year": 1974,
+  "name_hanja": "李在汀",
+  "name_en": "LEE JAE JUNG",
+  "gender": "female",
+  "links": {
+    "twitter": "https://x.com/lovelylawyerjj",
+    "facebook": "https://web.facebook.com/leejjlaw",
+    "youtube": "https://www.youtube.com/@leejjlaw",
+    "blog": "https://blog.naver.com/leejjlaw"
+  },
   "external_ids": {
     "assembly_mona_cd": "UQ282145",
     "nec_huboids": [
@@ -78,7 +87,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

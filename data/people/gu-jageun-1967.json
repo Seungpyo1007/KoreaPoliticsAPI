@@ -2,6 +2,13 @@
   "id": "gu-jageun-1967",
   "name": "구자근",
   "birth_year": 1967,
+  "name_hanja": "具滋根",
+  "name_en": "KOO JAKEUN",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/can929292",
+    "blog": "https://blog.naver.com/can929292"
+  },
   "external_ids": {
     "assembly_mona_cd": "7469929V",
     "nec_huboids": [
@@ -62,7 +69,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

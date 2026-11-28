@@ -2,6 +2,9 @@
   "id": "i-eunju-1969",
   "name": "이은주",
   "birth_year": 1969,
+  "name_hanja": "李恩周",
+  "name_en": "LEE EUNJU",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "W1Q6753M"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

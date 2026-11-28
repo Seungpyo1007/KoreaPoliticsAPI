@@ -2,6 +2,9 @@
   "id": "i-bongmo-1930",
   "name": "이봉모",
   "birth_year": 1930,
+  "name_hanja": "李奉模",
+  "name_en": "Lee, Bong-mo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "YDU6224G"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

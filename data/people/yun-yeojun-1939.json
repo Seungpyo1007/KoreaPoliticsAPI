@@ -2,6 +2,9 @@
   "id": "yun-yeojun-1939",
   "name": "윤여준",
   "birth_year": 1939,
+  "name_hanja": "尹汝儁",
+  "name_en": "Yoon Yeo-joon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "YDT17694"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

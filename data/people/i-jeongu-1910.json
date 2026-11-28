@@ -2,6 +2,8 @@
   "id": "i-jeongu-1910",
   "name": "이정우",
   "birth_year": 1910,
+  "name_hanja": "李玎雨",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "JBW8805Y"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

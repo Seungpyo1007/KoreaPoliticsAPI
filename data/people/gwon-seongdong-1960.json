@@ -2,6 +2,9 @@
   "id": "gwon-seongdong-1960",
   "name": "권성동",
   "birth_year": 1960,
+  "name_hanja": "權性東",
+  "name_en": "KWEON SEONGDONG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GDG1847Z",
     "nec_huboids": [
@@ -95,7 +98,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

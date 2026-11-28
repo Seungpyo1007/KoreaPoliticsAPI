@@ -2,6 +2,9 @@
   "id": "yu-seonggeun-1950",
   "name": "유성근",
   "birth_year": 1950,
+  "name_hanja": "兪成根",
+  "name_en": "You Sung-keun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "3SK6343V"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

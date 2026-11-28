@@ -2,6 +2,9 @@
   "id": "byeon-ungjeon-1940",
   "name": "변웅전",
   "birth_year": 1940,
+  "name_hanja": "邊雄田",
+  "name_en": "BYUN UNG JUN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "BJW1335W",
     "nec_huboids": [
@@ -62,7 +65,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

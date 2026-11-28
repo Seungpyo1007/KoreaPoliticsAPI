@@ -2,6 +2,8 @@
   "id": "gim-seokwon-1893",
   "name": "김석원",
   "birth_year": 1893,
+  "name_hanja": "金錫源",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "Z5E7194O"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

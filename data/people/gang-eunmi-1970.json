@@ -2,6 +2,9 @@
   "id": "gang-eunmi-1970",
   "name": "강은미",
   "birth_year": 1970,
+  "name_hanja": "姜恩美",
+  "name_en": "KANG EUNMI",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "WMG57662"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

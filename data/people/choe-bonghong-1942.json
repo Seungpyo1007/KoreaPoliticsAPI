@@ -2,6 +2,9 @@
   "id": "choe-bonghong-1942",
   "name": "최봉홍",
   "birth_year": 1942,
+  "name_hanja": "崔奉弘",
+  "name_en": "CHOI Bong Hong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0X75519K"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

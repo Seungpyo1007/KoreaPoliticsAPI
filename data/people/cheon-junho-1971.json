@@ -2,6 +2,15 @@
   "id": "cheon-junho-1971",
   "name": "천준호",
   "birth_year": 1971,
+  "name_hanja": "千俊鎬",
+  "name_en": "CHEON JUNHO",
+  "gender": "male",
+  "links": {
+    "twitter": "https://x.com/juno3355",
+    "facebook": "https://web.facebook.com/juno3355",
+    "youtube": "https://www.youtube.com/channel/UCQ8jaYT5yXKxavGPcKsftgw",
+    "blog": "https://blog.naver.com/junocheon"
+  },
   "external_ids": {
     "assembly_mona_cd": "A494529E",
     "nec_huboids": [
@@ -61,7 +70,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

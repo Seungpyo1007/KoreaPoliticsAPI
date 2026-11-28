@@ -2,6 +2,10 @@
   "id": "no-jongmyeon-1967",
   "name": "노종면",
   "birth_year": 1967,
+  "links": {
+    "facebook": "https://web.facebook.com/nodolbal",
+    "youtube": "https://www.youtube.com/@노종면TV"
+  },
   "external_ids": {
     "assembly_mona_cd": "RUZ25800",
     "nec_huboids": [
@@ -37,7 +41,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

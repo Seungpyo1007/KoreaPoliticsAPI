@@ -2,6 +2,9 @@
   "id": "gim-munsu-1951",
   "name": "김문수",
   "birth_year": 1951,
+  "name_hanja": "金文洙",
+  "name_en": "Kim, Moon-soo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RVR78866",
     "nec_huboids": [
@@ -127,7 +130,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

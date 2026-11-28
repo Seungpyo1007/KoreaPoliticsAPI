@@ -2,6 +2,9 @@
   "id": "gim-jonghoe-1965",
   "name": "김종회",
   "birth_year": 1965,
+  "name_hanja": "金鍾懷",
+  "name_en": "KIM JONGHOE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "HTK5293K"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

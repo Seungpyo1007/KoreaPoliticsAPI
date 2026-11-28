@@ -2,6 +2,9 @@
   "id": "i-daeyeop-1935",
   "name": "이대엽",
   "birth_year": 1935,
+  "name_hanja": "李大燁",
+  "name_en": "Lee, Dae-yub",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WJK18305",
     "nec_huboids": [
@@ -135,7 +138,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

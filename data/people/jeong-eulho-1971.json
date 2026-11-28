@@ -2,6 +2,9 @@
   "id": "jeong-eulho-1971",
   "name": "정을호",
   "birth_year": 1971,
+  "name_hanja": "鄭乙虎",
+  "name_en": "JUNG EULHO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NA61091D",
     "nec_huboids": [
@@ -40,7 +43,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

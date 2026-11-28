@@ -2,6 +2,9 @@
   "id": "eom-yongsu-1965",
   "name": "엄용수",
   "birth_year": 1965,
+  "name_hanja": "嚴龍洙",
+  "name_en": "UM YONGSOO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "B6F5266B",
     "nec_huboids": [
@@ -87,7 +90,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

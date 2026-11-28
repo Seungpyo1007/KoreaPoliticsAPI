@@ -2,6 +2,9 @@
   "id": "mun-daeseong-1976",
   "name": "문대성",
   "birth_year": 1976,
+  "name_hanja": "文大成",
+  "name_en": "MOON Dae Sung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "V4P1608C"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

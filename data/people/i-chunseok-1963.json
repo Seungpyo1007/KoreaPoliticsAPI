@@ -2,6 +2,14 @@
   "id": "i-chunseok-1963",
   "name": "이춘석",
   "birth_year": 1963,
+  "name_hanja": "李春錫",
+  "name_en": "LEE CHOONSUAK",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/ojig.igsan.ichunseog",
+    "youtube": "https://www.youtube.com/@spring-stone",
+    "blog": "https://blog.naver.com/choonsuaklee"
+  },
   "external_ids": {
     "assembly_mona_cd": "V2R7430Z",
     "nec_huboids": [
@@ -102,7 +110,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

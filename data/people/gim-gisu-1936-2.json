@@ -2,6 +2,9 @@
   "id": "gim-gisu-1936-2",
   "name": "김기수",
   "birth_year": 1936,
+  "name_hanja": "金基洙",
+  "name_en": "Kim, Ki-soo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "R4T63005"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

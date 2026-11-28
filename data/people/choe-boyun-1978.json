@@ -2,6 +2,11 @@
   "id": "choe-boyun-1978",
   "name": "최보윤",
   "birth_year": 1978,
+  "links": {
+    "facebook": "https://web.facebook.com/bychoilaw",
+    "youtube": "https://www.youtube.com/@ChoiBoYun_Official",
+    "blog": "https://blog.naver.com/choiboyun_official"
+  },
   "external_ids": {
     "assembly_mona_cd": "UOS16250",
     "nec_huboids": [
@@ -40,7 +45,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

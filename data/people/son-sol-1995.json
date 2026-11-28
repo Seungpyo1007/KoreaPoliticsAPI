@@ -2,6 +2,12 @@
   "id": "son-sol-1995",
   "name": "손솔",
   "birth_year": 1995,
+  "links": {
+    "twitter": "https://twitter.com/sonsol_jinbo",
+    "facebook": "https://web.facebook.com/sonsol24",
+    "youtube": "https://www.youtube.com/channel/UC696ZLmGUgewOI_uClb54Qg",
+    "blog": "https://blog.naver.com/sol_foryou"
+  },
   "external_ids": {
     "assembly_mona_cd": "2KM3589W",
     "nec_huboids": [
@@ -37,7 +43,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

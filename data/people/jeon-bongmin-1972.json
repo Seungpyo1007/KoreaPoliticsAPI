@@ -2,6 +2,9 @@
   "id": "jeon-bongmin-1972",
   "name": "전봉민",
   "birth_year": 1972,
+  "name_hanja": "田奉珉",
+  "name_en": "JEON BONGMIN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "DPZ7685X"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

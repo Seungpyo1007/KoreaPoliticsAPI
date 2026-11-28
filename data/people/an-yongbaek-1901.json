@@ -2,6 +2,8 @@
   "id": "an-yongbaek-1901",
   "name": "안용백",
   "birth_year": 1901,
+  "name_hanja": "安龍佰",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "4PI9202R"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

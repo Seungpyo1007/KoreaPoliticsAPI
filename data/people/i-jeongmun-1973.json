@@ -2,6 +2,12 @@
   "id": "i-jeongmun-1973",
   "name": "이정문",
   "birth_year": 1973,
+  "name_hanja": "李楨文",
+  "name_en": "LEE JUNGMUN",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/jongmun.lee.1"
+  },
   "external_ids": {
     "assembly_mona_cd": "O0I2045I",
     "nec_huboids": [
@@ -54,7 +60,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

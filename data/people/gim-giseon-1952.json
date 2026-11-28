@@ -2,6 +2,9 @@
   "id": "gim-giseon-1952",
   "name": "김기선",
   "birth_year": 1952,
+  "name_hanja": "金起善",
+  "name_en": "KIM KISUN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NNP30098"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

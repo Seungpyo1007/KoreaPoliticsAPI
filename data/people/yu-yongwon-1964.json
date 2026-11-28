@@ -2,6 +2,10 @@
   "id": "yu-yongwon-1964",
   "name": "유용원",
   "birth_year": 1964,
+  "links": {
+    "facebook": "https://web.facebook.com/facebook.com/bemilM",
+    "youtube": "https://www.youtube.com/www.youtube.com/@Bemil_TV"
+  },
   "external_ids": {
     "assembly_mona_cd": "KBK8836C",
     "nec_huboids": [
@@ -40,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

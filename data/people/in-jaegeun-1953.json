@@ -2,6 +2,9 @@
   "id": "in-jaegeun-1953",
   "name": "인재근",
   "birth_year": 1953,
+  "name_hanja": "印在謹",
+  "name_en": "IN JAEKEUN",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "UM51067K"
   },
@@ -68,7 +71,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

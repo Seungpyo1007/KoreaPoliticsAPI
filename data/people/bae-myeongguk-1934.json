@@ -2,6 +2,9 @@
   "id": "bae-myeongguk-1934",
   "name": "배명국",
   "birth_year": 1934,
+  "name_hanja": "裵命國",
+  "name_en": "Bae, Myung-gook",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "2PC65130"
   },
@@ -66,7 +69,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

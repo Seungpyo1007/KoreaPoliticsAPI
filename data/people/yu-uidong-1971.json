@@ -2,6 +2,14 @@
   "id": "yu-uidong-1971",
   "name": "유의동",
   "birth_year": 1971,
+  "name_hanja": "兪義東",
+  "name_en": "YU EUIDONG",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/ptopen730",
+    "youtube": "https://www.youtube.com/@euidongyu",
+    "blog": "https://blog.naver.com/ptopen730"
+  },
   "external_ids": {
     "assembly_mona_cd": "MRK4871S",
     "nec_huboids": [
@@ -86,7 +94,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

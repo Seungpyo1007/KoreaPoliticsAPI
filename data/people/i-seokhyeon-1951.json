@@ -2,6 +2,9 @@
   "id": "i-seokhyeon-1951",
   "name": "이석현",
   "birth_year": 1951,
+  "name_hanja": "李錫玄",
+  "name_en": "LEE SEOKHYUN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GMK1374L"
   },
@@ -154,7 +157,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

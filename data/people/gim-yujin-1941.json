@@ -2,6 +2,9 @@
   "id": "gim-yujin-1941",
   "name": "김유진",
   "birth_year": 1941,
+  "name_hanja": "金裕珍",
+  "name_en": "Kim Yoo-jin",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "L385875M"
   },
@@ -146,7 +149,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

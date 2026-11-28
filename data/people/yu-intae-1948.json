@@ -2,6 +2,9 @@
   "id": "yu-intae-1948",
   "name": "유인태",
   "birth_year": 1948,
+  "name_hanja": "柳寅泰",
+  "name_en": "YOO Ihn-tae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "VO548788"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"
