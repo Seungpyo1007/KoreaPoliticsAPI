@@ -1,0 +1,15 @@
+{
+  "office": "president/2",
+  "person_id": "i-seungman-1875",
+  "party_id": "jayudang-1951",
+  "starts_on": "1952-08-15",
+  "ends_on": "1956-08-14",
+  "how": "elected",
+  "election_id": "19520805",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history02.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president02.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

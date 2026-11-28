@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "sin-byeonghyeon-1921",
+  "party_id": null,
+  "starts_on": "1984-11-17",
+  "ends_on": "1985-02-18",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime33.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리 권한대행"
+}

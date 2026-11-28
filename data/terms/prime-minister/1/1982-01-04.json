@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "yu-changsun-1918",
+  "party_id": null,
+  "starts_on": "1982-01-04",
+  "ends_on": "1982-01-22",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime27.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리 서리"
+}

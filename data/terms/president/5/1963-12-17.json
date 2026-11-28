@@ -1,0 +1,15 @@
+{
+  "office": "president/5",
+  "person_id": "bak-jeonghui-1917",
+  "party_id": "minju-gonghwadang",
+  "starts_on": "1963-12-17",
+  "ends_on": "1967-06-30",
+  "how": "elected",
+  "election_id": "19631015",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history05.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president05.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

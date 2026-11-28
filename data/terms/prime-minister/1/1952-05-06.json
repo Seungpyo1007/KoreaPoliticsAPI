@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "jang-taeksang-1893",
+  "party_id": null,
+  "starts_on": "1952-05-06",
+  "ends_on": "1952-10-05",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime6.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "office": "president/11",
+  "person_id": "jeon-duhwan-1931",
+  "party_id": null,
+  "party_name": "무소속",
+  "starts_on": "1980-09-01",
+  "ends_on": "1981-03-02",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history11.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president11.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "통일주체국민회의에서 선출. 대통령기록관 페이지는 민주정의당으로 적었지만 민주정의당 창당(1981-01-15) 전이라 무소속으로 둠"
+}

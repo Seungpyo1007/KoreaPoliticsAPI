@@ -1,0 +1,19 @@
+{
+  "office": "president/10",
+  "person_id": "choe-gyuha-1919",
+  "party_id": null,
+  "party_name": "무소속",
+  "starts_on": "1979-12-21",
+  "ends_on": "1980-08-16",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history10.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president10.jsp",
+    "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1979",
+    "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1980"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "통일주체국민회의에서 1979년 12월 6일 선출. 취임식 날을 시작일로 둠. 1980년 8월 16일 사임"
+}

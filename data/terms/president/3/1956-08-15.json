@@ -1,0 +1,17 @@
+{
+  "office": "president/3",
+  "person_id": "i-seungman-1875",
+  "party_id": "jayudang-1951",
+  "starts_on": "1956-08-15",
+  "ends_on": "1960-04-27",
+  "how": "elected",
+  "election_id": "19560515",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history03.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president03.jsp",
+    "https://theme.archives.go.kr/next/419/info01.do?menuId=02"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "1960년 4월 27일 사퇴서 제출"
+}

@@ -1,0 +1,17 @@
+{
+  "office": "president/14",
+  "person_id": "gim-yeongsam-1927",
+  "party_id": "minju-jayudang",
+  "starts_on": "1993-02-25",
+  "ends_on": "1998-02-24",
+  "how": "elected",
+  "election_id": "19921218",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history14.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president14.jsp",
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

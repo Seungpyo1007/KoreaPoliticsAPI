@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "gim-jongpil-1926",
+  "party_id": null,
+  "starts_on": "1998-08-18",
+  "ends_on": "2000-01-12",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime55.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

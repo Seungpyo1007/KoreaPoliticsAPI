@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "no-jaebong-1936",
+  "party_id": null,
+  "starts_on": "1990-12-27",
+  "ends_on": "1991-01-22",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime43.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리 서리"
+}

@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "jeong-segyun-1950",
+  "party_id": null,
+  "starts_on": "2020-01-14",
+  "ends_on": "2021-04-16",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime74.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "총리실 페이지 안에서 시작일이 2020.01.13과 2020.01.14로 다르게 적혀 있음. 전임 이낙연 퇴임일과 맞는 01.14로 둠"
+}

@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "i-handong-1934",
+  "party_id": null,
+  "starts_on": "2000-05-23",
+  "ends_on": "2000-06-28",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime57.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리 서리"
+}

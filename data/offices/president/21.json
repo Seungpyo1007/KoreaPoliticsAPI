@@ -1,0 +1,10 @@
+{
+  "id": "21",
+  "type": "president",
+  "name": "제21대 대통령",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}
