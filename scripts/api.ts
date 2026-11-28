@@ -1,0 +1,162 @@
+// Writes the static API into dist/api: the same records as the release dump, one list per type
+// at /v1/<type>/index.json and one file per record at /v1/<type>/<id>/index.json.
+// A record's id is its path under the type folder without .json, so a term is
+// /v1/terms/assembly/nec-0bd970c0/2024-05-30/ and term.office leads to /v1/offices/<office>/.
+//
+//   deno task api
+
+import type { Json, Kind } from "./checks.ts";
+import { type Entry, LICENSE, NAMES, readData, records, SCHEMA_VERSION } from "./bundle.ts";
+
+const OUT = "dist/api";
+const SEGMENT = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
+
+// Every file the API serves, keyed by its path under OUT.
+export function build(groups: Map<Kind, Entry[]>): Map<string, Json> {
+  const out = new Map<string, Json>();
+  const collections: Record<string, { count: number; url: string }> = {};
+  for (const [kind, name] of Object.entries(NAMES) as [Kind, string][]) {
+    const entries = groups.get(kind) ?? [];
+    const list = records(kind, entries);
+    out.set(`v1/${name}/index.json`, { count: list.length, results: list });
+    collections[name] = { count: list.length, url: `/v1/${name}/index.json` };
+    // ruling_periods is a single list with no ids of its own.
+    if (kind === "ruling_periods") continue;
+    for (const e of entries) {
+      if (e.data.withdrawn === true) continue;
+      const bad = e.parts.find((p) => !SEGMENT.test(p));
+      if (bad !== undefined) {
+        throw new Error(`${name}/${e.parts.join("/")}: "${bad}" is not URL-safe`);
+      }
+      out.set(`v1/${name}/${e.parts.join("/")}/index.json`, e.data);
+    }
+  }
+  out.set("v1/index.json", {
+    version: "v1",
+    schema_version: SCHEMA_VERSION,
+    license: LICENSE,
+    collections,
+  });
+  out.set("index.json", {
+    name: "KoreaPoliticsAPI",
+    source: "https://github.com/Seungpyo1007/KoreaPoliticsAPI",
+    license: LICENSE,
+    versions: { v1: "/v1/index.json" },
+  });
+  return out;
+}
+
+// The homepage's own lookups under /site-data/: a slim name index for the search box, one bundle
+// per person with their terms already named, and the verification counts. Not part of v1.
+export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string, Json> {
+  const out = new Map<string, Json>();
+  const live = (k: Kind) => (groups.get(k) ?? []).filter((e) => e.data.withdrawn !== true);
+  const offices = new Map(live("office").map((e) => [`${e.data.type}/${e.data.id}`, e.data]));
+  const parties = new Map(live("party").map((e) => [e.data.id, e.data]));
+  // The colour a party used on a date: the latest entry whose `from` is not after it.
+  const colorOn = (party: Json | undefined, day: string): string | null => {
+    const cs = (party?.colors ?? []) as Json[];
+    const ok = cs.filter((c) => !c.from || c.from <= day)
+      .sort((x, y) => (x.from ?? "").localeCompare(y.from ?? ""));
+    return ok.length ? ok[ok.length - 1].hex : null;
+  };
+  const byType: Record<string, number> = {};
+  const terms = new Map<string, Json[]>();
+  for (const e of live("term")) {
+    const t = e.data;
+    const o = offices.get(t.office) ?? {};
+    const row = {
+      office: t.office,
+      title: officeTitle(o),
+      starts_on: t.starts_on,
+      ends_on: t.ends_on,
+      how: t.how,
+      party: t.party_id ? parties.get(t.party_id)?.name ?? null : t.party_name ?? null,
+      party_color: t.party_id ? colorOn(parties.get(t.party_id), t.starts_on) : null,
+      path: e.parts.join("/"),
+    };
+    terms.set(t.person_id, [...(terms.get(t.person_id) ?? []), row]);
+    const type = String(t.office).split("/")[0];
+    byType[type] = (byType[type] ?? 0) + 1;
+  }
+  const counts = (k: Kind, field: string) =>
+    new Map(live(k).map((e) => [e.data.person_id, (e.data[field] ?? []).length]));
+  const extra = {
+    committees: counts("committee", "memberships"),
+    outside_posts: counts("outside_post", "posts"),
+    overseas_trips: counts("overseas_trip", "trips"),
+  };
+  const index: Json[] = [];
+  for (const e of live("person")) {
+    const p = e.data;
+    const ts = (terms.get(p.id) ?? []).sort((a, b) => a.starts_on.localeCompare(b.starts_on));
+    index.push([p.id, p.name, p.birth_year, p.name_hanja ?? null, ts.length]);
+    out.set(`site-data/person/${p.id}.json`, {
+      person: {
+        id: p.id,
+        name: p.name,
+        name_hanja: p.name_hanja ?? null,
+        name_en: p.name_en ?? null,
+        birth_year: p.birth_year,
+        links: p.links ?? {},
+      },
+      terms: ts,
+      committees: extra.committees.get(p.id) ?? 0,
+      outside_posts: extra.outside_posts.get(p.id) ?? 0,
+      overseas_trips: extra.overseas_trips.get(p.id) ?? 0,
+    });
+  }
+  index.sort((a, b) => a[1].localeCompare(b[1], "ko") || (a[2] ?? 0) - (b[2] ?? 0));
+  out.set("site-data/people.json", { count: index.length, results: index });
+  out.set("site-data/status.json", status);
+  out.set("site-data/summary.json", {
+    people: index.length,
+    terms: Object.values(byType).reduce((x, y) => x + y, 0),
+    terms_by_type: byType,
+    assemblies: live("assembly")
+      .map((e) => ({ number: e.data.number, starts_on: e.data.starts_on, seats: e.data.seats }))
+      .sort((x, y) => x.number - y.number),
+  });
+  return out;
+}
+
+// How a term's seat reads on screen: 서울 종로구 국회의원, 종로구청장, 서울특별시장, 제16대 대통령.
+export function officeTitle(o: Json): string {
+  const name: string = o.name ?? "";
+  switch (o.type) {
+    case "assembly":
+      return `${name} 국회의원`;
+    case "local-head": {
+      const tail = name.endsWith("구") ? "청장" : name.endsWith("군") ? "수" : "장";
+      return `${o.sido ? o.sido + " " : ""}${name}${tail}`;
+    }
+    case "metro-head":
+      return name.endsWith("도") ? `${name}지사` : `${name}장`;
+    default:
+      return name;
+  }
+}
+
+async function copyDir(from: string, to: string) {
+  await Deno.mkdir(to, { recursive: true });
+  for await (const e of Deno.readDir(from)) {
+    if (e.isDirectory) await copyDir(`${from}/${e.name}`, `${to}/${e.name}`);
+    else await Deno.copyFile(`${from}/${e.name}`, `${to}/${e.name}`);
+  }
+}
+
+if (import.meta.main) {
+  const groups = await readData();
+  const status = JSON.parse(await Deno.readTextFile("data/_verify/status.json"));
+  const files = new Map([...build(groups), ...site(groups, status)]);
+  await Deno.remove(OUT, { recursive: true }).catch(() => {});
+  let bytes = 0;
+  for (const [path, body] of files) {
+    const text = new TextEncoder().encode(JSON.stringify(body) + "\n");
+    await Deno.mkdir(`${OUT}/${path.split("/").slice(0, -1).join("/")}`, { recursive: true });
+    await Deno.writeFile(`${OUT}/${path}`, text);
+    bytes += text.length;
+  }
+  await copyDir("site", OUT);
+  console.log(`${OUT}: ${files.size} files, ${(bytes / 1e6).toFixed(1)} MB`);
+}

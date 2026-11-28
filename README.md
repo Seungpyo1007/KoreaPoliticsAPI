@@ -1,4 +1,15 @@
-# KoreaPoliticsAPI
+<p align="center">
+  <img src="site/logo.png" width="160" alt="DEMOCRACY 앱 아이콘">
+</p>
+
+<h1 align="center">KoreaPoliticsAPI</h1>
+
+<p align="center">
+  <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/actions/workflows/validate.yml?query=branch%3Adevelop"><img src="https://github.com/Seungpyo1007/KoreaPoliticsAPI/actions/workflows/validate.yml/badge.svg?branch=develop" alt="validate"></a>
+  <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest"><img src="https://img.shields.io/github/v/release/Seungpyo1007/KoreaPoliticsAPI?color=2F5D50" alt="최신 릴리스"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue" alt="코드: MIT"></a>
+  <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-blue" alt="데이터: CC BY 4.0"></a>
+</p>
 
 [DEMOCRACY](https://github.com/Seungpyo1007/DEMOCRACY) 앱을 만들면서 직접 확인한 정치 데이터를 따로
 떼어 놓은 저장소입니다. 누가 언제 국회의원이었고 그때 어느 당이었는지는 국회나 선관위 API에 다 있을
@@ -6,7 +17,7 @@
 섞여 있고 임기 날짜가 서로 겹치기도 합니다. 그런 곳을 하나씩 대조해서 고친 결과를 출처 주소와 같이
 JSON으로 적어 뒀습니다. 레코드 하나가 파일 하나입니다.
 
-## 지금 있는 것
+## What's in it
 
 2026년 11월 기준입니다.
 
@@ -42,7 +53,7 @@ JSON으로 적어 뒀습니다. 레코드 하나가 파일 하나입니다.
 }
 ```
 
-## 폴더
+## Layout
 
 ```text
 data/
@@ -65,7 +76,7 @@ schema/      타입별 JSON Schema
 scripts/     검증기
 ```
 
-## 출처를 보는 기준
+## Sources
 
 값에는 전부 `source_urls`가 붙어 있고 출처에서 확인하지 못한 값은 채우지 않고 `null`로 둡니다.
 국회, 선관위, 정부와 지자체, 정당 공식 사이트는 하나만 있어도 인정하지만 언론 보도나 위키백과는
@@ -73,21 +84,47 @@ scripts/     검증기
 나무위키와 커뮤니티 글은 주소를 넣는 순간 CI가 막습니다. 어느 사이트가 어느 등급인지는
 `scripts/tiers.json`에, 타입별로 yellow가 몇 개 남았는지는 `data/_verify/status.json`에 있습니다.
 
-## 받는 법
+## Download
 
 [Releases](https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases)에 날짜 태그(`v2026.11.04`
 같은)로 올라옵니다. 타입별로 JSON 배열 하나씩이고 파일별 sha256이 적힌 `manifest.json`이 같이 들어
 있으며, 필드 이름을 바꾸거나 없앨 때는 manifest의 `schema_version`을 올립니다. 릴리스 전 상태가
 필요하면 `develop` 브랜치의 `data/`를 보면 됩니다.
 
-## 라이선스
+## Static API
 
-코드(`schema/`, `scripts/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
+`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있습니다. 첫 화면은 이 API로 인물을 찾고 요청을 직접 보내 보는 소개 페이지입니다. 릴리스 덤프와 같은 레코드이고, 철회(`withdrawn`)된 레코드와 `data/_verify` 같은 내부 파일은 나가지 않습니다.
+
+| 경로 | 내용 |
+|---|---|
+| `/v1/index.json` | `schema_version`, 라이선스, 타입별 개수와 목록 주소 |
+| `/v1/<type>/index.json` | 타입 전체 목록 `{ "count": N, "results": [...] }` |
+| `/v1/<type>/<id>/index.json` | 레코드 하나 |
+
+`<type>`은 `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`, `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`, `events`입니다. `ruling_periods`는 목록만 있습니다.
+
+`<id>`는 `data/<type>/` 아래 파일 경로에서 `.json`을 뗀 것이라 자리·임기·공약은 id에 `/`가 들어갑니다.
+
+- 사람 `/v1/people/gwak-sangeon-1971`
+- 사진 `/v1/photos/gwak-sangeon-1971` (사람 id와 같음)
+- 자리 `/v1/offices/assembly/nec-0bd970c0`. 임기의 `office` 값을 그대로 붙이면 됩니다
+- 임기 `/v1/terms/assembly/nec-0bd970c0/2024-05-30`
+- 공약 `/v1/pledges/20240410/assembly/nec-0bd970c0`
+
+끝의 `index.json`은 생략해도 됩니다. 모든 응답에 `Access-Control-Allow-Origin: *`가 붙어 있어서 브라우저에서 바로 불러도 됩니다. 정해진 시점의 데이터를 고정해서 써야 하면 릴리스 덤프를 받는 편이 맞습니다.
+
+`/site-data/`에 있는 파일은 소개 페이지가 쓰는 이름 목록과 인물별 묶음입니다. API의 일부가 아니라서 형식이 예고 없이 바뀔 수 있습니다.
+
+로컬에서는 `deno task api`로 `dist/api/`에 만들어 볼 수 있습니다. 소개 페이지 소스는 `site/`에 있습니다.
+
+## License
+
+코드(`schema/`, `scripts/`, `site/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요. 사진은 주소만
 적어 둔 것이라 사진의 저작권과 초상권은 원 권리자에게 그대로 있습니다. 선거공보 공약은 본문을 실어도
 되는지 아직 확인하지 못해서 제목만 넣었습니다.
 
-## 틀린 곳을 찾았다면
+## Corrections
 
 이슈로 알려 주세요. 권리 침해나 개인정보 문제라면 이슈 대신 rush94434@gmail.com 으로 보내 주시고요.
 확인한 뒤 다음 릴리스에서 뺍니다.
