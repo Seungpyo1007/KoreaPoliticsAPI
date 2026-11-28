@@ -86,6 +86,16 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
     outside_posts: counts("outside_post", "posts"),
     overseas_trips: counts("overseas_trip", "trips"),
   };
+  // Only licences that allow showing the photo. `unconfirmed` keeps the record but not the picture.
+  const shown = new Set(["permitted", "kogl-1", "cc-by", "cc-by-sa", "public-domain"]);
+  const photos = new Map(
+    live("photo").filter((e) => shown.has(e.data.license)).map((e) => [e.data.person_id, {
+      url: e.data.source_url,
+      license: e.data.license,
+      attribution: e.data.attribution,
+      source: e.data.source_urls?.[0] ?? null,
+    }]),
+  );
   const index: Json[] = [];
   for (const e of live("person")) {
     const p = e.data;
@@ -100,6 +110,7 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
         birth_year: p.birth_year,
         links: p.links ?? {},
       },
+      photo: photos.get(p.id) ?? null,
       terms: ts,
       committees: extra.committees.get(p.id) ?? 0,
       outside_posts: extra.outside_posts.get(p.id) ?? 0,
