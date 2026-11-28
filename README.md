@@ -2,9 +2,9 @@
 
 [DEMOCRACY](https://github.com/Seungpyo1007/DEMOCRACY) 앱을 만들면서 직접 확인한 정치 데이터를 따로
 떼어 놓은 저장소입니다. 누가 언제 국회의원이었고 그때 어느 당이었는지는 국회나 선관위 API에 다 있을
-것 같지만, 막상 써 보니 아니었습니다. 같은 사람의 생년이 자료마다 다르고, 이름만 같은 다른 정당이 한
-줄에 섞여 있고, 임기 날짜가 서로 겹치기도 합니다. 그런 곳을 하나씩 대조해서 고친 결과를 출처 주소와
-같이 JSON으로 적어 뒀습니다. 레코드 하나가 파일 하나입니다.
+것 같지만 막상 써 보니 아니었는데, 같은 사람의 생년이 자료마다 다르고 이름만 같은 다른 정당이 한 줄에
+섞여 있고 임기 날짜가 서로 겹치기도 합니다. 그런 곳을 하나씩 대조해서 고친 결과를 출처 주소와 같이
+JSON으로 적어 뒀습니다. 레코드 하나가 파일 하나입니다.
 
 ## 지금 있는 것
 
@@ -18,8 +18,11 @@
 - 헌법 개정, 탄핵소추, 국회 해산 같은 연표 19건
 - 2013년부터의 여당 기간
 - 사진 주소와 라이선스 3,200여 건. 사진 파일은 없습니다
-- 앱 로딩 화면에 쓰는 용어 풀이 16개 법안, 표결, 출석, 선거구별 개표는 없습니다. 이건 국회와 선관위
-  API에서 바로 받는 편이 정확합니다. 레코드는 이렇게 생겼습니다. 서울시장 임기입니다.
+- 앱 로딩 화면에 쓰는 용어 풀이 16개
+
+법안, 표결, 출석, 선거구별 개표는 없습니다. 이건 국회와 선관위 API에서 바로 받는 편이 정확합니다.
+
+레코드는 이렇게 생겼습니다. 서울시장 임기입니다.
 
 ```json
 {
@@ -38,33 +41,36 @@
 
 ## 폴더
 
-```text data/
-people/<id>.json
-photos/<person-id>.json
-parties/<id>.json
-ruling_periods.json
-assemblies/<number>.json
-events/<date>_<slug>.json
-offices/<type>/<code>.json
-terms/<type>/<code>/<starts-on>.json
-pledges/<election-id>/<type>/<code>.json
-tips/<id>.json
-_verify/status.json schema/      타입별 JSON Schema scripts/     검증기
+```text
+data/
+  people/<id>.json
+  photos/<person-id>.json
+  parties/<id>.json
+  ruling_periods.json
+  assemblies/<number>.json
+  events/<date>_<slug>.json
+  offices/<type>/<code>.json
+  terms/<type>/<code>/<starts-on>.json
+  pledges/<election-id>/<type>/<code>.json
+  tips/<id>.json
+  _verify/status.json
+schema/      타입별 JSON Schema
+scripts/     검증기
 ```
 
 ## 출처를 보는 기준
 
-값에는 전부 `source_urls`가 붙어 있고, 출처에서 확인하지 못한 값은 채우지 않고 `null`로 둡니다.
-국회, 선관위, 정부와 지자체, 정당 공식 사이트는 하나만 있어도 인정합니다. 언론 보도나 위키백과는
-서로 다른 곳 두 개가 있어야 하고, 하나뿐이면 yellow로 표시해 둡니다. 블로그는 근거로 쓰지 않고,
+값에는 전부 `source_urls`가 붙어 있고 출처에서 확인하지 못한 값은 채우지 않고 `null`로 둡니다.
+국회, 선관위, 정부와 지자체, 정당 공식 사이트는 하나만 있어도 인정하지만 언론 보도나 위키백과는
+서로 다른 곳 두 개가 있어야 하고 하나뿐이면 yellow로 표시해 둡니다. 블로그는 근거로 쓰지 않고
 나무위키와 커뮤니티 글은 주소를 넣는 순간 CI가 막습니다. 어느 사이트가 어느 등급인지는
 `scripts/tiers.json`에, 타입별로 yellow가 몇 개 남았는지는 `data/_verify/status.json`에 있습니다.
 
 ## 받는 법
 
 [Releases](https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases)에 날짜 태그(`v2026.11.04`
-같은)로 올라옵니다. 타입별로 JSON 배열 하나씩이고, 파일별 sha256이 적힌 `manifest.json`이 같이 들어
-있습니다. 필드 이름을 바꾸거나 없앨 때는 manifest의 `schema_version`을 올립니다. 릴리스 전 상태가
+같은)로 올라옵니다. 타입별로 JSON 배열 하나씩이고 파일별 sha256이 적힌 `manifest.json`이 같이 들어
+있으며, 필드 이름을 바꾸거나 없앨 때는 manifest의 `schema_version`을 올립니다. 릴리스 전 상태가
 필요하면 `develop` 브랜치의 `data/`를 보면 됩니다.
 
 ## 라이선스
