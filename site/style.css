@@ -65,10 +65,10 @@ code { font: .9em var(--mono); }
 .nav.stuck { border-bottom-color: var(--n200); }
 .nav-in { max-width: 1120px; margin: 0 auto; height: 68px; display: flex; align-items: center; gap: 28px; }
 .brand { font: 700 18px var(--serif); text-decoration: none; letter-spacing: -.01em; margin: 0; }
-.links { display: flex; gap: 4px; margin-right: auto; }
-.links a { padding: 8px 12px; border-radius: 18px; font-size: 14px; color: var(--n700); text-decoration: none; transition: background .2s, color .2s; }
-.links a:hover { background: var(--n100); color: var(--ink); }
-.links a.on { color: var(--ink); background: var(--n100); }
+.links { position: relative; display: flex; gap: 4px; margin-right: auto; }
+.links a { position: relative; z-index: 1; padding: 8px 12px; border-radius: 18px; font-size: 14px; color: var(--n700); text-decoration: none; transition: color .25s; }
+.links a:hover, .links a.on { color: var(--ink); }
+.nav-pill { position: absolute; z-index: 0; top: 0; bottom: 0; left: 0; width: 0; border-radius: 18px; background: var(--n100); opacity: 0; transition: transform .45s var(--ease), width .45s var(--ease), opacity .25s; }
 .nav-act { display: flex; align-items: center; gap: 10px; }
 .nav .glass { width: 40px; height: 40px; box-shadow: none; }
 .pill { display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 20px; background: var(--pine); color: var(--on-pine); font: 600 14px var(--sans); text-decoration: none; transition: background .2s; }
@@ -352,8 +352,6 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
 .sk-tl .node { border-color: var(--n300); }
 .sk-kv li > span:first-child { padding-top: 0; }
 .sk-json { display: grid; gap: 12px; }
-.caret::after { content: ""; display: inline-block; width: .5em; height: 1.05em; margin-left: 1px; vertical-align: -.18em; background: var(--ink); opacity: .7; }
-.gen-wait { opacity: 0; }
 .p-empty, .res-empty { padding: 36px 0 28px; display: grid; gap: 8px; }
 .res-empty { border-top: 1px solid var(--n200); }
 .p-empty .hand, .res-empty .hand { font-size: 26px; }
@@ -369,6 +367,7 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
 /* motion. Content is visible at rest; JS adds .in when a section scrolls into view and
    .go / .swap when a view is (re)drawn, and the keyframes play over what is already there. */
 @media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
   [data-in] { animation: up .8s var(--ease) both; }
   [data-in="1"] { animation-delay: .08s; }
   [data-in="2"] { animation-delay: .18s; }
@@ -396,9 +395,6 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .sk { background: linear-gradient(90deg, var(--n200) 0%, var(--n100) 45%, var(--n200) 90%); background-size: 260% 100%; animation: shimmer 1.3s linear infinite; }
   .portrait.sk-block { background: linear-gradient(90deg, var(--n200) 0%, var(--n100) 45%, var(--n200) 90%); background-size: 260% 100%; animation: shimmer 1.3s linear infinite; }
   .sk-row { animation: grow-in .45s var(--ease) both; }
-  .caret::after { animation: blink 1s steps(1) infinite; }
-  .gen-on { animation: up .35s var(--ease) both; animation-delay: 0s !important; }
-  .res-status .dots::after { content: ""; animation: dots 1.2s steps(4) infinite; }
   .sheet[data-state="loading"] .res-dot { animation: pulse 1s var(--ease) infinite; }
   .quick button[aria-pressed="true"], .ex button[aria-pressed="true"] { animation: chip .38s var(--ease); }
   .p-empty > *, .res-empty > * { animation: up .5s var(--ease) both; }
@@ -408,8 +404,6 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
 }
 @keyframes shimmer { from { background-position: 100% 0; } to { background-position: -160% 0; } }
 @keyframes grow-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-@keyframes blink { 50% { opacity: 0; } }
-@keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
 @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.6); opacity: .5; } }
 @keyframes chip { 0% { transform: scale(.92); } 60% { transform: scale(1.05); } 100% { transform: scale(1); } }
 @keyframes pick { 0% { transform: scale(1); } 50% { transform: scale(1.6); } 100% { transform: scale(1); } }

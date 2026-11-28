@@ -73,17 +73,6 @@ async function swap(el, fill) {
   }
 }
 
-// Type text into a node, a few characters per frame, with a caret while it runs.
-function typeIn(node, text, dur, alive) {
-  if (reduce) { node.textContent = text; return; }
-  node.textContent = "";
-  node.classList.add("caret");
-  tween(dur, (p) => {
-    if (!alive() || p >= 1) { node.textContent = text; node.classList.remove("caret"); return p >= 1 ? undefined : false; }
-    node.textContent = text.slice(0, Math.ceil(text.length * p));
-  });
-}
-
 // Skeleton bar.
 const sk = (w, h = 12, extra = "") => `<i class="sk" style="width:${w}%;height:${h}px;${extra}"></i>`;
 
@@ -138,12 +127,27 @@ function segment(root, onPick) {
 }
 
 // ---------- sections animate in as they arrive ----------
-const seen = new IntersectionObserver((es) => {
-  for (const e of es) if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); onSeen(e.target); }
-}, { rootMargin: "0px 0px -12% 0px" });
+// First arrival: .in is added as a section scrolls into view, and its hook runs.
 const seenHooks = new Map();
-function onSeen(el) { const f = seenHooks.get(el); if (f) f(); }
-$$(".sec").forEach((s) => seen.observe(s));
+const onSeen = (el, f) => { seenHooks.set(el, f); if (el.classList.contains("in")) f(); };
+const seen = new IntersectionObserver((es) => {
+  for (const e of es) {
+    if (e.isIntersecting && !e.target.classList.contains("in")) {
+      e.target.classList.add("in");
+      seenHooks.get(e.target)?.();
+    }
+  }
+}, { rootMargin: "0px 0px -12% 0px" });
+// Coming back: when a section you were on before becomes the current one again (by the
+// top menu or by scrolling), its entry plays once more.
+function replayEntry(el) {
+  if (reduce) return;
+  el.classList.remove("in");
+  void el.offsetWidth;
+  el.classList.add("in");
+  seenHooks.get(el)?.();
+}
+$$(".sec").forEach((el) => seen.observe(el));
 
 // ---------- top bar and floating capsule ----------
 (function chrome() {
@@ -153,11 +157,47 @@ $$(".sec").forEach((s) => seen.observe(s));
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
   // highlight the nav link of the section in view
+  // The current section is the last one whose top has passed 40% of the screen. The nav
+  // pill follows it, and a section that was current before replays its entry on return.
   const links = new Map($$(".links a").map((a) => [a.getAttribute("href").slice(1), a]));
-  const spy = new IntersectionObserver((es) => {
-    for (const e of es) if (e.isIntersecting) links.forEach((a, id) => a.classList.toggle("on", id === e.target.id));
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  links.forEach((_a, id) => { const el = document.getElementById(id); if (el) spy.observe(el); });
+  const pill = $(".nav-pill");
+  const tracker = $(".tracker");
+  const marks = [hero, ...$$(".sec[id]")];
+  const visited = new Set();
+  let active = null, current = null, ticking = false, jump = null;
+  const keyOf = (el) => (el === hero ? "top" : el.id);
+  const entryOf = (el) => (el === hero ? tracker : el);
+  // a jump from the top menu (or the wordmark) always plays the target's entry
+  $$(".links a, .brand").forEach((a) => a.addEventListener("click", () => {
+    jump = a.getAttribute("href").slice(1);
+    if (current && keyOf(current) === jump) { jump = null; replayEntry(entryOf(current)); }
+  }));
+  const place = () => {
+    links.forEach((a, id) => a.classList.toggle("on", id === active));
+    const a = links.get(active);
+    if (!a) { pill.style.opacity = "0"; return; }
+    pill.style.opacity = "1";
+    pill.style.width = `${a.offsetWidth}px`;
+    pill.style.transform = `translateX(${a.offsetLeft}px)`;
+  };
+  const check = () => {
+    ticking = false;
+    const line = innerHeight * 0.4;
+    let el = hero;
+    for (const m of marks) if (m.getBoundingClientRect().top <= line) el = m;
+    if (el === current) return;
+    const prev = current;
+    current = el;
+    active = el === hero ? null : el.id;
+    place();
+    if (prev && (visited.has(el) || jump === keyOf(el))) replayEntry(entryOf(el));
+    if (jump === keyOf(el)) jump = null;
+    visited.add(el);
+  };
+  addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+  addEventListener("resize", () => { place(); check(); });
+  check();
+  if (document.fonts) document.fonts.ready.then(place);
 })();
 
 // ---------- totals ----------
@@ -178,7 +218,7 @@ $$(".sec").forEach((s) => seen.observe(s));
     ];
     $("#kinds").innerHTML = kinds.map(([k, n]) =>
       `<li><span>${k}</span><span class="kbar"><i style="width:${(n / body.terms) * 100}%"></i></span><b>${fmt(n)}</b></li>`).join("");
-    if (sec.classList.contains("in")) run(); else seenHooks.set(sec, run);
+    onSeen(sec, run);
     drawSeats(body.assemblies);
   } catch { /* the numbers written in the page stay */ }
 })();
@@ -229,7 +269,7 @@ function drawSeats(list) {
   draw();
   const sec = fig.closest(".sec");
   const go = () => replay(fig, "go");
-  if (sec.classList.contains("in")) go(); else seenHooks.set(sec, go);
+  onSeen(sec, go);
   let lastW = fig.clientWidth, t;
   addEventListener("resize", () => {
     clearTimeout(t);
@@ -257,6 +297,12 @@ function drawSeats(list) {
     <div class="sk-row sk-seg" style="animation-delay:.1s"></div>
     <div id="p-body"><ol class="tl sk-tl">${[62, 48, 70, 54].map((w, i) => `
       <li class="sk-row" style="animation-delay:${0.12 + i * 0.07}s"><span class="yr">${sk(80, 20)}</span><span class="node"></span><div class="what">${sk(w, 14)}${sk(w - 18, 10, "margin-top:10px")}</div></li>`).join("")}</ol></div>`;
+  onSeen($("#person"), () => {
+    if (!current) return;
+    replay(card, "swap");
+    replay($(".tl, .spans", card), "go");
+    $$("[data-cu]", card).forEach((n) => countUp(n, +n.dataset.cu, 700));
+  });
   const press = (id) => $$("button", quick).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
 
   function search(text) {
@@ -427,7 +473,7 @@ const viewer = (() => {
 
   seg.insertAdjacentHTML("beforeend", TYPES.map(([t, label]) => `<button type="button" role="tab" data-t="${t}" aria-selected="${t === type}">${label}</button>`).join(""));
   const syncTypes = segment(seg, (b) => pick(b.dataset.t));
-  const syncView = segment($("#view"), (b) => { mode = b.dataset.view; render(false); });
+  const syncView = segment($("#view"), (b) => { mode = b.dataset.view; render(); });
 
   function pick(t, id) {
     type = t;
@@ -460,41 +506,16 @@ const viewer = (() => {
     return k.length ? "{\n" + k.map((key) => `${pad}  <span class="k">"${esc(key)}"</span>: ${json(v[key], ind + 1)}`).join(",\n") + "\n" + pad + "}" : "{}";
   }
   let gen = 0;
-  // generate: rows (or JSON lines) stream in one after another, short values typed out.
-  async function render(generate) {
+  async function render() {
     if (!last) return;
-    const my = ++gen, alive = () => my === gen;
-    if (!last.ok) {
-      await swap(bodyEl, () => { bodyEl.innerHTML = `<p class="empty empty-res">이 주소에는 레코드가 없습니다. id를 확인하거나 위 예시를 눌러 보세요.</p>`; });
-      return;
-    }
-    const b = last.body;
-    const stream = generate && !reduce;
-    if (mode === "json") {
-      const lines = json(b).split("\n");
-      await swap(bodyEl, () => { bodyEl.innerHTML = `<pre class="json">${stream ? "" : lines.join("\n")}</pre>`; });
-      if (!stream) { replay(sheet, "swap"); return; }
-      const pre = $("pre", bodyEl), per = Math.max(1, Math.ceil(lines.length / 36));
-      for (let k = per; alive(); k += per) {
-        const done = k >= lines.length;
-        pre.innerHTML = lines.slice(0, k).join("\n") + (done ? "" : '<span class="caret"></span>');
-        if (done) break;
-        await new Promise(requestAnimationFrame);
-      }
-      return;
-    }
-    const rows = Object.entries(b);
-    await swap(bodyEl, () => {
-      bodyEl.innerHTML = `<ul class="kv">${rows.map(([k, v], i) => `<li class="${stream ? "gen-wait" : ""}" style="animation-delay:${i * 0.035}s"><span>${esc(k)}</span><span class="v">${value(v)}</span></li>`).join("")}</ul>`;
-    });
-    if (!stream) { replay(sheet, "swap"); return; }
-    for (const li of $$(".kv li", bodyEl)) {
-      if (!alive()) return;
-      li.classList.replace("gen-wait", "gen-on");
-      const v = $(".v", li);
-      if (!v.firstElementChild && v.textContent.length && v.textContent.length <= 120) typeIn(v, v.textContent, Math.min(320, 60 + v.textContent.length * 9), alive);
-      await wait(55);
-    }
+    const my = ++gen;
+    const html = !last.ok
+      ? `<p class="empty empty-res">이 주소에는 레코드가 없습니다. id를 확인하거나 위 예시를 눌러 보세요.</p>`
+      : mode === "json"
+      ? `<pre class="json">${json(last.body)}</pre>`
+      : `<ul class="kv">${Object.entries(last.body).map(([k, v], i) => `<li style="animation-delay:${i * 0.035}s"><span>${esc(k)}</span><span class="v">${value(v)}</span></li>`).join("")}</ul>`;
+    await swap(bodyEl, () => { if (my === gen) bodyEl.innerHTML = html; });
+    if (my === gen) replay(sheet, "swap");
   }
 
   function idle() {
@@ -516,7 +537,7 @@ const viewer = (() => {
     curl.textContent = `curl -s ${location.origin}${path}`;
     $$("button", ex).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
     sheet.dataset.state = "loading";
-    status.innerHTML = '<i class="res-dot" aria-hidden="true"></i><b>GET</b><span class="dots">응답 받는 중</span>';
+    status.innerHTML = '<i class="res-dot" aria-hidden="true"></i><b>GET</b><span>응답 받는 중</span>';
     const t0 = performance.now();
     swap(bodyEl, () => { bodyEl.innerHTML = SKELETON(); });
     let res;
@@ -531,7 +552,7 @@ const viewer = (() => {
     if (last.ok && Array.isArray(last.body?.results) && last.body.results.length > 3) {
       last = { ...last, body: { count: last.body.count, results: [...last.body.results.slice(0, 3), `… ${fmt(last.body.results.length - 3)}개 더`] } };
     }
-    render(true);
+    render();
   }
 
   $("#ask").addEventListener("submit", (e) => { e.preventDefault(); send(); });
