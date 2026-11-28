@@ -3,7 +3,10 @@
   "name": "오영훈",
   "birth_year": 1968,
   "external_ids": {
-    "assembly_mona_cd": "21N57758"
+    "assembly_mona_cd": "21N57758",
+    "nec_huboids": [
+      "100147644"
+    ]
   },
   "career": [
     {
@@ -37,6 +40,22 @@
       "source_urls": [
         "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4900&proportionalRepresentationCode=-1&townCode=-1&sggCityCode=-1&x=0&y=0"
       ]
+    },
+    {
+      "text": "(전) 제20, 21대 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 제주대학교 총학생회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -55,10 +74,19 @@
       "source_urls": [
         "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=4900&proportionalRepresentationCode=-1&townCode=-1&sggCityCode=-1&x=0&y=0"
       ]
+    },
+    {
+      "text": "제주대학교 경영대학원 경영학과 졸업(경영학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://www.data.go.kr/data/15000864/openapi.do"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

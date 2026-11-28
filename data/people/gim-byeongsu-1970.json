@@ -1,0 +1,43 @@
+{
+  "id": "gim-byeongsu-1970",
+  "name": "김병수",
+  "birth_year": 1970,
+  "external_ids": {
+    "nec_huboids": [
+      "100142059"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)윤석열 선대본부 직능총괄본부 광역교통개선지원단장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)홍철호 국회의원 보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "연세대학교 정치외교학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

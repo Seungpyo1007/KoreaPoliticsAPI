@@ -1,0 +1,43 @@
+{
+  "id": "hwang-daehyeon-1937",
+  "name": "황대현",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042469"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)민선 달서구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)전국자치구청장협의회회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영남대학교 경영대학원 계획학과2년6월졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

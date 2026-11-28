@@ -1,0 +1,43 @@
+{
+  "id": "gim-hoyeon-1943",
+  "name": "김호연",
+  "birth_year": 1943,
+  "external_ids": {
+    "nec_huboids": [
+      "10042676"
+    ]
+  },
+  "career": [
+    {
+      "text": "갈말농협조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "철원군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "신철원고등학교중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

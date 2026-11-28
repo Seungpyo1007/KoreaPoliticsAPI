@@ -1,0 +1,60 @@
+{
+  "id": "gim-juyeong-1948",
+  "name": "김주영",
+  "birth_year": 1948,
+  "external_ids": {
+    "nec_huboids": [
+      "100021650",
+      "10056557"
+    ]
+  },
+  "career": [
+    {
+      "text": "현) 민선4기 영주시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "경제기획원 예산실 건설.환경/교육.문화 예산담당관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "서울특별시 경영기획단장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "미국 미시건대학교  대학원 졸업(응용경제학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "미국미시건대대학원응용경제학석사과정졸업(82.8~84.5)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

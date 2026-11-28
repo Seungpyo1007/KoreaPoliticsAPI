@@ -1,0 +1,43 @@
+{
+  "id": "gim-heungsik-1937",
+  "name": "김흥식",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042456"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)장성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(주)일진 상무.전무이사 및 부사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "광주사범학교 3년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

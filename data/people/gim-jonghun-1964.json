@@ -3,7 +3,10 @@
   "name": "김종훈",
   "birth_year": 1964,
   "external_ids": {
-    "assembly_mona_cd": "A935446Z"
+    "assembly_mona_cd": "A935446Z",
+    "nec_huboids": [
+      "100138645"
+    ]
   },
   "career": [
     {
@@ -21,6 +24,14 @@
       "source_urls": [
         "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20160413&electionCode=2&cityCode=3100&proportionalRepresentationCode=-1&townCode=-1&sggCityCode=-1&x=0&y=0"
       ]
+    },
+    {
+      "text": "(전)20대 대한민국 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -34,7 +45,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://www.data.go.kr/data/15000864/openapi.do"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

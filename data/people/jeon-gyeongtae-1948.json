@@ -1,0 +1,43 @@
+{
+  "id": "jeon-gyeongtae-1948",
+  "name": "전경태",
+  "birth_year": 1948,
+  "external_ids": {
+    "nec_huboids": [
+      "10042812"
+    ]
+  },
+  "career": [
+    {
+      "text": "구례군의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "구례군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "순천 농림고등학교 2년 중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "jo-hyeongrae-1949",
+  "name": "조형래",
+  "birth_year": 1949,
+  "external_ids": {
+    "nec_huboids": [
+      "10056251"
+    ]
+  },
+  "career": [
+    {
+      "text": "곡성낙농육우협회장(초대)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "곡성군 민선초대군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 법정대학 법학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

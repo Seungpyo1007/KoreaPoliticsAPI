@@ -1,0 +1,43 @@
+{
+  "id": "i-jaehong-1957",
+  "name": "이재홍",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100104393"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 행정중심복합도시건설청장(차관급)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 대통령실 국토해양비서관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "연세대학교 행정학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

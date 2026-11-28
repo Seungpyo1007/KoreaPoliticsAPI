@@ -1,0 +1,43 @@
+{
+  "id": "song-myeongho-1955",
+  "name": "송명호",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "10056619"
+    ]
+  },
+  "career": [
+    {
+      "text": "평택시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "동국대학교 겸임교수(법정대학행정학과)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "미사우스캐롤라이나주립대학교 사회복지대학원졸업 (사회복지학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

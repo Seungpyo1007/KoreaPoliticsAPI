@@ -1,0 +1,43 @@
+{
+  "id": "bae-sangdo-1940",
+  "name": "배상도",
+  "birth_year": 1940,
+  "external_ids": {
+    "nec_huboids": [
+      "10042566"
+    ]
+  },
+  "career": [
+    {
+      "text": "한나라당 북구강서구갑지구당부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부산광역시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "부산대학교 약학과 4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

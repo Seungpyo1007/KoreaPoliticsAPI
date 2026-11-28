@@ -1,0 +1,43 @@
+{
+  "id": "gim-seonggi-1936",
+  "name": "김성기",
+  "birth_year": 1936,
+  "external_ids": {
+    "nec_huboids": [
+      "10042438"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)중구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "대전광역시교통관광국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "충남대학교법과대학1년수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

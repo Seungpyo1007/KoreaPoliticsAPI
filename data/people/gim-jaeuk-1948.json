@@ -1,0 +1,43 @@
+{
+  "id": "gim-jaeuk-1948",
+  "name": "김재욱",
+  "birth_year": 1948,
+  "external_ids": {
+    "nec_huboids": [
+      "10055906"
+    ]
+  },
+  "career": [
+    {
+      "text": "청원군 부군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충청북도청 자치행정국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "청주기계공업고등학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

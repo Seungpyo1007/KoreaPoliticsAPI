@@ -1,0 +1,43 @@
+{
+  "id": "bang-sehwan-1963",
+  "name": "방세환",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100142404"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)국민의힘 경기도당 정책위원회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)광주시의원(전반기 부의장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동원대학교 졸업(사회복지전문학사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "i-jaejun-1960",
+  "name": "이재준",
+  "birth_year": 1960,
+  "external_ids": {
+    "nec_huboids": [
+      "100126091"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)문재인대통령후보 경기북서권 공동 본부장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)더불어민주당 고양갑지역위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "국민대학교 경제학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

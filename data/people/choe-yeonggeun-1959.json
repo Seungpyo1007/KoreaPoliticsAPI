@@ -1,0 +1,43 @@
+{
+  "id": "choe-yeonggeun-1959",
+  "name": "최영근",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "10056712"
+    ]
+  },
+  "career": [
+    {
+      "text": "경기도청 기획예산담당관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "화성시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경희대학교 NGO대학원 NGO정책 3학기 휴학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

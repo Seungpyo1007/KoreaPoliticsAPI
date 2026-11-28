@@ -1,0 +1,43 @@
+{
+  "id": "gang-suhyeon-1962",
+  "name": "강수현",
+  "birth_year": 1962,
+  "external_ids": {
+    "nec_huboids": [
+      "100138584"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)국민의힘 경기도당부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)윤석열후보 중앙선거대책위원회 국민통합위원회 소통본부 양주시단장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울시립대학교 도시과학대학원 졸업(도시행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

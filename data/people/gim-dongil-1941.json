@@ -1,0 +1,43 @@
+{
+  "id": "gim-dongil-1941",
+  "name": "김동일",
+  "birth_year": 1941,
+  "external_ids": {
+    "nec_huboids": [
+      "10042593"
+    ]
+  },
+  "career": [
+    {
+      "text": "서울시환경녹지국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "초대·제2대 민선 중구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 지방자치대학원 2년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

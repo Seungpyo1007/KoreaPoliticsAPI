@@ -1,0 +1,43 @@
+{
+  "id": "gim-gijae-1957",
+  "name": "김기재",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100138625"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)(재)행복영도 장학회 운영이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제14대, 제15대 새마을운동 영도구지회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "신라대학교 경영학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

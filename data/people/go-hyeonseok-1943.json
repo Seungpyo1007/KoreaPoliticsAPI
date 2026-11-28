@@ -1,0 +1,43 @@
+{
+  "id": "go-hyeonseok-1943",
+  "name": "고현석",
+  "birth_year": 1943,
+  "external_ids": {
+    "nec_huboids": [
+      "10042669"
+    ]
+  },
+  "career": [
+    {
+      "text": "농협중앙회 조사부장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)곡성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙대학교대학원 지역사회개발학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

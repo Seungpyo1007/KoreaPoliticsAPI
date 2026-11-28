@@ -1,0 +1,43 @@
+{
+  "id": "yun-hwan-1959",
+  "name": "윤환",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100143676"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)계양구의회 구의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)계양구 교육발전위원회 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "부천대학교 사회복지과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

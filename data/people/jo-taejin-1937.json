@@ -1,0 +1,43 @@
+{
+  "id": "jo-taejin-1937",
+  "name": "조태진",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042483"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)횡성중.고등학교 동문회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)횡성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "횡성농업고등학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

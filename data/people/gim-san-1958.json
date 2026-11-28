@@ -4,6 +4,8 @@
   "birth_year": 1958,
   "external_ids": {
     "nec_huboids": [
+      "100133990",
+      "100144652",
       "100161183"
     ]
   },
@@ -23,11 +25,43 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(현)민선7기 무안군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)6대무안군의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 전남도당 무안미래전략 특별위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "목포대학(현 국립목포대학교) 지역개발학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "목포대학교 지역개발학과 졸업",
       "from": null,
       "to": null,
       "source_urls": [

@@ -5,6 +5,9 @@
   "external_ids": {
     "assembly_mona_cd": "1JI2689F",
     "nec_huboids": [
+      "100012070",
+      "100114642",
+      "100131387",
       "100152153"
     ]
   },
@@ -24,11 +27,67 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(현)중구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대전광역시의회의원(산업건설위원장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대전광역시의회 제4대 의원(산업건설위원장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)국회의원 보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제4대 대전광역시의원(산업건설위원장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한밭대학교 테크노(현 창업)경영대학원 졸업(경제학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한밭대학교 테크노(현 창업)경영대학원 졸업(경제학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한밭대학교 테크노(현 창업)경영대학원 금융경제학 석사",
       "from": null,
       "to": null,
       "source_urls": [

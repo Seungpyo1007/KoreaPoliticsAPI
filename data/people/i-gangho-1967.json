@@ -1,0 +1,43 @@
+{
+  "id": "i-gangho-1967",
+  "name": "이강호",
+  "birth_year": 1967,
+  "external_ids": {
+    "nec_huboids": [
+      "100124944"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제6대,7대 인천광역시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)박남춘 국회의원 정책특별 보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인천대학교 행정대학원 졸업(사회복지학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

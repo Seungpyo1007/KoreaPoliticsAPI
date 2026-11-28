@@ -1,0 +1,43 @@
+{
+  "id": "han-changhui-1954",
+  "name": "한창희",
+  "birth_year": 1954,
+  "external_ids": {
+    "nec_huboids": [
+      "10056709"
+    ]
+  },
+  "career": [
+    {
+      "text": "한나라당 충주시지구당 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충주시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 정책과학대학원 졸업(정치학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bak-jonggi-1939",
+  "name": "박종기",
+  "birth_year": 1939,
+  "external_ids": {
+    "nec_huboids": [
+      "10042546"
+    ]
+  },
+  "career": [
+    {
+      "text": "보은군 수한, 내북, 삼승, 탄부면장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충청북도의회 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "보은농업고등학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

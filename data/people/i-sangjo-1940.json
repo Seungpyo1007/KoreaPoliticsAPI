@@ -1,0 +1,43 @@
+{
+  "id": "i-sangjo-1940",
+  "name": "이상조",
+  "birth_year": 1940,
+  "external_ids": {
+    "nec_huboids": [
+      "10042562"
+    ]
+  },
+  "career": [
+    {
+      "text": "경상남도 도의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 밀양시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한국외국어대학교 무역대학원 2년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

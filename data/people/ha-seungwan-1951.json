@@ -1,0 +1,43 @@
+{
+  "id": "ha-seungwan-1951",
+  "name": "하승완",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "10042902"
+    ]
+  },
+  "career": [
+    {
+      "text": "1991-1998 변호사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 보성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "조선대학교 대학원 법학과 3년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

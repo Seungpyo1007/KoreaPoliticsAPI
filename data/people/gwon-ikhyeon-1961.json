@@ -4,6 +4,8 @@
   "birth_year": 1961,
   "external_ids": {
     "nec_huboids": [
+      "100127805",
+      "100149056",
       "100159616"
     ]
   },
@@ -23,11 +25,43 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)제9대 전라북도의회 민주당 원내대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)민선7기 부안군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)민주당 전북도당 대변인",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "전북대학교 대학원 행정학과 박사과정 수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "전북대학교 대학원 박사과정 수료(행정학과)",
       "from": null,
       "to": null,
       "source_urls": [

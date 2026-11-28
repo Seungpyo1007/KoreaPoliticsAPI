@@ -1,0 +1,43 @@
+{
+  "id": "gim-bongyeol-1935",
+  "name": "김봉열",
+  "birth_year": 1935,
+  "external_ids": {
+    "nec_huboids": [
+      "10042426"
+    ]
+  },
+  "career": [
+    {
+      "text": "영광군축산업협동조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)영광군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "전남대학교 농과대학 수의학과 4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

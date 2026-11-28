@@ -1,0 +1,43 @@
+{
+  "id": "gim-cheolsu-1956",
+  "name": "김철수",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100121800"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)속초시 부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)속초중학교 총동창회 부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경동대학교 경영정보학 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gim-cheolho-1940",
+  "name": "김철호",
+  "birth_year": 1940,
+  "external_ids": {
+    "nec_huboids": [
+      "10042568"
+    ]
+  },
+  "career": [
+    {
+      "text": "영암농지개량조합 제8.9대 조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)영암군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "학산초등학교졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

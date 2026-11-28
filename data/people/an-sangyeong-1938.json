@@ -1,0 +1,43 @@
+{
+  "id": "an-sangyeong-1938",
+  "name": "안상영",
+  "birth_year": 1938,
+  "external_ids": {
+    "nec_huboids": [
+      "10042336"
+    ]
+  },
+  "career": [
+    {
+      "text": "해운항만청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)부산광역시장(민선2기)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 토목공학과 4년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

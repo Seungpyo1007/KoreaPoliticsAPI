@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "T465023H",
     "nec_huboids": [
+      "100103733",
       "100152228"
     ]
   },
@@ -35,6 +36,22 @@
     },
     {
       "text": "민선6기 여수시장(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)광주지검장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)법무법인 태원 고문변호사",
       "from": null,
       "to": null,
       "source_urls": [

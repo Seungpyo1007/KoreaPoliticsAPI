@@ -1,0 +1,43 @@
+{
+  "id": "jeon-wanjun-1959",
+  "name": "전완준",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100020389"
+    ]
+  },
+  "career": [
+    {
+      "text": "현)화순군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "다산건설 전무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 사회과학부 3년 휴학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

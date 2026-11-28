@@ -1,0 +1,43 @@
+{
+  "id": "i-junggeun-1942",
+  "name": "이중근",
+  "birth_year": 1942,
+  "external_ids": {
+    "nec_huboids": [
+      "100021813"
+    ]
+  },
+  "career": [
+    {
+      "text": "前 대구도시공사(지방공사) 사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "現 청도군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "가야대학교 행정대학원 사회복지학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

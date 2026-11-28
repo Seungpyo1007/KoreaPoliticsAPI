@@ -1,0 +1,43 @@
+{
+  "id": "i-gisu-1949",
+  "name": "이기수",
+  "birth_year": 1949,
+  "external_ids": {
+    "nec_huboids": [
+      "10055994"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)경기도 문화관광국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)고양시부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한경대학교 전자정부대학원 졸업(행정학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gim-haenggi-1938",
+  "name": "김행기",
+  "birth_year": 1938,
+  "external_ids": {
+    "nec_huboids": [
+      "10042493"
+    ]
+  },
+  "career": [
+    {
+      "text": "금산군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충청남도 시장.군수 협의회 총무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동국대학교 국문학과 2년중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

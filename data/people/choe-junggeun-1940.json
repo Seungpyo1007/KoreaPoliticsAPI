@@ -1,0 +1,43 @@
+{
+  "id": "choe-junggeun-1940",
+  "name": "최중근",
+  "birth_year": 1940,
+  "external_ids": {
+    "nec_huboids": [
+      "10056064"
+    ]
+  },
+  "career": [
+    {
+      "text": "한국 수자원 공사 사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현대엔지니어링 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 토목공학과 박사과정 6기 재학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

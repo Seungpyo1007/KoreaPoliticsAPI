@@ -1,0 +1,43 @@
+{
+  "id": "gim-myeonggi-1952",
+  "name": "김명기",
+  "birth_year": 1952,
+  "external_ids": {
+    "nec_huboids": [
+      "100140490"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)농협중앙회 축산경제 상무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)국민의힘 횡성군 당원협의회 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "강원대학교 대학원 졸업(경제학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

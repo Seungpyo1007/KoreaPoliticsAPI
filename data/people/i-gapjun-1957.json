@@ -1,0 +1,43 @@
+{
+  "id": "i-gapjun-1957",
+  "name": "이갑준",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100142634"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)부산상공회의소 상근부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 부산광역시 사하구 부구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "단국대학교 행정학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

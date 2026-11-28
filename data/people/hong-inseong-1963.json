@@ -1,0 +1,43 @@
+{
+  "id": "hong-inseong-1963",
+  "name": "홍인성",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100121518"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)노무현대통령 청와대 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)19대 대선 문재인후보 중앙선대 조직관리 팀장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인천대학교 행정대학원 사회복지학과 졸업(사회복지학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

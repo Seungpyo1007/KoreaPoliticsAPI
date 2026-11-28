@@ -4,6 +4,7 @@
   "birth_year": 1964,
   "external_ids": {
     "nec_huboids": [
+      "100140182",
       "100162213"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)보은읍장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)보은군청 기획감사실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "충청대학(현 충청대학교) 사회복지학부 아동복지전공 졸업(2년제)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충청대학(현 충청대학교) 사회복지학부 졸업(아동복지전공)",
       "from": null,
       "to": null,
       "source_urls": [

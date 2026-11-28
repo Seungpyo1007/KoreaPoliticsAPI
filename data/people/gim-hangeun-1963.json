@@ -1,0 +1,43 @@
+{
+  "id": "gim-hangeun-1963",
+  "name": "김한근",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100121476"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)주 중국 대사관 공사참사관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대한민국국회법제실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙대학교 대학원 졸업(법학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

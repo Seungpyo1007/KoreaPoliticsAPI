@@ -1,0 +1,43 @@
+{
+  "id": "gim-gwangsin-1957",
+  "name": "김광신",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100139783"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)대전 중구 부구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제20대 대통령선거 국민의힘 대전 중구 공동선거대책위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한국개발연구원 국제정책대학원 대학교 졸업(정책학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

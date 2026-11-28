@@ -1,0 +1,43 @@
+{
+  "id": "i-giwon-1952",
+  "name": "이기원",
+  "birth_year": 1952,
+  "external_ids": {
+    "nec_huboids": [
+      "100010408"
+    ]
+  },
+  "career": [
+    {
+      "text": "2006년도 계룡시장 출마",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "초대 계룡시의회 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "건국대학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

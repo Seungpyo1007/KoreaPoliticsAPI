@@ -1,0 +1,43 @@
+{
+  "id": "i-seongmun-1974",
+  "name": "이성문",
+  "birth_year": 1974,
+  "external_ids": {
+    "nec_huboids": [
+      "100131453"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)부산고등법원 국선변호인",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 중앙당 정책위 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 경제학부 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

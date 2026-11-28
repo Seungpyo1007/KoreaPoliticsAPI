@@ -1,0 +1,43 @@
+{
+  "id": "i-sangik-1956",
+  "name": "이상익",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100144980"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)함평군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)백봉정치문화교육연구원 부원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "초당대학교 사회복지학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

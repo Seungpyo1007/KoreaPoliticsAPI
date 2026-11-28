@@ -1,0 +1,43 @@
+{
+  "id": "dong-munseong-1937",
+  "name": "동문성",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042482"
+    ]
+  },
+  "career": [
+    {
+      "text": "조선일보 편집국 사회부기자",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "속초고등학교 총 동창회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙대 사회개발대학원 2년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

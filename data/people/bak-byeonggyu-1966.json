@@ -4,6 +4,7 @@
   "birth_year": 1966,
   "external_ids": {
     "nec_huboids": [
+      "100139896",
       "100158654"
     ]
   },
@@ -23,11 +24,27 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(현)대통령직속 일자리위원회 지역일자리 특별위원회 위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "송원대학 (현 송원대학교) 사회복지과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "송원대학 사회복지과 졸업",
       "from": null,
       "to": null,
       "source_urls": [

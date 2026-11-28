@@ -1,0 +1,43 @@
+{
+  "id": "hong-sunil-1937",
+  "name": "홍순일",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042454"
+    ]
+  },
+  "career": [
+    {
+      "text": "강원도 평창군수, 철원군수, 고성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "강원도내무국장, (현) 태백시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "북평고등학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

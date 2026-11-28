@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "3TP65086",
     "nec_huboids": [
+      "100018376",
       "100151187"
     ]
   },
@@ -40,6 +41,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "전)제3·4대 울산광역시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현)울산통일축구대회 대회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -53,6 +70,14 @@
     },
     {
       "text": "부산대학교 행정대학원 행정학과 졸업(행정학석사/사회복지학전공)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부산대학교 행정대학원 졸업(행정학석사)",
       "from": null,
       "to": null,
       "source_urls": [

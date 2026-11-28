@@ -1,0 +1,35 @@
+{
+  "id": "hwang-jongguk-1937",
+  "name": "황종국",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "100021560"
+    ]
+  },
+  "career": [
+    {
+      "text": "제5대 고성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동광중학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

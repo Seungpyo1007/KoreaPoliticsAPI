@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "PAO22428",
     "nec_huboids": [
+      "100021225",
       "100163276"
     ]
   },
@@ -92,6 +93,22 @@
     },
     {
       "text": "(전)민선5기 인천광역시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "인천 계양을 3선 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "민주당 최고위원",
       "from": null,
       "to": null,
       "source_urls": [

@@ -1,0 +1,43 @@
+{
+  "id": "gu-bokgyu-1955",
+  "name": "구복규",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100141986"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)화순읍장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제11대 전라남도의회 후반기 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한국방송통신대학(현 한국방송통신대학교)농학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

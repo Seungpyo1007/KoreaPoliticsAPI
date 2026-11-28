@@ -1,0 +1,43 @@
+{
+  "id": "im-changho-1952",
+  "name": "임창호",
+  "birth_year": 1952,
+  "external_ids": {
+    "nec_huboids": [
+      "100113705"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)7 · 8대 경상남도의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)함양군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울사이버대학교 4년재학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

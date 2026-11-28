@@ -1,0 +1,43 @@
+{
+  "id": "i-sinhak-1944",
+  "name": "이신학",
+  "birth_year": 1944,
+  "external_ids": {
+    "nec_huboids": [
+      "10042710"
+    ]
+  },
+  "career": [
+    {
+      "text": "제2대 남구 구의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "제3대 대구광역시 시의원 역임",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경희대학교경영학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

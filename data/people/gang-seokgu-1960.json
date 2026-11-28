@@ -1,0 +1,43 @@
+{
+  "id": "gang-seokgu-1960",
+  "name": "강석구",
+  "birth_year": 1960,
+  "external_ids": {
+    "nec_huboids": [
+      "10056469"
+    ]
+  },
+  "career": [
+    {
+      "text": "울산광역시의회 내무위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(사)울산중소기업협회 부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 행정대학원 졸업(국제통상정책 전공,경제학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "im-gyeongsun-1939",
+  "name": "임경순",
+  "birth_year": 1939,
+  "external_ids": {
+    "nec_huboids": [
+      "10042533"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)양구군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "강원도내무국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "강원대학교경영대학원행정학과2년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

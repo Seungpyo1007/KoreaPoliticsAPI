@@ -1,0 +1,43 @@
+{
+  "id": "jang-deokcheon-1965",
+  "name": "장덕천",
+  "birth_year": 1965,
+  "external_ids": {
+    "nec_huboids": [
+      "100124782"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)부천시 고문변호사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제19대 대통령선거 문재인후보 법률인권특보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 정치학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

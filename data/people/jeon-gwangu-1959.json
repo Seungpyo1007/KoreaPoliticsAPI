@@ -1,0 +1,43 @@
+{
+  "id": "jeon-gwangu-1959",
+  "name": "전광우",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100112170"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 이진복 국회의원 사무국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 박관용 국회의원 비서",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동아대학교 경영대학원 경영학과(운영관리) 3학기 재학중",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

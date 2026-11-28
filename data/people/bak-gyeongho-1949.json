@@ -1,0 +1,35 @@
+{
+  "id": "bak-gyeongho-1949",
+  "name": "박경호",
+  "birth_year": 1949,
+  "external_ids": {
+    "nec_huboids": [
+      "10042867"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)달성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "달성중학교졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

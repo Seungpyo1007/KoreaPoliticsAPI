@@ -1,0 +1,43 @@
+{
+  "id": "i-sunseon-1957",
+  "name": "이순선",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100114148"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)인제군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)인제군장학회 이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한림성심대학 정보통신네트워크과 졸업(현 한림성심대학교)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

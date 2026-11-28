@@ -1,0 +1,15 @@
+{
+  "office": "local-head/11380",
+  "person_id": "gim-uyeong-1969",
+  "party_id": "minjudang-2008",
+  "starts_on": "2010-07-01",
+  "ends_on": "2014-06-30",
+  "how": "elected",
+  "election_id": "20100602",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

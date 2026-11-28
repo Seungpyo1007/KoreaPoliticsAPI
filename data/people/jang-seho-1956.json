@@ -1,0 +1,35 @@
+{
+  "id": "jang-seho-1956",
+  "name": "장세호",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100016610"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)새마을중앙회 사업국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 중퇴(3년)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

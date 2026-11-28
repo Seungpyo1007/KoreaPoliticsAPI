@@ -1,0 +1,35 @@
+{
+  "id": "jang-yeongsu-1967",
+  "name": "장영수",
+  "birth_year": 1967,
+  "external_ids": {
+    "nec_huboids": [
+      "100128132"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)더불어민주당 농산촌발전 특별위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "전북대학교 행정대학원 정치학석사(지방자치학)졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

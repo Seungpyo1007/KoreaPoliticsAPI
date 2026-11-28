@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "L2I9861C",
     "nec_huboids": [
+      "100104778",
       "100152715"
     ]
   },
@@ -40,6 +41,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(현)동구의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)박근혜 대통령선거 동구(을) 선대위 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -53,6 +70,14 @@
     },
     {
       "text": "영남대학교 대학원 경영학과 졸업(경영학 박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "영남대학교 대학원 경영학과 박사과정 수료",
       "from": null,
       "to": null,
       "source_urls": [

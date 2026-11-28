@@ -4,6 +4,8 @@
   "birth_year": 1962,
   "external_ids": {
     "nec_huboids": [
+      "100129896",
+      "100147437",
       "100163053"
     ]
   },
@@ -23,11 +25,43 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)대구광역시의회건설교통위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 대구광역시 남구의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 대구광역시의회 건설교통위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "영남대학교 경영대학원 졸업 (경영학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "영남대학교 경영대학원 경영학석사",
       "from": null,
       "to": null,
       "source_urls": [

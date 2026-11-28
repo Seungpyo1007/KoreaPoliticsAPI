@@ -1,0 +1,43 @@
+{
+  "id": "gim-yonggyu-1955",
+  "name": "김용규",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "10042993"
+    ]
+  },
+  "career": [
+    {
+      "text": "경기도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)한나라당광주시지구당부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "양영상업고등학교(현 양영공업고등학교)졸",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

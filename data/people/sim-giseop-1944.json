@@ -3,7 +3,10 @@
   "name": "심기섭",
   "birth_year": 1944,
   "external_ids": {
-    "assembly_mona_cd": "2MK7856S"
+    "assembly_mona_cd": "2MK7856S",
+    "nec_huboids": [
+      "10042714"
+    ]
   },
   "career": [
     {
@@ -93,6 +96,22 @@
       "source_urls": [
         "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
       ]
+    },
+    {
+      "text": "제13대국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "민선1.2기 강릉시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -135,10 +154,19 @@
       "source_urls": [
         "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
       ]
+    },
+    {
+      "text": "성균관대학교상학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://www.data.go.kr/data/15000864/openapi.do"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

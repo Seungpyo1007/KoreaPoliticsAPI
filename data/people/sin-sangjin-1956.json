@@ -6,6 +6,7 @@
     "assembly_mona_cd": "71M8132V",
     "nec_huboids": [
       "100118081",
+      "100141897",
       "100163411"
     ]
   },
@@ -52,6 +53,14 @@
     },
     {
       "text": "(전)대한의사협회 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)성남시 중원구 국회의원(제17,18,19,20대)",
       "from": null,
       "to": null,
       "source_urls": [

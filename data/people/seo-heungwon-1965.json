@@ -1,0 +1,43 @@
+{
+  "id": "seo-heungwon-1965",
+  "name": "서흥원",
+  "birth_year": 1965,
+  "external_ids": {
+    "nec_huboids": [
+      "100140928"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)양구군체육회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)양구군신협이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한림대학교 경영대학원 졸업(경영학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

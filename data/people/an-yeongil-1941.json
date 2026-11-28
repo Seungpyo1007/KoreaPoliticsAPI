@@ -1,0 +1,43 @@
+{
+  "id": "an-yeongil-1941",
+  "name": "안영일",
+  "birth_year": 1941,
+  "external_ids": {
+    "nec_huboids": [
+      "10042586"
+    ]
+  },
+  "career": [
+    {
+      "text": "한나라당을지구당수석부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부산진구의회2대전반기의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동의대학교 법학박사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

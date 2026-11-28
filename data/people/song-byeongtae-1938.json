@@ -1,0 +1,43 @@
+{
+  "id": "song-byeongtae-1938",
+  "name": "송병태",
+  "birth_year": 1938,
+  "external_ids": {
+    "nec_huboids": [
+      "10042502"
+    ]
+  },
+  "career": [
+    {
+      "text": "광주광역시광산구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "조대부고총동창회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "전남대학교행정대학원정책학과2년6월졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

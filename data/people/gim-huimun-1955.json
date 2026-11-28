@@ -1,0 +1,43 @@
+{
+  "id": "gim-huimun-1955",
+  "name": "김희문",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "10056419"
+    ]
+  },
+  "career": [
+    {
+      "text": "한나라당경북도당부위원장(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "경북도의회 6,7대의원(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영남대학교 행정대학원 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

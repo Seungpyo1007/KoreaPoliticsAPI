@@ -1,0 +1,43 @@
+{
+  "id": "u-seokje-1961",
+  "name": "우석제",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "100121966"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현) 안성시 축협 조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)안법중·고등학교 총동문회 부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한경대학교 바이오·정보기술대학원 수료(동물·낙농생명학과 석사과정) ",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

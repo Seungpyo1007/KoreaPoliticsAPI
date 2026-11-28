@@ -1,0 +1,43 @@
+{
+  "id": "gim-sangsun-1939",
+  "name": "김상순",
+  "birth_year": 1939,
+  "external_ids": {
+    "nec_huboids": [
+      "10042534"
+    ]
+  },
+  "career": [
+    {
+      "text": "청도군수(민선 1기)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 청도군수(민선 2기)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영남대학교 행정대학원 2년6월 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

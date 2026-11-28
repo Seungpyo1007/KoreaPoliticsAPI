@@ -1,0 +1,43 @@
+{
+  "id": "bae-hanseong-1947",
+  "name": "배한성",
+  "birth_year": 1947,
+  "external_ids": {
+    "nec_huboids": [
+      "10042808"
+    ]
+  },
+  "career": [
+    {
+      "text": "창원시 총무국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)한나라당 중앙위원회 운영위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "창원전문대학 2년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

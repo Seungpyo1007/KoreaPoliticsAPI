@@ -4,6 +4,7 @@
   "birth_year": 1966,
   "external_ids": {
     "nec_huboids": [
+      "100142075",
       "100158951"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(현)제38대 옥천군수 ",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제9대, 10대, 11대 충청북도의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)옥천군생활체육회회장",
       "from": null,
       "to": null,
       "source_urls": [

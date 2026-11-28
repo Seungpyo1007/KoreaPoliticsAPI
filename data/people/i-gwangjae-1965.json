@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "4A067125",
     "nec_huboids": [
+      "100021346",
       "100163279"
     ]
   },
@@ -59,6 +60,22 @@
     },
     {
       "text": "(전)제35대 강원도지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "청와대 국정상황실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "17 · 18대 국회의원",
       "from": null,
       "to": null,
       "source_urls": [

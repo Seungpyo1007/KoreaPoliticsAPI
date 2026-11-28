@@ -1,0 +1,43 @@
+{
+  "id": "gim-jaeyun-1958",
+  "name": "김재윤",
+  "birth_year": 1958,
+  "external_ids": {
+    "nec_huboids": [
+      "100141531"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)금정구의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)금정구의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경성대학교 대학원 행정학과(행정학)박사과정 재학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

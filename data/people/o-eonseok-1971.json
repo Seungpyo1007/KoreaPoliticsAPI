@@ -1,0 +1,43 @@
+{
+  "id": "o-eonseok-1971",
+  "name": "오언석",
+  "birth_year": 1971,
+  "external_ids": {
+    "nec_huboids": [
+      "100139017"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)국민의힘 당원협의회 도봉(을) 사무국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)김선동 국회의원 정책보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 국정전문대학원 행정학석사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

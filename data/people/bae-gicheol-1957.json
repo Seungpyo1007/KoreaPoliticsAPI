@@ -1,0 +1,43 @@
+{
+  "id": "bae-gicheol-1957",
+  "name": "배기철",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100121960"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)대구 동구청 부구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)여의도 연구원 정책자문위원회 정치발전분과 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "계명대학교 대학원 통합과정 환경과학과 휴학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

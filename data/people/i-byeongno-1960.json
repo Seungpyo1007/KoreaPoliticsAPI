@@ -1,0 +1,43 @@
+{
+  "id": "i-byeongno-1960",
+  "name": "이병노",
+  "birth_year": 1960,
+  "external_ids": {
+    "nec_huboids": [
+      "100141378"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)담양군자치혁신국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 담양지역위원회부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "학점인정등에관한법률에 의한 행정학사학위취득",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

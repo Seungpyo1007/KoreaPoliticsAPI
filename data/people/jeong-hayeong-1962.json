@@ -1,0 +1,43 @@
+{
+  "id": "jeong-hayeong-1962",
+  "name": "정하영",
+  "birth_year": 1962,
+  "external_ids": {
+    "nec_huboids": [
+      "100123380"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제19대 문재인 대통령후보 김포시(을) 선거대책위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 부대변인",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인하대학교 생물학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

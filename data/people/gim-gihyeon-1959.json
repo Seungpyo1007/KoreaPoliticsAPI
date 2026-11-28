@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "X7I4680R",
     "nec_huboids": [
+      "100114841",
       "100152691"
     ]
   },
@@ -76,6 +77,14 @@
     },
     {
       "text": "(전)국민의힘 당 대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)새누리당 정책위 의장",
       "from": null,
       "to": null,
       "source_urls": [

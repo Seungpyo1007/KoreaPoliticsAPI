@@ -1,0 +1,43 @@
+{
+  "id": "heo-gido-1953",
+  "name": "허기도",
+  "birth_year": 1953,
+  "external_ids": {
+    "nec_huboids": [
+      "100109654"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제9대 경상남도의회 의장(전반기)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)초록우산어린이재단서부경남후원회고문",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경상대학교 교육대학원 졸업(교육학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

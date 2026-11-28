@@ -1,0 +1,43 @@
+{
+  "id": "sin-yeongseop-1955",
+  "name": "신영섭",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "10056545"
+    ]
+  },
+  "career": [
+    {
+      "text": "전 한국경제신문 논설위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "전 고려대 대학원 초빙교수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "미국 뉴욕주립대학교 경제학 박사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "yun-donghwan-1952",
+  "name": "윤동환",
+  "birth_year": 1952,
+  "external_ids": {
+    "nec_huboids": [
+      "10042933"
+    ]
+  },
+  "career": [
+    {
+      "text": "(사)다산기념사업회 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "새천년민주당강진.완도지구당부위원장역임",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "건국대학교정치학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "o-changgeun-1944",
+  "name": "오창근",
+  "birth_year": 1944,
+  "external_ids": {
+    "nec_huboids": [
+      "10042695"
+    ]
+  },
+  "career": [
+    {
+      "text": "울릉군농업기술센터소장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙농민학교(4년제 농과대학) 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

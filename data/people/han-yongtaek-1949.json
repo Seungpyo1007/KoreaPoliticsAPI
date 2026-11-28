@@ -1,0 +1,43 @@
+{
+  "id": "han-yongtaek-1949",
+  "name": "한용택",
+  "birth_year": 1949,
+  "external_ids": {
+    "nec_huboids": [
+      "10056218"
+    ]
+  },
+  "career": [
+    {
+      "text": "농협중앙회옥천군지부장(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "옥천노인장애인복지관 후원회장(현)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙대학교 경영대학원 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

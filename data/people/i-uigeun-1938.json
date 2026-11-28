@@ -1,0 +1,43 @@
+{
+  "id": "i-uigeun-1938",
+  "name": "이의근",
+  "birth_year": 1938,
+  "external_ids": {
+    "nec_huboids": [
+      "10042335"
+    ]
+  },
+  "career": [
+    {
+      "text": "대통령 행정수석비서관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "동북아 자치연합의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "청구대(현 영남대학교) 경제학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "seo-yangho-1967",
+  "name": "서양호",
+  "birth_year": 1967,
+  "external_ids": {
+    "nec_huboids": [
+      "100121407"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)노무현 대통령 청와대 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)서울시 교육청 교육자치특별보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "숭실대학교 철학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

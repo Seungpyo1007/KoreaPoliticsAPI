@@ -1,0 +1,43 @@
+{
+  "id": "gang-wanmuk-1959",
+  "name": "강완묵",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100016493"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)전국농민회 총연맹 사무총장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)민주당 전라북도당 직능위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "전북대학교 경제학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

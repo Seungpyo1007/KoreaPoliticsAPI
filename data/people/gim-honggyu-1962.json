@@ -1,0 +1,43 @@
+{
+  "id": "gim-honggyu-1962",
+  "name": "김홍규",
+  "birth_year": 1962,
+  "external_ids": {
+    "nec_huboids": [
+      "100139188"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)8대 강릉시의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)사단법인강릉시자원봉사센터 이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "관동대학교 대학원 무역학과 박사과정 수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

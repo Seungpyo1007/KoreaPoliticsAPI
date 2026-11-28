@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "X3170462",
     "nec_huboids": [
+      "100115778",
       "100152554"
     ]
   },
@@ -35,6 +36,22 @@
     },
     {
       "text": "(전)민선5.6대 울산 중구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)울산광역시 중구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)울산광역시 중구의회의장",
       "from": null,
       "to": null,
       "source_urls": [

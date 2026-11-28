@@ -1,0 +1,43 @@
+{
+  "id": "gim-buyeong-1966",
+  "name": "김부영",
+  "birth_year": 1966,
+  "external_ids": {
+    "nec_huboids": [
+      "100140391"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)9대 10대 경상남도 의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)국민의힘 창녕당협 민원소통위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "부산대학교 법학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

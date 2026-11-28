@@ -1,0 +1,35 @@
+{
+  "id": "jeon-taehong-1937",
+  "name": "전태홍",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042458"
+    ]
+  },
+  "career": [
+    {
+      "text": "새천년민주당목포시지구당 고문",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "광주대학교산업대학원경영학과2년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}
