@@ -35,6 +35,9 @@ export interface Problem {
 
 const BLOCKED =
   /\.(jpe?g|png|gif|webp|heic|bmp|tiff?|svg|pdf|hwpx?|docx?|xlsx?|pptx?|zip|7z|rar)$/i;
+// The DEMOCRACY app icon used by the README and the homepage. Exact paths only, so any
+// other image (a photo above all) is still rejected.
+const ALLOWED = new Set(["site/logo.png"]);
 
 // Which kind a path under data/ holds, and the parts of the path the record must agree with.
 export function classify(path: string): { kind: Kind; parts: string[] } | null {
@@ -77,7 +80,7 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
 export function checkFiles(paths: string[]): Problem[] {
   const out: Problem[] = [];
   for (const path of paths) {
-    if (BLOCKED.test(path)) {
+    if (BLOCKED.test(path) && !ALLOWED.has(path)) {
       out.push({ path, message: "images and documents are not allowed in this repository" });
     } else if (path.startsWith("data/") && path !== "data/_verify/status.json" && !classify(path)) {
       out.push({ path, message: "unexpected file under data/" });
