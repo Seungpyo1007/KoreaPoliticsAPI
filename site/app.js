@@ -1,5 +1,5 @@
 // KoreaPoliticsAPI homepage. Every number and record on the page comes from a real fetch()
-// of the static API next to this file: /v1/... for records, /_site/... for the lookups the
+// of the static API next to this file: /v1/... for records, /site-data/... for the lookups the
 // homepage needs (name index, one bundle per person, verification counts).
 "use strict";
 
@@ -138,7 +138,7 @@ function countUp(node, target) {
   async function show(id) {
     card.innerHTML = '<p class="empty">불러오는 중</p>';
     let res;
-    try { res = await getJSON(`_site/person/${id}.json`); } catch { res = { ok: false }; }
+    try { res = await getJSON(`site-data/person/${id}.json`); } catch { res = { ok: false }; }
     if (!res.ok || !res.body) { card.innerHTML = '<p class="empty">이 사람의 기록을 불러오지 못했습니다.</p>'; return; }
     const { person: p, terms, committees, outside_posts, overseas_trips } = res.body;
     const year = new Date().getFullYear();
@@ -187,7 +187,7 @@ function countUp(node, target) {
 
   (async () => {
     try {
-      const { body } = await getJSON("_site/people.json");
+      const { body } = await getJSON("site-data/people.json");
       index = body.results;
       const names = new Map(index.map((r) => [r[0], r[1]]));
       pick.innerHTML = SAMPLE.filter((id) => names.has(id))
@@ -265,7 +265,7 @@ function countUp(node, target) {
   const LABEL = { term: "임기", office: "자리", person: "정치인", photo: "사진", pledge: "공약", committee: "위원회 경력", party: "정당", ruling_periods: "여당 기간" };
   const ul = $("#status");
   try {
-    const { body } = await getJSON("_site/status.json");
+    const { body } = await getJSON("site-data/status.json");
     ul.innerHTML = Object.keys(LABEL).filter((k) => body[k]).map((k) => {
       const { green: g, yellow: y } = body[k];
       const tot = g + y || 1;

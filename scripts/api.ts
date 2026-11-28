@@ -46,7 +46,7 @@ export function build(groups: Map<Kind, Entry[]>): Map<string, Json> {
   return out;
 }
 
-// The homepage's own lookups under /_site/: a slim name index for the search box, one bundle
+// The homepage's own lookups under /site-data/: a slim name index for the search box, one bundle
 // per person with their terms already named, and the verification counts. Not part of v1.
 export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string, Json> {
   const out = new Map<string, Json>();
@@ -80,7 +80,7 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
     const p = e.data;
     const ts = (terms.get(p.id) ?? []).sort((a, b) => a.starts_on.localeCompare(b.starts_on));
     index.push([p.id, p.name, p.birth_year, p.name_hanja ?? null, ts.length]);
-    out.set(`_site/person/${p.id}.json`, {
+    out.set(`site-data/person/${p.id}.json`, {
       person: {
         id: p.id,
         name: p.name,
@@ -96,8 +96,8 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
     });
   }
   index.sort((a, b) => a[1].localeCompare(b[1], "ko") || (a[2] ?? 0) - (b[2] ?? 0));
-  out.set("_site/people.json", { count: index.length, results: index });
-  out.set("_site/status.json", status);
+  out.set("site-data/people.json", { count: index.length, results: index });
+  out.set("site-data/status.json", status);
   return out;
 }
 

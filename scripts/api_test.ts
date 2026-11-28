@@ -101,11 +101,11 @@ Deno.test("site bundles a person's terms in date order with names filled in", ()
     ]],
   ]);
   const out = site(g);
-  const p = out.get("_site/person/a-1970.json");
+  const p = out.get("site-data/person/a-1970.json");
   assertEquals(p.terms.map((t: { starts_on: string; party: string }) => [t.starts_on, t.party]), [[
     "2006-07-01",
     "어느당",
   ], ["2010-07-01", "무소속"]]);
   assertEquals(p.terms[0].title, "서울특별시장");
-  assertEquals(out.get("_site/people.json").results, [["a-1970", "가", 1970, null, 2]]);
+  assertEquals(out.get("site-data/people.json").results, [["a-1970", "가", 1970, null, 2]]);
 });
