@@ -1,0 +1,93 @@
+{
+  "id": "16-046",
+  "assembly": 16,
+  "name": "민족정기를세우는국회의원 모임",
+  "field": "교육/문화",
+  "purpose": "3.1운동과 대한민국임시정부 법통 계승을 천명한 우리 헌법정신에 입각하여, 독립애국정신 발굴 및 일제잔재 청산을 비롯한 현대사 재조명을 통해 민족정기를 고양하는데 기여함을 목적으로함.",
+  "members": [
+    {
+      "name": "김희선",
+      "party_name": "열린우리당",
+      "person_id": "gim-huiseon-1943",
+      "role": "representative"
+    },
+    {
+      "name": "안영근",
+      "party_name": "열린우리당",
+      "person_id": "an-yeonggeun-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성호",
+      "party_name": "열린우리당",
+      "person_id": "gim-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "김태홍",
+      "party_name": "열린우리당",
+      "person_id": "gim-taehong-1942",
+      "role": "member"
+    },
+    {
+      "name": "김효석",
+      "party_name": "새천년민주당",
+      "person_id": "gim-hyoseok-1949",
+      "role": "member"
+    },
+    {
+      "name": "설송웅",
+      "party_name": "열린우리당",
+      "person_id": "seol-songung-1942",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "열린우리당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "심재권",
+      "party_name": "새천년민주당",
+      "person_id": "sim-jaegwon-1946",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "한나라당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "이창복",
+      "party_name": "열린우리당",
+      "person_id": "i-changbok-1938",
+      "role": "member"
+    },
+    {
+      "name": "임종석",
+      "party_name": "열린우리당",
+      "person_id": "im-jongseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "정장선",
+      "party_name": "열린우리당",
+      "person_id": "jeong-jangseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "최용규",
+      "party_name": "열린우리당",
+      "person_id": "choe-yonggyu-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 열린우리당 10, 새천년민주당 2, 한나라당 1"
+}

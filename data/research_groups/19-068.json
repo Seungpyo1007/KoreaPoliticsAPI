@@ -1,0 +1,99 @@
+{
+  "id": "19-068",
+  "assembly": 19,
+  "name": "퓨처라이프포럼",
+  "field": "복지·노동·인권",
+  "purpose": "고령화 등 미래위험요인의 예측 및 대응연구를 통한 제도개선 및 입법을 추진하여 국민 모두의 삶의 질을 증진시킬 수 있는 기반을 마련",
+  "members": [
+    {
+      "name": "김무성",
+      "party_name": "새누리당",
+      "person_id": "gim-museong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "김용태",
+      "party_name": "새누리당",
+      "person_id": "gim-yongtae-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성찬",
+      "party_name": "새누리당",
+      "person_id": "gim-seongchan-1954",
+      "role": "member"
+    },
+    {
+      "name": "김학용",
+      "party_name": "새누리당",
+      "person_id": "gim-hakyong-1961",
+      "role": "member"
+    },
+    {
+      "name": "박민식",
+      "party_name": "새누리당",
+      "person_id": "bak-minsik-1965",
+      "role": "member"
+    },
+    {
+      "name": "배덕광",
+      "party_name": "새누리당",
+      "person_id": "bae-deokgwang-1948",
+      "role": "member"
+    },
+    {
+      "name": "서용교",
+      "party_name": "새누리당",
+      "person_id": "seo-yonggyo-1968",
+      "role": "member"
+    },
+    {
+      "name": "심윤조",
+      "party_name": "새누리당",
+      "person_id": "sim-yunjo-1954",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "더불어민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "더불어민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "이운룡",
+      "party_name": "새누리당",
+      "person_id": "i-unryong-1961",
+      "role": "member"
+    },
+    {
+      "name": "이진복",
+      "party_name": "새누리당",
+      "person_id": "i-jinbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "새누리당",
+      "person_id": "i-heonseung-1963",
+      "role": "member"
+    },
+    {
+      "name": "황인자",
+      "party_name": "새누리당",
+      "person_id": "hwang-inja-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 12, 더불어민주당 2"
+}

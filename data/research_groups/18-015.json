@@ -1,0 +1,93 @@
+{
+  "id": "18-015",
+  "assembly": 18,
+  "name": "국회자원외교와에너지안보포럼",
+  "field": "환경·에너지",
+  "purpose": "자원 · 에너지가 국가경제발전의 핵심 원동력이라는 점에 주목하고 에너지의 안정적 확보를 위한 세부과제와 이를 위한 국내외 각 주체간 협력모델을 구축하고 정책적 시사점을 제공하고자 함.",
+  "members": [
+    {
+      "name": "이병석",
+      "party_name": "새누리당",
+      "person_id": "i-byeongseok-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강석호",
+      "party_name": "새누리당",
+      "person_id": "gang-seokho-1955",
+      "role": "member"
+    },
+    {
+      "name": "김소남",
+      "party_name": "새누리당",
+      "person_id": "gim-sonam-1949",
+      "role": "member"
+    },
+    {
+      "name": "김정",
+      "party_name": "새누리당",
+      "person_id": "gim-jeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김충환",
+      "party_name": "새누리당",
+      "person_id": "gim-chunghwan-1954",
+      "role": "member"
+    },
+    {
+      "name": "김형오",
+      "party_name": "새누리당",
+      "person_id": "gim-hyeongo-1947",
+      "role": "member"
+    },
+    {
+      "name": "노영민",
+      "party_name": "민주통합당",
+      "person_id": "no-yeongmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "박순자",
+      "party_name": "새누리당",
+      "person_id": "bak-sunja-1958",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "무소속",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "새누리당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "조윤선",
+      "party_name": "새누리당",
+      "person_id": "jo-yunseon-1966",
+      "role": "member"
+    },
+    {
+      "name": "허천",
+      "party_name": "무소속",
+      "person_id": "heo-cheon-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 10, 무소속 2, 민주통합당 1"
+}

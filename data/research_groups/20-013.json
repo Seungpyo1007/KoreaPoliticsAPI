@@ -1,0 +1,69 @@
+{
+  "id": "20-013",
+  "assembly": 20,
+  "name": "국회농업과행복한미래",
+  "field": "복지·노동·인권",
+  "purpose": "농업, 농촌을 통해 현재 대한민국이 겪고 있는 난제들, 출산율, 청년 일자리, 신재생에너지, 주택, 교육, 농촌 고령화, 여성 등 복지문제, 안전한 먹거리 문제 등에 대한 연구와 학습을 통하여 농업이 건강하고 행복한 농촌의 그림을 그리기 위한 정책 개발과 실천 전략 모색",
+  "members": [
+    {
+      "name": "김현권",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeongwon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "미래통합당",
+      "person_id": "hong-munpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강석진",
+      "party_name": "미래통합당",
+      "person_id": "gang-seokjin-1959",
+      "role": "member"
+    },
+    {
+      "name": "경대수",
+      "party_name": "미래통합당",
+      "person_id": "gyeong-daesu-1958",
+      "role": "member"
+    },
+    {
+      "name": "김현미",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "최교일",
+      "party_name": "미래통합당",
+      "person_id": "choe-gyoil-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 5, 미래통합당 4"
+}

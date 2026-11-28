@@ -1,0 +1,23 @@
+{
+  "person_id": "gwon-hyangyeop-1968",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "성평등민주주의 진전을 위한 강연 및 한일 여성의원 교류",
+      "schedule": "2026.1.24.~1.26.",
+      "from": "2026-01-24",
+      "to": "2026-01-26",
+      "destination": "일본",
+      "funded_by": "더불어민주당 전국여성위원회, Academy for gender parity",
+      "report": false,
+      "with": [
+        "이수진"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

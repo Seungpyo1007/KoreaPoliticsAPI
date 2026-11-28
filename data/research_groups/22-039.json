@@ -1,0 +1,87 @@
+{
+  "id": "22-039",
+  "assembly": 22,
+  "name": "국회수소경제포럼",
+  "field": "경제·산업",
+  "purpose": "1)그린수소 확대 등 탄소중립 추진방안을 중심으로 수소경제 활성화를 위한 과제 도출\n\n2)수소산업 생태계 조성, 일자리 창출과 산업 활성화 방안 모색",
+  "members": [
+    {
+      "name": "이종배",
+      "party_name": "국민의힘",
+      "person_id": "i-jongbae-1957",
+      "role": "representative"
+    },
+    {
+      "name": "정태호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-taeho-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김소희",
+      "party_name": "국민의힘",
+      "person_id": "gim-sohui-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김용태",
+      "party_name": "국민의힘",
+      "person_id": "gim-yongtae-1990",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이정문",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongmun-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김정재",
+      "party_name": "국민의힘",
+      "person_id": "gim-jeongjae-1966",
+      "role": "member"
+    },
+    {
+      "name": "김한규",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hangyu-1974",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "박형수",
+      "party_name": "국민의힘",
+      "person_id": "bak-hyeongsu-1965",
+      "role": "member"
+    },
+    {
+      "name": "허성무",
+      "party_name": "더불어민주당",
+      "person_id": "heo-seongmu-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 7, 국민의힘 5"
+}

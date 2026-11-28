@@ -1,0 +1,81 @@
+{
+  "id": "22-004",
+  "assembly": 22,
+  "name": "경제·사회 불평등 해소를 위한 연구모임(경연)",
+  "field": "정치·행정",
+  "purpose": "경제적 불평등으로 양극화 및 정치·사회 갈등이 점차 심화되고 있음. 불평등 해소로 계층 격차를 완화하고 균등한 기회를 보장하여 사회적 신뢰 제고가 필요함. 이를 위한 연구를 통해 공정한 사회와 지속가능한 경제발전 방안을 모색하고 자 함",
+  "members": [
+    {
+      "name": "문진석",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jinseok-1962",
+      "role": "representative"
+    },
+    {
+      "name": "황운하",
+      "party_name": "조국혁신당",
+      "person_id": "hwang-unha-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이건태",
+      "party_name": "더불어민주당",
+      "person_id": "i-geontae-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강준현",
+      "party_name": "더불어민주당",
+      "person_id": "gang-junhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김기표",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gipyo-1972",
+      "role": "member"
+    },
+    {
+      "name": "문대림",
+      "party_name": "더불어민주당",
+      "person_id": "mun-daerim-1965",
+      "role": "member"
+    },
+    {
+      "name": "문정복",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jeongbok-1967",
+      "role": "member"
+    },
+    {
+      "name": "이상식",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangsik-1966",
+      "role": "member"
+    },
+    {
+      "name": "이연희",
+      "party_name": "더불어민주당",
+      "person_id": "i-yeonhui-1966",
+      "role": "member"
+    },
+    {
+      "name": "임호선",
+      "party_name": "더불어민주당",
+      "person_id": "im-hoseon-1964",
+      "role": "member"
+    },
+    {
+      "name": "조인철",
+      "party_name": "더불어민주당",
+      "person_id": "jo-incheol-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 조국혁신당 2"
+}

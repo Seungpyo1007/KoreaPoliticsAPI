@@ -1,0 +1,99 @@
+{
+  "id": "18-017",
+  "assembly": 18,
+  "name": "국회현장경제연구회",
+  "field": "재정·경제",
+  "purpose": "민생경제에 희망과 행복을 불어 넣을 수 있는 해결책과 대안 마련 등 국회 차원의 정책대안 마련",
+  "members": [
+    {
+      "name": "고승덕",
+      "party_name": "새누리당",
+      "person_id": "go-seungdeok-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이두아",
+      "party_name": "새누리당",
+      "person_id": "i-dua-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권성동",
+      "party_name": "새누리당",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김소남",
+      "party_name": "새누리당",
+      "person_id": "gim-sonam-1949",
+      "role": "member"
+    },
+    {
+      "name": "김영우",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "김장수",
+      "party_name": "새누리당",
+      "person_id": "gim-jangsu-1948",
+      "role": "member"
+    },
+    {
+      "name": "윤석용",
+      "party_name": "새누리당",
+      "person_id": "yun-seokyong-1951",
+      "role": "member"
+    },
+    {
+      "name": "윤영",
+      "party_name": "새누리당",
+      "person_id": "yun-yeong-1955",
+      "role": "member"
+    },
+    {
+      "name": "이상권",
+      "party_name": "새누리당",
+      "person_id": "i-sanggwon-1955",
+      "role": "member"
+    },
+    {
+      "name": "이영애",
+      "party_name": "자유선진당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "이은재",
+      "party_name": "새누리당",
+      "person_id": "i-eunjae-1952",
+      "role": "member"
+    },
+    {
+      "name": "이철우",
+      "party_name": "새누리당",
+      "person_id": "i-cheolu-1955",
+      "role": "member"
+    },
+    {
+      "name": "전현희",
+      "party_name": "민주통합당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "member"
+    },
+    {
+      "name": "정미경",
+      "party_name": "무소속",
+      "person_id": "jeong-migyeong-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 11, 무소속 1, 민주통합당 1, 자유선진당 1"
+}

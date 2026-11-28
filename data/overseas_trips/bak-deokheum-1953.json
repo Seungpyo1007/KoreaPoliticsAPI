@@ -1,0 +1,24 @@
+{
+  "person_id": "bak-deokheum-1953",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "콜롬비아 대통령 취임식 경축 특사",
+      "schedule": "2022.8.4.~8.12.",
+      "from": "2022-08-04",
+      "to": "2022-08-12",
+      "destination": "콜롬비아, 파나마",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "박대수",
+        "황보승희"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

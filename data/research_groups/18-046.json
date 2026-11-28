@@ -1,0 +1,105 @@
+{
+  "id": "18-046",
+  "assembly": 18,
+  "name": "실물경제포럼",
+  "field": "재정·경제",
+  "purpose": "실물경제전문가로부터 기업경영의 애로사항, 정부정책의 시정사항 등 현장의 목소리를 청취하고, 공동연구를 통해 국가경제의 발전을 위한 법적·제도적 장치를 마련해 일자리 창출과 서민경제의 안정을 도모하기 위함",
+  "members": [
+    {
+      "name": "김태환",
+      "party_name": "새누리당",
+      "person_id": "gim-taehwan-1943",
+      "role": "representative"
+    },
+    {
+      "name": "변재일",
+      "party_name": "민주통합당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김무성",
+      "party_name": "새누리당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김성수",
+      "party_name": "새누리당",
+      "person_id": "gim-seongsu-1953",
+      "role": "member"
+    },
+    {
+      "name": "류근찬",
+      "party_name": "자유선진당",
+      "person_id": "ryu-geunchan-1949",
+      "role": "member"
+    },
+    {
+      "name": "성윤환",
+      "party_name": "무소속",
+      "person_id": "seong-yunhwan-1956",
+      "role": "member"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "새누리당",
+      "person_id": "an-hongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "이명규",
+      "party_name": "무소속",
+      "person_id": "i-myeonggyu-1956",
+      "role": "member"
+    },
+    {
+      "name": "이범관",
+      "party_name": "새누리당",
+      "person_id": "i-beomgwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "새누리당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "정해걸",
+      "party_name": "새누리당",
+      "person_id": "jeong-haegeol-1939",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "새누리당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    },
+    {
+      "name": "주성영",
+      "party_name": "새누리당",
+      "person_id": "ju-seongyeong-1958",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "새누리당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새누리당 11, 무소속 2, 민주통합당 1, 자유선진당 1"
+}

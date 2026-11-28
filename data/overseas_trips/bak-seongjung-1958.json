@@ -1,0 +1,25 @@
+{
+  "person_id": "bak-seongjung-1958",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "부산세계박람회 유치지원 대통령 특사",
+      "schedule": "2023.3.19.~3.24.",
+      "from": "2023-03-19",
+      "to": "2023-03-24",
+      "destination": "파퓨아뉴기니",
+      "funded_by": "부산세게박람회유치지원단",
+      "report": true,
+      "with": [
+        "박병석",
+        "김원이",
+        "박상혁"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

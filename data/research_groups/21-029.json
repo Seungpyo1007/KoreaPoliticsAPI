@@ -1,0 +1,81 @@
+{
+  "id": "21-029",
+  "assembly": 21,
+  "name": "국회기본소득 연구포럼",
+  "field": "사회·문화",
+  "purpose": "기본소득 제도의 도입을 위한 정책로드맵 구축 및 지속가능한 실행 방안 연구",
+  "members": [
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "representative"
+    },
+    {
+      "name": "용혜인",
+      "party_name": "기본소득당",
+      "person_id": "yong-hyein-1990",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "허영",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yeong-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "기동민",
+      "party_name": "더불어민주당",
+      "person_id": "gi-dongmin-1966",
+      "role": "member"
+    },
+    {
+      "name": "김성원",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongwon-1973",
+      "role": "member"
+    },
+    {
+      "name": "민병덕",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdeok-1970",
+      "role": "member"
+    },
+    {
+      "name": "서영석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "국민의힘",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤영덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-yeongdeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "member"
+    },
+    {
+      "name": "주철현",
+      "party_name": "더불어민주당",
+      "person_id": "ju-cheolhyeon-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 국민의힘 2, 기본소득당 1"
+}

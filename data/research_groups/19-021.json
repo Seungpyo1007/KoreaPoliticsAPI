@@ -1,0 +1,81 @@
+{
+  "id": "19-021",
+  "assembly": 19,
+  "name": "국회바이오전문가포럼",
+  "field": "교육·과학기술",
+  "purpose": "우리나라의 경제적 양극화를 해소하기 위한 새로운 성장 동력을 발굴하기 위하여, 정부·학계·산업계·입법부를 연계하여 매달 바이오 분야 전문가 발제와 자유토론을 통하여 정책대안을 도출함.",
+  "members": [
+    {
+      "name": "박인숙",
+      "party_name": "새누리당",
+      "person_id": "bak-insuk-1948",
+      "role": "representative"
+    },
+    {
+      "name": "오제세",
+      "party_name": "더불어민주당",
+      "person_id": "o-jese-1949",
+      "role": "representative"
+    },
+    {
+      "name": "전하진",
+      "party_name": "새누리당",
+      "person_id": "jeon-hajin-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기윤",
+      "party_name": "새누리당",
+      "person_id": "gang-giyun-1960",
+      "role": "member"
+    },
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "김을동",
+      "party_name": "새누리당",
+      "person_id": "gim-euldong-1945",
+      "role": "member"
+    },
+    {
+      "name": "이완구",
+      "party_name": "새누리당",
+      "person_id": "i-wangu-1950",
+      "role": "member"
+    },
+    {
+      "name": "임수경",
+      "party_name": "더불어민주당",
+      "person_id": "im-sugyeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "정우택",
+      "party_name": "새누리당",
+      "person_id": "jeong-utaek-1953",
+      "role": "member"
+    },
+    {
+      "name": "황인자",
+      "party_name": "새누리당",
+      "person_id": "hwang-inja-1955",
+      "role": "member"
+    },
+    {
+      "name": "황진하",
+      "party_name": "새누리당",
+      "person_id": "hwang-jinha-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새누리당 8, 더불어민주당 2, 무소속 1"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-048",
+  "assembly": 21,
+  "name": "스마트라이프도시포럼",
+  "field": "경제·산업",
+  "purpose": "스마트시티와 도시재생의 지향점은 '삶의 변화'가 되어야 하지만 지금의 스마트시티와 도시재생 정책은 '도시'라는 물리적 공간에만 치우쳐 있는 것이 현실임. 이에 모든 사람들에게 안전하고 편리하며 삶의 변화를 이끌 수 있는 스마트라이프도시를 만들기 위한 연구를 하고자 함",
+  "members": [
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "representative"
+    },
+    {
+      "name": "신영대",
+      "party_name": "더불어민주당",
+      "person_id": "sin-yeongdae-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김병기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggi-1961",
+      "role": "member"
+    },
+    {
+      "name": "김성원",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongwon-1973",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "국민의힘",
+      "person_id": "i-heonseung-1963",
+      "role": "member"
+    },
+    {
+      "name": "전재수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jaesu-1971",
+      "role": "member"
+    },
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "member"
+    },
+    {
+      "name": "한준호",
+      "party_name": "더불어민주당",
+      "person_id": "han-junho-1974",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 국민의힘 2"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "20-042",
+  "assembly": 20,
+  "name": "미래인사포럼",
+  "field": "정치·행정",
+  "purpose": "급변하는 환경에 대비하기 위한 미래 대한민국의 바람직한 인재상 정립과 정부 인사혁신의 방향을 제시하고, 인사관리 전반에 대한 법적·제도적 개선대책을 연구하여 법제도화하기 위함",
+  "members": [
+    {
+      "name": "나경원",
+      "party_name": "미래통합당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김승희",
+      "party_name": "미래통합당",
+      "person_id": "gim-seunghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "김종회",
+      "party_name": "대안신당",
+      "person_id": "gim-jonghoe-1965",
+      "role": "member"
+    },
+    {
+      "name": "박완수",
+      "party_name": "미래통합당",
+      "person_id": "bak-wansu-1955",
+      "role": "member"
+    },
+    {
+      "name": "송언석",
+      "party_name": "미래통합당",
+      "person_id": "song-eonseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "유민봉",
+      "party_name": "미래통합당",
+      "person_id": "yu-minbong-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "미래통합당",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "미래통합당",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 미래통합당 7, 대안신당 1, 더불어민주당 1"
+}

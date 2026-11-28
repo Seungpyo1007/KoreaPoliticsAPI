@@ -1,0 +1,123 @@
+{
+  "id": "22-064",
+  "assembly": 22,
+  "name": "일치를위한정치포럼",
+  "field": "정치·행정",
+  "purpose": "정당을 초월하여 ‘인류의 보편적 가치’와 ‘국익’을 의정 및 입법 활동의 기준으로 삼고, 상호 이해와 협력으로 국회 내 새로운 정치문화를 이루는데 기여하고자 함",
+  "members": [
+    {
+      "name": "김은혜",
+      "party_name": "국민의힘",
+      "person_id": "gim-eunhye-1971",
+      "role": "representative"
+    },
+    {
+      "name": "박수영",
+      "party_name": "국민의힘",
+      "person_id": "bak-suyeong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "박수현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-suhyeon-1964",
+      "role": "representative"
+    },
+    {
+      "name": "장철민",
+      "party_name": "더불어민주당",
+      "person_id": "jang-cheolmin-1983",
+      "role": "representative"
+    },
+    {
+      "name": "최형두",
+      "party_name": "국민의힘",
+      "person_id": "choe-hyeongdu-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이기헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-giheon-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "김승수",
+      "party_name": "국민의힘",
+      "person_id": "gim-seungsu-1965",
+      "role": "member"
+    },
+    {
+      "name": "김영호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongho-1967",
+      "role": "member"
+    },
+    {
+      "name": "김종민",
+      "party_name": "새로운미래",
+      "person_id": "gim-jongmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김태선",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taeseon-1979",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "박찬대",
+      "party_name": "더불어민주당",
+      "person_id": "bak-chandae-1967",
+      "role": "member"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "더불어민주당",
+      "person_id": "yun-geonyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이정문",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongmun-1973",
+      "role": "member"
+    },
+    {
+      "name": "정을호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-eulho-1971",
+      "role": "member"
+    },
+    {
+      "name": "진종오",
+      "party_name": "국민의힘",
+      "person_id": "jin-jongo-1979",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 22명 : 더불어민주당 14, 국민의힘 7, 새로운미래 1"
+}

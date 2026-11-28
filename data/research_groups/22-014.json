@@ -1,0 +1,75 @@
+{
+  "id": "22-014",
+  "assembly": 22,
+  "name": "국회 K-헬스케어·웰다잉 포럼",
+  "field": "경제·산업",
+  "purpose": "K-헬스케어 신산업의 성장, 건강한 삶 및 웰다잉 지원을 위한 규제 합리화, 정책개발 및 관련 입법방안 모색",
+  "members": [
+    {
+      "name": "김성원",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongwon-1973",
+      "role": "representative"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김소희",
+      "party_name": "국민의힘",
+      "person_id": "gim-sohui-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "국민의힘",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "서영석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "국민의힘",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 국민의힘 5, 더불어민주당 5"
+}

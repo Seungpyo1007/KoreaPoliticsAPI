@@ -1,0 +1,25 @@
+{
+  "person_id": "bak-yeongsun-1964",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "안중근의사 서거 113주년 추모식 참석",
+      "schedule": "2023.3.25.~3.27.",
+      "from": "2023-03-25",
+      "to": "2023-03-27",
+      "destination": "중국",
+      "funded_by": "대련시중한경제문화교류협회",
+      "report": false,
+      "with": [
+        "설훈",
+        "양기대",
+        "정태호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

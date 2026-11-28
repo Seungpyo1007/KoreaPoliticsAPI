@@ -1,0 +1,81 @@
+{
+  "id": "21-033",
+  "assembly": 21,
+  "name": "국회슬로시티와농업미래포럼",
+  "field": "사회·문화",
+  "purpose": "·세계화와 지구촌 획일화의 물결로부터 멀리 오래갈 미래를 위해서는 지역화(지역문화와 지역경제)를 중시하는 것이다.\n\n·21세기는 국민행복이 국가의 힘이요, 선진국으로 가는 길목이다. 지방이 살아야 온 나라에 피가 통하는 철학이다.\n\n·한국에서의 국제슬로시티운동은 지방에서 시작(2007년)되었지만 이제는 전국으로, 국가차원으로 승화되어야 한다.",
+  "members": [
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "representative"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "representative"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "국민의힘",
+      "person_id": "hong-munpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "정운천",
+      "party_name": "국민의힘",
+      "person_id": "jeong-uncheon-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "소병철",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeongcheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "양경숙",
+      "party_name": "더불어민주당",
+      "person_id": "yang-gyeongsuk-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤재갑",
+      "party_name": "더불어민주당",
+      "person_id": "yun-jaegap-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤준병",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junbyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "최인호",
+      "party_name": "더불어민주당",
+      "person_id": "choe-inho-1966",
+      "role": "member"
+    },
+    {
+      "name": "하영제",
+      "party_name": "국민의힘",
+      "person_id": "ha-yeongje-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 국민의힘 3"
+}

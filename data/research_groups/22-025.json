@@ -1,0 +1,111 @@
+{
+  "id": "22-025",
+  "assembly": 22,
+  "name": "국회 문화·예술 살롱",
+  "field": "사회·문화",
+  "purpose": "문화·예술계 종사자들의 의견을 청취, 현장의 목소리를 반영하여 이 분야에 대한 국회의 관심을 제고시키는 한편 관련 여러 제도를 개선하고자 함",
+  "members": [
+    {
+      "name": "김준혁",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhyeok-1969",
+      "role": "representative"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "representative"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "representative"
+    },
+    {
+      "name": "강유정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-yujeong-1975",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강득구",
+      "party_name": "더불어민주당",
+      "person_id": "gang-deukgu-1963",
+      "role": "member"
+    },
+    {
+      "name": "곽상언",
+      "party_name": "더불어민주당",
+      "person_id": "gwak-sangeon-1971",
+      "role": "member"
+    },
+    {
+      "name": "김남근",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namgeun-1963",
+      "role": "member"
+    },
+    {
+      "name": "김남준",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namjun-1979",
+      "role": "member"
+    },
+    {
+      "name": "김민석",
+      "party_name": "더불어민주당",
+      "person_id": "gim-minseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "조국혁신당",
+      "person_id": "gim-jaewon-1975",
+      "role": "member"
+    },
+    {
+      "name": "박은정",
+      "party_name": "조국혁신당",
+      "person_id": "bak-eunjeong-1972",
+      "role": "member"
+    },
+    {
+      "name": "이정헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongheon-1971",
+      "role": "member"
+    },
+    {
+      "name": "전현희",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "member"
+    },
+    {
+      "name": "최민희",
+      "party_name": "더불어민주당",
+      "person_id": "choe-minhui-1960",
+      "role": "member"
+    },
+    {
+      "name": "황정아",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-jeonga-1977",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 더불어민주당 16, 조국혁신당 2"
+}

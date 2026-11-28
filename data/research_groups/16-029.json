@@ -1,0 +1,87 @@
+{
+  "id": "16-029",
+  "assembly": 16,
+  "name": "국회재외동포경제정책연구회",
+  "field": "경제/재정",
+  "purpose": "우리나라가 동북아를 넘어 세계속의 경제 강국으로 존립하기 위하여 전세계에 산재한 600만 해외동포의 경제적 역량을 극대화시키고 한민족 경제공영권 구축과 세계속의 한민족 경제·문화시대를 구현하기 위한 정책을 연구함.",
+  "members": [
+    {
+      "name": "강인섭",
+      "party_name": "한나라당",
+      "person_id": "gang-inseop-1936",
+      "role": "representative"
+    },
+    {
+      "name": "신현태",
+      "party_name": "한나라당",
+      "person_id": "sin-hyeontae-1946",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기배",
+      "party_name": "한나라당",
+      "person_id": "gim-gibae-1936",
+      "role": "member"
+    },
+    {
+      "name": "김영일",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongil-1942",
+      "role": "member"
+    },
+    {
+      "name": "나오연",
+      "party_name": "무소속",
+      "person_id": "na-oyeon-1932",
+      "role": "member"
+    },
+    {
+      "name": "박주천",
+      "party_name": "한나라당",
+      "person_id": "bak-jucheon-1941",
+      "role": "member"
+    },
+    {
+      "name": "박희태",
+      "party_name": "한나라당",
+      "person_id": "bak-huitae-1938",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "한나라당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "이재선",
+      "party_name": "한나라당",
+      "person_id": "i-jaeseon-1956",
+      "role": "member"
+    },
+    {
+      "name": "이희규",
+      "party_name": "새천년민주당",
+      "person_id": "i-huigyu-1955",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "한나라당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "한나라당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 10, 무소속 1, 새천년민주당 1"
+}

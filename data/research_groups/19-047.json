@@ -1,0 +1,81 @@
+{
+  "id": "19-047",
+  "assembly": 19,
+  "name": "비정규직차별개선포럼",
+  "field": "복지·노동·인권",
+  "purpose": "비정규직 근로자들의 열악한 임금조건과 근로환경 개선을 위한 사회안전망을 확충하고 개선하여, 사회양극화 및 갈등의 근원을 해소하기 위한 제반 정책과 제도의 개혁, 각종 법안에 대한 연구를 실시하고 다양한 정책 대안을 수립 및 제시하여 의회 본연의 입법권 강화를 위한 다양한 자료를 구축함과 동시에, 비정규직문제와 관련한 사회적인 네트워크 확보를 통해 궁극적으로 국가 발전을 도모함.",
+  "members": [
+    {
+      "name": "김성태",
+      "party_name": "새누리당",
+      "person_id": "gim-seongtae-1958",
+      "role": "representative"
+    },
+    {
+      "name": "김학용",
+      "party_name": "새누리당",
+      "person_id": "gim-hakyong-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기준",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gijun-1957",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "새누리당",
+      "person_id": "gim-yongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "새누리당",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "안효대",
+      "party_name": "새누리당",
+      "person_id": "an-hyodae-1955",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "새누리당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "유재중",
+      "party_name": "새누리당",
+      "person_id": "yu-jaejung-1956",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "새누리당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "정의화",
+      "party_name": "무소속",
+      "person_id": "jeong-uihwa-1948",
+      "role": "member"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새누리당 8, 더불어민주당 2, 무소속 1"
+}

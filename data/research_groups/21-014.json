@@ -1,0 +1,87 @@
+{
+  "id": "21-014",
+  "assembly": 21,
+  "name": "국회 기후위기 그린뉴딜 연구회",
+  "field": "경제·산업",
+  "purpose": "국내외 그린뉴딜 정책, 시장, 산업동향과 전망에 관한 연구활동을 통해 우리나라의 기후위기 대응 역량 제고 및 녹생경제로의 원활한 전환을 도모할 수 있는 국가정책 개발 및 법제도 개선 과제 도출을 목적으로 함",
+  "members": [
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "representative"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "representative"
+    },
+    {
+      "name": "양이원영",
+      "party_name": "더불어민주당",
+      "person_id": "yang-iwonyeong-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김원이",
+      "party_name": "더불어민주당",
+      "person_id": "gim-woni-1968",
+      "role": "member"
+    },
+    {
+      "name": "김정호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "김한정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hanjeong-1963",
+      "role": "member"
+    },
+    {
+      "name": "민형배",
+      "party_name": "더불어민주당",
+      "person_id": "min-hyeongbae-1961",
+      "role": "member"
+    },
+    {
+      "name": "용혜인",
+      "party_name": "기본소득당",
+      "person_id": "yong-hyein-1990",
+      "role": "member"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이소영",
+      "party_name": "더불어민주당",
+      "person_id": "i-soyeong-1985",
+      "role": "member"
+    },
+    {
+      "name": "이원택",
+      "party_name": "더불어민주당",
+      "person_id": "i-wontaek-1970",
+      "role": "member"
+    },
+    {
+      "name": "이해식",
+      "party_name": "더불어민주당",
+      "person_id": "i-haesik-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 11, 기본소득당 1"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "19-053",
+  "assembly": 19,
+  "name": "소상공인·중소기업살리기포럼",
+  "field": "재정·경제",
+  "purpose": "소상공인과 중소기업의 활력을 되찾는데 필수적인 공정하고 투명한 경제민주화 실현을 위한 각종 법령의 정비와 제도개선, 예산지원 및 정책을 개발, 추진함을 목적으로 함.",
+  "members": [
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "부좌현",
+      "party_name": "국민의당",
+      "person_id": "bu-jwahyeon-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "오영식",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeongsik-1967",
+      "role": "member"
+    },
+    {
+      "name": "오제세",
+      "party_name": "더불어민주당",
+      "person_id": "o-jese-1949",
+      "role": "member"
+    },
+    {
+      "name": "이이재",
+      "party_name": "새누리당",
+      "person_id": "i-ijae-1959",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "무소속",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "member"
+    },
+    {
+      "name": "최원식",
+      "party_name": "국민의당",
+      "person_id": "choe-wonsik-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 국민의당 2, 무소속 1, 새누리당 1"
+}

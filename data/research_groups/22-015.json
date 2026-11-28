@@ -1,0 +1,87 @@
+{
+  "id": "22-015",
+  "assembly": 22,
+  "name": "국회 건강과 돌봄 그리고 인권 포럼",
+  "field": "사회·문화",
+  "purpose": "대한민국 의료체계의 근본적인 구조를 획기적으로 개선하기 위한 방안을 모색하고, 노인·장애인·아동·여성 인권 증진 및 돌봄체계 강화 등을 위한 입법·정책적 대안을 마련하여 제22대 국회에 부여된 ‘국민중심 의료와 돌봄 개혁’의 사명을 완수하고자 함",
+  "members": [
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": "i-sujin-1969",
+      "role": "representative"
+    },
+    {
+      "name": "김윤",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yun-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "서미화",
+      "party_name": "더불어민주당",
+      "person_id": "seo-mihwa-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "전진숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jinsuk-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김선민",
+      "party_name": "조국혁신당",
+      "person_id": "gim-seonmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김영배",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongbae-1967",
+      "role": "member"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "박희승",
+      "party_name": "더불어민주당",
+      "person_id": "bak-huiseung-1963",
+      "role": "member"
+    },
+    {
+      "name": "백선희",
+      "party_name": "조국혁신당",
+      "person_id": "baek-seonhui-1968",
+      "role": "member"
+    },
+    {
+      "name": "임미애",
+      "party_name": "더불어민주당",
+      "person_id": "im-miae-1966",
+      "role": "member"
+    },
+    {
+      "name": "전종덕",
+      "party_name": "진보당",
+      "person_id": "jeon-jongdeok-1971",
+      "role": "member"
+    },
+    {
+      "name": "정춘생",
+      "party_name": "조국혁신당",
+      "person_id": "jeong-chunsaeng-1969",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 8, 조국혁신당 3, 진보당 1"
+}

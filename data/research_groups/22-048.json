@@ -1,0 +1,81 @@
+{
+  "id": "22-048",
+  "assembly": 22,
+  "name": "디지털경제3.0포럼",
+  "field": "경제·산업",
+  "purpose": "디지털 경제 분야별 규제개혁, 제도 개선 등을 통한 국제경쟁력 확보 방안, 디지털 산업 현장 맞춤형 체감 입법과제 발굴 등",
+  "members": [
+    {
+      "name": "김종민",
+      "party_name": "새로운미래",
+      "person_id": "gim-jongmin-1964",
+      "role": "representative"
+    },
+    {
+      "name": "이성권",
+      "party_name": "국민의힘",
+      "person_id": "i-seonggwon-1968",
+      "role": "representative"
+    },
+    {
+      "name": "조승환",
+      "party_name": "국민의힘",
+      "person_id": "jo-seunghwan-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "곽규택",
+      "party_name": "국민의힘",
+      "person_id": "gwak-gyutaek-1971",
+      "role": "member"
+    },
+    {
+      "name": "김은혜",
+      "party_name": "국민의힘",
+      "person_id": "gim-eunhye-1971",
+      "role": "member"
+    },
+    {
+      "name": "김희정",
+      "party_name": "국민의힘",
+      "person_id": "gim-huijeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "박수현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-suhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "국민의힘",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "이언주",
+      "party_name": "더불어민주당",
+      "person_id": "i-eonju-1972",
+      "role": "member"
+    },
+    {
+      "name": "정동만",
+      "party_name": "국민의힘",
+      "person_id": "jeong-dongman-1965",
+      "role": "member"
+    },
+    {
+      "name": "정연욱",
+      "party_name": "국민의힘",
+      "person_id": "jeong-yeonuk-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 8, 더불어민주당 2, 새로운미래 1"
+}

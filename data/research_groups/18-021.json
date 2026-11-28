@@ -1,0 +1,87 @@
+{
+  "id": "18-021",
+  "assembly": 18,
+  "name": "다문화가족정책연구포럼",
+  "field": "복지·노동·인권",
+  "purpose": "급속하게 진전되는 다문화 사회에 대비하기 위하여 다문화 문제의 정책적 해법 마련을 목적으로 함.",
+  "members": [
+    {
+      "name": "김혜성",
+      "party_name": "새누리당",
+      "person_id": "gim-hyeseong-1955",
+      "role": "representative"
+    },
+    {
+      "name": "정영희",
+      "party_name": "새누리당",
+      "person_id": "jeong-yeonghui-1945",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영환",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "신건",
+      "party_name": "무소속",
+      "person_id": "sin-geon-1941",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "새누리당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "원희룡",
+      "party_name": "새누리당",
+      "person_id": "won-huiryong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이진삼",
+      "party_name": "무소속",
+      "person_id": "i-jinsam-1937",
+      "role": "member"
+    },
+    {
+      "name": "임해규",
+      "party_name": "새누리당",
+      "person_id": "im-haegyu-1960",
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "새누리당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "민주통합당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "새누리당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "정진섭",
+      "party_name": "새누리당",
+      "person_id": "jeong-jinseop-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 8, 무소속 2, 민주통합당 2"
+}

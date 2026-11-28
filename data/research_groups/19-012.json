@@ -1,0 +1,75 @@
+{
+  "id": "19-012",
+  "assembly": 19,
+  "name": "국회농림어업및국민식생활발전포럼",
+  "field": "복지·노동·인권",
+  "purpose": "어려움에 처한 농림어업이 발전할 수 있는 토대를 만들고, 이를 통해 농림어업인의 소득향상과 국민식생활의 건강한 발전을 기하기 위함.",
+  "members": [
+    {
+      "name": "김영록",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongrok-1955",
+      "role": "representative"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-chunjin-1953",
+      "role": "representative"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "새누리당",
+      "person_id": "hong-munpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "윤명희",
+      "party_name": "새누리당",
+      "person_id": "yun-myeonghui-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강동원",
+      "party_name": "무소속",
+      "person_id": "gang-dongwon-1953",
+      "role": "member"
+    },
+    {
+      "name": "박민수",
+      "party_name": "더불어민주당",
+      "person_id": "bak-minsu-1964",
+      "role": "member"
+    },
+    {
+      "name": "유성엽",
+      "party_name": "국민의당",
+      "person_id": "yu-seongyeop-1960",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "정문헌",
+      "party_name": "새누리당",
+      "person_id": "jeong-munheon-1966",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "새누리당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 4, 새누리당 4, 국민의당 1, 무소속 1"
+}

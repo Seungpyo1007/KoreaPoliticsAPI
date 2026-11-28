@@ -1,0 +1,81 @@
+{
+  "id": "18-052",
+  "assembly": 18,
+  "name": "중소기업살리기모임",
+  "field": "재정·경제",
+  "purpose": "지식기반 경제사회의 미래 성장동력인 혁신 중소기업 육성과 이를 위한 공정하고 투명한 시장경제에 대한 연구 활동 및 입법 활동을 통해 지속가능한 경제성장과 성장의 열매가 중산층과 서민에게 고루 돌아가는 건강하고 지속가능한 국가 경제발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "천정배",
+      "party_name": "민주통합당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "representative"
+    },
+    {
+      "name": "조정식",
+      "party_name": "민주통합당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영선",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "김영진",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeongjin-1947",
+      "role": "member"
+    },
+    {
+      "name": "김용구",
+      "party_name": "자유선진당",
+      "person_id": "gim-yonggu-1940",
+      "role": "member"
+    },
+    {
+      "name": "김희철",
+      "party_name": "무소속",
+      "person_id": "gim-huicheol-1947",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "민주통합당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "박영선",
+      "party_name": "민주통합당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "민주통합당",
+      "person_id": "bak-jiwon-1942",
+      "role": "member"
+    },
+    {
+      "name": "신건",
+      "party_name": "무소속",
+      "person_id": "sin-geon-1941",
+      "role": "member"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "민주통합당",
+      "person_id": "i-jonggeol-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 민주통합당 7, 무소속 2, 새누리당 1, 자유선진당 1"
+}

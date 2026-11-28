@@ -1,0 +1,75 @@
+{
+  "id": "21-049",
+  "assembly": 21,
+  "name": "약자의 눈",
+  "field": "사회·문화",
+  "purpose": "포스트코로나 담론 시대, 노인과 장애인, 어린이를 중심으로 다양한 사회적 약자의 행복권 연구를 통해 사람 중심 포용 사회 실현",
+  "members": [
+    {
+      "name": "김민석",
+      "party_name": "더불어민주당",
+      "person_id": "gim-minseok-1964",
+      "role": "representative"
+    },
+    {
+      "name": "강득구",
+      "party_name": "더불어민주당",
+      "person_id": "gang-deukgu-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "최혜영",
+      "party_name": "더불어민주당",
+      "person_id": "choe-hyeyeong-1979",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김예지",
+      "party_name": "국민의힘",
+      "person_id": "gim-yeji-1980",
+      "role": "member"
+    },
+    {
+      "name": "김철민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-cheolmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "박성준",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seongjun-1969",
+      "role": "member"
+    },
+    {
+      "name": "박수영",
+      "party_name": "국민의힘",
+      "person_id": "bak-suyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "이상헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangheon-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 국민의힘 2"
+}

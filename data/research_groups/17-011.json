@@ -1,0 +1,93 @@
+{
+  "id": "17-011",
+  "assembly": 17,
+  "name": "국회대중문화&미디어연구회",
+  "field": "문화",
+  "purpose": "대중문화 발전과 매스미디어에 관련한 조사·연구 활동을 통하여 우리 대중문화와 매스미디어의 바람직한 발전방향과 정책대안을 모색하기 위함.",
+  "members": [
+    {
+      "name": "김덕룡",
+      "party_name": "한나라당",
+      "person_id": "gim-deokryong-1941",
+      "role": "representative"
+    },
+    {
+      "name": "김태환",
+      "party_name": "무소속",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "김학원",
+      "party_name": "한나라당",
+      "person_id": "gim-hakwon-1947",
+      "role": "member"
+    },
+    {
+      "name": "박찬숙",
+      "party_name": "한나라당",
+      "person_id": "bak-chansuk-1945",
+      "role": "member"
+    },
+    {
+      "name": "안명옥",
+      "party_name": "한나라당",
+      "person_id": "an-myeongok-1954",
+      "role": "member"
+    },
+    {
+      "name": "이경재",
+      "party_name": "무소속",
+      "person_id": "i-gyeongjae-1941",
+      "role": "member"
+    },
+    {
+      "name": "이규택",
+      "party_name": "친박연대",
+      "person_id": "i-gyutaek-1942",
+      "role": "member"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "통합민주당",
+      "person_id": "i-nakyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "한나라당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이재웅",
+      "party_name": "한나라당",
+      "person_id": "i-jaeung-1953",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "무소속",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "한나라당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    },
+    {
+      "name": "임인배",
+      "party_name": "한나라당",
+      "person_id": "im-inbae-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 8, 무소속 3, 친박연대 1, 통합민주당 1"
+}

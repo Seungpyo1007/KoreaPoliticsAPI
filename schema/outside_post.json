@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Seungpyo1007/KoreaPoliticsAPI/schema/outside_post.json",
+  "type": "object",
+  "required": [
+    "person_id",
+    "posts",
+    "source_urls",
+    "checked_at"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "person_id": {
+      "$ref": "person.json#/properties/id"
+    },
+    "posts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "assembly",
+          "organization",
+          "position",
+          "decision",
+          "published_on"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "assembly": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "organization": {
+            "$ref": "common.json#/$defs/text"
+          },
+          "position": {
+            "oneOf": [
+              {
+                "$ref": "common.json#/$defs/text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "decision": {
+            "$ref": "common.json#/$defs/text"
+          },
+          "published_on": {
+            "oneOf": [
+              {
+                "$ref": "common.json#/$defs/date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "source_urls": {
+      "$ref": "common.json#/$defs/source_urls"
+    },
+    "verified": {
+      "$ref": "common.json#/$defs/verified"
+    },
+    "checked_at": {
+      "$ref": "common.json#/$defs/checked_at"
+    },
+    "note": {
+      "$ref": "common.json#/$defs/note"
+    },
+    "withdrawn": {
+      "$ref": "common.json#/$defs/withdrawn"
+    },
+    "withdrawn_reason": {
+      "$ref": "common.json#/$defs/withdrawn_reason"
+    }
+  }
+}

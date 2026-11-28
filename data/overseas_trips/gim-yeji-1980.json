@@ -1,0 +1,35 @@
+{
+  "person_id": "gim-yeji-1980",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "우리나라와 주요국 장애인 정책 비교 특강",
+      "schedule": "2022.9.7.~9.11.",
+      "from": "2022-09-07",
+      "to": "2022-09-11",
+      "destination": "미국",
+      "funded_by": "미국 캔자즈 주립대학교(외국의 공공기관)",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "2023 한-호 정치차세대 지도자 교류사업",
+      "schedule": "2023.8.5.~8.12.",
+      "from": "2023-08-05",
+      "to": "2023-08-12",
+      "destination": "호주",
+      "funded_by": "한국국제교류재단\n\n호주정치교유연구회",
+      "report": true,
+      "with": [
+        "이용",
+        "장경태",
+        "최혜영"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

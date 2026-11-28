@@ -1,0 +1,81 @@
+{
+  "id": "17-004",
+  "assembly": 17,
+  "name": "국가경쟁력과통일전략연구회",
+  "field": "통일",
+  "purpose": "국가경쟁력 강화 정책을 통해 남북통일을 위한 전략을 연구하고 입법활동을 추진하기 위함.",
+  "members": [
+    {
+      "name": "박종근",
+      "party_name": "친박연대",
+      "person_id": "bak-jonggeun-1937",
+      "role": "representative"
+    },
+    {
+      "name": "김석준",
+      "party_name": "한나라당",
+      "person_id": "gim-seokjun-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고희선",
+      "party_name": "한나라당",
+      "person_id": "go-huiseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "통합민주당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김애실",
+      "party_name": "한나라당",
+      "person_id": "gim-aesil-1946",
+      "role": "member"
+    },
+    {
+      "name": "박희태",
+      "party_name": "한나라당",
+      "person_id": "bak-huitae-1938",
+      "role": "member"
+    },
+    {
+      "name": "양형일",
+      "party_name": "통합민주당",
+      "person_id": "yang-hyeongil-1951",
+      "role": "member"
+    },
+    {
+      "name": "유기홍",
+      "party_name": "통합민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "member"
+    },
+    {
+      "name": "진수희",
+      "party_name": "한나라당",
+      "person_id": "jin-suhui-1955",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "한나라당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "홍창선",
+      "party_name": "통합민주당",
+      "person_id": "hong-changseon-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 6, 통합민주당 4, 친박연대 1"
+}

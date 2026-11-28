@@ -1,0 +1,87 @@
+{
+  "id": "19-023",
+  "assembly": 19,
+  "name": "국회사회공헌포럼",
+  "field": "정치·행정",
+  "purpose": "경제성장 및 사회환경의 변화에 따라 급속히 확대되고 다양한 부문에서 분산되어 이루어지던 공익자원의 개발과 활용을 위한 법, 제도, 현장에 대한 연구활동과 실천방안들이 국가와 기업, NGO 등의 사회공헌 활동에 관한 사회적 논의가 필요하고, 공익자원의 체계적인 모집, 효율적인 분배에 대한 연구 및 사회공헌활동 현황분석과 리더의 사회공익기능 참여촉진을 위한 제도개선, 대안입법을 추진",
+  "members": [
+    {
+      "name": "윤상현",
+      "party_name": "무소속",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "representative"
+    },
+    {
+      "name": "조경태",
+      "party_name": "새누리당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "representative"
+    },
+    {
+      "name": "배덕광",
+      "party_name": "새누리당",
+      "person_id": "bae-deokgwang-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김용남",
+      "party_name": "새누리당",
+      "person_id": "gim-yongnam-1970",
+      "role": "member"
+    },
+    {
+      "name": "김제식",
+      "party_name": "새누리당",
+      "person_id": "gim-jesik-1957",
+      "role": "member"
+    },
+    {
+      "name": "박맹우",
+      "party_name": "새누리당",
+      "person_id": "bak-maengu-1951",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "새누리당",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "이종배",
+      "party_name": "새누리당",
+      "person_id": "i-jongbae-1957",
+      "role": "member"
+    },
+    {
+      "name": "정미경",
+      "party_name": "새누리당",
+      "person_id": "jeong-migyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "정용기",
+      "party_name": "새누리당",
+      "person_id": "jeong-yonggi-1962",
+      "role": "member"
+    },
+    {
+      "name": "홍철호",
+      "party_name": "새누리당",
+      "person_id": "hong-cheolho-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 10, 더불어민주당 1, 무소속 1"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-045",
+  "assembly": 21,
+  "name": "생명존중포럼",
+  "field": "사회·문화",
+  "purpose": "국회의원의 생명존중과 생명문화 확산을 위한 입법 및 정책 역량강화와 생명존중을 위한 문화와 국민 인식 개선을 목적으로 함",
+  "members": [
+    {
+      "name": "김병기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggi-1961",
+      "role": "representative"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanghun-1963",
+      "role": "representative"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "송갑석",
+      "party_name": "더불어민주당",
+      "person_id": "song-gapseok-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강선우",
+      "party_name": "더불어민주당",
+      "person_id": "gang-seonu-1978",
+      "role": "member"
+    },
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "member"
+    },
+    {
+      "name": "윤두현",
+      "party_name": "국민의힘",
+      "person_id": "yun-duhyeon-1961",
+      "role": "member"
+    },
+    {
+      "name": "전혜숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "member"
+    },
+    {
+      "name": "정진석",
+      "party_name": "국민의힘",
+      "person_id": "jeong-jinseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 국민의힘 3"
+}

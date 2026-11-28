@@ -1,0 +1,31 @@
+{
+  "person_id": "byeon-jaeil-1948",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "사단법인 국회물포럼",
+      "position": "회장",
+      "decision": "겸직 가능",
+      "published_on": "2023-01-11"
+    },
+    {
+      "assembly": 21,
+      "organization": "사단법인 소비자권익포럼",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2023-01-11"
+    },
+    {
+      "assembly": 21,
+      "organization": "사단법인 한국 4-H본부",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2023-01-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

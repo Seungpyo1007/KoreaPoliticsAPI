@@ -1,0 +1,147 @@
+{
+  "id": "17-025",
+  "assembly": 17,
+  "name": "국회의원외교연구모임",
+  "field": "외교",
+  "purpose": "의원외교 역량을 강화하여 적극적인 다자외교 및 경제·통상 외교를 지원하고 이를 통해 국가 위상을 제고시킴은 물론 한반도 평화와 번영의 토대를 마련하는데 각종 정책대안 제시를 목적으로 함.",
+  "members": [
+    {
+      "name": "유재건",
+      "party_name": "자유선진당",
+      "person_id": "yu-jaegeon-1937",
+      "role": "representative"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "통합민주당",
+      "person_id": "jo-baesuk-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김덕규",
+      "party_name": "통합민주당",
+      "person_id": "gim-deokgyu-1941",
+      "role": "member"
+    },
+    {
+      "name": "김명자",
+      "party_name": "통합민주당",
+      "person_id": "gim-myeongja-1944",
+      "role": "member"
+    },
+    {
+      "name": "김한길",
+      "party_name": "통합민주당",
+      "person_id": "gim-hangil-1953",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "통합민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "통합민주당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "박성범",
+      "party_name": "무소속",
+      "person_id": "bak-seongbeom-1940",
+      "role": "member"
+    },
+    {
+      "name": "박찬석",
+      "party_name": "통합민주당",
+      "person_id": "bak-chanseok-1940",
+      "role": "member"
+    },
+    {
+      "name": "손봉숙",
+      "party_name": "통합민주당",
+      "person_id": "son-bongsuk-1944",
+      "role": "member"
+    },
+    {
+      "name": "송영길",
+      "party_name": "통합민주당",
+      "person_id": "song-yeonggil-1963",
+      "role": "member"
+    },
+    {
+      "name": "심재덕",
+      "party_name": "무소속",
+      "person_id": "sim-jaedeok-1939",
+      "role": "member"
+    },
+    {
+      "name": "염동연",
+      "party_name": "통합민주당",
+      "person_id": "yeom-dongyeon-1946",
+      "role": "member"
+    },
+    {
+      "name": "유필우",
+      "party_name": "통합민주당",
+      "person_id": "yu-pilu-1945",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "한나라당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    },
+    {
+      "name": "정봉주",
+      "party_name": "통합민주당",
+      "person_id": "jeong-bongju-1960",
+      "role": "member"
+    },
+    {
+      "name": "정의용",
+      "party_name": "통합민주당",
+      "person_id": "jeong-uiyong-1946",
+      "role": "member"
+    },
+    {
+      "name": "정화원",
+      "party_name": "한나라당",
+      "person_id": "jeong-hwawon-1948",
+      "role": "member"
+    },
+    {
+      "name": "채수찬",
+      "party_name": "통합민주당",
+      "person_id": "chae-suchan-1955",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "통합민주당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "통합민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "통합민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 22명 : 통합민주당 17, 무소속 2, 한나라당 2, 자유선진당 1"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "17-026",
+  "assembly": 17,
+  "name": "국회인권포럼",
+  "field": "노동/인권",
+  "purpose": "천부인권 정신에 기초하여, 인권현장의 실상을 반영한 정책을 수립하고 입법과정에 반영함으로써 국내외 인권보호와 증진에 이바지함.",
+  "members": [
+    {
+      "name": "황우여",
+      "party_name": "한나라당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "이성권",
+      "party_name": "한나라당",
+      "person_id": "i-seonggwon-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김희정",
+      "party_name": "한나라당",
+      "person_id": "gim-huijeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "한나라당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "안영근",
+      "party_name": "무소속",
+      "person_id": "an-yeonggeun-1958",
+      "role": "member"
+    },
+    {
+      "name": "유정복",
+      "party_name": "한나라당",
+      "person_id": "yu-jeongbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이은영",
+      "party_name": "통합민주당",
+      "person_id": "i-eunyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "한나라당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "임해규",
+      "party_name": "한나라당",
+      "person_id": "im-haegyu-1960",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "한나라당",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "허천",
+      "party_name": "한나라당",
+      "person_id": "heo-cheon-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 9, 무소속 1, 통합민주당 1"
+}

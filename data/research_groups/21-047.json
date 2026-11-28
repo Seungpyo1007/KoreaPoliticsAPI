@@ -1,0 +1,75 @@
+{
+  "id": "21-047",
+  "assembly": 21,
+  "name": "소상공인정책포럼",
+  "field": "경제·산업",
+  "purpose": "소상공인을 비롯한 경제인들의 공정한 시장 환경을 보장하고 사업의 안정성을 높일 수 있는 제도적 지원방안과 복지향상 정책 등을 연구하고 국가정책과 연계를 통해 경제정책의 효과성을 높이는 방안을 연구하고자 함.",
+  "members": [
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "representative"
+    },
+    {
+      "name": "이동주",
+      "party_name": "더불어민주당",
+      "person_id": "i-dongju-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김두관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-dugwan-1959",
+      "role": "member"
+    },
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "김진표",
+      "party_name": "무소속",
+      "person_id": "gim-jinpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "양정숙",
+      "party_name": "무소속",
+      "person_id": "yang-jeongsuk-1965",
+      "role": "member"
+    },
+    {
+      "name": "엄태영",
+      "party_name": "국민의힘",
+      "person_id": "eom-taeyeong-1958",
+      "role": "member"
+    },
+    {
+      "name": "유기홍",
+      "party_name": "더불어민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤준병",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junbyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "하태경",
+      "party_name": "국민의힘",
+      "person_id": "ha-taegyeong-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 국민의힘 2, 무소속 2"
+}

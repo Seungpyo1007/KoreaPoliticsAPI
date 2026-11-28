@@ -1,0 +1,87 @@
+{
+  "id": "18-003",
+  "assembly": 18,
+  "name": "국회경제법연구회",
+  "field": "재정·경제",
+  "purpose": "국가 경제질서의 틀을 이루고 있는 금융, 조세 및 새로운 성장동력이 될 지적재산권 등 경제정책에 관한 법과 제도 그리고 그 근간이 되는 사상을 연구하고 바람직한 국가정책의 방향과 이를 뒷받침하기 위한 법과 제도의 개선방안 모색하고자 함.",
+  "members": [
+    {
+      "name": "조배숙",
+      "party_name": "무소속",
+      "person_id": "jo-baesuk-1956",
+      "role": "representative"
+    },
+    {
+      "name": "주호영",
+      "party_name": "새누리당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "representative"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "민주통합당",
+      "person_id": "i-chunseok-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강봉균",
+      "party_name": "무소속",
+      "person_id": "gang-bonggyun-1943",
+      "role": "member"
+    },
+    {
+      "name": "강창일",
+      "party_name": "민주통합당",
+      "person_id": "gang-changil-1952",
+      "role": "member"
+    },
+    {
+      "name": "김우남",
+      "party_name": "민주통합당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "김학용",
+      "party_name": "새누리당",
+      "person_id": "gim-hakyong-1961",
+      "role": "member"
+    },
+    {
+      "name": "박선숙",
+      "party_name": "민주통합당",
+      "person_id": "bak-seonsuk-1960",
+      "role": "member"
+    },
+    {
+      "name": "박은수",
+      "party_name": "민주통합당",
+      "person_id": "bak-eunsu-1956",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "민주통합당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "이성남",
+      "party_name": "민주통합당",
+      "person_id": "i-seongnam-1947",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "민주통합당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 무소속 2, 새누리당 2"
+}

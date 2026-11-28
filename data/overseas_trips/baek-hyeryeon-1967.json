@@ -1,0 +1,72 @@
+{
+  "person_id": "baek-hyeryeon-1967",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.28.~ 7.30.",
+      "from": "2025-07-28",
+      "to": "2025-07-30",
+      "destination": "베트남",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "윤후덕"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한국 글로벌보건 리더십 확대를 위한 아프리카 방문",
+      "schedule": "2025. 9.18.~ 9.24.",
+      "from": "2025-09-18",
+      "to": "2025-09-24",
+      "destination": "우간다",
+      "funded_by": "Malaria No More",
+      "report": false,
+      "with": [
+        "김태호",
+        "박홍배",
+        "이강일",
+        "이재정",
+        "조정식"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "일본 의원 및 주요 단체와의 교류",
+      "schedule": "2026.4.3.~4.4.",
+      "from": "2026-04-03",
+      "to": "2026-04-04",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "박상혁",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "싱가포르 여성 발전 국가전략 및 여성 가족정책 추진체계 연구",
+      "schedule": "2026. 9. 11.~ 9. 15.(의원별 상이)",
+      "from": "2026-09-11",
+      "to": "2026-09-15",
+      "destination": "싱가포르",
+      "funded_by": "정당(더불어민주당), 자부담",
+      "report": false,
+      "with": [
+        "김남희",
+        "백승아",
+        "이수진",
+        "이재정",
+        "이주희",
+        "임오경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

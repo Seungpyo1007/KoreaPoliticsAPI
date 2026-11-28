@@ -1,0 +1,87 @@
+{
+  "id": "18-040",
+  "assembly": 18,
+  "name": "선거제도개혁방안연구회",
+  "field": "정치·행정",
+  "purpose": "지역주의, 비비례성, 정당정치 비활성화 등과 관련한 한국 선거제도의 문제점을 제기하고 해법으로 구체적 제도개혁안 제시",
+  "members": [
+    {
+      "name": "원희룡",
+      "party_name": "새누리당",
+      "person_id": "won-huiryong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "고승덕",
+      "party_name": "새누리당",
+      "person_id": "go-seungdeok-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김을동",
+      "party_name": "새누리당",
+      "person_id": "gim-euldong-1945",
+      "role": "member"
+    },
+    {
+      "name": "박민식",
+      "party_name": "새누리당",
+      "person_id": "bak-minsik-1965",
+      "role": "member"
+    },
+    {
+      "name": "박영아",
+      "party_name": "새누리당",
+      "person_id": "bak-yeonga-1960",
+      "role": "member"
+    },
+    {
+      "name": "신낙균",
+      "party_name": "민주통합당",
+      "person_id": "sin-nakgyun-1941",
+      "role": "member"
+    },
+    {
+      "name": "윤진식",
+      "party_name": "새누리당",
+      "person_id": "yun-jinsik-1946",
+      "role": "member"
+    },
+    {
+      "name": "이상득",
+      "party_name": "새누리당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "임해규",
+      "party_name": "새누리당",
+      "person_id": "im-haegyu-1960",
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "새누리당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "새누리당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "한기호",
+      "party_name": "새누리당",
+      "person_id": "han-giho-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 11, 민주통합당 1"
+}

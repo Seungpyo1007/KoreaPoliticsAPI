@@ -1,0 +1,75 @@
+{
+  "id": "20-015",
+  "assembly": 20,
+  "name": "국회도서발전연구회",
+  "field": "정치·행정",
+  "purpose": "도서(섬) 주민의 삶의 질 향상과 도서지역의 종합적인 발전",
+  "members": [
+    {
+      "name": "박지원",
+      "party_name": "대안신당",
+      "person_id": "bak-jiwon-1942",
+      "role": "representative"
+    },
+    {
+      "name": "김한표",
+      "party_name": "미래통합당",
+      "person_id": "gim-hanpyo-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성찬",
+      "party_name": "미래한국당",
+      "person_id": "gim-seongchan-1954",
+      "role": "member"
+    },
+    {
+      "name": "김태흠",
+      "party_name": "미래통합당",
+      "person_id": "gim-taeheum-1963",
+      "role": "member"
+    },
+    {
+      "name": "박명재",
+      "party_name": "미래통합당",
+      "person_id": "bak-myeongjae-1947",
+      "role": "member"
+    },
+    {
+      "name": "박순자",
+      "party_name": "미래통합당",
+      "person_id": "bak-sunja-1958",
+      "role": "member"
+    },
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "미래통합당",
+      "person_id": "an-sangsu-1946-2",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "미래통합당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "윤영일",
+      "party_name": "대안신당",
+      "person_id": "yun-yeongil-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 6, 대안신당 2, 더불어민주당 1, 미래한국당 1"
+}

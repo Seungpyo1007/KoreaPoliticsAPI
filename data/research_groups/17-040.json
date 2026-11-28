@@ -1,0 +1,93 @@
+{
+  "id": "17-040",
+  "assembly": 17,
+  "name": "동북아연구회",
+  "field": "외교",
+  "purpose": "북한핵문제의 평화적 해결과 한반도의 평화체제 구축방안연구, 남북경제협력 및 사회 문화교류 활성화 방안 연구 및 지원, 동북아의 공동평화번영을 위한 방안을 연구하고 실천함을 목적으로 함.",
+  "members": [
+    {
+      "name": "유선호",
+      "party_name": "통합민주당",
+      "person_id": "yu-seonho-1953",
+      "role": "representative"
+    },
+    {
+      "name": "이인영",
+      "party_name": "통합민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기정",
+      "party_name": "통합민주당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "권영세",
+      "party_name": "한나라당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김덕규",
+      "party_name": "통합민주당",
+      "person_id": "gim-deokgyu-1941",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "통합민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "통합민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "김현미",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "문석호",
+      "party_name": "통합민주당",
+      "person_id": "mun-seokho-1959",
+      "role": "member"
+    },
+    {
+      "name": "오영식",
+      "party_name": "통합민주당",
+      "person_id": "o-yeongsik-1967",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "통합민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "한나라당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "천영세",
+      "party_name": "민주노동당",
+      "person_id": "cheon-yeongse-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 통합민주당 10, 한나라당 2, 민주노동당 1"
+}

@@ -1,0 +1,66 @@
+{
+  "person_id": "wi-seonggon-1968",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)한반도수산포럼",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 20,
+      "organization": "한국농업경영인제주도연합회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 20,
+      "organization": "2018 국제불교청소년교환캠프",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    },
+    {
+      "assembly": 20,
+      "organization": "바르게살기운동 서귀포시 협의회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2019-03-15"
+    },
+    {
+      "assembly": 20,
+      "organization": "한국 4-H 본부",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2019-03-15"
+    },
+    {
+      "assembly": 21,
+      "organization": "참사랑실천학부모회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2023-10-23"
+    },
+    {
+      "assembly": 22,
+      "organization": "참사랑실천학부모회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "국정기획위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-07-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

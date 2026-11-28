@@ -1,0 +1,87 @@
+{
+  "id": "17-055",
+  "assembly": 17,
+  "name": "지방자치발전연구회",
+  "field": "정치/행정",
+  "purpose": "지방자치의 기본이념과 본질은 유지하면서 지방분권을 국회에서 보다 심층적으로 연구·검토하고 제도화하여 지방자치발전을 도모함.",
+  "members": [
+    {
+      "name": "심재덕",
+      "party_name": "무소속",
+      "person_id": "sim-jaedeok-1939",
+      "role": "representative"
+    },
+    {
+      "name": "김명주",
+      "party_name": "무소속",
+      "person_id": "gim-myeongju-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권오을",
+      "party_name": "한나라당",
+      "person_id": "gwon-oeul-1957",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "한나라당",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "김우남",
+      "party_name": "통합민주당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "노현송",
+      "party_name": "통합민주당",
+      "person_id": "no-hyeonsong-1954",
+      "role": "member"
+    },
+    {
+      "name": "박기춘",
+      "party_name": "통합민주당",
+      "person_id": "bak-gichun-1956",
+      "role": "member"
+    },
+    {
+      "name": "이명규",
+      "party_name": "한나라당",
+      "person_id": "i-myeonggyu-1956",
+      "role": "member"
+    },
+    {
+      "name": "이시종",
+      "party_name": "통합민주당",
+      "person_id": "i-sijong-1947",
+      "role": "member"
+    },
+    {
+      "name": "조성래",
+      "party_name": "통합민주당",
+      "person_id": "jo-seongrae-1941",
+      "role": "member"
+    },
+    {
+      "name": "지병문",
+      "party_name": "통합민주당",
+      "person_id": "ji-byeongmun-1953",
+      "role": "member"
+    },
+    {
+      "name": "홍미영",
+      "party_name": "통합민주당",
+      "person_id": "hong-miyeong-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 7, 한나라당 3, 무소속 2"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "22-054",
+  "assembly": 22,
+  "name": "북한 그리고 통일",
+  "field": "정치·행정",
+  "purpose": "북한 및 통일에 관한 국가 정책·법·제도 등 각종 제반 사항을 체계적으로 연구·분석하여 자유롭고 평화로운 한반도 통일 기반을 구축하고자 함",
+  "members": [
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "representative"
+    },
+    {
+      "name": "김기웅",
+      "party_name": "국민의힘",
+      "person_id": "gim-giung-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영진",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongjin-1962",
+      "role": "member"
+    },
+    {
+      "name": "박대출",
+      "party_name": "국민의힘",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "박성훈",
+      "party_name": "국민의힘",
+      "person_id": "bak-seonghun-1971",
+      "role": "member"
+    },
+    {
+      "name": "서일준",
+      "party_name": "국민의힘",
+      "person_id": "seo-iljun-1965",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "국민의힘",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "유영하",
+      "party_name": "국민의힘",
+      "person_id": "yu-yeongha-1962",
+      "role": "member"
+    },
+    {
+      "name": "인요한",
+      "party_name": "국민의힘",
+      "person_id": "in-yohan-1959",
+      "role": "member"
+    },
+    {
+      "name": "정연욱",
+      "party_name": "국민의힘",
+      "person_id": "jeong-yeonuk-1965",
+      "role": "member"
+    },
+    {
+      "name": "정점식",
+      "party_name": "국민의힘",
+      "person_id": "jeong-jeomsik-1965",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 국민의힘 11, 더불어민주당 1"
+}

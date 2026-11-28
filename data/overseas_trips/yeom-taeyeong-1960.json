@@ -1,0 +1,23 @@
+{
+  "person_id": "yeom-taeyeong-1960",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "국내 탈석탄을 위한 해외 선진사례(영국) 현장 시찰",
+      "schedule": "2026. 6. 21. ~ 6. 25.",
+      "from": "2026-06-21",
+      "to": "2026-06-25",
+      "destination": "영국",
+      "funded_by": "기후변화포럼(민간 비영리법인)",
+      "report": true,
+      "with": [
+        "한정애"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "22-010",
+  "assembly": 22,
+  "name": "국부포럼",
+  "field": "정치·행정",
+  "purpose": "대내외 정세 및 경제, 사회적 분야의 변화가 가속화되고 각 국가의 성장 위험요소도 함께 증가하고 있으므로 국회 차원의 선제적 대응과 역할이 중요해지고 있음. 이에 국부포럼은 지방자치단체 출신 국회의원들의 경험과 역량을 토대로 대한민국 발전을 위한 입법정책을 연구개발하고 추진하여 국가와 국민을 부강하게 만들고자 함",
+  "members": [
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "representative"
+    },
+    {
+      "name": "엄태영",
+      "party_name": "국민의힘",
+      "person_id": "eom-taeyeong-1958",
+      "role": "representative"
+    },
+    {
+      "name": "김선교",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongyo-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "허성무",
+      "party_name": "더불어민주당",
+      "person_id": "heo-seongmu-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강대식",
+      "party_name": "국민의힘",
+      "person_id": "gang-daesik-1959",
+      "role": "member"
+    },
+    {
+      "name": "김태호",
+      "party_name": "국민의힘",
+      "person_id": "gim-taeho-1962",
+      "role": "member"
+    },
+    {
+      "name": "문금주",
+      "party_name": "더불어민주당",
+      "person_id": "mun-geumju-1967",
+      "role": "member"
+    },
+    {
+      "name": "문대림",
+      "party_name": "더불어민주당",
+      "person_id": "mun-daerim-1965",
+      "role": "member"
+    },
+    {
+      "name": "박성민",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongmin-1959",
+      "role": "member"
+    },
+    {
+      "name": "박용갑",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yonggap-1957",
+      "role": "member"
+    },
+    {
+      "name": "이종배",
+      "party_name": "국민의힘",
+      "person_id": "i-jongbae-1957",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 국민의힘 8, 더불어민주당 5"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "20-052",
+  "assembly": 20,
+  "name": "언론공정성실현모임",
+  "field": "문화·관광",
+  "purpose": "본 연구모임은 언론의 자유와 독립을 보장하고 언론의 공적 책임을 높임으로써 민주적 여론형성과 민주주의의 발전을 이뤄내는 언론 환경 조성을 위한 연구활동 및 정책을 마련하는 것을 그 목적으로 한다.",
+  "members": [
+    {
+      "name": "추혜선",
+      "party_name": "정의당",
+      "person_id": "chu-hyeseon-1971",
+      "role": "representative"
+    },
+    {
+      "name": "김경진",
+      "party_name": "무소속",
+      "person_id": "gim-gyeongjin-1966",
+      "role": "member"
+    },
+    {
+      "name": "김종민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jongmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "박영선",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "신경민",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeongmin-1953",
+      "role": "member"
+    },
+    {
+      "name": "이철희",
+      "party_name": "더불어민주당",
+      "person_id": "i-cheolhui-1966",
+      "role": "member"
+    },
+    {
+      "name": "조응천",
+      "party_name": "더불어민주당",
+      "person_id": "jo-eungcheon-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 7, 무소속 1, 정의당 1"
+}

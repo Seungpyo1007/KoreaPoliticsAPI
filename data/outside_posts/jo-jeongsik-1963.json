@@ -1,0 +1,59 @@
+{
+  "person_id": "jo-jeongsik-1963",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)재미있는재단",
+      "position": "비상임이사",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)아시아정당국제회의 사무국",
+      "position": "등기이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-04-09"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)아시아정당국제회의 의원연맹",
+      "position": "회장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-04-09"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)기본사회",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)아시아정당국제회의 의원연맹",
+      "position": "회장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "아시아정당국제회의 사무국",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "대통령비서실",
+      "position": "정무특별보좌관",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-02-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

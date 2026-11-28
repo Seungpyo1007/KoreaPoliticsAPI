@@ -1,0 +1,75 @@
+{
+  "id": "19-027",
+  "assembly": 19,
+  "name": "국회신재생에너지정책연구포럼",
+  "field": "환경·에너지",
+  "purpose": "신재생에너지 정책에 대한 연구를 통해 에너지 효율을 높이고, 우리나라가 이산화탄소 저감을 통한 기후온난화에 능동적으로 대응하도록 하는 한편, 신재생에너지 정책이 성공적으로 추진되고 신성장동력의 한 축으로 자리 잡을 수 있도록 신재생에너지 정책 활성화 방안을 제시하고 실천함을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "강창일",
+      "party_name": "더불어민주당",
+      "person_id": "gang-changil-1952",
+      "role": "representative"
+    },
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "문병호",
+      "party_name": "국민의당",
+      "person_id": "mun-byeongho-1959",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "국민의당",
+      "person_id": "bak-jiwon-1942",
+      "role": "member"
+    },
+    {
+      "name": "신경민",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeongmin-1953",
+      "role": "member"
+    },
+    {
+      "name": "신계륜",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeryun-1954",
+      "role": "member"
+    },
+    {
+      "name": "신동우",
+      "party_name": "새누리당",
+      "person_id": "sin-dongu-1953",
+      "role": "member"
+    },
+    {
+      "name": "이윤석",
+      "party_name": "무소속",
+      "person_id": "i-yunseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "더불어민주당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 국민의당 2, 무소속 1, 새누리당 1"
+}

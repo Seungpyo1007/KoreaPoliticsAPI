@@ -1,0 +1,81 @@
+{
+  "id": "21-020",
+  "assembly": 21,
+  "name": "국회 문화콘텐츠포럼",
+  "field": "사회·문화",
+  "purpose": "문화콘텐츠 연구 및 진흥",
+  "members": [
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "representative"
+    },
+    {
+      "name": "장경태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-gyeongtae-1983",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고민정",
+      "party_name": "더불어민주당",
+      "person_id": "go-minjeong-1979",
+      "role": "member"
+    },
+    {
+      "name": "권성동",
+      "party_name": "국민의힘",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "member"
+    },
+    {
+      "name": "류호정",
+      "party_name": "정의당",
+      "person_id": "ryu-hojeong-1992",
+      "role": "member"
+    },
+    {
+      "name": "유정주",
+      "party_name": "더불어민주당",
+      "person_id": "yu-jeongju-1975",
+      "role": "member"
+    },
+    {
+      "name": "이병훈",
+      "party_name": "더불어민주당",
+      "person_id": "i-byeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "임오경",
+      "party_name": "더불어민주당",
+      "person_id": "im-ogyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 국민의힘 1, 정의당 1"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "20-054",
+  "assembly": 20,
+  "name": "인구정책과생활정치를위한의원모임",
+  "field": "복지·노동·인권",
+  "purpose": "민생현안과 저출산·고령화 등 인구절벽에 대한 연구와 정책대안을 제시, 국민과 소통에 기반한 다양한 주제에 대한 대안을 제시하고자 함.",
+  "members": [
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "representative"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김종민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jongmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김한정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hanjeong-1963",
+      "role": "member"
+    },
+    {
+      "name": "서형수",
+      "party_name": "더불어민주당",
+      "person_id": "seo-hyeongsu-1957",
+      "role": "member"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "member"
+    },
+    {
+      "name": "장병완",
+      "party_name": "대안신당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "member"
+    },
+    {
+      "name": "정인화",
+      "party_name": "무소속",
+      "person_id": "jeong-inhwa-1957",
+      "role": "member"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "member"
+    },
+    {
+      "name": "허윤정",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yunjeong-1969",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 대안신당 1, 무소속 1"
+}

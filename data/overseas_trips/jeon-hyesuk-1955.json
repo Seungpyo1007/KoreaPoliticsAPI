@@ -1,0 +1,24 @@
+{
+  "person_id": "jeon-hyesuk-1955",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "미래지향적 한일관계를 위한 라운드테이블 참석",
+      "schedule": "2022.11.18.~11.20.",
+      "from": "2022-11-18",
+      "to": "2022-11-20",
+      "destination": "일본",
+      "funded_by": "세종연구소, 토다기념국제평화연구소",
+      "report": true,
+      "with": [
+        "김정재",
+        "김한정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

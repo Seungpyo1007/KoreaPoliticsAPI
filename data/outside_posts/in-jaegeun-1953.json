@@ -1,0 +1,45 @@
+{
+  "person_id": "in-jaegeun-1953",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)국회국제보건의료포럼",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2017-01-11"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)녹색환경운동",
+      "position": "지도위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(재)김근태의평화와상생을위한한반도재단",
+      "position": "이사장",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(재)따뜻한재단",
+      "position": "이사",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 21,
+      "organization": "웰다잉 문화운동",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2022-07-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

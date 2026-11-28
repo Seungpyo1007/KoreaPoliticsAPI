@@ -1,0 +1,45 @@
+{
+  "person_id": "cheon-jeongbae-1954",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)대한민국임시정부기념사업회",
+      "position": "이사",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)동북아전략연구원부설호남의희망",
+      "position": "이사장",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "비례대표제포럼",
+      "position": "정치위원",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "우리민족서로돕기운동본부",
+      "position": "공동대표",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "전국 호남 향우회 총 연합회",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

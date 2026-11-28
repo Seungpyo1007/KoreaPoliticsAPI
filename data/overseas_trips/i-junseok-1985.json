@@ -1,0 +1,57 @@
+{
+  "person_id": "i-junseok-1985",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한국청년의정 의원(국회 및 지방의회)대표단과 베트남 청년의원 간의 친선교류를 통한 한-베 의회외교 우호관계 증진을 도모",
+      "schedule": "2024.11.3~11.4/6.",
+      "from": "2024-11-03",
+      "to": "2024-11-04",
+      "destination": "베트남",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "장경태"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "상해 임시정부 청사와 매헌 윤봉길 의사 기념관을 찾아 그분들의 넋을 기리고 의미있는 메시지를 전달하고자 함.",
+      "schedule": "2025.2.26.~2.27.",
+      "from": "2025-02-26",
+      "to": "2025-02-27",
+      "destination": "중국",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "대만 YUSHAN FORUM 참석",
+      "schedule": "2026.3.15.~3.18.",
+      "from": "2026-03-15",
+      "to": "2026-03-18",
+      "destination": "대만",
+      "funded_by": "대만정부",
+      "report": false,
+      "with": [
+        "이준영",
+        "천아람"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "미 하원의원, 주미대사 등 미국 주요 인사 면담",
+      "schedule": "2026. 6. 24. ~ 6. 28.",
+      "from": "2026-06-24",
+      "to": "2026-06-28",
+      "destination": "미국",
+      "funded_by": "자부담",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

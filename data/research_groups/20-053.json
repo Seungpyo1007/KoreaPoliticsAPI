@@ -1,0 +1,75 @@
+{
+  "id": "20-053",
+  "assembly": 20,
+  "name": "융합혁신경제포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "ㆍ직면한 경제위기 극복을 위해 기존 산업의 체질 개선과 재도약의 전기를 마련하기 위한 스마트산업 기반의 융합전략을 도출\n\nㆍ기존산업의 글로벌 경쟁력을 회복하고 일자리 창출 등 국내경제 활성화로 국가경쟁력을 제고할 수 있는 제도 개선안 제시",
+  "members": [
+    {
+      "name": "김성태-비",
+      "party_name": "미래통합당",
+      "person_id": null,
+      "role": "representative"
+    },
+    {
+      "name": "김성찬",
+      "party_name": "미래한국당",
+      "person_id": "gim-seongchan-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박용진",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yongjin-1971",
+      "role": "member"
+    },
+    {
+      "name": "유민봉",
+      "party_name": "미래통합당",
+      "person_id": "yu-minbong-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤종필",
+      "party_name": "미래통합당",
+      "person_id": "yun-jongpil-1953",
+      "role": "member"
+    },
+    {
+      "name": "이종명",
+      "party_name": "미래한국당",
+      "person_id": "i-jongmyeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "임이자",
+      "party_name": "미래통합당",
+      "person_id": "im-ija-1964",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "미래통합당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "조훈현",
+      "party_name": "미래한국당",
+      "person_id": "jo-hunhyeon-1953",
+      "role": "member"
+    },
+    {
+      "name": "최연혜",
+      "party_name": "미래통합당",
+      "person_id": "choe-yeonhye-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 6, 미래한국당 3, 더불어민주당 1"
+}

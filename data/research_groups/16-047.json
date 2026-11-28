@@ -1,0 +1,81 @@
+{
+  "id": "16-047",
+  "assembly": 16,
+  "name": "생활법률연구회",
+  "field": "사회/복지",
+  "purpose": "국민 생활에 과다한 불편을 주는 법률들을 조사 연구하고 그 개정방향을 연구함.",
+  "members": [
+    {
+      "name": "박헌기",
+      "party_name": "한나라당",
+      "person_id": "bak-heongi-1936",
+      "role": "representative"
+    },
+    {
+      "name": "김학원",
+      "party_name": "자유민주연합",
+      "person_id": "gim-hakwon-1947",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광원",
+      "party_name": "한나라당",
+      "person_id": "gim-gwangwon-1940",
+      "role": "member"
+    },
+    {
+      "name": "김용균",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggyun-1942",
+      "role": "member"
+    },
+    {
+      "name": "김찬우",
+      "party_name": "한나라당",
+      "person_id": "gim-chanu-1933",
+      "role": "member"
+    },
+    {
+      "name": "목요상",
+      "party_name": "한나라당",
+      "person_id": "mok-yosang-1935",
+      "role": "member"
+    },
+    {
+      "name": "윤경식",
+      "party_name": "한나라당",
+      "person_id": "yun-gyeongsik-1962",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "한나라당",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "최병국",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongguk-1942",
+      "role": "member"
+    },
+    {
+      "name": "함승희",
+      "party_name": "새천년민주당",
+      "person_id": "ham-seunghui-1951",
+      "role": "member"
+    },
+    {
+      "name": "현경대",
+      "party_name": "한나라당",
+      "person_id": "hyeon-gyeongdae-1939",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 9, 새천년민주당 1, 자유민주연합 1"
+}

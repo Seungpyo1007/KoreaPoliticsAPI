@@ -1,0 +1,99 @@
+{
+  "id": "17-016",
+  "assembly": 17,
+  "name": "국회문화정책포럼",
+  "field": "문화",
+  "purpose": "문화, 예술, 관광, 체육, 언론, 출판, 도서관, 문화재 등에 관한 연구검토 및 정책개발과 입법활동을 하기 위함.",
+  "members": [
+    {
+      "name": "안민석",
+      "party_name": "통합민주당",
+      "person_id": "an-minseok-1966",
+      "role": "representative"
+    },
+    {
+      "name": "이계경",
+      "party_name": "한나라당",
+      "person_id": "i-gyegyeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김재윤",
+      "party_name": "통합민주당",
+      "person_id": "gim-jaeyun-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강혜숙",
+      "party_name": "통합민주당",
+      "person_id": "gang-hyesuk-1947",
+      "role": "member"
+    },
+    {
+      "name": "김선미",
+      "party_name": "무소속",
+      "person_id": "gim-seonmi-1961",
+      "role": "member"
+    },
+    {
+      "name": "신중식",
+      "party_name": "통합민주당",
+      "person_id": "sin-jungsik-1940",
+      "role": "member"
+    },
+    {
+      "name": "이경숙",
+      "party_name": "통합민주당",
+      "person_id": "i-gyeongsuk-1953",
+      "role": "member"
+    },
+    {
+      "name": "이계진",
+      "party_name": "한나라당",
+      "person_id": "i-gyejin-1946",
+      "role": "member"
+    },
+    {
+      "name": "이상경",
+      "party_name": "통합민주당",
+      "person_id": "i-sanggyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "정동채",
+      "party_name": "통합민주당",
+      "person_id": "jeong-dongchae-1950",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "한나라당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "통합민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "차명진",
+      "party_name": "한나라당",
+      "person_id": "cha-myeongjin-1959",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "통합민주당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 통합민주당 9, 한나라당 4, 무소속 1"
+}

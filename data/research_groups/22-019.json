@@ -1,0 +1,171 @@
+{
+  "id": "22-019",
+  "assembly": 22,
+  "name": "국회 글로벌외교안보포럼",
+  "field": "정치·행정",
+  "purpose": "외교·안보·국방·통일·인권 분야의 글로벌 전략 및 국가 정책 수립과 법·제도 개선을 통해 대한민국의 평화와 번영에 기여함을 목적으로 함",
+  "members": [
+    {
+      "name": "윤재옥",
+      "party_name": "국민의힘",
+      "person_id": "yun-jaeok-1961",
+      "role": "representative"
+    },
+    {
+      "name": "김건",
+      "party_name": "국민의힘",
+      "person_id": "gim-geon-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강민국",
+      "party_name": "국민의힘",
+      "person_id": "gang-minguk-1971",
+      "role": "member"
+    },
+    {
+      "name": "강선영",
+      "party_name": "국민의힘",
+      "person_id": "gang-seonyeong-1966",
+      "role": "member"
+    },
+    {
+      "name": "김기웅",
+      "party_name": "국민의힘",
+      "person_id": "gim-giung-1961",
+      "role": "member"
+    },
+    {
+      "name": "김영배",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongbae-1967",
+      "role": "member"
+    },
+    {
+      "name": "김형동",
+      "party_name": "국민의힘",
+      "person_id": "gim-hyeongdong-1975",
+      "role": "member"
+    },
+    {
+      "name": "박성민",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongmin-1959",
+      "role": "member"
+    },
+    {
+      "name": "백종헌",
+      "party_name": "국민의힘",
+      "person_id": "baek-jongheon-1962",
+      "role": "member"
+    },
+    {
+      "name": "서지영",
+      "party_name": "국민의힘",
+      "person_id": "seo-jiyeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "서천호",
+      "party_name": "국민의힘",
+      "person_id": "seo-cheonho-1961",
+      "role": "member"
+    },
+    {
+      "name": "송언석",
+      "party_name": "국민의힘",
+      "person_id": "song-eonseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "신동욱",
+      "party_name": "국민의힘",
+      "person_id": "sin-donguk-1967",
+      "role": "member"
+    },
+    {
+      "name": "유용원",
+      "party_name": "국민의힘",
+      "person_id": "yu-yongwon-1964",
+      "role": "member"
+    },
+    {
+      "name": "이달희",
+      "party_name": "국민의힘",
+      "person_id": "i-dalhui-1962",
+      "role": "member"
+    },
+    {
+      "name": "이인선",
+      "party_name": "국민의힘",
+      "person_id": "i-inseon-1959",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "개혁신당",
+      "person_id": "i-juyeong-1982",
+      "role": "member"
+    },
+    {
+      "name": "임종득",
+      "party_name": "국민의힘",
+      "person_id": "im-jongdeuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "장동혁",
+      "party_name": "국민의힘",
+      "person_id": "jang-donghyeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "정동만",
+      "party_name": "국민의힘",
+      "person_id": "jeong-dongman-1965",
+      "role": "member"
+    },
+    {
+      "name": "정성국",
+      "party_name": "국민의힘",
+      "person_id": "jeong-seongguk-1971",
+      "role": "member"
+    },
+    {
+      "name": "정희용",
+      "party_name": "국민의힘",
+      "person_id": "jeong-huiyong-1976",
+      "role": "member"
+    },
+    {
+      "name": "최은석",
+      "party_name": "국민의힘",
+      "person_id": "choe-eunseok-1967",
+      "role": "member"
+    },
+    {
+      "name": "최형두",
+      "party_name": "국민의힘",
+      "person_id": "choe-hyeongdu-1962",
+      "role": "member"
+    },
+    {
+      "name": "한동훈",
+      "party_name": "무소속",
+      "person_id": "han-donghun-1973",
+      "role": "member"
+    },
+    {
+      "name": "한지아",
+      "party_name": "국민의힘",
+      "person_id": "han-jia-1978",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 27명 : 국민의힘 24, 개혁신당 1, 더불어민주당 1, 무소속 1"
+}

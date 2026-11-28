@@ -1,0 +1,23 @@
+{
+  "person_id": "gang-junhyeon-1964",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "캄코시티 현안해결을 위한 (캄)국토부 장관 등 고위급 업무협의",
+      "schedule": "2026. 7. 18.~ 7. 22.",
+      "from": "2026-07-18",
+      "to": "2026-07-22",
+      "destination": "캄보디아",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "복기왕"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

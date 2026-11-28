@@ -1,0 +1,63 @@
+{
+  "id": "19-045",
+  "assembly": 19,
+  "name": "바다와경제국회포럼",
+  "field": "재정·경제",
+  "purpose": "국가의 해양 및 해양산업에 대한 정책적 지원 및 개선방안 연구하여 우리나라 바다를 지속가능한 발전의 장으로 만드는 방안을 제시하고 실천함을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "강창일",
+      "party_name": "더불어민주당",
+      "person_id": "gang-changil-1952",
+      "role": "member"
+    },
+    {
+      "name": "김성찬",
+      "party_name": "새누리당",
+      "person_id": "gim-seongchan-1954",
+      "role": "member"
+    },
+    {
+      "name": "박남춘",
+      "party_name": "더불어민주당",
+      "person_id": "bak-namchun-1958",
+      "role": "member"
+    },
+    {
+      "name": "손인춘",
+      "party_name": "새누리당",
+      "person_id": "son-inchun-1959",
+      "role": "member"
+    },
+    {
+      "name": "심윤조",
+      "party_name": "새누리당",
+      "person_id": "sim-yunjo-1954",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "새누리당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "최봉홍",
+      "party_name": "새누리당",
+      "person_id": "choe-bonghong-1942",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 8명 : 새누리당 5, 더불어민주당 2, 무소속 1"
+}

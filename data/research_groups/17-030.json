@@ -1,0 +1,87 @@
+{
+  "id": "17-030",
+  "assembly": 17,
+  "name": "국회첨단전략산업포럼",
+  "field": "과학기술",
+  "purpose": "반도체산업을 중심으로 첨단산업의 투자확대와 규제완화를 통해 경제활성화를 도모하고, 동 산업의 발전을 위한 정책적 노력을 통해 국가경쟁력 향상에 기여하고자 함.",
+  "members": [
+    {
+      "name": "노영민",
+      "party_name": "통합민주당",
+      "person_id": "no-yeongmin-1957",
+      "role": "representative"
+    },
+    {
+      "name": "김종률",
+      "party_name": "통합민주당",
+      "person_id": "gim-jongryul-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기춘",
+      "party_name": "한나라당",
+      "person_id": "gim-gichun-1939",
+      "role": "member"
+    },
+    {
+      "name": "서갑원",
+      "party_name": "통합민주당",
+      "person_id": "seo-gapwon-1962",
+      "role": "member"
+    },
+    {
+      "name": "신명",
+      "party_name": "통합민주당",
+      "person_id": "sin-myeong-1946",
+      "role": "member"
+    },
+    {
+      "name": "양형일",
+      "party_name": "통합민주당",
+      "person_id": "yang-hyeongil-1951",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "통합민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "통합민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "이상민",
+      "party_name": "자유선진당",
+      "person_id": "i-sangmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "통합민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "장경수",
+      "party_name": "통합민주당",
+      "person_id": "jang-gyeongsu-1959",
+      "role": "member"
+    },
+    {
+      "name": "정진석",
+      "party_name": "한나라당",
+      "person_id": "jeong-jinseok-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 9, 한나라당 2, 자유선진당 1"
+}

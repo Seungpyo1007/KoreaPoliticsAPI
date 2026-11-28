@@ -1,0 +1,24 @@
+{
+  "person_id": "byeon-jaeil-1948",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "아시아국회의원물협의회(AAWC) 이사회 참석",
+      "schedule": "2023.5.22.~5.26.(25)",
+      "from": "2023-05-22",
+      "to": "2023-05-26",
+      "destination": "캄보디아",
+      "funded_by": "AVI(Asia Vision Institute)",
+      "report": false,
+      "with": [
+        "임종성",
+        "이주환"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

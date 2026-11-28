@@ -1,0 +1,81 @@
+{
+  "id": "17-002",
+  "assembly": 17,
+  "name": "과거사청산을위한국회의원모임",
+  "field": "정치/행정",
+  "purpose": "일제 강점기부터 현대까지의 왜곡된 현대사에 대한 심층 연구를 통해 잘못된 과거사를 청산함으로써 민족사의 정통성 회복과 평화·인권 신장 및 국민화합에 기여함.",
+  "members": [
+    {
+      "name": "강창일",
+      "party_name": "통합민주당",
+      "person_id": "gang-changil-1952",
+      "role": "representative"
+    },
+    {
+      "name": "임종인",
+      "party_name": "무소속",
+      "person_id": "im-jongin-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기정",
+      "party_name": "통합민주당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "곽성문",
+      "party_name": "자유선진당",
+      "person_id": "gwak-seongmun-1952",
+      "role": "member"
+    },
+    {
+      "name": "김근태",
+      "party_name": "통합민주당",
+      "person_id": "gim-geuntae-1947",
+      "role": "member"
+    },
+    {
+      "name": "김원웅",
+      "party_name": "통합민주당",
+      "person_id": "gim-wonung-1944",
+      "role": "member"
+    },
+    {
+      "name": "김태홍",
+      "party_name": "통합민주당",
+      "person_id": "gim-taehong-1942",
+      "role": "member"
+    },
+    {
+      "name": "신학용",
+      "party_name": "통합민주당",
+      "person_id": "sin-hakyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "이영호",
+      "party_name": "통합민주당",
+      "person_id": "i-yeongho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "무소속",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "이화영",
+      "party_name": "통합민주당",
+      "person_id": "i-hwayeong-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 통합민주당 8, 무소속 2, 자유선진당 1"
+}

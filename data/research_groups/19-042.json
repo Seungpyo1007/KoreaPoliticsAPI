@@ -1,0 +1,87 @@
+{
+  "id": "19-042",
+  "assembly": 19,
+  "name": "대한민국의미래를생각하는모임",
+  "field": "정치·행정",
+  "purpose": "대한민국의 발전을 위해 정치 경제 등 각 분야의 미래 비전을 모색하고, 그 연구 성과를 바탕으로 법과 제도를 개선하는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "나경원",
+      "party_name": "새누리당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김용남",
+      "party_name": "새누리당",
+      "person_id": "gim-yongnam-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김우남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "김제식",
+      "party_name": "새누리당",
+      "person_id": "gim-jesik-1957",
+      "role": "member"
+    },
+    {
+      "name": "박맹우",
+      "party_name": "새누리당",
+      "person_id": "bak-maengu-1951",
+      "role": "member"
+    },
+    {
+      "name": "오신환",
+      "party_name": "새누리당",
+      "person_id": "o-sinhwan-1971",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "새누리당",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "이정현",
+      "party_name": "새누리당",
+      "person_id": "i-jeonghyeon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이종배",
+      "party_name": "새누리당",
+      "person_id": "i-jongbae-1957",
+      "role": "member"
+    },
+    {
+      "name": "정미경",
+      "party_name": "새누리당",
+      "person_id": "jeong-migyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "정용기",
+      "party_name": "새누리당",
+      "person_id": "jeong-yonggi-1962",
+      "role": "member"
+    },
+    {
+      "name": "홍철호",
+      "party_name": "새누리당",
+      "person_id": "hong-cheolho-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 11, 더불어민주당 1"
+}

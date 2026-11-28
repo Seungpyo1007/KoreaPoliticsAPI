@@ -1,0 +1,81 @@
+{
+  "id": "22-058",
+  "assembly": 22,
+  "name": "수도권 주거혁신포럼",
+  "field": "경제·산업",
+  "purpose": "정부 부동산 정책의 효과와 한계를 객관적으로 검증하고 서울·수도권 공급 확대와 주거사다리 복원 대안을 마련하기 위함. 특히 재건축·재개발·금융·세제·교통 분야 등의 정책·입법 과제를 연구함",
+  "members": [
+    {
+      "name": "이준석",
+      "party_name": "개혁신당",
+      "person_id": "i-junseok-1985",
+      "role": "representative"
+    },
+    {
+      "name": "조정훈",
+      "party_name": "국민의힘",
+      "person_id": "jo-jeonghun-1972",
+      "role": "representative"
+    },
+    {
+      "name": "박수민",
+      "party_name": "국민의힘",
+      "person_id": "bak-sumin-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김소희",
+      "party_name": "국민의힘",
+      "person_id": "gim-sohui-1973",
+      "role": "member"
+    },
+    {
+      "name": "김재섭",
+      "party_name": "국민의힘",
+      "person_id": "gim-jaeseop-1987",
+      "role": "member"
+    },
+    {
+      "name": "서명옥",
+      "party_name": "국민의힘",
+      "person_id": "seo-myeongok-1960",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "국민의힘",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "개혁신당",
+      "person_id": "i-juyeong-1982",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    },
+    {
+      "name": "최수진",
+      "party_name": "국민의힘",
+      "person_id": "choe-sujin-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 9, 개혁신당 2"
+}

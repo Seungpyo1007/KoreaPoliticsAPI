@@ -1,0 +1,75 @@
+{
+  "id": "17-022",
+  "assembly": 17,
+  "name": "국회안보포럼",
+  "field": "통일",
+  "purpose": "한반도 안정과 평화구축을 위한 안보역량 강화 대책을 마련하기 위함.",
+  "members": [
+    {
+      "name": "고경화",
+      "party_name": "한나라당",
+      "person_id": "go-gyeonghwa-1962",
+      "role": "member"
+    },
+    {
+      "name": "김광원",
+      "party_name": "한나라당",
+      "person_id": "gim-gwangwon-1940",
+      "role": "member"
+    },
+    {
+      "name": "김용갑",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggap-1936",
+      "role": "member"
+    },
+    {
+      "name": "배기선",
+      "party_name": "통합민주당",
+      "person_id": "bae-giseon-1950",
+      "role": "member"
+    },
+    {
+      "name": "신국환",
+      "party_name": "통합민주당",
+      "person_id": "sin-gukhwan-1939",
+      "role": "member"
+    },
+    {
+      "name": "엄호성",
+      "party_name": "친박연대",
+      "person_id": "eom-hoseong-1955",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "무소속",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "한나라당",
+      "person_id": "jang-yunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "최병국",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongguk-1942",
+      "role": "member"
+    },
+    {
+      "name": "황진하",
+      "party_name": "한나라당",
+      "person_id": "hwang-jinha-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 한나라당 6, 통합민주당 2, 무소속 1, 친박연대 1"
+}

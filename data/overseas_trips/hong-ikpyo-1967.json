@@ -1,0 +1,39 @@
+{
+  "person_id": "hong-ikpyo-1967",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "컨퍼런스 및 나가사키 위령식,\n리츠메이칸 대학교 한-일 협력 세미나 참석",
+      "schedule": "2022.8.8.~8.14.",
+      "from": "2022-08-08",
+      "to": "2022-08-14",
+      "destination": "일본",
+      "funded_by": "COALITION3+3,\n\n리츠메이칸동아시아평화협력센타",
+      "report": false,
+      "with": [
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한-중 경제외교 및 싱크탱크 간담회",
+      "schedule": "2023.6.12.~6.15.",
+      "from": "2023-06-12",
+      "to": "2023-06-15",
+      "destination": "중국",
+      "funded_by": "중국 외교부(외국정부)",
+      "report": false,
+      "with": [
+        "김태년",
+        "고용진",
+        "홍기원",
+        "홍성국"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

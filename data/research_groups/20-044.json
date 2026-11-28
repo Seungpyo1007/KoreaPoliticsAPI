@@ -1,0 +1,93 @@
+{
+  "id": "20-044",
+  "assembly": 20,
+  "name": "민주주의와복지국가연구회",
+  "field": "복지·노동·인권",
+  "purpose": "지속가능하고 성숙한 민주주의시스템을 연구하여 후퇴한 민주주의를 정상회복하고 복지국가를 통한 경제민주화를 앞당기기 위함",
+  "members": [
+    {
+      "name": "강창일",
+      "party_name": "더불어민주당",
+      "person_id": "gang-changil-1952",
+      "role": "representative"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "오영훈",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeonghun-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "신경민",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeongmin-1953",
+      "role": "member"
+    },
+    {
+      "name": "심재권",
+      "party_name": "더불어민주당",
+      "person_id": "sim-jaegwon-1946",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "더불어민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "유은혜",
+      "party_name": "더불어민주당",
+      "person_id": "yu-eunhye-1962",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "더불어민주당",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "장정숙",
+      "party_name": "바른미래당",
+      "person_id": "jang-jeongsuk-1952",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "바른미래당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 11, 바른미래당 2"
+}

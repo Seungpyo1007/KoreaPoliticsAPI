@@ -1,0 +1,81 @@
+{
+  "id": "20-055",
+  "assembly": 20,
+  "name": "일치를위한정치포럼",
+  "field": "정치·행정",
+  "purpose": "당론, 정치적 입장이나 이해에 우선하여 인류의 보편적 가치들과 국익을 의정활동과 입법 활동의 기준으로 삼는 실험정신을 고양하며, 이의 실현을 위해 정당을 초월한 회원의원간의 상호 이해와 협력을 확산시켜 국회 내에 새로운 정치문화를 이루는데 기여함을 목적으로 한다.",
+  "members": [
+    {
+      "name": "박찬대",
+      "party_name": "더불어민주당",
+      "person_id": "bak-chandae-1967",
+      "role": "representative"
+    },
+    {
+      "name": "이명수",
+      "party_name": "미래통합당",
+      "person_id": "i-myeongsu-1955",
+      "role": "representative"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김정우",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongu-1968",
+      "role": "member"
+    },
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "송영길",
+      "party_name": "더불어민주당",
+      "person_id": "song-yeonggil-1963",
+      "role": "member"
+    },
+    {
+      "name": "유은혜",
+      "party_name": "더불어민주당",
+      "person_id": "yu-eunhye-1962",
+      "role": "member"
+    },
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "미래통합당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "홍문종",
+      "party_name": "무소속",
+      "person_id": "hong-munjong-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 미래통합당 2, 무소속 1"
+}

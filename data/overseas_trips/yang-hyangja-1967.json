@@ -1,0 +1,60 @@
+{
+  "person_id": "yang-hyangja-1967",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한국.베트남 수교 30주년 기념 CICON Hanoi2022 및 월드블록체인서밋 마블스 호치민 2022 컨퍼런스 참석",
+      "schedule": "2022.12.20.~12.23.",
+      "from": "2022-12-20",
+      "to": "2022-12-23",
+      "destination": "베트남",
+      "funded_by": "코리아씨이오서밋",
+      "report": true,
+      "with": [
+        "조명희"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "미국 라스베가스 CES 참석",
+      "schedule": "2023.1.4.~1.10.",
+      "from": "2023-01-04",
+      "to": "2023-01-10",
+      "destination": "미국",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "홍정민"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "대만 신생에너지, 반도체 등 주요 경제분야 시찰 및 정책협의, 한-대만 이해 증진과 협력 방안 모색",
+      "schedule": "2023.4.18.~4.22.",
+      "from": "2023-04-18",
+      "to": "2023-04-22",
+      "destination": "대만",
+      "funded_by": "대만 정부",
+      "report": false,
+      "with": [
+        "김성환",
+        "김정호"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "제2회 도시문화융합컨퍼런스 베트남 CICON HCMC 2023 및 제19회 월드블록체인 Web3.0 마블스 HCMC 2023 컨퍼런스 참석",
+      "schedule": "2023.6.6~6.8.",
+      "from": "2023-06-06",
+      "to": "2023-06-08",
+      "destination": "베트남",
+      "funded_by": "코리아씨이소서미/CICON/(주)더마블스",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

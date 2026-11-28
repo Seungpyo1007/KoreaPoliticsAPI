@@ -1,0 +1,20 @@
+{
+  "person_id": "eom-taeyeong-1958",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한국의 첨단 기술기업과 중국의 제일기차그룹간 협력으로 각 사의 공동발전 및 글로법 진출 등을 도모",
+      "schedule": "2023.11. 1.~11. 3.",
+      "from": "2023-11-01",
+      "to": "2023-11-03",
+      "destination": "중국",
+      "funded_by": "한국자동차미래기술사회적협동조합",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

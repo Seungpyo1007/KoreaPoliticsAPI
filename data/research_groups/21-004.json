@@ -1,0 +1,93 @@
+{
+  "id": "21-004",
+  "assembly": 21,
+  "name": "국민총행복정책포럼",
+  "field": "경제·산업",
+  "purpose": "성장(GDP) 중심이 아닌 국민총행복(GNH)으로 정부정책의 패러다임을 전환",
+  "members": [
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강준현",
+      "party_name": "더불어민주당",
+      "person_id": "gang-junhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김수흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-suheung-1961",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "박성중",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongjung-1958",
+      "role": "member"
+    },
+    {
+      "name": "서영석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "신영대",
+      "party_name": "더불어민주당",
+      "person_id": "sin-yeongdae-1968",
+      "role": "member"
+    },
+    {
+      "name": "이용호",
+      "party_name": "국민의힘",
+      "person_id": "i-yongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "이정문",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongmun-1973",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "최기상",
+      "party_name": "더불어민주당",
+      "person_id": "choe-gisang-1969",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 11, 국민의힘 2"
+}

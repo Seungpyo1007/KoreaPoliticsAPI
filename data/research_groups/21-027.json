@@ -1,0 +1,99 @@
+{
+  "id": "21-027",
+  "assembly": 21,
+  "name": "국회 포스트코로나 경제연구포럼",
+  "field": "경제·산업",
+  "purpose": "코로나19사태 이후 한국경제 대책에 관한 국회의원들의 인식을 제고하고 \n\n정책비전과 입법활동 방향에 관하여 각계 전문가와 일반 국민들이 토론하는 장을 제공함\n\n으로써 포스트 코로나19 시대의 한국경제 활로 모색을 위한 지혜를 모으고자 함",
+  "members": [
+    {
+      "name": "윤상현",
+      "party_name": "국민의힘",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "representative"
+    },
+    {
+      "name": "윤창현",
+      "party_name": "국민의힘",
+      "person_id": "yun-changhyeon-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "구자근",
+      "party_name": "국민의힘",
+      "person_id": "gu-jageun-1967",
+      "role": "member"
+    },
+    {
+      "name": "김용판",
+      "party_name": "국민의힘",
+      "person_id": "gim-yongpan-1958",
+      "role": "member"
+    },
+    {
+      "name": "박대수",
+      "party_name": "국민의힘",
+      "person_id": "bak-daesu-1960",
+      "role": "member"
+    },
+    {
+      "name": "박찬대",
+      "party_name": "더불어민주당",
+      "person_id": "bak-chandae-1967",
+      "role": "member"
+    },
+    {
+      "name": "윤두현",
+      "party_name": "국민의힘",
+      "person_id": "yun-duhyeon-1961",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "국민의힘",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이주환",
+      "party_name": "국민의힘",
+      "person_id": "i-juhwan-1967",
+      "role": "member"
+    },
+    {
+      "name": "이철규",
+      "party_name": "국민의힘",
+      "person_id": "i-cheolgyu-1957",
+      "role": "member"
+    },
+    {
+      "name": "전주혜",
+      "party_name": "국민의힘",
+      "person_id": "jeon-juhye-1966",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "최승재",
+      "party_name": "국민의힘",
+      "person_id": "choe-seungjae-1967",
+      "role": "member"
+    },
+    {
+      "name": "최춘식",
+      "party_name": "국민의힘",
+      "person_id": "choe-chunsik-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 국민의힘 12, 더불어민주당 2"
+}

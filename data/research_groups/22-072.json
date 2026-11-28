@@ -1,0 +1,99 @@
+{
+  "id": "22-072",
+  "assembly": 22,
+  "name": "혁신적 복지국가로 나아가는 사회권선진국포럼",
+  "field": "정치·행정",
+  "purpose": "1987년 6공화국 수립 이후 유지되어 온 현재 사회권을 선진국 위상에 맞춰 국민이 실제 인간다운 삶을 누릴 수 있는 권리가 될 수 있는 방안을 연구하고, 이를 실현하기 위한 정책과 입법과제를 개발하고자 함",
+  "members": [
+    {
+      "name": "김선민",
+      "party_name": "조국혁신당",
+      "person_id": "gim-seonmin-1964",
+      "role": "representative"
+    },
+    {
+      "name": "서왕진",
+      "party_name": "조국혁신당",
+      "person_id": "seo-wangjin-1964",
+      "role": "representative"
+    },
+    {
+      "name": "조국",
+      "party_name": "조국혁신당",
+      "person_id": "jo-guk-1965",
+      "role": "representative"
+    },
+    {
+      "name": "강경숙",
+      "party_name": "조국혁신당",
+      "person_id": "gang-gyeongsuk-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "한창민",
+      "party_name": "사회민주당",
+      "person_id": "han-changmin-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재원",
+      "party_name": "조국혁신당",
+      "person_id": "gim-jaewon-1975",
+      "role": "member"
+    },
+    {
+      "name": "김준형",
+      "party_name": "조국혁신당",
+      "person_id": "gim-junhyeong-1963",
+      "role": "member"
+    },
+    {
+      "name": "김형연",
+      "party_name": "조국혁신당",
+      "person_id": "gim-hyeongyeon-1966",
+      "role": "member"
+    },
+    {
+      "name": "박은정",
+      "party_name": "조국혁신당",
+      "person_id": "bak-eunjeong-1972",
+      "role": "member"
+    },
+    {
+      "name": "백선희",
+      "party_name": "조국혁신당",
+      "person_id": "baek-seonhui-1968",
+      "role": "member"
+    },
+    {
+      "name": "신장식",
+      "party_name": "조국혁신당",
+      "person_id": "sin-jangsik-1971",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "이해민",
+      "party_name": "조국혁신당",
+      "person_id": "i-haemin-1973",
+      "role": "member"
+    },
+    {
+      "name": "정춘생",
+      "party_name": "조국혁신당",
+      "person_id": "jeong-chunsaeng-1969",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 19명 : 조국혁신당 16, 사회민주당 2, 더불어민주당 1"
+}

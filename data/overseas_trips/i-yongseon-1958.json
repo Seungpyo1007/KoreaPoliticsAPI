@@ -1,0 +1,70 @@
+{
+  "person_id": "i-yongseon-1958",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "주요 국제보건 다자기구의 에티오피아 보건사업 현장 방문을 통한 공적개발원조 효과에 대한 이해 제고 및 국제보건협력 방안 모색",
+      "schedule": "2023.10.31.~11. 5.",
+      "from": "2023-10-31",
+      "to": "2023-11-05",
+      "destination": "에티오피아",
+      "funded_by": "오픈필란트로피(외국의공공. 민간기관 등)",
+      "report": false,
+      "with": [
+        "윤호중",
+        "이재정",
+        "안철수",
+        "최형두"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "해상풍력 산업의 친환경산업단지 시찰",
+      "schedule": "2026.1.14.~1.16.(의원별 상이)",
+      "from": "2026-01-14",
+      "to": "2026-01-16",
+      "destination": "중국",
+      "funded_by": "기후위기탈탄소경제포럼, 자비",
+      "report": false,
+      "with": [
+        "김남희",
+        "김정호",
+        "박지혜",
+        "임미애",
+        "서왕진"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "왕립프놈펜대학교 한국어 교원양성과정 수료식 참석",
+      "schedule": "2026.3.18.~3.20.",
+      "from": "2026-03-18",
+      "to": "2026-03-20",
+      "destination": "캄보디아(프놈펜)",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "관동대지진 조선인·중국인 학살 100주년 희생자 추모대회 참석",
+      "schedule": "2026. 8. 31. ~ 9. 1.",
+      "from": "2026-08-31",
+      "to": "2026-09-01",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김주영",
+        "윤건영",
+        "윤후덕",
+        "이학영",
+        "정혜경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

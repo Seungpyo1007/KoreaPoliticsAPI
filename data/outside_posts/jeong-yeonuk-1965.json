@@ -1,0 +1,17 @@
+{
+  "person_id": "jeong-yeonuk-1965",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "한국신문윤리위원회",
+      "position": "윤리위원",
+      "decision": "국회의장의 추천·지명",
+      "published_on": "2024-10-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

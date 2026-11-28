@@ -1,0 +1,87 @@
+{
+  "person_id": "gim-yongtae-1990",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "영국 CEN 및 기후변화위원회(CCC) 등 방문 및 협력관계 모색",
+      "schedule": "2024.8.19.~8.23.",
+      "from": "2024-08-19",
+      "to": "2024-08-23",
+      "destination": "영국",
+      "funded_by": "(사)우리들의 미래",
+      "report": true
+    },
+    {
+      "assembly": 22,
+      "purpose": "PPCA Regional Dialogue 참석",
+      "schedule": "2024.10.22.~10.24.",
+      "from": "2024-10-22",
+      "to": "2024-10-24",
+      "destination": "싱가포르",
+      "funded_by": "탈석탄연맹",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "일본 도지샤대학교 윤동주선생 명예박사 학위 수여식 참석 등",
+      "schedule": "2025.2.14.~2.16.",
+      "from": "2025-02-14",
+      "to": "2025-02-16",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "인도의 재생에너지 사례 현장 시찰 등을 통한 정책협력 방안 모색",
+      "schedule": "2025. 8.17.~ 8.20.",
+      "from": "2025-08-17",
+      "to": "2025-08-20",
+      "destination": "인도",
+      "funded_by": "(사)기후솔루션",
+      "report": true,
+      "with": [
+        "모경종"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 한-호 정치차세대 지도자 교류",
+      "schedule": "2025. 8.30~ 9. 6.(의원별 상이)",
+      "from": "2025-08-30",
+      "to": "2025-09-06",
+      "destination": "호주",
+      "funded_by": "호주정치교류위원회,\n\n한국국제교류재단",
+      "report": true,
+      "with": [
+        "박지혜",
+        "차지호"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "독일 재단(콘라드 아데나워) 주최 포럼 참석",
+      "schedule": "2026.1.10.~1.15.",
+      "from": "2026-01-10",
+      "to": "2026-01-15",
+      "destination": "독일",
+      "funded_by": "콘라드 아데나워",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "2026 한-노르딕 포럼 참석 등",
+      "schedule": "2026. 11. 10.~ 11. 14.",
+      "from": "2026-11-10",
+      "to": "2026-11-14",
+      "destination": "스웨덴(스톡홀름)",
+      "funded_by": "한국국제교류재단, 자부담",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

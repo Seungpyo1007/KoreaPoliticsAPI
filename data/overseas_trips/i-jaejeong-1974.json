@@ -1,0 +1,234 @@
+{
+  "person_id": "i-jaejeong-1974",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "컨퍼런스 및 나가사키 위령식,\n리츠메이칸 대학교 한-일 협력 세미나 참석",
+      "schedule": "2022.8.8.~8.14.",
+      "from": "2022-08-08",
+      "to": "2022-08-14",
+      "destination": "일본",
+      "funded_by": "COALITION3+3,\n\n리츠메이칸동아시아평화협력센타",
+      "report": false,
+      "with": [
+        "홍익표"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "미 국무부 초청 국제 방문자 리더십 프로그램(IVLP) 참석",
+      "schedule": "2022.8.20.~8.28.",
+      "from": "2022-08-20",
+      "to": "2022-08-28",
+      "destination": "미국",
+      "funded_by": "미 국무부(외국정부)",
+      "report": false,
+      "with": [
+        "정진석",
+        "김석기",
+        "김정재",
+        "김한정"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "Asia Youth Leaders Forum(AYLF) 참석",
+      "schedule": "2023.3.24~3.28.",
+      "from": "2023-03-24",
+      "to": "2023-03-28",
+      "destination": "중국",
+      "funded_by": "China Public Diplomacy Association",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "한-일 국제보건 의원 협회의 참석",
+      "schedule": "2023.6.8.~2023.6.10.",
+      "from": "2023-06-08",
+      "to": "2023-06-10",
+      "destination": "일본",
+      "funded_by": "오픈 필란트로비(외국의 공공민간기관 등)",
+      "report": false,
+      "with": [
+        "김한정",
+        "강선우"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한미동맹 70주년 기념 동아시아재단-우드로윌슨센터 공개세미나 참석",
+      "schedule": "2023.6.19.~6.25.",
+      "from": "2023-06-19",
+      "to": "2023-06-25",
+      "destination": "미국",
+      "funded_by": "동아시아재단(민간 법인단체 등)",
+      "report": true,
+      "with": [
+        "김태호",
+        "최형두"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "주요 국제보건 다자기구의 에티오피아 보건사업 현장 방문을 통한 공적개발원조 효과에 대한 이해 제고 및 국제보건협력 방안 모색",
+      "schedule": "2023.10.31.~11. 5.",
+      "from": "2023-10-31",
+      "to": "2023-11-05",
+      "destination": "에티오피아",
+      "funded_by": "오픈필란트로피(외국의공공. 민간기관 등)",
+      "report": false,
+      "with": [
+        "윤호중",
+        "이용선",
+        "안철수",
+        "최형두"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "피폭 80주년 기념 핵무기 철폐를 위한 국제 시민 사회 포럼",
+      "schedule": "2025.2.7.~2.9.",
+      "from": "2025-02-07",
+      "to": "2025-02-09",
+      "destination": "일본",
+      "funded_by": "Japan Campain to Aboilsh Nclear Weapons",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "국제보건에서 한국의 리더십 확대를 위한 영국과 제네바 국제보건 기구 방문",
+      "schedule": "2025.2.23~3.1.",
+      "from": "2025-02-23",
+      "to": "2025-03-01",
+      "destination": "영국, 스위스",
+      "funded_by": "Open Philanthropy",
+      "report": false,
+      "with": [
+        "조정식",
+        "김태호",
+        "안철수"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 EAF 한중고위급협력대화 참석을 위한 중국 방문",
+      "schedule": "2025.6.30.~7.3.(의원별 상이)",
+      "from": "2025-06-30",
+      "to": "2025-07-03",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김건",
+        "김태호",
+        "부승찬"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한국 글로벌보건 리더십 확대를 위한 아프리카 방문",
+      "schedule": "2025. 9.18.~ 9.24.",
+      "from": "2025-09-18",
+      "to": "2025-09-24",
+      "destination": "우간다",
+      "funded_by": "Malaria No More",
+      "report": false,
+      "with": [
+        "김태호",
+        "박홍배",
+        "백혜련",
+        "이강일",
+        "조정식"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한일 관계 개선을 위한 공공외교 강화 및 협력방안 모색",
+      "schedule": "2025.11.20.~11.22.",
+      "from": "2025-11-20",
+      "to": "2025-11-22",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "캔버라 펠로우십 프로그램(Canberra Fellowships Program) 참석",
+      "schedule": "2026.3.7.~3.12.",
+      "from": "2026-03-07",
+      "to": "2026-03-12",
+      "destination": "호주(캔버라, 시드니)",
+      "funded_by": "호주정부",
+      "report": false,
+      "with": [
+        "박선원",
+        "부승찬",
+        "홍기원"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "일본 의원 및 주요 단체와의 교류",
+      "schedule": "2026.4.3.~4.4.",
+      "from": "2026-04-03",
+      "to": "2026-04-04",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "박상혁",
+        "백혜련"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "북중미 월드컵 계기 대통령 특사 활동",
+      "schedule": "2026. 6. 16. ~ 6. 21.",
+      "from": "2026-06-16",
+      "to": "2026-06-21",
+      "destination": "멕시코",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "김남희"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "동북아 정세 변화에 대한 한중 간 의견 교환 및 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026. 7. 5. ~ 7. 8.",
+      "from": "2026-07-05",
+      "to": "2026-07-08",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김소희",
+        "김태호"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "싱가포르 여성 발전 국가전략 및 여성 가족정책 추진체계 연구",
+      "schedule": "2026. 9. 11.~ 9. 15.(의원별 상이)",
+      "from": "2026-09-11",
+      "to": "2026-09-15",
+      "destination": "싱가포르",
+      "funded_by": "정당(더불어민주당), 자부담",
+      "report": false,
+      "with": [
+        "김남희",
+        "백승아",
+        "백혜련",
+        "이수진",
+        "이주희",
+        "임오경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

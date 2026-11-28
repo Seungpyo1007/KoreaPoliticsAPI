@@ -1,0 +1,93 @@
+{
+  "id": "17-005",
+  "assembly": 17,
+  "name": "국가균형발전연구회",
+  "field": "정치/행정",
+  "purpose": "국가 균형발전을 위한 자료조사 및 연구활동은 물론 지방분권과 국가적 백년대계인 신행정수도 충청권건설을 차질없이 진행하기위한 정책 제안등을 목적으로 함.",
+  "members": [
+    {
+      "name": "박병석",
+      "party_name": "통합민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "representative"
+    },
+    {
+      "name": "권선택",
+      "party_name": "자유선진당",
+      "person_id": "gwon-seontaek-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김낙성",
+      "party_name": "자유선진당",
+      "person_id": "gim-nakseong-1942",
+      "role": "member"
+    },
+    {
+      "name": "류근찬",
+      "party_name": "자유선진당",
+      "person_id": "ryu-geunchan-1949",
+      "role": "member"
+    },
+    {
+      "name": "박상돈",
+      "party_name": "자유선진당",
+      "person_id": "bak-sangdon-1949",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "통합민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "선병렬",
+      "party_name": "통합민주당",
+      "person_id": "seon-byeongryeol-1958",
+      "role": "member"
+    },
+    {
+      "name": "신국환",
+      "party_name": "통합민주당",
+      "person_id": "sin-gukhwan-1939",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "통합민주당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "이용희",
+      "party_name": "자유선진당",
+      "person_id": "i-yonghui-1931",
+      "role": "member"
+    },
+    {
+      "name": "정진석",
+      "party_name": "한나라당",
+      "person_id": "jeong-jinseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "진수희",
+      "party_name": "한나라당",
+      "person_id": "jin-suhui-1955",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "통합민주당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 통합민주당 6, 자유선진당 5, 한나라당 2"
+}

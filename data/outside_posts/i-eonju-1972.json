@@ -1,0 +1,24 @@
+{
+  "person_id": "i-eonju-1972",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)한국여성의정",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2017-07-05"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)돌바내",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2018-02-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

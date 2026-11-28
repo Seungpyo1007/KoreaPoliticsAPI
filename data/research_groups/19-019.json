@@ -1,0 +1,105 @@
+{
+  "id": "19-019",
+  "assembly": 19,
+  "name": "국회민생정치연구회",
+  "field": "복지·노동·인권",
+  "purpose": "민생정치 구현을 위한 실업 및 복지 대책 수립과 서민경제의 안정을 도모하고, 고령화 사회에 대비한 복지정책을 검토하고 대안을 마련하며, 다문화·고령화·저성장 시대로의 진입 단계에 있는 우리 사회의 현황을 진다나고 대비책을 모색",
+  "members": [
+    {
+      "name": "이한성",
+      "party_name": "새누리당",
+      "person_id": "i-hanseong-1957",
+      "role": "representative"
+    },
+    {
+      "name": "염동열",
+      "party_name": "새누리당",
+      "person_id": "yeom-dongyeol-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "경대수",
+      "party_name": "새누리당",
+      "person_id": "gyeong-daesu-1958",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "새누리당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김용남",
+      "party_name": "새누리당",
+      "person_id": "gim-yongnam-1970",
+      "role": "member"
+    },
+    {
+      "name": "김장실",
+      "party_name": "새누리당",
+      "person_id": "gim-jangsil-1956",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "새누리당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김제식",
+      "party_name": "새누리당",
+      "person_id": "gim-jesik-1957",
+      "role": "member"
+    },
+    {
+      "name": "김진태",
+      "party_name": "새누리당",
+      "person_id": "gim-jintae-1964",
+      "role": "member"
+    },
+    {
+      "name": "박영선",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "국민의당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "배덕광",
+      "party_name": "새누리당",
+      "person_id": "bae-deokgwang-1948",
+      "role": "member"
+    },
+    {
+      "name": "양창영",
+      "party_name": "새누리당",
+      "person_id": "yang-changyeong-1943",
+      "role": "member"
+    },
+    {
+      "name": "이채익",
+      "party_name": "새누리당",
+      "person_id": "i-chaeik-1955",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "새누리당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새누리당 13, 국민의당 1, 더불어민주당 1"
+}

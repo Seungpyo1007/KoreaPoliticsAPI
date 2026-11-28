@@ -1,0 +1,99 @@
+{
+  "id": "16-016",
+  "assembly": 16,
+  "name": "국회물관리정책연구회",
+  "field": "환경",
+  "purpose": "생명의 근원이자 소중한 자원인 물에 대한 올바른 인식을 국민에게 전달하고, 21세기에 전세계적 연구과제로 대두하고 있는 물관리 방안에 대한 국회차원의 정책연구를 수행하고, 관련된 입법활동을 목적으로 한다.",
+  "members": [
+    {
+      "name": "정병국",
+      "party_name": "한나라당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "representative"
+    },
+    {
+      "name": "심규철",
+      "party_name": "한나라당",
+      "person_id": "sim-gyucheol-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권오을",
+      "party_name": "한나라당",
+      "person_id": "gwon-oeul-1957",
+      "role": "member"
+    },
+    {
+      "name": "김동욱",
+      "party_name": "한나라당",
+      "person_id": "gim-donguk-1938",
+      "role": "member"
+    },
+    {
+      "name": "김락기",
+      "party_name": "한나라당",
+      "person_id": "gim-rakgi-1941",
+      "role": "member"
+    },
+    {
+      "name": "송훈석",
+      "party_name": "새천년민주당",
+      "person_id": "song-hunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "신경식",
+      "party_name": "한나라당",
+      "person_id": "sin-gyeongsik-1938",
+      "role": "member"
+    },
+    {
+      "name": "안경률",
+      "party_name": "한나라당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "member"
+    },
+    {
+      "name": "오세훈",
+      "party_name": "한나라당",
+      "person_id": "o-sehun-1961",
+      "role": "member"
+    },
+    {
+      "name": "윤한도",
+      "party_name": "한나라당",
+      "person_id": "yun-hando-1937",
+      "role": "member"
+    },
+    {
+      "name": "이방호",
+      "party_name": "한나라당",
+      "person_id": "i-bangho-1945",
+      "role": "member"
+    },
+    {
+      "name": "임태희",
+      "party_name": "한나라당",
+      "person_id": "im-taehui-1956",
+      "role": "member"
+    },
+    {
+      "name": "정동채",
+      "party_name": "열린우리당",
+      "person_id": "jeong-dongchae-1950",
+      "role": "member"
+    },
+    {
+      "name": "한승수",
+      "party_name": "한나라당",
+      "person_id": "han-seungsu-1936",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 한나라당 12, 새천년민주당 1, 열린우리당 1"
+}

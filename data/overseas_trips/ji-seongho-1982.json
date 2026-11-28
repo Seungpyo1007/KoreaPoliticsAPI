@@ -1,0 +1,40 @@
+{
+  "person_id": "ji-seongho-1982",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "대미외교를 통한 북한인권 개선 관련 국제공조 강화",
+      "schedule": "2021. 5. 5~ 5.13",
+      "from": "2021-05-05",
+      "to": "2021-05-13",
+      "destination": "미국",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "미 초청 민주주의 관련 세미나 참석 및 북한인권 개선 관련 주요인사교류",
+      "schedule": "2023.3.26.~4.3.",
+      "from": "2023-03-26",
+      "to": "2023-04-03",
+      "destination": "미국",
+      "funded_by": "the International Republican Institute(IRI)",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "세계 위구르회의 (WUC) 참석 및 공동선언문 작성 참여",
+      "schedule": "2023.10.29~11. 1.",
+      "from": "2023-10-29",
+      "to": "2023-11-01",
+      "destination": "일본",
+      "funded_by": "WUC(국제기구, 자비)",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

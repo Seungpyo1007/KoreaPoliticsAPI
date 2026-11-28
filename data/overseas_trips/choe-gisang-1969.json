@@ -1,0 +1,20 @@
+{
+  "person_id": "choe-gisang-1969",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대법원장·헌법재판소장 등 헌법기관장 및 대법관·헌법재판관 임명절차 개선을 위한 해외 제도 연구",
+      "schedule": "2025.7.7.~7.9.",
+      "from": "2025-07-07",
+      "to": "2025-07-09",
+      "destination": "오스트리아",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

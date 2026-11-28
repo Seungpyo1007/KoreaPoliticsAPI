@@ -1,0 +1,93 @@
+{
+  "id": "20-060",
+  "assembly": 20,
+  "name": "통합과상생포럼",
+  "field": "재정·경제",
+  "purpose": "대한민국이 지역, 계층과 세대로 나뉘고, 양극화로 갈등을 빚고, 한반도가 남북으로 분단되고 있는 현실에서 통합과 상생은 21세기 한국사회에 있어 필연적으로 지향해야 할 가치임.\n이러한 현실을 슬기롭게 극복하고, 우리의 아픔을 보듬고 치유하는 것이 우리 정치권에서 주어진 시대적 소명이며, 우리들이 풀어내야 할 중대 과제임.\n이에, 정치, 경제, 사회, 문화 등 각 분야에서 동서를 화합시키고, 남북간 평화를 공존하게 하고, 계층과 세대를 하나로 이끌어내며, 대기업과 중소기업이 동반성장하고, 가진 것을 서로 나누며 함께 살아가는 “통합과 상생”을 위한 정책방안을 연구하고, 그 연구 성과를 바탕으로 법과 제도를 개선하는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "윤관석",
+      "party_name": "더불어민주당",
+      "person_id": "yun-gwanseok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김성식",
+      "party_name": "무소속",
+      "person_id": "gim-seongsik-1958",
+      "role": "member"
+    },
+    {
+      "name": "김세연",
+      "party_name": "미래통합당",
+      "person_id": "gim-seyeon-1972",
+      "role": "member"
+    },
+    {
+      "name": "김영진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongjin-1967",
+      "role": "member"
+    },
+    {
+      "name": "민경욱",
+      "party_name": "미래통합당",
+      "person_id": "min-gyeonguk-1963",
+      "role": "member"
+    },
+    {
+      "name": "박경미",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gyeongmi-1965",
+      "role": "member"
+    },
+    {
+      "name": "박재호",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "이훈",
+      "party_name": "더불어민주당",
+      "person_id": "i-hun-1965",
+      "role": "member"
+    },
+    {
+      "name": "임종성",
+      "party_name": "더불어민주당",
+      "person_id": "im-jongseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "홍의락",
+      "party_name": "더불어민주당",
+      "person_id": "hong-uirak-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 10, 미래통합당 2, 무소속 1"
+}

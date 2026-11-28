@@ -1,0 +1,41 @@
+{
+  "person_id": "nam-insun-1958",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.22. ~ 7.25.",
+      "from": "2025-07-22",
+      "to": "2025-07-25",
+      "destination": "말레이시아",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "윤건영"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "지역의사 근무병원 시찰과 일본 의회 면담",
+      "schedule": "2026. 7. 5. ~ 7. 7.",
+      "from": "2026-07-05",
+      "to": "2026-07-07",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김영배",
+        "서미화",
+        "이수진",
+        "임미애",
+        "백선희",
+        "전종덕"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

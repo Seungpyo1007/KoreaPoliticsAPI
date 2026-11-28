@@ -7,6 +7,9 @@ export type Kind =
   | "person"
   | "photo"
   | "committee"
+  | "outside_post"
+  | "overseas_trip"
+  | "research_group"
   | "party"
   | "ruling_periods"
   | "office"
@@ -48,6 +51,9 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
       people: "person",
       photos: "photo",
       committees: "committee",
+      outside_posts: "outside_post",
+      overseas_trips: "overseas_trip",
+      research_groups: "research_group",
       parties: "party",
       tips: "tip",
       assemblies: "assembly",
@@ -89,6 +95,7 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
     case "party":
     case "tip":
     case "assembly":
+    case "research_group":
       want.push(["id", d.id, parts[0]]);
       break;
     case "event":
@@ -96,6 +103,8 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
       break;
     case "photo":
     case "committee":
+    case "outside_post":
+    case "overseas_trip":
       want.push(["person_id", d.person_id, parts[0]]);
       break;
     case "office":
@@ -262,7 +271,14 @@ export function checkRefs(recs: Rec[]): Problem[] {
         break;
       case "photo":
       case "committee":
+      case "outside_post":
+      case "overseas_trip":
         need(r.path, "person_id", d.person_id, people);
+        break;
+      case "research_group":
+        d.members.forEach((m: Json, i: number) =>
+          need(r.path, `members[${i}].person_id`, m.person_id, people)
+        );
         break;
       case "term":
         need(r.path, "office", d.office, offices);

@@ -1,0 +1,87 @@
+{
+  "id": "17-021",
+  "assembly": 17,
+  "name": "국회싸이앤텍포럼",
+  "field": "과학기술",
+  "purpose": "국민소득 2만달러 목표달성을 위해 미래 유망기술 분야를 발굴·지원하고 과학기술인의 사기진작, 이공계 교육 개선, 정보통신 원천기술개발 및 정보보안 등 현안과제에 대한 연구와 입법 활동을 하기 위함.",
+  "members": [
+    {
+      "name": "홍창선",
+      "party_name": "통합민주당",
+      "person_id": "hong-changseon-1944",
+      "role": "representative"
+    },
+    {
+      "name": "최성",
+      "party_name": "통합민주당",
+      "person_id": "choe-seong-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강성종",
+      "party_name": "통합민주당",
+      "person_id": "gang-seongjong-1966",
+      "role": "member"
+    },
+    {
+      "name": "김석준",
+      "party_name": "한나라당",
+      "person_id": "gim-seokjun-1952",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "통합민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "서상기",
+      "party_name": "한나라당",
+      "person_id": "seo-sanggi-1946",
+      "role": "member"
+    },
+    {
+      "name": "서혜석",
+      "party_name": "통합민주당",
+      "person_id": "seo-hyeseok-1953",
+      "role": "member"
+    },
+    {
+      "name": "염동연",
+      "party_name": "통합민주당",
+      "person_id": "yeom-dongyeon-1946",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "통합민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "조성태",
+      "party_name": "통합민주당",
+      "person_id": "jo-seongtae-1942",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "한나라당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "통합민주당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 9, 한나라당 3"
+}

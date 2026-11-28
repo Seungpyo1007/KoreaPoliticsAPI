@@ -1,0 +1,36 @@
+{
+  "person_id": "gim-huijeong-1971",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "제24차 한독포럼 참석",
+      "schedule": "2026.9.2.~9.6.(의원별 상이)",
+      "from": "2026-09-02",
+      "to": "2026-09-06",
+      "destination": "독일",
+      "funded_by": "한국국제교류재단(KF), 독일 한독포럼",
+      "report": true,
+      "with": [
+        "김영배"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한스 자이델 재단 초청 독일 방문",
+      "schedule": "2026. 11. 15.~ 11. 22.(의원별 상이)",
+      "from": "2026-11-15",
+      "to": "2026-11-22",
+      "destination": "독일(베를린)",
+      "funded_by": "한스 자이델 재단",
+      "report": false,
+      "with": [
+        "김영배"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

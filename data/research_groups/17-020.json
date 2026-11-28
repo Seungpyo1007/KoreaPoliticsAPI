@@ -1,0 +1,87 @@
+{
+  "id": "17-020",
+  "assembly": 17,
+  "name": "국회신·재생에너지정책연구회",
+  "field": "환경/에너지",
+  "purpose": "에너지 위기시대의 국가에너지 정책을 진단하고, 우리나라 신·재생에너지 정책의 강화와 확대보급 방안을 모색하기 위함.",
+  "members": [
+    {
+      "name": "김태홍",
+      "party_name": "통합민주당",
+      "person_id": "gim-taehong-1942",
+      "role": "representative"
+    },
+    {
+      "name": "이상경",
+      "party_name": "통합민주당",
+      "person_id": "i-sanggyeong-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기갑",
+      "party_name": "민주노동당",
+      "person_id": "gang-gigap-1953",
+      "role": "member"
+    },
+    {
+      "name": "강창일",
+      "party_name": "통합민주당",
+      "person_id": "gang-changil-1952",
+      "role": "member"
+    },
+    {
+      "name": "김덕규",
+      "party_name": "통합민주당",
+      "person_id": "gim-deokgyu-1941",
+      "role": "member"
+    },
+    {
+      "name": "김희선",
+      "party_name": "통합민주당",
+      "person_id": "gim-huiseon-1943",
+      "role": "member"
+    },
+    {
+      "name": "문학진",
+      "party_name": "통합민주당",
+      "person_id": "mun-hakjin-1954",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "한나라당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "유선호",
+      "party_name": "통합민주당",
+      "person_id": "yu-seonho-1953",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "통합민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "통합민주당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    },
+    {
+      "name": "현애자",
+      "party_name": "민주노동당",
+      "person_id": "hyeon-aeja-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 9, 민주노동당 2, 한나라당 1"
+}

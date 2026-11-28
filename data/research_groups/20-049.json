@@ -1,0 +1,69 @@
+{
+  "id": "20-049",
+  "assembly": 20,
+  "name": "소상공인정책포럼",
+  "field": "재정·경제",
+  "purpose": "소상공인들에게 공정한 시장환경을 보장하고 사업의 안정성을 높일 수 있는 제도적 지원방안을 모색하며, 산업정책과 노동정책 및 복지정책 등의 종합적인 고려를 통한 소상공인 정책의 효과성을 높이는 방안을 연구하고자 함.",
+  "members": [
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "representative"
+    },
+    {
+      "name": "고용진",
+      "party_name": "더불어민주당",
+      "person_id": "go-yongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "member"
+    },
+    {
+      "name": "손혜원",
+      "party_name": "무소속",
+      "person_id": "son-hyewon-1955",
+      "role": "member"
+    },
+    {
+      "name": "유기준",
+      "party_name": "미래통합당",
+      "person_id": "yu-gijun-1959",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "미래통합당",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 6, 미래통합당 2, 무소속 1"
+}

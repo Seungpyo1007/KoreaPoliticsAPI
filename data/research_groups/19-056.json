@@ -1,0 +1,75 @@
+{
+  "id": "19-056",
+  "assembly": 19,
+  "name": "아이들에게핵없는세상을위한국회의원연구모임",
+  "field": "환경·에너지",
+  "purpose": "일본 후쿠시마 핵발전소 사고 이후, 전 세계적으로 확산되고 있는 탈핵·대안에너지 흐름을 검토하고, 이에 역행해 핵발전소 확대정책을 추진하고 있는 정부의 에너지정책에 대한 문제제기 및 미래세대인 아이들에게 핵 없는 세상을 물려주기 위한 정책의제을 발굴, 입법화하고 실천방안을 만드는데 목적을 둠.",
+  "members": [
+    {
+      "name": "김제남",
+      "party_name": "정의당",
+      "person_id": "gim-jenam-1963",
+      "role": "representative"
+    },
+    {
+      "name": "정진후",
+      "party_name": "정의당",
+      "person_id": "jeong-jinhu-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강동원",
+      "party_name": "무소속",
+      "person_id": "gang-dongwon-1953",
+      "role": "member"
+    },
+    {
+      "name": "권은희",
+      "party_name": "국민의당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김현미",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "서기호",
+      "party_name": "정의당",
+      "person_id": "seo-giho-1970",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "이미경",
+      "party_name": "더불어민주당",
+      "person_id": "i-migyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "새누리당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 정의당 4, 더불어민주당 3, 국민의당 1, 무소속 1, 새누리당 1"
+}

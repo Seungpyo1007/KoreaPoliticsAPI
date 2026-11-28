@@ -1,0 +1,52 @@
+{
+  "person_id": "bak-jeong-1962",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "중국국립우한대",
+      "position": "객좌교수",
+      "decision": "겸직 불가(현재 진행 중인 강의에 대해서는 가능)",
+      "published_on": "2017-03-24"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)월드유스비전 경기북부지회",
+      "position": "상임고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "파주시기독신우연합회",
+      "position": "상임고문",
+      "decision": "겸직 가능",
+      "published_on": "2017-07-21"
+    },
+    {
+      "assembly": 21,
+      "organization": "사단법인 한중의원연맹",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2023-05-15"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)한중의원연맹",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "경기도지사직 인수위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-07-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

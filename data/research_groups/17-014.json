@@ -1,0 +1,111 @@
+{
+  "id": "17-014",
+  "assembly": 17,
+  "name": "국회문화·관광산업연구회",
+  "field": "문화",
+  "purpose": "국가경제와 국민생활 중심으로 급부상하고 있는 문화산업과 관광산업의 발전을 도모하기 위함.",
+  "members": [
+    {
+      "name": "권오을",
+      "party_name": "한나라당",
+      "person_id": "gwon-oeul-1957",
+      "role": "representative"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "통합민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "통합민주당",
+      "person_id": "gim-seonggon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김영선",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "김진표",
+      "party_name": "통합민주당",
+      "person_id": "gim-jinpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "배기선",
+      "party_name": "통합민주당",
+      "person_id": "bae-giseon-1950",
+      "role": "member"
+    },
+    {
+      "name": "심재덕",
+      "party_name": "무소속",
+      "person_id": "sim-jaedeok-1939",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "통합민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "이경숙",
+      "party_name": "통합민주당",
+      "person_id": "i-gyeongsuk-1953",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "무소속",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "임채정",
+      "party_name": "무소속",
+      "person_id": "im-chaejeong-1941",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "통합민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "통합민주당",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    },
+    {
+      "name": "지병문",
+      "party_name": "통합민주당",
+      "person_id": "ji-byeongmun-1953",
+      "role": "member"
+    },
+    {
+      "name": "채수찬",
+      "party_name": "통합민주당",
+      "person_id": "chae-suchan-1955",
+      "role": "member"
+    },
+    {
+      "name": "최연희",
+      "party_name": "무소속",
+      "person_id": "choe-yeonhui-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 통합민주당 10, 무소속 4, 한나라당 2"
+}

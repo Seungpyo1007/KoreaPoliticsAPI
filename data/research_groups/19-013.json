@@ -1,0 +1,75 @@
+{
+  "id": "19-013",
+  "assembly": 19,
+  "name": "국회다문화사회포럼",
+  "field": "문화·관광",
+  "purpose": "다양한 문화가 공존하고 발전하는 한국사회의 새로운 패러다임을 만들고자 함. 구체적으로 인권, 평화, 다문화 포용력, 세계시민으로서의 역량강화 등에 대한 연구와 정책 추진 노력을 통해 다문화가족에 대한 편견과 고정관념을 깨뜨리고 사회통합을 이뤄나가고자 함.",
+  "members": [
+    {
+      "name": "이자스민",
+      "party_name": "새누리당",
+      "person_id": "i-jaseumin-1977",
+      "role": "representative"
+    },
+    {
+      "name": "윤명희",
+      "party_name": "새누리당",
+      "person_id": "yun-myeonghui-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창희",
+      "party_name": "새누리당",
+      "person_id": "gang-changhui-1946",
+      "role": "member"
+    },
+    {
+      "name": "김명연",
+      "party_name": "새누리당",
+      "person_id": "gim-myeongyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "박성호",
+      "party_name": "새누리당",
+      "person_id": "bak-seongho-1957",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이에리사",
+      "party_name": "새누리당",
+      "person_id": "i-erisa-1954",
+      "role": "member"
+    },
+    {
+      "name": "전정희",
+      "party_name": "국민의당",
+      "person_id": "jeon-jeonghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "조명철",
+      "party_name": "새누리당",
+      "person_id": "jo-myeongcheol-1959",
+      "role": "member"
+    },
+    {
+      "name": "황영철",
+      "party_name": "새누리당",
+      "person_id": "hwang-yeongcheol-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 새누리당 8, 국민의당 1, 더불어민주당 1"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "17-035",
+  "assembly": 17,
+  "name": "권력구조와정부형태에관한헌법연구회",
+  "field": "정치/행정",
+  "purpose": "대통령제, 이원집정부제, 의원내각제 등 권력구조 및 중앙정부와 지방정부간의 권한 배분 등 정부형태에 관한 연구",
+  "members": [
+    {
+      "name": "조일현",
+      "party_name": "통합민주당",
+      "person_id": "jo-ilhyeon-1955",
+      "role": "representative"
+    },
+    {
+      "name": "우제항",
+      "party_name": "통합민주당",
+      "person_id": "u-jehang-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김용갑",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggap-1936",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "한나라당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김종률",
+      "party_name": "통합민주당",
+      "person_id": "gim-jongryul-1962",
+      "role": "member"
+    },
+    {
+      "name": "김형오",
+      "party_name": "한나라당",
+      "person_id": "gim-hyeongo-1947",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "통합민주당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "박기춘",
+      "party_name": "통합민주당",
+      "person_id": "bak-gichun-1956",
+      "role": "member"
+    },
+    {
+      "name": "유시민",
+      "party_name": "무소속",
+      "person_id": "yu-simin-1959",
+      "role": "member"
+    },
+    {
+      "name": "유인태",
+      "party_name": "통합민주당",
+      "person_id": "yu-intae-1948",
+      "role": "member"
+    },
+    {
+      "name": "이광재",
+      "party_name": "통합민주당",
+      "person_id": "i-gwangjae-1965",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "통합민주당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "임채정",
+      "party_name": "무소속",
+      "person_id": "im-chaejeong-1941",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 통합민주당 8, 한나라당 3, 무소속 2"
+}

@@ -1,0 +1,31 @@
+{
+  "person_id": "song-yeonggil-1963",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "북방경제협력위원회",
+      "position": "위원장",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)운암김성숙선생기념사업회",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 22,
+      "organization": "대통령비서실",
+      "position": "평화외교특별보좌관",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-11-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

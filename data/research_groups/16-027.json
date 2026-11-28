@@ -1,0 +1,63 @@
+{
+  "id": "16-027",
+  "assembly": 16,
+  "name": "국회인권정책연구회",
+  "field": "사회/복지",
+  "purpose": "인간의 절대적인 권리인 \"인권\"신장과 인권제도의 선진화를 위한 현장조사 활동 및 국내외의 제도를 비교연구하고 그 결과를 통해 관련입법의 공동발의와 각종 정책대안을 제시함을 목적으로 함.",
+  "members": [
+    {
+      "name": "김원웅",
+      "party_name": "열린우리당",
+      "person_id": "gim-wonung-1944",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권철현",
+      "party_name": "한나라당",
+      "person_id": "gwon-cheolhyeon-1947",
+      "role": "member"
+    },
+    {
+      "name": "김성호",
+      "party_name": "열린우리당",
+      "person_id": "gim-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "김원기",
+      "party_name": "열린우리당",
+      "person_id": "gim-wongi-1937",
+      "role": "member"
+    },
+    {
+      "name": "배기운",
+      "party_name": "새천년민주당",
+      "person_id": "bae-giun-1950",
+      "role": "member"
+    },
+    {
+      "name": "이부영",
+      "party_name": "열린우리당",
+      "person_id": "i-buyeong-1942",
+      "role": "member"
+    },
+    {
+      "name": "이창복",
+      "party_name": "열린우리당",
+      "person_id": "i-changbok-1938",
+      "role": "member"
+    },
+    {
+      "name": "조순형",
+      "party_name": "새천년민주당",
+      "person_id": "jo-sunhyeong-1935",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 8명 : 열린우리당 5, 새천년민주당 2, 한나라당 1"
+}

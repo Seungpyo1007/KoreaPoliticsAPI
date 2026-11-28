@@ -1,0 +1,81 @@
+{
+  "id": "20-009",
+  "assembly": 20,
+  "name": "국회UNSDGs포럼",
+  "field": "통일·외교·안보",
+  "purpose": "가. 전 세계 공동의 목표인 UN SDGs 확산을 선도하고자 함.\n\n나. 한-UN 간의 우호협력 및 국제사회에 대한 협력을 강화하고, 국회-정부-기업 간의 지속가능 파트너십을 구축하고자 함.",
+  "members": [
+    {
+      "name": "권성동",
+      "party_name": "무소속",
+      "person_id": "gwon-seongdong-1960",
+      "role": "representative"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "representative"
+    },
+    {
+      "name": "윤한홍",
+      "party_name": "미래통합당",
+      "person_id": "yun-hanhong-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기선",
+      "party_name": "미래통합당",
+      "person_id": "gim-giseon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "김진태",
+      "party_name": "미래통합당",
+      "person_id": "gim-jintae-1964",
+      "role": "member"
+    },
+    {
+      "name": "김한표",
+      "party_name": "미래통합당",
+      "person_id": "gim-hanpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "미래통합당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "염동열",
+      "party_name": "미래통합당",
+      "person_id": "yeom-dongyeol-1961",
+      "role": "member"
+    },
+    {
+      "name": "이양수",
+      "party_name": "미래통합당",
+      "person_id": "i-yangsu-1967",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "미래통합당",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 미래통합당 8, 더불어민주당 2, 무소속 1"
+}

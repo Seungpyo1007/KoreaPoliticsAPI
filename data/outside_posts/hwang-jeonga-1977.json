@@ -1,0 +1,24 @@
+{
+  "person_id": "hwang-jeonga-1977",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "국정기획위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-07-24"
+    },
+    {
+      "assembly": 22,
+      "organization": "(재)2027 충청권 하계세계대학경기대회 조직위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-02-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

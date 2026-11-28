@@ -1,0 +1,93 @@
+{
+  "id": "22-051",
+  "assembly": 22,
+  "name": "미래를 여는 의회민주주의 포럼",
+  "field": "정치·행정",
+  "purpose": "국회의 국가적 과제에 대한 전략 수립 기능 강화, 행정부에 대한 권력 균형 기능 회복, 대화와 타협의 다원적 민주정치 실현, 정당의 민주적 운영을 위한 책임성과 자율성 진작과 관련한 앞선 나라들의 사례와 이론을 검토하여 미래를 향한 의회민주주의 강화를 위한 실천방안 모색",
+  "members": [
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "representative"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "representative"
+    },
+    {
+      "name": "김영진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongjin-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김승원",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungwon-1969",
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "문진석",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jinseok-1962",
+      "role": "member"
+    },
+    {
+      "name": "박민규",
+      "party_name": "더불어민주당",
+      "person_id": "bak-mingyu-1973",
+      "role": "member"
+    },
+    {
+      "name": "박수현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-suhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "박지혜",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jihye-1978",
+      "role": "member"
+    },
+    {
+      "name": "장종태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-jongtae-1953",
+      "role": "member"
+    },
+    {
+      "name": "정준호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-junho-1980",
+      "role": "member"
+    },
+    {
+      "name": "정춘생",
+      "party_name": "조국혁신당",
+      "person_id": "jeong-chunsaeng-1969",
+      "role": "member"
+    },
+    {
+      "name": "조인철",
+      "party_name": "더불어민주당",
+      "person_id": "jo-incheol-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 12, 조국혁신당 1"
+}

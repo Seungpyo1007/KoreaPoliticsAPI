@@ -1,0 +1,75 @@
+{
+  "id": "22-016",
+  "assembly": 22,
+  "name": "국회 검찰개혁포럼",
+  "field": "정치·행정",
+  "purpose": "검찰개혁을 위한 정책방안 및 입법안 연구, 관련 법안 제정 추진",
+  "members": [
+    {
+      "name": "이성윤",
+      "party_name": "더불어민주당",
+      "person_id": "i-seongyun-1962",
+      "role": "representative"
+    },
+    {
+      "name": "차규근",
+      "party_name": "조국혁신당",
+      "person_id": "cha-gyugeun-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "박선원",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seonwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "박희승",
+      "party_name": "더불어민주당",
+      "person_id": "bak-huiseung-1963",
+      "role": "member"
+    },
+    {
+      "name": "양부남",
+      "party_name": "더불어민주당",
+      "person_id": "yang-bunam-1961",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    },
+    {
+      "name": "한준호",
+      "party_name": "더불어민주당",
+      "person_id": "han-junho-1974",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 조국혁신당 1"
+}

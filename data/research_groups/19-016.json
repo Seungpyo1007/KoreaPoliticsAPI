@@ -1,0 +1,87 @@
+{
+  "id": "19-016",
+  "assembly": 19,
+  "name": "국회미래에너지연구회",
+  "field": "환경·에너지",
+  "purpose": "미래 에너지 대책을 위한 전략과 비전을 수립하고 각계 여론 지도층을 형성하여 인류 사회의 위협요인으로 다가오는 지구온난화 및 에너지 문제를 극복할 정책 및 법안 연구",
+  "members": [
+    {
+      "name": "최경환",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "representative"
+    },
+    {
+      "name": "김태환",
+      "party_name": "무소속",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "노철래",
+      "party_name": "새누리당",
+      "person_id": "no-cheollae-1950",
+      "role": "member"
+    },
+    {
+      "name": "민병주",
+      "party_name": "새누리당",
+      "person_id": "min-byeongju-1959",
+      "role": "member"
+    },
+    {
+      "name": "박대출",
+      "party_name": "새누리당",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "무소속",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤재옥",
+      "party_name": "새누리당",
+      "person_id": "yun-jaeok-1961",
+      "role": "member"
+    },
+    {
+      "name": "이강후",
+      "party_name": "새누리당",
+      "person_id": "i-ganghu-1953",
+      "role": "member"
+    },
+    {
+      "name": "이이재",
+      "party_name": "새누리당",
+      "person_id": "i-ijae-1959",
+      "role": "member"
+    },
+    {
+      "name": "장병완",
+      "party_name": "국민의당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "member"
+    },
+    {
+      "name": "황영철",
+      "party_name": "새누리당",
+      "person_id": "hwang-yeongcheol-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 8, 무소속 2, 국민의당 1, 더불어민주당 1"
+}

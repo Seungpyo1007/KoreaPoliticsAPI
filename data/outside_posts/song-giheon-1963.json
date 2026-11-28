@@ -1,0 +1,38 @@
+{
+  "person_id": "song-giheon-1963",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "한국 4-H본부",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2019-06-28"
+    },
+    {
+      "assembly": 21,
+      "organization": "한국4-H본부",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-09-30"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)국제장애인문화 교류협회",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)한국4-H본부",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

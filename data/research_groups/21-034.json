@@ -1,0 +1,81 @@
+{
+  "id": "21-034",
+  "assembly": 21,
+  "name": "국회인권포럼",
+  "field": "사회·문화",
+  "purpose": "국내외 인권의 사각지대에 놓여있는 이들의 인권보호 및 권익증인을 도모하고, 국내외 인권의식 확립에 이바지하고자 함",
+  "members": [
+    {
+      "name": "유의동",
+      "party_name": "국민의힘",
+      "person_id": "yu-uidong-1971",
+      "role": "representative"
+    },
+    {
+      "name": "하태경",
+      "party_name": "국민의힘",
+      "person_id": "ha-taegyeong-1968",
+      "role": "representative"
+    },
+    {
+      "name": "태영호",
+      "party_name": "국민의힘",
+      "person_id": "tae-yeongho-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박대출",
+      "party_name": "국민의힘",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "윤주경",
+      "party_name": "국민의힘",
+      "person_id": "yun-jugyeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "윤창현",
+      "party_name": "국민의힘",
+      "person_id": "yun-changhyeon-1960",
+      "role": "member"
+    },
+    {
+      "name": "이태규",
+      "party_name": "국민의힘",
+      "person_id": "i-taegyu-1964",
+      "role": "member"
+    },
+    {
+      "name": "장동혁",
+      "party_name": "국민의힘",
+      "person_id": "jang-donghyeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "정동만",
+      "party_name": "국민의힘",
+      "person_id": "jeong-dongman-1965",
+      "role": "member"
+    },
+    {
+      "name": "황보승희",
+      "party_name": "무소속",
+      "person_id": "hwangbo-seunghui-1976",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 9, 더불어민주당 1, 무소속 1"
+}

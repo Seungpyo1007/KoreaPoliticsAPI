@@ -1,0 +1,111 @@
+{
+  "id": "17-057",
+  "assembly": 17,
+  "name": "철도로세계로의원포럼",
+  "field": "과학기술",
+  "purpose": "철도산업에 대한 연구를 통한 새로운 국제물류 흐름 창출과 대륙횡단철도 및 한반도 종단철도망 연결을 위한 정책 마련 등을 목적으로 함",
+  "members": [
+    {
+      "name": "문학진",
+      "party_name": "통합민주당",
+      "person_id": "mun-hakjin-1954",
+      "role": "representative"
+    },
+    {
+      "name": "한광원",
+      "party_name": "통합민주당",
+      "person_id": "han-gwangwon-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김우남",
+      "party_name": "통합민주당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "노영민",
+      "party_name": "통합민주당",
+      "person_id": "no-yeongmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "통합민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "서재관",
+      "party_name": "통합민주당",
+      "person_id": "seo-jaegwan-1946",
+      "role": "member"
+    },
+    {
+      "name": "선병렬",
+      "party_name": "통합민주당",
+      "person_id": "seon-byeongryeol-1958",
+      "role": "member"
+    },
+    {
+      "name": "오영식",
+      "party_name": "통합민주당",
+      "person_id": "o-yeongsik-1967",
+      "role": "member"
+    },
+    {
+      "name": "우제항",
+      "party_name": "통합민주당",
+      "person_id": "u-jehang-1948",
+      "role": "member"
+    },
+    {
+      "name": "유인태",
+      "party_name": "통합민주당",
+      "person_id": "yu-intae-1948",
+      "role": "member"
+    },
+    {
+      "name": "이은영",
+      "party_name": "통합민주당",
+      "person_id": "i-eunyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "이진구",
+      "party_name": "한나라당",
+      "person_id": "i-jingu-1940",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "한나라당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "통합민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "정진섭",
+      "party_name": "한나라당",
+      "person_id": "jeong-jinseop-1952",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "통합민주당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 통합민주당 13, 한나라당 3"
+}

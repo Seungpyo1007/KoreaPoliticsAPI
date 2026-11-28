@@ -1,0 +1,81 @@
+{
+  "id": "22-006",
+  "assembly": 22,
+  "name": "국가교통망혁신포럼",
+  "field": "경제·산업",
+  "purpose": "정책연구를 통해 교통시설의 효율성을 제고하여 미래를 대비하는 종합적이고 체계적인 국가교통망혁신방안 제시",
+  "members": [
+    {
+      "name": "윤종군",
+      "party_name": "더불어민주당",
+      "person_id": "yun-jonggun-1972",
+      "role": "representative"
+    },
+    {
+      "name": "김문수",
+      "party_name": "더불어민주당",
+      "person_id": "gim-munsu-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "곽상언",
+      "party_name": "더불어민주당",
+      "person_id": "gwak-sangeon-1971",
+      "role": "member"
+    },
+    {
+      "name": "김기표",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gipyo-1972",
+      "role": "member"
+    },
+    {
+      "name": "김우영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-uyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김희정",
+      "party_name": "국민의힘",
+      "person_id": "gim-huijeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "문금주",
+      "party_name": "더불어민주당",
+      "person_id": "mun-geumju-1967",
+      "role": "member"
+    },
+    {
+      "name": "안태준",
+      "party_name": "더불어민주당",
+      "person_id": "an-taejun-1969",
+      "role": "member"
+    },
+    {
+      "name": "이강일",
+      "party_name": "더불어민주당",
+      "person_id": "i-gangil-1967",
+      "role": "member"
+    },
+    {
+      "name": "이건태",
+      "party_name": "더불어민주당",
+      "person_id": "i-geontae-1966",
+      "role": "member"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 10, 국민의힘 1"
+}

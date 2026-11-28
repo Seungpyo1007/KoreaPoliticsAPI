@@ -1,0 +1,37 @@
+{
+  "person_id": "maeng-seonggyu-1962",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.22. ~ 7.25.",
+      "from": "2025-07-22",
+      "to": "2025-07-25",
+      "destination": "캐나다",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "김병주",
+        "김주영"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한-태 경제협력포럼(2025) 참석",
+      "schedule": "2025.11.16.~11.19.(의원별 상이)",
+      "from": "2025-11-16",
+      "to": "2025-11-19",
+      "destination": "태국",
+      "funded_by": "헤럴드미디어그룹",
+      "report": true,
+      "with": [
+        "이학영"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

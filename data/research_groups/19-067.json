@@ -1,0 +1,87 @@
+{
+  "id": "19-067",
+  "assembly": 19,
+  "name": "포럼도시공간환경",
+  "field": "정치·행정",
+  "purpose": "우리나라 도시공간환경의 질을 개선하고 시민 모두가 만족하는 생활환경 창조를 위해 정치권, 학계, 시민사회의 전문가가 참여하는 토론의 장을 마련함",
+  "members": [
+    {
+      "name": "이학재",
+      "party_name": "새누리당",
+      "person_id": "i-hakjae-1964",
+      "role": "representative"
+    },
+    {
+      "name": "이장우",
+      "party_name": "새누리당",
+      "person_id": "i-jangu-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창희",
+      "party_name": "새누리당",
+      "person_id": "gang-changhui-1946",
+      "role": "member"
+    },
+    {
+      "name": "김태환",
+      "party_name": "무소속",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "김한표",
+      "party_name": "새누리당",
+      "person_id": "gim-hanpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "서용교",
+      "party_name": "새누리당",
+      "person_id": "seo-yonggyo-1968",
+      "role": "member"
+    },
+    {
+      "name": "신동우",
+      "party_name": "새누리당",
+      "person_id": "sin-dongu-1953",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "무소속",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "새누리당",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "이진복",
+      "party_name": "새누리당",
+      "person_id": "i-jinbok-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 8, 더불어민주당 2, 무소속 2"
+}

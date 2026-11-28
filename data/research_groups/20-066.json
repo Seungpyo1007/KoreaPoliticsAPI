@@ -1,0 +1,75 @@
+{
+  "id": "20-066",
+  "assembly": 20,
+  "name": "한중'몽(夢)'포럼",
+  "field": "통일·외교·안보",
+  "purpose": "한·중 간 과거부터 지금까지의 시대흐름에 따른 역사연구를 통한 관계분석, 한·중 간 정무적·군사적·외교적 측면에서의 역사연구를 통해 향후 바람직한 양국 간 외교방향 모색, 한·중 간 과거 체결 협정 및 조약, 공동성명 분석을 통한 외교현황 진단",
+  "members": [
+    {
+      "name": "백승주",
+      "party_name": "미래통합당",
+      "person_id": "baek-seungju-1961",
+      "role": "representative"
+    },
+    {
+      "name": "최연혜",
+      "party_name": "미래통합당",
+      "person_id": "choe-yeonhye-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김석기",
+      "party_name": "미래통합당",
+      "person_id": "gim-seokgi-1954",
+      "role": "member"
+    },
+    {
+      "name": "김정재",
+      "party_name": "미래통합당",
+      "person_id": "gim-jeongjae-1966",
+      "role": "member"
+    },
+    {
+      "name": "민경욱",
+      "party_name": "미래통합당",
+      "person_id": "min-gyeonguk-1963",
+      "role": "member"
+    },
+    {
+      "name": "박완수",
+      "party_name": "미래통합당",
+      "person_id": "bak-wansu-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤일규",
+      "party_name": "더불어민주당",
+      "person_id": "yun-ilgyu-1950",
+      "role": "member"
+    },
+    {
+      "name": "이정현",
+      "party_name": "무소속",
+      "person_id": "i-jeonghyeon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이종명",
+      "party_name": "미래한국당",
+      "person_id": "i-jongmyeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "정태옥",
+      "party_name": "미래통합당",
+      "person_id": "jeong-taeok-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 7, 더불어민주당 1, 무소속 1, 미래한국당 1"
+}

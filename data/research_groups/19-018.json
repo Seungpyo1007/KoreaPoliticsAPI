@@ -1,0 +1,69 @@
+{
+  "id": "19-018",
+  "assembly": 19,
+  "name": "국회미래인재육성포럼",
+  "field": "교육·과학기술",
+  "purpose": "산업화, 민주화시대를 거쳐 소위 스마트시대로 급변하면서 우리 사회가 필요로 하는 미래의 인재상도 과더와 많이 달라지고 있는바, 스마트시대에는 자신의 진정성과 전문성 그리고 자신만의 스토리로 승부하는 세상이 될 것임. 이러한 사회변화에 맞춰 미래인재 육성을 위한 법과 제도를 준비하여 시대변화에 적극 대비하고, 나아가 미래사회를 어떻게 선도해 나갈 것인가를 연구하여 의정활동에 적극 반영하고자 함.",
+  "members": [
+    {
+      "name": "전하진",
+      "party_name": "새누리당",
+      "person_id": "jeon-hajin-1958",
+      "role": "representative"
+    },
+    {
+      "name": "김상민",
+      "party_name": "새누리당",
+      "person_id": "gim-sangmin-1973",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "국민의당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "김회선",
+      "party_name": "새누리당",
+      "person_id": "gim-hoeseon-1955",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "민현주",
+      "party_name": "새누리당",
+      "person_id": "min-hyeonju-1969",
+      "role": "member"
+    },
+    {
+      "name": "염동열",
+      "party_name": "새누리당",
+      "person_id": "yeom-dongyeol-1961",
+      "role": "member"
+    },
+    {
+      "name": "이현재",
+      "party_name": "새누리당",
+      "person_id": "i-hyeonjae-1949",
+      "role": "member"
+    },
+    {
+      "name": "함진규",
+      "party_name": "새누리당",
+      "person_id": "ham-jingyu-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 새누리당 7, 국민의당 1, 더불어민주당 1"
+}

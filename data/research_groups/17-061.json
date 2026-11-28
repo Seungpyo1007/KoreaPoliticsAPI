@@ -1,0 +1,99 @@
+{
+  "id": "17-061",
+  "assembly": 17,
+  "name": "한국적제3의길연구회",
+  "field": "사회/복지",
+  "purpose": "사회주의의 경직성과 자본주의의 불공평을 극복하고 한국적 현실에 맞추어 정치경제현실에 적합한 새로운 패러다임을 제시하고자 함.",
+  "members": [
+    {
+      "name": "박영선",
+      "party_name": "통합민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "representative"
+    },
+    {
+      "name": "민병두",
+      "party_name": "통합민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권철현",
+      "party_name": "한나라당",
+      "person_id": "gwon-cheolhyeon-1947",
+      "role": "member"
+    },
+    {
+      "name": "김낙순",
+      "party_name": "통합민주당",
+      "person_id": "gim-naksun-1957",
+      "role": "member"
+    },
+    {
+      "name": "김명자",
+      "party_name": "통합민주당",
+      "person_id": "gim-myeongja-1944",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "통합민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "이계안",
+      "party_name": "통합민주당",
+      "person_id": "i-gyean-1952",
+      "role": "member"
+    },
+    {
+      "name": "이광재",
+      "party_name": "통합민주당",
+      "person_id": "i-gwangjae-1965",
+      "role": "member"
+    },
+    {
+      "name": "이성권",
+      "party_name": "한나라당",
+      "person_id": "i-seonggwon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "통합민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "임종인",
+      "party_name": "무소속",
+      "person_id": "im-jongin-1956",
+      "role": "member"
+    },
+    {
+      "name": "정의용",
+      "party_name": "통합민주당",
+      "person_id": "jeong-uiyong-1946",
+      "role": "member"
+    },
+    {
+      "name": "정장선",
+      "party_name": "통합민주당",
+      "person_id": "jeong-jangseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "한나라당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 통합민주당 10, 한나라당 3, 무소속 1"
+}

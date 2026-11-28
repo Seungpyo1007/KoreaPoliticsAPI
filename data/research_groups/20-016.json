@@ -1,0 +1,69 @@
+{
+  "id": "20-016",
+  "assembly": 20,
+  "name": "국회문화관광산업연구포럼",
+  "field": "문화·관광",
+  "purpose": "국가경제와 국민생활의 중심으로 급부상하고 있는 문화산업과 관광산업의 발전을 도모하기 위하여 제반 연구, 토론, 현장활동을 수행함으로써 바람직한 문화·관광정책 수립과 지역 문화·관광산업 발전방향을 구축하는데 기여함.",
+  "members": [
+    {
+      "name": "손혜원",
+      "party_name": "무소속",
+      "person_id": "son-hyewon-1955",
+      "role": "representative"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "전현희",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "더불어민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이용호",
+      "party_name": "무소속",
+      "person_id": "i-yongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "정진석",
+      "party_name": "미래통합당",
+      "person_id": "jeong-jinseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 6, 무소속 2, 미래통합당 1"
+}

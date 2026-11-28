@@ -1,0 +1,87 @@
+{
+  "id": "20-036",
+  "assembly": 20,
+  "name": "동북아공존과경제협력연구모임",
+  "field": "통일·외교·안보",
+  "purpose": "동북아 공존과 경제협력, 한반도 평화체제 정착에 기여함",
+  "members": [
+    {
+      "name": "김부겸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "representative"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "representative"
+    },
+    {
+      "name": "임재훈",
+      "party_name": "미래통합당",
+      "person_id": "im-jaehun-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영춘",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongchun-1962",
+      "role": "member"
+    },
+    {
+      "name": "김현권",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeongwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "박영선",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤재옥",
+      "party_name": "미래통합당",
+      "person_id": "yun-jaeok-1961",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "더불어민주당",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "이후삼",
+      "party_name": "더불어민주당",
+      "person_id": "i-husam-1969",
+      "role": "member"
+    },
+    {
+      "name": "전재수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jaesu-1971",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 미래통합당 2"
+}

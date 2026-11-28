@@ -1,0 +1,87 @@
+{
+  "id": "20-061",
+  "assembly": 20,
+  "name": "퓨처라이프포럼",
+  "field": "복지·노동·인권",
+  "purpose": "개인·사회·국가적 관점에서 적극적 의미의 삶의 질 향상 방안에 대해 논의하고자 함.",
+  "members": [
+    {
+      "name": "김무성",
+      "party_name": "미래통합당",
+      "person_id": "gim-museong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "김학용",
+      "party_name": "미래통합당",
+      "person_id": "gim-hakyong-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강석호",
+      "party_name": "미래통합당",
+      "person_id": "gang-seokho-1955",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "미래통합당",
+      "person_id": "gim-yongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "박성중",
+      "party_name": "미래통합당",
+      "person_id": "bak-seongjung-1958",
+      "role": "member"
+    },
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "더불어민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤한홍",
+      "party_name": "미래통합당",
+      "person_id": "yun-hanhong-1962",
+      "role": "member"
+    },
+    {
+      "name": "이종구",
+      "party_name": "미래통합당",
+      "person_id": "i-jonggu-1950",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "미래통합당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    },
+    {
+      "name": "최교일",
+      "party_name": "미래통합당",
+      "person_id": "choe-gyoil-1962",
+      "role": "member"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "미래통합당",
+      "person_id": "hong-munpyo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 미래통합당 10, 더불어민주당 1, 정의당 1"
+}

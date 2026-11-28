@@ -1,0 +1,135 @@
+{
+  "id": "18-031",
+  "assembly": 18,
+  "name": "미래한국헌법연구회",
+  "field": "정치·행정",
+  "purpose": "대한민국이 선진국가로 발돋움하는 토대를 마련하기 위해 현행 헌법에 1987년 이후 급변한 국제정세를 반영하고 새로운 시대정신과 국민적 요구를 담을 수 있도록 정치·경제·사회·문화 등 각 부문에 대한 전문적인 연구를 통해 새로운 헌법체계를 마련하고자 함.",
+  "members": [
+    {
+      "name": "이주영",
+      "party_name": "새누리당",
+      "person_id": "i-juyeong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "민주통합당",
+      "person_id": "i-nakyeon-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이상민",
+      "party_name": "민주통합당",
+      "person_id": "i-sangmin-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권선택",
+      "party_name": "자유선진당",
+      "person_id": "gwon-seontaek-1955",
+      "role": "member"
+    },
+    {
+      "name": "권영세",
+      "party_name": "새누리당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김영우",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "김정권",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonggwon-1960",
+      "role": "member"
+    },
+    {
+      "name": "김창수",
+      "party_name": "무소속",
+      "person_id": "gim-changsu-1955",
+      "role": "member"
+    },
+    {
+      "name": "김태환",
+      "party_name": "새누리당",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "박상천",
+      "party_name": "민주통합당",
+      "person_id": "bak-sangcheon-1938",
+      "role": "member"
+    },
+    {
+      "name": "박진",
+      "party_name": "새누리당",
+      "person_id": "bak-jin-1956",
+      "role": "member"
+    },
+    {
+      "name": "손범규",
+      "party_name": "새누리당",
+      "person_id": "son-beomgyu-1966",
+      "role": "member"
+    },
+    {
+      "name": "송영선",
+      "party_name": "새누리당",
+      "person_id": "song-yeongseon-1953",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "새누리당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "이정희",
+      "party_name": "통합진보당",
+      "person_id": "i-jeonghui-1969",
+      "role": "member"
+    },
+    {
+      "name": "이종구",
+      "party_name": "새누리당",
+      "person_id": "i-jonggu-1950",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "새누리당",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "조진래",
+      "party_name": "새누리당",
+      "person_id": "jo-jinrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "새누리당",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    },
+    {
+      "name": "주성영",
+      "party_name": "새누리당",
+      "person_id": "ju-seongyeong-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 20명 : 새누리당 14, 민주통합당 3, 무소속 1, 자유선진당 1, 통합진보당 1"
+}

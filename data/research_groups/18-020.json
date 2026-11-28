@@ -1,0 +1,99 @@
+{
+  "id": "18-020",
+  "assembly": 18,
+  "name": "농어업회생을위한국회의원모임",
+  "field": "복지·노동·인권",
+  "purpose": "농어가 소득증대 방안의 마련, 안전한 먹거리의 안정적 공급방안의 마련, 교육·의료·복지 등 농산어촌 삶의질 향상을 위한 연구 및 정책활동을 펼쳐 나가고자 함.",
+  "members": [
+    {
+      "name": "강기갑",
+      "party_name": "통합진보당",
+      "person_id": "gang-gigap-1953",
+      "role": "representative"
+    },
+    {
+      "name": "김영진",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeongjin-1947",
+      "role": "representative"
+    },
+    {
+      "name": "이인기",
+      "party_name": "새누리당",
+      "person_id": "i-ingi-1953",
+      "role": "representative"
+    },
+    {
+      "name": "김낙성",
+      "party_name": "자유선진당",
+      "person_id": "gim-nakseong-1942",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영길",
+      "party_name": "통합진보당",
+      "person_id": "gwon-yeonggil-1941",
+      "role": "member"
+    },
+    {
+      "name": "김우남",
+      "party_name": "민주통합당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "류근찬",
+      "party_name": "자유선진당",
+      "person_id": "ryu-geunchan-1949",
+      "role": "member"
+    },
+    {
+      "name": "변웅전",
+      "party_name": "자유선진당",
+      "person_id": "byeon-ungjeon-1940",
+      "role": "member"
+    },
+    {
+      "name": "유성엽",
+      "party_name": "무소속",
+      "person_id": "yu-seongyeop-1960",
+      "role": "member"
+    },
+    {
+      "name": "이정희",
+      "party_name": "통합진보당",
+      "person_id": "i-jeonghui-1969",
+      "role": "member"
+    },
+    {
+      "name": "이진삼",
+      "party_name": "무소속",
+      "person_id": "i-jinsam-1937",
+      "role": "member"
+    },
+    {
+      "name": "정범구",
+      "party_name": "민주통합당",
+      "person_id": "jeong-beomgu-1954",
+      "role": "member"
+    },
+    {
+      "name": "최인기",
+      "party_name": "무소속",
+      "person_id": "choe-ingi-1944",
+      "role": "member"
+    },
+    {
+      "name": "홍희덕",
+      "party_name": "통합진보당",
+      "person_id": "hong-huideok-1949",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 통합진보당 4, 무소속 3, 민주통합당 3, 자유선진당 3, 새누리당 1"
+}

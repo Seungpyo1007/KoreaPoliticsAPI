@@ -1,0 +1,87 @@
+{
+  "id": "16-048",
+  "assembly": 16,
+  "name": "재정·세제연구회",
+  "field": "경제/재정",
+  "purpose": "예산의 효율적 사용과 합리적인 재원조달등 재정제도와 운영에 관한 연구 및 국민들의 납세부담에 대한 조세제도의 발전에 관한 연구.",
+  "members": [
+    {
+      "name": "나오연",
+      "party_name": "무소속",
+      "person_id": "na-oyeon-1932",
+      "role": "representative"
+    },
+    {
+      "name": "김정부",
+      "party_name": "한나라당",
+      "person_id": "gim-jeongbu-1942",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강숙자",
+      "party_name": "민주국민당",
+      "person_id": "gang-sukja-1945",
+      "role": "member"
+    },
+    {
+      "name": "김기춘",
+      "party_name": "한나라당",
+      "person_id": "gim-gichun-1939",
+      "role": "member"
+    },
+    {
+      "name": "김용균",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggyun-1942",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "한나라당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "박종근",
+      "party_name": "한나라당",
+      "person_id": "bak-jonggeun-1937",
+      "role": "member"
+    },
+    {
+      "name": "윤한도",
+      "party_name": "한나라당",
+      "person_id": "yun-hando-1937",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "한나라당",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "한나라당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "정문화",
+      "party_name": "한나라당",
+      "person_id": "jeong-munhwa-1940",
+      "role": "member"
+    },
+    {
+      "name": "최돈웅",
+      "party_name": "한나라당",
+      "person_id": "choe-donung-1935",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 10, 무소속 1, 민주국민당 1"
+}

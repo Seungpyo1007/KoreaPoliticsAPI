@@ -1,0 +1,93 @@
+{
+  "id": "22-063",
+  "assembly": 22,
+  "name": "이차전지 포럼",
+  "field": "경제·산업",
+  "purpose": "첨단전략산업이자 순환경제의 핵심인 이차전지산업의 글로벌 시장 선도 방안을 도출하여, 지역사회와 국가경제에 공헌",
+  "members": [
+    {
+      "name": "김원이",
+      "party_name": "더불어민주당",
+      "person_id": "gim-woni-1968",
+      "role": "representative"
+    },
+    {
+      "name": "박성민",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongmin-1959",
+      "role": "representative"
+    },
+    {
+      "name": "신영대",
+      "party_name": "더불어민주당",
+      "person_id": "sin-yeongdae-1968",
+      "role": "representative"
+    },
+    {
+      "name": "이상휘",
+      "party_name": "국민의힘",
+      "person_id": "i-sanghwi-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태규",
+      "party_name": "국민의힘",
+      "person_id": "gim-taegyu-1967",
+      "role": "member"
+    },
+    {
+      "name": "복기왕",
+      "party_name": "더불어민주당",
+      "person_id": "bok-giwang-1968",
+      "role": "member"
+    },
+    {
+      "name": "송재봉",
+      "party_name": "더불어민주당",
+      "person_id": "song-jaebong-1969",
+      "role": "member"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "이연희",
+      "party_name": "더불어민주당",
+      "person_id": "i-yeonhui-1966",
+      "role": "member"
+    },
+    {
+      "name": "이철규",
+      "party_name": "국민의힘",
+      "person_id": "i-cheolgyu-1957",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "전재수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jaesu-1971",
+      "role": "member"
+    },
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 9, 국민의힘 4"
+}

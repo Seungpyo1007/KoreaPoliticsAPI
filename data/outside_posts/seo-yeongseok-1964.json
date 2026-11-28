@@ -1,0 +1,31 @@
+{
+  "person_id": "seo-yeongseok-1964",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "대한적십자사",
+      "position": "전국대의원총회 대의원",
+      "decision": "본회의 의결",
+      "published_on": "2023-10-23"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)기본사회",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "대한적십자사 전국대의원총회",
+      "position": "대의원",
+      "decision": "본회의 의결",
+      "published_on": "2026-10-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

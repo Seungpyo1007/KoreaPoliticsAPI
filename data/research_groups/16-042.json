@@ -1,0 +1,87 @@
+{
+  "id": "16-042",
+  "assembly": 16,
+  "name": "노인복지정책연구회",
+  "field": "사회/복지",
+  "purpose": "국회차원에서 노인복지정책에 대한 체계적인 연구활동을 통하여 문제를 해결하고 질적, 양적 지원을 통해 노인들의 삶의 질을 향상시키고자 함.",
+  "members": [
+    {
+      "name": "박시균",
+      "party_name": "무소속",
+      "person_id": "bak-sigyun-1938",
+      "role": "representative"
+    },
+    {
+      "name": "이원성",
+      "party_name": "열린우리당",
+      "person_id": "i-wonseong-1941",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김병호",
+      "party_name": "한나라당",
+      "person_id": "gim-byeongho-1943",
+      "role": "member"
+    },
+    {
+      "name": "김용갑",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggap-1936",
+      "role": "member"
+    },
+    {
+      "name": "김진재",
+      "party_name": "한나라당",
+      "person_id": "gim-jinjae-1943",
+      "role": "member"
+    },
+    {
+      "name": "김황식",
+      "party_name": "무소속",
+      "person_id": "gim-hwangsik-1950",
+      "role": "member"
+    },
+    {
+      "name": "박희태",
+      "party_name": "한나라당",
+      "person_id": "bak-huitae-1938",
+      "role": "member"
+    },
+    {
+      "name": "서정화",
+      "party_name": "한나라당",
+      "person_id": "seo-jeonghwa-1933",
+      "role": "member"
+    },
+    {
+      "name": "서청원",
+      "party_name": "한나라당",
+      "person_id": "seo-cheongwon-1943",
+      "role": "member"
+    },
+    {
+      "name": "이승철",
+      "party_name": "한나라당",
+      "person_id": "i-seungcheol-1964",
+      "role": "member"
+    },
+    {
+      "name": "임인배",
+      "party_name": "한나라당",
+      "person_id": "im-inbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "함석재",
+      "party_name": "한나라당",
+      "person_id": "ham-seokjae-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 9, 무소속 2, 열린우리당 1"
+}

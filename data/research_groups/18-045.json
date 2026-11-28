@@ -1,0 +1,111 @@
+{
+  "id": "18-045",
+  "assembly": 18,
+  "name": "시장경제와사회안전망포럼",
+  "field": "재정·경제",
+  "purpose": "경쟁의 결과를 보상하는 시장경제의 원리를 확립하고 인간으로서의 존엄과 가치를 지키며 미래의 기회를 가능케하는 견고한 사회안전망을 구축하기 위하여, 공정한 경쟁과 균등한 기회의 보장, 경쟁의 승자와 패자 사이의 사회적 갈등을 최소화하는 방안, 양극화 현상의 극복과 사회통합 등의 연구를 수행하기 위함.",
+  "members": [
+    {
+      "name": "김기현",
+      "party_name": "새누리당",
+      "person_id": "gim-gihyeon-1959",
+      "role": "representative"
+    },
+    {
+      "name": "조영택",
+      "party_name": "무소속",
+      "person_id": "jo-yeongtaek-1951",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "주광덕",
+      "party_name": "새누리당",
+      "person_id": "ju-gwangdeok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영진",
+      "party_name": "새누리당",
+      "person_id": "gwon-yeongjin-1962",
+      "role": "member"
+    },
+    {
+      "name": "권택기",
+      "party_name": "새누리당",
+      "person_id": "gwon-taekgi-1965",
+      "role": "member"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "민주통합당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "김성순",
+      "party_name": "민주통합당",
+      "person_id": "gim-seongsun-1940",
+      "role": "member"
+    },
+    {
+      "name": "김성식",
+      "party_name": "무소속",
+      "person_id": "gim-seongsik-1958",
+      "role": "member"
+    },
+    {
+      "name": "김유정",
+      "party_name": "민주통합당",
+      "person_id": "gim-yujeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김효석",
+      "party_name": "민주통합당",
+      "person_id": "gim-hyoseok-1949",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "민주통합당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "송광호",
+      "party_name": "새누리당",
+      "person_id": "song-gwangho-1942",
+      "role": "member"
+    },
+    {
+      "name": "송민순",
+      "party_name": "민주통합당",
+      "person_id": "song-minsun-1948",
+      "role": "member"
+    },
+    {
+      "name": "이사철",
+      "party_name": "새누리당",
+      "person_id": "i-sacheol-1952",
+      "role": "member"
+    },
+    {
+      "name": "이윤석",
+      "party_name": "민주통합당",
+      "person_id": "i-yunseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "전현희",
+      "party_name": "민주통합당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 민주통합당 8, 새누리당 6, 무소속 2"
+}

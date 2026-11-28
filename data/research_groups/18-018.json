@@ -1,0 +1,87 @@
+{
+  "id": "18-018",
+  "assembly": 18,
+  "name": "국회환경포럼",
+  "field": "환경·에너지",
+  "purpose": "날로 심각해지는 환경문제 해결 및 그린라운드에 대비하기 위한 법적·제도적 대책을 연구하여 환경 관련 정책개발 및 의원입법을 추진하고자 함.",
+  "members": [
+    {
+      "name": "박주선",
+      "party_name": "무소속",
+      "person_id": "bak-juseon-1949",
+      "role": "representative"
+    },
+    {
+      "name": "이윤석",
+      "party_name": "민주통합당",
+      "person_id": "i-yunseok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동철",
+      "party_name": "민주통합당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김유정",
+      "party_name": "민주통합당",
+      "person_id": "gim-yujeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김충조",
+      "party_name": "무소속",
+      "person_id": "gim-chungjo-1942",
+      "role": "member"
+    },
+    {
+      "name": "박선숙",
+      "party_name": "민주통합당",
+      "person_id": "bak-seonsuk-1960",
+      "role": "member"
+    },
+    {
+      "name": "성윤환",
+      "party_name": "무소속",
+      "person_id": "seong-yunhwan-1956",
+      "role": "member"
+    },
+    {
+      "name": "이범관",
+      "party_name": "새누리당",
+      "person_id": "i-beomgwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "이사철",
+      "party_name": "새누리당",
+      "person_id": "i-sacheol-1952",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "자유선진당",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "민주통합당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "새누리당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 5, 무소속 3, 새누리당 3, 자유선진당 1"
+}

@@ -1,0 +1,24 @@
+{
+  "person_id": "bak-sumin-1967",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "AI 산업의 글로벌 동향과 해당 분야 선도 대학 및 기업들의 인재 양성과 사업 추진 방향 모색",
+      "schedule": "2026. 7. 17.~ 7. 20.",
+      "from": "2026-07-17",
+      "to": "2026-07-20",
+      "destination": "중국",
+      "funded_by": "국회미래연구원, 자부담",
+      "report": false,
+      "with": [
+        "송재봉",
+        "오기형"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

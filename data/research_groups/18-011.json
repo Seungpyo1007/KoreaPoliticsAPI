@@ -1,0 +1,87 @@
+{
+  "id": "18-011",
+  "assembly": 18,
+  "name": "국회북방전략포럼",
+  "field": "통일·외교·안보",
+  "purpose": "국가발전의 지속적 성장을 위해 에너지 수입원의 다변화와 새로운 개척을 위해 북방지역(러시아, 몽골, 중국, 북한)을 대상으로 자원외교를 추진하기 위한 정책과 대안을 마련하기 위함",
+  "members": [
+    {
+      "name": "김재경",
+      "party_name": "새누리당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "representative"
+    },
+    {
+      "name": "우윤근",
+      "party_name": "민주통합당",
+      "person_id": "u-yungeun-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이윤석",
+      "party_name": "민주통합당",
+      "person_id": "i-yunseok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재균",
+      "party_name": "무소속",
+      "person_id": "gim-jaegyun-1952",
+      "role": "member"
+    },
+    {
+      "name": "박영선",
+      "party_name": "민주통합당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "서종표",
+      "party_name": "민주통합당",
+      "person_id": "seo-jongpyo-1945",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "민주통합당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "우제창",
+      "party_name": "민주통합당",
+      "person_id": "u-jechang-1963",
+      "role": "member"
+    },
+    {
+      "name": "유선호",
+      "party_name": "민주통합당",
+      "person_id": "yu-seonho-1953",
+      "role": "member"
+    },
+    {
+      "name": "이강래",
+      "party_name": "민주통합당",
+      "person_id": "i-gangrae-1953",
+      "role": "member"
+    },
+    {
+      "name": "이정현",
+      "party_name": "새누리당",
+      "person_id": "i-jeonghyeon-1958",
+      "role": "member"
+    },
+    {
+      "name": "정양석",
+      "party_name": "새누리당",
+      "person_id": "jeong-yangseok-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 새누리당 3, 무소속 1"
+}

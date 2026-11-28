@@ -1,0 +1,81 @@
+{
+  "id": "22-041",
+  "assembly": 22,
+  "name": "국회철강포럼",
+  "field": "경제·산업",
+  "purpose": "우리나라 ‘산업의 쌀’인 철강산업의 경쟁력 제고 및 지속가능한 발전방안 모색을 위한 입법, 제도, 정책적 기반마련을 위한 연구활동",
+  "members": [
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "representative"
+    },
+    {
+      "name": "이상휘",
+      "party_name": "국민의힘",
+      "person_id": "i-sanghwi-1963",
+      "role": "representative"
+    },
+    {
+      "name": "권향엽",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-hyangyeop-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "김주영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-juyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "박정하",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeongha-1966",
+      "role": "member"
+    },
+    {
+      "name": "복기왕",
+      "party_name": "더불어민주당",
+      "person_id": "bok-giwang-1968",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "이정문",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongmun-1973",
+      "role": "member"
+    },
+    {
+      "name": "허종식",
+      "party_name": "더불어민주당",
+      "person_id": "heo-jongsik-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 국민의힘 2"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "18-039",
+  "assembly": 18,
+  "name": "서민금융활성화및소상공인지원포럼",
+  "field": "재정·경제",
+  "purpose": "서민금융활성화를 위한 정책에 관한 연구와 영세서민, 소상공인, 자영업자 등에 대한 금융정책을 개발하고 입법화하기 위함.",
+  "members": [
+    {
+      "name": "박종근",
+      "party_name": "새누리당",
+      "person_id": "bak-jonggeun-1937",
+      "role": "representative"
+    },
+    {
+      "name": "오제세",
+      "party_name": "민주통합당",
+      "person_id": "o-jese-1949",
+      "role": "representative"
+    },
+    {
+      "name": "진성호",
+      "party_name": "무소속",
+      "person_id": "jin-seongho-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강승규",
+      "party_name": "새누리당",
+      "person_id": "gang-seunggyu-1963",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "새누리당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "박대해",
+      "party_name": "새누리당",
+      "person_id": "bak-daehae-1943",
+      "role": "member"
+    },
+    {
+      "name": "서상기",
+      "party_name": "새누리당",
+      "person_id": "seo-sanggi-1946",
+      "role": "member"
+    },
+    {
+      "name": "이성헌",
+      "party_name": "새누리당",
+      "person_id": "i-seongheon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이재선",
+      "party_name": "자유선진당",
+      "person_id": "i-jaeseon-1956",
+      "role": "member"
+    },
+    {
+      "name": "정영희",
+      "party_name": "새누리당",
+      "person_id": "jeong-yeonghui-1945",
+      "role": "member"
+    },
+    {
+      "name": "최병국",
+      "party_name": "무소속",
+      "person_id": "choe-byeongguk-1942",
+      "role": "member"
+    },
+    {
+      "name": "최연희",
+      "party_name": "무소속",
+      "person_id": "choe-yeonhui-1944",
+      "role": "member"
+    },
+    {
+      "name": "홍사덕",
+      "party_name": "새누리당",
+      "person_id": "hong-sadeok-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 8, 무소속 3, 민주통합당 1, 자유선진당 1"
+}

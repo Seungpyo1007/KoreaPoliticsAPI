@@ -1,0 +1,75 @@
+{
+  "id": "19-071",
+  "assembly": 19,
+  "name": "한국패션산업그린포럼",
+  "field": "재정·경제",
+  "purpose": "한국패션산업의 새로운 개념 확립과 발전을 위한 창조 문화형 미래산업화와 국가핵심 성장산업화 실현을 위한 정책방안과 법제도 개선방안 연구",
+  "members": [
+    {
+      "name": "전순옥",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-sunok-1953",
+      "role": "representative"
+    },
+    {
+      "name": "정세균",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "representative"
+    },
+    {
+      "name": "정호준",
+      "party_name": "국민의당",
+      "person_id": "jeong-hojun-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "유대운",
+      "party_name": "더불어민주당",
+      "person_id": "yu-daeun-1950",
+      "role": "member"
+    },
+    {
+      "name": "유승희",
+      "party_name": "더불어민주당",
+      "person_id": "yu-seunghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "이상직",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangjik-1963",
+      "role": "member"
+    },
+    {
+      "name": "조원진",
+      "party_name": "새누리당",
+      "person_id": "jo-wonjin-1959",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 국민의당 1, 새누리당 1, 정의당 1"
+}

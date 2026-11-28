@@ -1,0 +1,31 @@
+{
+  "person_id": "hong-ikpyo-1967",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "한양대학교 사회과학대",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-07-21"
+    },
+    {
+      "assembly": 20,
+      "organization": "더미래연구소",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2017-12-01"
+    },
+    {
+      "assembly": 21,
+      "organization": "(재)더미래연구소",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2022-07-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

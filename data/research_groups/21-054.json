@@ -1,0 +1,93 @@
+{
+  "id": "21-054",
+  "assembly": 21,
+  "name": "자유경제 포럼",
+  "field": "정치·행정",
+  "purpose": "헌법적 가치 수호 및 합리적인 정책 대안 제시",
+  "members": [
+    {
+      "name": "박대출",
+      "party_name": "국민의힘",
+      "person_id": "bak-daechul-1961",
+      "role": "representative"
+    },
+    {
+      "name": "성일종",
+      "party_name": "국민의힘",
+      "person_id": "seong-iljong-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강민국",
+      "party_name": "국민의힘",
+      "person_id": "gang-minguk-1971",
+      "role": "member"
+    },
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "국민의힘",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "국민의힘",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "국민의힘",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "신원식",
+      "party_name": "국민의힘",
+      "person_id": "sin-wonsik-1958",
+      "role": "member"
+    },
+    {
+      "name": "안병길",
+      "party_name": "국민의힘",
+      "person_id": "an-byeonggil-1962",
+      "role": "member"
+    },
+    {
+      "name": "정경희",
+      "party_name": "국민의힘",
+      "person_id": "jeong-gyeonghui-1958",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "국민의힘",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "조수진",
+      "party_name": "국민의힘",
+      "person_id": "jo-sujin-1972",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 국민의힘 12, 더불어민주당 1"
+}

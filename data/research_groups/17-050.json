@@ -1,0 +1,93 @@
+{
+  "id": "17-050",
+  "assembly": 17,
+  "name": "안보와동맹연구포럼",
+  "field": "통일",
+  "purpose": "북한의 미사일 발사 및 핵실험 등 안보위기가 확대되는 상황에서, 전시작전통제권 이양과 한반도 안보와의 관계, 한·미동맹의 변화 등 전시작전 통제권 이양으로 파생될 한반도 안보와 동맹관계에 대한 연구 진행 및 한반도의 굳건한 안보태세 확립을 위한 연구와 대안제시를 하기 위함.",
+  "members": [
+    {
+      "name": "황진하",
+      "party_name": "한나라당",
+      "person_id": "hwang-jinha-1946",
+      "role": "representative"
+    },
+    {
+      "name": "김송자",
+      "party_name": "통합민주당",
+      "person_id": "gim-songja-1940",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "공성진",
+      "party_name": "한나라당",
+      "person_id": "gong-seongjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "김기춘",
+      "party_name": "한나라당",
+      "person_id": "gim-gichun-1939",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "한나라당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "문희",
+      "party_name": "한나라당",
+      "person_id": "mun-hui-1936",
+      "role": "member"
+    },
+    {
+      "name": "이원복",
+      "party_name": "무소속",
+      "person_id": "i-wonbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "한나라당",
+      "person_id": "jang-yunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "전여옥",
+      "party_name": "한나라당",
+      "person_id": "jeon-yeook-1959",
+      "role": "member"
+    },
+    {
+      "name": "전재희",
+      "party_name": "한나라당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "한나라당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    },
+    {
+      "name": "조성태",
+      "party_name": "통합민주당",
+      "person_id": "jo-seongtae-1942",
+      "role": "member"
+    },
+    {
+      "name": "조순형",
+      "party_name": "자유선진당",
+      "person_id": "jo-sunhyeong-1935",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 9, 통합민주당 2, 무소속 1, 자유선진당 1"
+}

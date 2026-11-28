@@ -1,0 +1,75 @@
+{
+  "id": "19-055",
+  "assembly": 19,
+  "name": "신분야연구포럼",
+  "field": "교육·과학기술",
+  "purpose": "각 분야의 전문가, 단체들과 협력하여 인문, 문화예술, 디지털, 경제, 대안에너지 등에 대한 새로운 이론과 대안을 모색하여 급변하는 현대사회가 양산하는 제반문제에 대한 의원 개개인의 깊이있는 통찰력을 배양하고 이를 바탕으로 우리 사회의 나아갈 방향과 입법부로서의 국회의 정책적 대안을 모색하고자 함.",
+  "members": [
+    {
+      "name": "최재성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "representative"
+    },
+    {
+      "name": "김현",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeon-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영우",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "민병두",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "신학용",
+      "party_name": "국민의당",
+      "person_id": "sin-hakyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "무소속",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "임수경",
+      "party_name": "더불어민주당",
+      "person_id": "im-sugyeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "정문헌",
+      "party_name": "새누리당",
+      "person_id": "jeong-munheon-1966",
+      "role": "member"
+    },
+    {
+      "name": "황주홍",
+      "party_name": "국민의당",
+      "person_id": "hwang-juhong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 5, 국민의당 2, 새누리당 2, 무소속 1"
+}

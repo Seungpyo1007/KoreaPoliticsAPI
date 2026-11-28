@@ -1,0 +1,43 @@
+{
+  "person_id": "seol-hun-1953",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "안중근의사 서거 113주년 추모식 참석",
+      "schedule": "2023.3.25.~3.27.",
+      "from": "2023-03-25",
+      "to": "2023-03-27",
+      "destination": "중국",
+      "funded_by": "대련시중한경제문화교류협회",
+      "report": false,
+      "with": [
+        "양기대",
+        "박영순",
+        "정태호"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "세계 각지 한인경제인의 경제활동 지원 방안 모색/\n해외 한인 네트워크 확대로 상호 협력 및 역량 강화 모색",
+      "schedule": "2023.4.17.~4.19.",
+      "from": "2023-04-17",
+      "to": "2023-04-19",
+      "destination": "일본",
+      "funded_by": "(사단법인)세계한인무역협회/자비",
+      "report": true,
+      "with": [
+        "김영주",
+        "이원욱",
+        "고영인",
+        "김병욱",
+        "이주환",
+        "한무경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

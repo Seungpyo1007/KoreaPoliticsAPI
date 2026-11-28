@@ -1,0 +1,81 @@
+{
+  "id": "22-024",
+  "assembly": 22,
+  "name": "국회 마음챙김포럼",
+  "field": "사회·문화",
+  "purpose": "국민들의 행복도 제고와 삶의 질 개선을 위해 다양한 연구를 진행하여 법·제도적 대안을 마련하고, 이를 실제 정책에 반영함을 목적으로 함",
+  "members": [
+    {
+      "name": "조승래",
+      "party_name": "더불어민주당",
+      "person_id": "jo-seungrae-1968",
+      "role": "representative"
+    },
+    {
+      "name": "이인선",
+      "party_name": "국민의힘",
+      "person_id": "i-inseon-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강선우",
+      "party_name": "더불어민주당",
+      "person_id": "gang-seonu-1978",
+      "role": "member"
+    },
+    {
+      "name": "강준현",
+      "party_name": "더불어민주당",
+      "person_id": "gang-junhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "고민정",
+      "party_name": "더불어민주당",
+      "person_id": "go-minjeong-1979",
+      "role": "member"
+    },
+    {
+      "name": "김종민",
+      "party_name": "새로운미래",
+      "person_id": "gim-jongmin-1964",
+      "role": "member"
+    },
+    {
+      "name": "박용갑",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yonggap-1957",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "황정아",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-jeonga-1977",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 국민의힘 1, 새로운미래 1"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "20-062",
+  "assembly": 20,
+  "name": "한·중정치경제포럼",
+  "field": "통일·외교·안보",
+  "purpose": "미래지향적인 한·중 관계 발전 기틀을 마련하고 나아가 한반도와 동북아 공동평화번영에 기여하고자 함. 이를 위해 한·중간 정치, 경제, 문화, 안보 등 제 분야의 교류활성화 방안 연구 및 지원, 입법 정책 제안활동을 펼치고자 함.",
+  "members": [
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "representative"
+    },
+    {
+      "name": "조원진",
+      "party_name": "우리공화당",
+      "person_id": "jo-wonjin-1959",
+      "role": "representative"
+    },
+    {
+      "name": "홍철호",
+      "party_name": "미래통합당",
+      "person_id": "hong-cheolho-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "미래통합당",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "미래통합당",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "김태흠",
+      "party_name": "미래통합당",
+      "person_id": "gim-taeheum-1963",
+      "role": "member"
+    },
+    {
+      "name": "박대출",
+      "party_name": "미래통합당",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "이장우",
+      "party_name": "미래통합당",
+      "person_id": "i-jangu-1965",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "미래통합당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 미래통합당 7, 더불어민주당 1, 우리공화당 1"
+}

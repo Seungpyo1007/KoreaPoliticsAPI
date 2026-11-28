@@ -1,0 +1,75 @@
+{
+  "id": "21-036",
+  "assembly": 21,
+  "name": "글로벌 혁신 연구포럼",
+  "field": "경제·산업",
+  "purpose": "신북방 신남방 지역과 경제 산업 문화분야 주요협력 전략과 지원방안",
+  "members": [
+    {
+      "name": "박성민",
+      "party_name": "국민의힘",
+      "person_id": "bak-seongmin-1959",
+      "role": "representative"
+    },
+    {
+      "name": "조응천",
+      "party_name": "더불어민주당",
+      "person_id": "jo-eungcheon-1962",
+      "role": "representative"
+    },
+    {
+      "name": "조정훈",
+      "party_name": "시대전환",
+      "person_id": "jo-jeonghun-1972",
+      "role": "representative"
+    },
+    {
+      "name": "최형두",
+      "party_name": "국민의힘",
+      "person_id": "choe-hyeongdu-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권명호",
+      "party_name": "국민의힘",
+      "person_id": "gwon-myeongho-1961",
+      "role": "member"
+    },
+    {
+      "name": "김미애",
+      "party_name": "국민의힘",
+      "person_id": "gim-miae-1969",
+      "role": "member"
+    },
+    {
+      "name": "박수영",
+      "party_name": "국민의힘",
+      "person_id": "bak-suyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "서범수",
+      "party_name": "국민의힘",
+      "person_id": "seo-beomsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "안병길",
+      "party_name": "국민의힘",
+      "person_id": "an-byeonggil-1962",
+      "role": "member"
+    },
+    {
+      "name": "양향자",
+      "party_name": "한국의희망",
+      "person_id": "yang-hyangja-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 국민의힘 7, 더불어민주당 1, 시대전환 1, 한국의희망 1"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "22-021",
+  "assembly": 22,
+  "name": "국회 기본소득 연구포럼",
+  "field": "사회·문화",
+  "purpose": "기본소득 도입을 위한 정책로드맵 구축 및 지속가능한 실행방안 연구",
+  "members": [
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "representative"
+    },
+    {
+      "name": "용혜인",
+      "party_name": "기본소득당",
+      "person_id": "yong-hyein-1990",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "허영",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yeong-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김원이",
+      "party_name": "더불어민주당",
+      "person_id": "gim-woni-1968",
+      "role": "member"
+    },
+    {
+      "name": "서영석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": "i-sujin-1969",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "주철현",
+      "party_name": "더불어민주당",
+      "person_id": "ju-cheolhyeon-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 기본소득당 1"
+}

@@ -1,0 +1,43 @@
+{
+  "person_id": "i-yongho-1960",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "제27회 세계한국어웅변(K-Speech) 대회 명예대회장 자격으로 심사",
+      "schedule": "2023.8.3.~8.6.",
+      "from": "2023-08-03",
+      "to": "2023-08-06",
+      "destination": "싱가포르",
+      "funded_by": "사단법인 한국스피치 웅변협회",
+      "report": true
+    },
+    {
+      "assembly": 21,
+      "purpose": "2023 한-중 고위지도자 포럼",
+      "schedule": "2023.8.21.~8.23.",
+      "from": "2023-08-21",
+      "to": "2023-08-23",
+      "destination": "중국",
+      "funded_by": "21세기한중교류협회\n\n중국인민외교학회",
+      "report": true,
+      "with": [
+        "하태경"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "일본 히오키市 심수관요 방문",
+      "schedule": "2023.8.30.~9.1.",
+      "from": "2023-08-30",
+      "to": "2023-09-01",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "18-044",
+  "assembly": 18,
+  "name": "소셜미디어포럼",
+  "field": "문화·관광",
+  "purpose": "정보통신매체의 혁명적 진보와 사용자들의 창의성 및 자발적 참여에 기반을 두고 발전하고 있는 소셜 미디어(블로그, 온라인카페, 미니홈페이지, 페이스북, 유투브, 트위터 등) 관련 정책 논의 및 대안입법 추진을 통해 사용자를 중심에 둔 온라인 미디어 환경의 개선을 추진하고, 포스트 웹 2.0시대에 걸맞은 정책소통문화를 발전시켜 디지털 민주주의의 제도적 발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "전병헌",
+      "party_name": "민주통합당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "representative"
+    },
+    {
+      "name": "김진애",
+      "party_name": "민주통합당",
+      "person_id": "gim-jinae-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기갑",
+      "party_name": "통합진보당",
+      "person_id": "gang-gigap-1953",
+      "role": "member"
+    },
+    {
+      "name": "곽정숙",
+      "party_name": "통합진보당",
+      "person_id": "gwak-jeongsuk-1960",
+      "role": "member"
+    },
+    {
+      "name": "김영록",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeongrok-1955",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "민주통합당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "민주통합당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "백원우",
+      "party_name": "민주통합당",
+      "person_id": "baek-wonu-1966",
+      "role": "member"
+    },
+    {
+      "name": "장병완",
+      "party_name": "민주통합당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "민주통합당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "민주통합당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "홍희덕",
+      "party_name": "통합진보당",
+      "person_id": "hong-huideok-1949",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 9, 통합진보당 3"
+}

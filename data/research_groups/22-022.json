@@ -1,0 +1,99 @@
+{
+  "id": "22-022",
+  "assembly": 22,
+  "name": "국회 기후위기 탈탄소 경제포럼",
+  "field": "경제·산업",
+  "purpose": "기후·에너지 관련 정책을 알리고 입법과 제도개선 과제를 연구하여 기후위기 대응 정책의 성공적 실천 확대에 기여",
+  "members": [
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "representative"
+    },
+    {
+      "name": "김정호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongho-1960",
+      "role": "representative"
+    },
+    {
+      "name": "박정현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeonghyeon-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박지혜",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jihye-1978",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성범",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongbeom-1968",
+      "role": "member"
+    },
+    {
+      "name": "김원이",
+      "party_name": "더불어민주당",
+      "person_id": "gim-woni-1968",
+      "role": "member"
+    },
+    {
+      "name": "민형배",
+      "party_name": "더불어민주당",
+      "person_id": "min-hyeongbae-1961",
+      "role": "member"
+    },
+    {
+      "name": "서왕진",
+      "party_name": "조국혁신당",
+      "person_id": "seo-wangjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "member"
+    },
+    {
+      "name": "윤종오",
+      "party_name": "진보당",
+      "person_id": "yun-jongo-1963",
+      "role": "member"
+    },
+    {
+      "name": "이소영",
+      "party_name": "더불어민주당",
+      "person_id": "i-soyeong-1985",
+      "role": "member"
+    },
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "임미애",
+      "party_name": "더불어민주당",
+      "person_id": "im-miae-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 더불어민주당 14, 조국혁신당 1, 진보당 1"
+}

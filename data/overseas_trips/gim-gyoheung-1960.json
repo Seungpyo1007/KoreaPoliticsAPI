@@ -1,0 +1,24 @@
+{
+  "person_id": "gim-gyoheung-1960",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "제28차 세계한인경제인대회 참석/\n헝가리 한인 경제인 간담회 및 시찰",
+      "schedule": "2024.10.26.~11.2.",
+      "from": "2024-10-26",
+      "to": "2024-11-02",
+      "destination": "헝가리, 오스크리아",
+      "funded_by": "세계한인무역협회",
+      "report": true,
+      "with": [
+        "나경원",
+        "어기구"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

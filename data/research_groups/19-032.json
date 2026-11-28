@@ -1,0 +1,69 @@
+{
+  "id": "19-032",
+  "assembly": 19,
+  "name": "국회지속가능경제연구회",
+  "field": "재정·경제",
+  "purpose": "우리나라 경제 전반에 중대한 영향을 끼치는 사안들에 대해 심도있게 연구하여, 향후 지속 가능한 성장을 도모할 수 있는 정책 마련에 그 목적을 둠.",
+  "members": [
+    {
+      "name": "신학용",
+      "party_name": "국민의당",
+      "person_id": "sin-hakyong-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김동완",
+      "party_name": "새누리당",
+      "person_id": "gim-dongwan-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "박윤옥",
+      "party_name": "새누리당",
+      "person_id": "bak-yunok-1949",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "더불어민주당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "최원식",
+      "party_name": "국민의당",
+      "person_id": "choe-wonsik-1963",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "새누리당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 4, 새누리당 3, 국민의당 2"
+}

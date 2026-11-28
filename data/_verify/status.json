@@ -14,6 +14,21 @@
     "yellow": 0,
     "red": 0
   },
+  "outside_post": {
+    "green": 273,
+    "yellow": 0,
+    "red": 0
+  },
+  "overseas_trip": {
+    "green": 204,
+    "yellow": 0,
+    "red": 0
+  },
+  "research_group": {
+    "green": 456,
+    "yellow": 0,
+    "red": 0
+  },
   "party": {
     "green": 107,
     "yellow": 56,

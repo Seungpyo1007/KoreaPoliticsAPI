@@ -1,0 +1,87 @@
+{
+  "id": "22-062",
+  "assembly": 22,
+  "name": "은퇴자도시 연구포럼",
+  "field": "경제·산업",
+  "purpose": "실효성 있는 고령화정책 마련을 위한 정책 발굴 및 한국형 은퇴자도시 도입방안 논의",
+  "members": [
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이양수",
+      "party_name": "국민의힘",
+      "person_id": "i-yangsu-1967",
+      "role": "representative"
+    },
+    {
+      "name": "허영",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yeong-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민석",
+      "party_name": "더불어민주당",
+      "person_id": "gim-minseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "박수민",
+      "party_name": "국민의힘",
+      "person_id": "bak-sumin-1967",
+      "role": "member"
+    },
+    {
+      "name": "성일종",
+      "party_name": "국민의힘",
+      "person_id": "seong-iljong-1963",
+      "role": "member"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "신영대",
+      "party_name": "더불어민주당",
+      "person_id": "sin-yeongdae-1968",
+      "role": "member"
+    },
+    {
+      "name": "윤종군",
+      "party_name": "더불어민주당",
+      "person_id": "yun-jonggun-1972",
+      "role": "member"
+    },
+    {
+      "name": "이소희",
+      "party_name": "국민의힘",
+      "person_id": "i-sohui-1986",
+      "role": "member"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "국민의힘",
+      "person_id": "i-heonseung-1963",
+      "role": "member"
+    },
+    {
+      "name": "임호선",
+      "party_name": "더불어민주당",
+      "person_id": "im-hoseon-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 7, 국민의힘 5"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "17-043",
+  "assembly": 17,
+  "name": "민족대통합을위한국회의원연구모임",
+  "field": "통일",
+  "purpose": "세대간·지역간·계층간의 사회통합을 통해 국민화합을 모색하고 나아가 통일한국이라는 민족적 과제를 해결하기 위한 실질적 방안을 연구하고자 함.",
+  "members": [
+    {
+      "name": "정의화",
+      "party_name": "한나라당",
+      "person_id": "jeong-uihwa-1948",
+      "role": "representative"
+    },
+    {
+      "name": "유승민",
+      "party_name": "한나라당",
+      "person_id": "yu-seungmin-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기현",
+      "party_name": "한나라당",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "김양수",
+      "party_name": "한나라당",
+      "person_id": "gim-yangsu-1960",
+      "role": "member"
+    },
+    {
+      "name": "김영춘",
+      "party_name": "창조한국당",
+      "person_id": "gim-yeongchun-1962",
+      "role": "member"
+    },
+    {
+      "name": "김정권",
+      "party_name": "한나라당",
+      "person_id": "gim-jeonggwon-1960",
+      "role": "member"
+    },
+    {
+      "name": "박승환",
+      "party_name": "한나라당",
+      "person_id": "bak-seunghwan-1957",
+      "role": "member"
+    },
+    {
+      "name": "박형준",
+      "party_name": "한나라당",
+      "person_id": "bak-hyeongjun-1960",
+      "role": "member"
+    },
+    {
+      "name": "신상진",
+      "party_name": "한나라당",
+      "person_id": "sin-sangjin-1956",
+      "role": "member"
+    },
+    {
+      "name": "엄호성",
+      "party_name": "친박연대",
+      "person_id": "eom-hoseong-1955",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "무소속",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "정형근",
+      "party_name": "한나라당",
+      "person_id": "jeong-hyeonggeun-1945",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "한나라당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 10, 무소속 1, 창조한국당 1, 친박연대 1"
+}

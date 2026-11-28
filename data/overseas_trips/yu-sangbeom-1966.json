@@ -1,0 +1,27 @@
+{
+  "person_id": "yu-sangbeom-1966",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "정당외교 활동",
+      "schedule": "2023.7.10~7.16",
+      "from": "2023-07-10",
+      "to": "2023-07-16",
+      "destination": "미국",
+      "funded_by": "국민의힘",
+      "report": false,
+      "with": [
+        "강민국",
+        "구자근",
+        "김기현",
+        "김석기",
+        "이철규"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

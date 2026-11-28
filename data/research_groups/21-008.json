@@ -1,0 +1,75 @@
+{
+  "id": "21-008",
+  "assembly": 21,
+  "name": "국회 4차산업혁명포럼",
+  "field": "사회·문화",
+  "purpose": "국회 차원의 초당적 융합과 협치로 4차산업혁명시대 국가 미래경쟁력 확보와 대한민국의 혁신성장을 위해 노력하고, 산업구조와 노동시장의 변화 등 4차산업혁명의 사회적 영향에 대한 예측 및 대응 연구를 통해 미래 사회에 대비하는 종합적인 제도개선 방안을 마련하고자 함",
+  "members": [
+    {
+      "name": "서병수",
+      "party_name": "국민의힘",
+      "person_id": "seo-byeongsu-1952",
+      "role": "representative"
+    },
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "representative"
+    },
+    {
+      "name": "양금희",
+      "party_name": "국민의힘",
+      "person_id": "yang-geumhui-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권명호",
+      "party_name": "국민의힘",
+      "person_id": "gwon-myeongho-1961",
+      "role": "member"
+    },
+    {
+      "name": "김진표",
+      "party_name": "무소속",
+      "person_id": "gim-jinpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "박성준",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seongjun-1969",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "유경준",
+      "party_name": "국민의힘",
+      "person_id": "yu-gyeongjun-1961",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 5, 국민의힘 4, 무소속 1"
+}

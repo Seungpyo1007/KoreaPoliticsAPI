@@ -1,0 +1,99 @@
+{
+  "id": "22-020",
+  "assembly": 22,
+  "name": "국회 기본사회포럼",
+  "field": "경제·산업",
+  "purpose": "헌법과 국제인권규범이 보장하는 기본권을 바탕으로 국가가 구성원들의 기본적인 삶을 책임지는 정책을 만들고자 함",
+  "members": [
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "representative"
+    },
+    {
+      "name": "김영환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeonghwan-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "용혜인",
+      "party_name": "기본소득당",
+      "person_id": "yong-hyein-1990",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "황명선",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-myeongseon-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김준혁",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhyeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "민병덕",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdeok-1970",
+      "role": "member"
+    },
+    {
+      "name": "서미화",
+      "party_name": "더불어민주당",
+      "person_id": "seo-mihwa-1967",
+      "role": "member"
+    },
+    {
+      "name": "양문석",
+      "party_name": "더불어민주당",
+      "person_id": "yang-munseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "이주희",
+      "party_name": "더불어민주당",
+      "person_id": "i-juhui-1978",
+      "role": "member"
+    },
+    {
+      "name": "장종태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-jongtae-1953",
+      "role": "member"
+    },
+    {
+      "name": "전진숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jinsuk-1969",
+      "role": "member"
+    },
+    {
+      "name": "조계원",
+      "party_name": "더불어민주당",
+      "person_id": "jo-gyewon-1966",
+      "role": "member"
+    },
+    {
+      "name": "주철현",
+      "party_name": "더불어민주당",
+      "person_id": "ju-cheolhyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 13, 기본소득당 1"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "17-024",
+  "assembly": 17,
+  "name": "국회여성정책포럼",
+  "field": "사회/복지",
+  "purpose": "21세기 국가경쟁력 확보를 위한 여성의 사회참여 확대 및 남녀차별개선, 가족정책, 보육 등 여성관련 현안에 대한 정책적 해결방안을 모색하기 위함.",
+  "members": [
+    {
+      "name": "진수희",
+      "party_name": "한나라당",
+      "person_id": "jin-suhui-1955",
+      "role": "representative"
+    },
+    {
+      "name": "박세환",
+      "party_name": "한나라당",
+      "person_id": "bak-sehwan-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김애실",
+      "party_name": "한나라당",
+      "person_id": "gim-aesil-1946",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "통합민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "박종근",
+      "party_name": "친박연대",
+      "person_id": "bak-jonggeun-1937",
+      "role": "member"
+    },
+    {
+      "name": "신명",
+      "party_name": "통합민주당",
+      "person_id": "sin-myeong-1946",
+      "role": "member"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "한나라당",
+      "person_id": "an-hongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "한나라당",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이계경",
+      "party_name": "한나라당",
+      "person_id": "i-gyegyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "이승희",
+      "party_name": "통합민주당",
+      "person_id": "i-seunghui-1956",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "무소속",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "차명진",
+      "party_name": "한나라당",
+      "person_id": "cha-myeongjin-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 7, 통합민주당 3, 무소속 1, 친박연대 1"
+}

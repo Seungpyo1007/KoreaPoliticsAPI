@@ -1,0 +1,87 @@
+{
+  "id": "22-035",
+  "assembly": 22,
+  "name": "국회 지방소멸·기후위기 농업혁신포럼",
+  "field": "경제·산업",
+  "purpose": "지방소멸과 기후위기 속, 지속가능한 농업혁신방안 마련 및 입법안 도출",
+  "members": [
+    {
+      "name": "서삼석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-samseok-1959",
+      "role": "representative"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "representative"
+    },
+    {
+      "name": "위성곤",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seonggon-1968",
+      "role": "representative"
+    },
+    {
+      "name": "임미애",
+      "party_name": "더불어민주당",
+      "person_id": "im-miae-1966",
+      "role": "representative"
+    },
+    {
+      "name": "이원택",
+      "party_name": "더불어민주당",
+      "person_id": "i-wontaek-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성범",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongbeom-1968",
+      "role": "member"
+    },
+    {
+      "name": "문금주",
+      "party_name": "더불어민주당",
+      "person_id": "mun-geumju-1967",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "이광희",
+      "party_name": "더불어민주당",
+      "person_id": "i-gwanghui-1963",
+      "role": "member"
+    },
+    {
+      "name": "임오경",
+      "party_name": "더불어민주당",
+      "person_id": "im-ogyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "임호선",
+      "party_name": "더불어민주당",
+      "person_id": "im-hoseon-1964",
+      "role": "member"
+    },
+    {
+      "name": "정혜경",
+      "party_name": "진보당",
+      "person_id": "jeong-hyegyeong-1975",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 더불어민주당 15, 진보당 1"
+}

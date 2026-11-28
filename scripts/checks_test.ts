@@ -27,6 +27,8 @@ Deno.test("classify maps folders to kinds", () => {
   assertEquals(classify("data/events/2016-12-09_impeachment.json")?.kind, "event");
   assertEquals(classify("data/tips/ruling-party.json")?.parts, ["ruling-party"]);
   assertEquals(classify("data/committees/gim-minseok-1964.json")?.kind, "committee");
+  assertEquals(classify("data/outside_posts/gim-minseok-1964.json")?.kind, "outside_post");
+  assertEquals(classify("data/research_groups/22-001.json")?.parts, ["22-001"]);
   assertEquals(classify("data/tips/term/ruling-party.json"), null);
   assertEquals(classify("data/people/a/b.json"), null);
 });

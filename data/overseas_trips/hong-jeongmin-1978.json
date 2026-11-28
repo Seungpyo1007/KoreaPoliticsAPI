@@ -1,0 +1,23 @@
+{
+  "person_id": "hong-jeongmin-1978",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "미국 라스베가스 CES 참석",
+      "schedule": "2023.1.4.~1.10.",
+      "from": "2023-01-04",
+      "to": "2023-01-10",
+      "destination": "미국",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "양향자"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

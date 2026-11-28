@@ -1,0 +1,81 @@
+{
+  "id": "22-042",
+  "assembly": 22,
+  "name": "내일의 공공과 에너지, 노동을 생각하는 의원모임",
+  "field": "경제·산업",
+  "purpose": "공공성 강화와 지속 가능한 에너지 정책, 공정한 노동 환경 구축",
+  "members": [
+    {
+      "name": "김주영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-juyeong-1961",
+      "role": "representative"
+    },
+    {
+      "name": "박해철",
+      "party_name": "더불어민주당",
+      "person_id": "bak-haecheol-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김준환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhwan-1962",
+      "role": "member"
+    },
+    {
+      "name": "박대출",
+      "party_name": "국민의힘",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "안태준",
+      "party_name": "더불어민주당",
+      "person_id": "an-taejun-1969",
+      "role": "member"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "member"
+    },
+    {
+      "name": "이용우",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongu-1974",
+      "role": "member"
+    },
+    {
+      "name": "이해식",
+      "party_name": "더불어민주당",
+      "person_id": "i-haesik-1963",
+      "role": "member"
+    },
+    {
+      "name": "정을호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-eulho-1971",
+      "role": "member"
+    },
+    {
+      "name": "정태호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-taeho-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 10, 국민의힘 1"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "18-056",
+  "assembly": 18,
+  "name": "진보개혁입법연대",
+  "field": "정치·행정",
+  "purpose": "정치적인 민주주의의 후퇴없이 국민들의 참여를 높이기 위한 방안마련과 사회경제적 민주주의가 실현될 수 있도록 민생문제 해결을 위한 연구 및 제도개선을 목적으로 함",
+  "members": [
+    {
+      "name": "권영길",
+      "party_name": "통합진보당",
+      "person_id": "gwon-yeonggil-1941",
+      "role": "representative"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "민주통합당",
+      "person_id": "i-jonggeol-1957",
+      "role": "representative"
+    },
+    {
+      "name": "조승수",
+      "party_name": "통합진보당",
+      "person_id": "jo-seungsu-1963",
+      "role": "representative"
+    },
+    {
+      "name": "강기정",
+      "party_name": "민주통합당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "김희철",
+      "party_name": "무소속",
+      "person_id": "gim-huicheol-1947",
+      "role": "member"
+    },
+    {
+      "name": "노영민",
+      "party_name": "민주통합당",
+      "person_id": "no-yeongmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "문학진",
+      "party_name": "민주통합당",
+      "person_id": "mun-hakjin-1954",
+      "role": "member"
+    },
+    {
+      "name": "정범구",
+      "party_name": "민주통합당",
+      "person_id": "jeong-beomgu-1954",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "민주통합당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "민주통합당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "민주통합당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 민주통합당 8, 통합진보당 2, 무소속 1"
+}

@@ -1,0 +1,20 @@
+{
+  "person_id": "gim-yeongho-1967",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.28.~ 7.31.",
+      "from": "2025-07-28",
+      "to": "2025-07-31",
+      "destination": "호주",
+      "funded_by": "외교부",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

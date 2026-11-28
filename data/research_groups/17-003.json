@@ -1,0 +1,93 @@
+{
+  "id": "17-003",
+  "assembly": 17,
+  "name": "교육에서희망을찾는국회의원모임",
+  "field": "교육",
+  "purpose": "한국의 교육개혁에 관한 연구를 통해 법제도적 개혁정책을 수립하고 관련 입법을 추진하며 이를 통해 국가발전의 기초를 확보하는데 기여함을 목적으로 함.",
+  "members": [
+    {
+      "name": "이미경",
+      "party_name": "통합민주당",
+      "person_id": "i-migyeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "유기홍",
+      "party_name": "통합민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강혜숙",
+      "party_name": "통합민주당",
+      "person_id": "gang-hyesuk-1947",
+      "role": "member"
+    },
+    {
+      "name": "김석준",
+      "party_name": "한나라당",
+      "person_id": "gim-seokjun-1952",
+      "role": "member"
+    },
+    {
+      "name": "박찬석",
+      "party_name": "통합민주당",
+      "person_id": "bak-chanseok-1940",
+      "role": "member"
+    },
+    {
+      "name": "백원우",
+      "party_name": "통합민주당",
+      "person_id": "baek-wonu-1966",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "통합민주당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "이경숙",
+      "party_name": "통합민주당",
+      "person_id": "i-gyeongsuk-1953",
+      "role": "member"
+    },
+    {
+      "name": "이계안",
+      "party_name": "통합민주당",
+      "person_id": "i-gyean-1952",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "한나라당",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "정봉주",
+      "party_name": "통합민주당",
+      "person_id": "jeong-bongju-1960",
+      "role": "member"
+    },
+    {
+      "name": "최순영",
+      "party_name": "민주노동당",
+      "person_id": "choe-sunyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "통합민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 통합민주당 10, 한나라당 2, 민주노동당 1"
+}

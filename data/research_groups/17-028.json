@@ -1,0 +1,99 @@
+{
+  "id": "17-028",
+  "assembly": 17,
+  "name": "국회정치커뮤니케이션연구회",
+  "field": "정치/행정",
+  "purpose": "정치 커뮤니케이션의 폭 넓은 연구 및 입법과정에서의 심도있는 적용을 통하여 국가정책을 올바르게 수행해 나가는데 기여함.",
+  "members": [
+    {
+      "name": "김재홍",
+      "party_name": "통합민주당",
+      "person_id": "gim-jaehong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김충환",
+      "party_name": "한나라당",
+      "person_id": "gim-chunghwan-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "권영길",
+      "party_name": "민주노동당",
+      "person_id": "gwon-yeonggil-1941",
+      "role": "member"
+    },
+    {
+      "name": "김원웅",
+      "party_name": "통합민주당",
+      "person_id": "gim-wonung-1944",
+      "role": "member"
+    },
+    {
+      "name": "박찬석",
+      "party_name": "통합민주당",
+      "person_id": "bak-chanseok-1940",
+      "role": "member"
+    },
+    {
+      "name": "서재관",
+      "party_name": "통합민주당",
+      "person_id": "seo-jaegwan-1946",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "통합민주당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "통합민주당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "유시민",
+      "party_name": "무소속",
+      "person_id": "yu-simin-1959",
+      "role": "member"
+    },
+    {
+      "name": "이목희",
+      "party_name": "통합민주당",
+      "person_id": "i-mokhui-1953",
+      "role": "member"
+    },
+    {
+      "name": "장영달",
+      "party_name": "통합민주당",
+      "person_id": "jang-yeongdal-1948",
+      "role": "member"
+    },
+    {
+      "name": "조성래",
+      "party_name": "통합민주당",
+      "person_id": "jo-seongrae-1941",
+      "role": "member"
+    },
+    {
+      "name": "최규식",
+      "party_name": "통합민주당",
+      "person_id": "choe-gyusik-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 통합민주당 10, 무소속 2, 민주노동당 1, 한나라당 1"
+}

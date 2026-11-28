@@ -1,0 +1,75 @@
+{
+  "id": "16-003",
+  "assembly": 16,
+  "name": "21세기문화정책연구회",
+  "field": "교육/문화",
+  "purpose": "국민의 문화적 삶의 질 제고와 21세기 선진 문화국가로의 진입을 위한 문화발전 정책의 대안을 제시하며,통일에 대비한 남북한 문화 교류와 통합 전략의 모색을 통해 국민의 문화복지 증진과 민족문화발전에 기여함을 목적으로함.",
+  "members": [
+    {
+      "name": "박창달",
+      "party_name": "한나라당",
+      "person_id": "bak-changdal-1946",
+      "role": "member"
+    },
+    {
+      "name": "안대륜",
+      "party_name": "자유민주연합",
+      "person_id": "an-daeryun-1940",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "한나라당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이훈평",
+      "party_name": "새천년민주당",
+      "person_id": "i-hunpyeong-1943",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "국민통합21",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "정형근",
+      "party_name": "한나라당",
+      "person_id": "jeong-hyeonggeun-1945",
+      "role": "member"
+    },
+    {
+      "name": "최연희",
+      "party_name": "한나라당",
+      "person_id": "choe-yeonhui-1944",
+      "role": "member"
+    },
+    {
+      "name": "최영희",
+      "party_name": "새천년민주당",
+      "person_id": "choe-yeonghui-1939",
+      "role": "member"
+    },
+    {
+      "name": "현경대",
+      "party_name": "한나라당",
+      "person_id": "hyeon-gyeongdae-1939",
+      "role": "member"
+    },
+    {
+      "name": "황우여",
+      "party_name": "한나라당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 한나라당 6, 새천년민주당 2, 국민통합21 1, 자유민주연합 1"
+}

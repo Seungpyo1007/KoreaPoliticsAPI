@@ -1,0 +1,52 @@
+{
+  "person_id": "i-haemin-1973",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "일본 사도광산 유네스코 세계문화유산 등재 관련 현지 조사 및 방문",
+      "schedule": "2024.8.15.~8.17.",
+      "from": "2024-08-15",
+      "to": "2024-08-17",
+      "destination": "목적지",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "김준형",
+        "정혜경",
+        "임미애",
+        "이재강"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "「동아시아 4자 포럼」참석",
+      "schedule": "2025.11.11.~11.14.(의원별 상이)",
+      "from": "2025-11-11",
+      "to": "2025-11-14",
+      "destination": "일본",
+      "funded_by": "Union of Concerned Scientists",
+      "report": false,
+      "with": [
+        "이재강"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한-중 협력방안 모색",
+      "schedule": "2026.2.5.~2.8.",
+      "from": "2026-02-05",
+      "to": "2026-02-08",
+      "destination": "중국",
+      "funded_by": "사단법인 외교광장",
+      "report": false,
+      "with": [
+        "김준형"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

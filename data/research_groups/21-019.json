@@ -1,0 +1,75 @@
+{
+  "id": "21-019",
+  "assembly": 21,
+  "name": "국회 문화유산회복포럼",
+  "field": "사회·문화",
+  "purpose": "문화유산의 회복을 통해 올바른 역사의식을 함양하며 문화자산의 가치를 발굴하고 한국의 문화경쟁력을 강화하여, 국제사회와 함께 피탈 국가와 연대함으로써 공공외교의 영역을 확장하고 문화유산 관련 국내법과 제도를 정비하여 문화강국으로서의 대한민국의 기반을 마련하고 국제사회 문화영역에서 한국의 역할을 모색하고자 함.",
+  "members": [
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "representative"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "국민의힘",
+      "person_id": "yun-yeongseok-1964",
+      "role": "representative"
+    },
+    {
+      "name": "박영순",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yeongsun-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강준현",
+      "party_name": "더불어민주당",
+      "person_id": "gang-junhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김형동",
+      "party_name": "국민의힘",
+      "person_id": "gim-hyeongdong-1975",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "member"
+    },
+    {
+      "name": "이명수",
+      "party_name": "국민의힘",
+      "person_id": "i-myeongsu-1955",
+      "role": "member"
+    },
+    {
+      "name": "전재수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-jaesu-1971",
+      "role": "member"
+    },
+    {
+      "name": "조명희",
+      "party_name": "국민의힘",
+      "person_id": "jo-myeonghui-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 국민의힘 4"
+}

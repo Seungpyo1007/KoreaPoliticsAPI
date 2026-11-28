@@ -1,0 +1,35 @@
+{
+  "person_id": "jeong-utaek-1953",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한국.베트남 수교 30주년 기념 CICON Hanoi2022 참석",
+      "schedule": "2022.12.20.~12.23.",
+      "from": "2022-12-20",
+      "to": "2022-12-23",
+      "destination": "베트남",
+      "funded_by": "코리아씨이오서밋",
+      "report": true
+    },
+    {
+      "assembly": 21,
+      "purpose": "상호교류 및 주요현안 논의 등을 통하여 정치,경제,사회, 문화 드으 여러분야에 있어 양국 간의 이해증진과 협력 강화",
+      "schedule": "2022.12.28.~12.31.",
+      "from": "2022-12-28",
+      "to": "2022-12-31",
+      "destination": "대만",
+      "funded_by": "대만 외교부",
+      "report": false,
+      "with": [
+        "조경태",
+        "이달곤",
+        "이원욱"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

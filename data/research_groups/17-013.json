@@ -1,0 +1,99 @@
+{
+  "id": "17-013",
+  "assembly": 17,
+  "name": "국회디지털포럼",
+  "field": "과학기술",
+  "purpose": "디지털산업을 육성하고 올바른 디지털문화를 정립하기 위한 법제도적인 개선방안 및 정책대안을 마련하고자 함.",
+  "members": [
+    {
+      "name": "서상기",
+      "party_name": "한나라당",
+      "person_id": "seo-sanggi-1946",
+      "role": "representative"
+    },
+    {
+      "name": "유기준",
+      "party_name": "무소속",
+      "person_id": "yu-gijun-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김형오",
+      "party_name": "한나라당",
+      "person_id": "gim-hyeongo-1947",
+      "role": "member"
+    },
+    {
+      "name": "박종근",
+      "party_name": "친박연대",
+      "person_id": "bak-jonggeun-1937",
+      "role": "member"
+    },
+    {
+      "name": "안경률",
+      "party_name": "한나라당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "member"
+    },
+    {
+      "name": "안택수",
+      "party_name": "한나라당",
+      "person_id": "an-taeksu-1943",
+      "role": "member"
+    },
+    {
+      "name": "유인태",
+      "party_name": "통합민주당",
+      "person_id": "yu-intae-1948",
+      "role": "member"
+    },
+    {
+      "name": "이명규",
+      "party_name": "한나라당",
+      "person_id": "i-myeonggyu-1956",
+      "role": "member"
+    },
+    {
+      "name": "이상득",
+      "party_name": "한나라당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "이상배",
+      "party_name": "한나라당",
+      "person_id": "i-sangbae-1939",
+      "role": "member"
+    },
+    {
+      "name": "이해봉",
+      "party_name": "무소속",
+      "person_id": "i-haebong-1942",
+      "role": "member"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "한나라당",
+      "person_id": "jang-yunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "최재천",
+      "party_name": "통합민주당",
+      "person_id": "choe-jaecheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "홍창선",
+      "party_name": "통합민주당",
+      "person_id": "hong-changseon-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 한나라당 8, 통합민주당 3, 무소속 2, 친박연대 1"
+}

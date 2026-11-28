@@ -1,0 +1,93 @@
+{
+  "id": "18-059",
+  "assembly": 18,
+  "name": "한국외교와동북아평화연구회",
+  "field": "통일·외교·안보",
+  "purpose": "급변하는 세계질서와 동북아 국제관계 및 남북관계에 대한 국회차원의 능동적 정책개발 및 합리적 대안제시를 위한 연구활동을 통하여 한국외교의 비전을 제시하고 통일 환경조성과 동북아시아 평화체제 구축에 기여하기 위함.",
+  "members": [
+    {
+      "name": "송민순",
+      "party_name": "민주통합당",
+      "person_id": "song-minsun-1948",
+      "role": "representative"
+    },
+    {
+      "name": "유선호",
+      "party_name": "민주통합당",
+      "person_id": "yu-seonho-1953",
+      "role": "representative"
+    },
+    {
+      "name": "전혜숙",
+      "party_name": "민주통합당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영길",
+      "party_name": "통합진보당",
+      "person_id": "gwon-yeonggil-1941",
+      "role": "member"
+    },
+    {
+      "name": "김선동",
+      "party_name": "통합진보당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김진애",
+      "party_name": "민주통합당",
+      "person_id": "gim-jinae-1953",
+      "role": "member"
+    },
+    {
+      "name": "문학진",
+      "party_name": "민주통합당",
+      "person_id": "mun-hakjin-1954",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "민주통합당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "서종표",
+      "party_name": "민주통합당",
+      "person_id": "seo-jongpyo-1945",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "민주통합당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "이찬열",
+      "party_name": "민주통합당",
+      "person_id": "i-chanyeol-1959",
+      "role": "member"
+    },
+    {
+      "name": "최종원",
+      "party_name": "민주통합당",
+      "person_id": "choe-jongwon-1950",
+      "role": "member"
+    },
+    {
+      "name": "황진하",
+      "party_name": "새누리당",
+      "person_id": "hwang-jinha-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 민주통합당 10, 통합진보당 2, 새누리당 1"
+}

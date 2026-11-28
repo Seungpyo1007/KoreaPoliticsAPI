@@ -1,0 +1,24 @@
+{
+  "person_id": "i-chaeik-1955",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "한국방송통신대학교",
+      "position": "운영위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-09-30"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)민주화추진협의회",
+      "position": "부회장",
+      "decision": "겸직 가능",
+      "published_on": "2022-07-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

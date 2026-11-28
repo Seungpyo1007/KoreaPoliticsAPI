@@ -1,0 +1,141 @@
+{
+  "id": "21-035",
+  "assembly": 21,
+  "name": "국회한반도평화포럼",
+  "field": "정치·행정",
+  "purpose": "6·15, 10·4, 4·27, ·9·19 남북정상 합의의 정신을 기리고 발전적으로 계승하며, 평화지향적이고 미래지향적인 남북관계 비전 제시와 한반도 평화체제 구축 과정에서의 우리 정부의 적극적이고 능동적인 역할 및 자주적인 접근을 제안함과 아울러 한반도 평화와 공존 번영, 남북협력의 길을 모색하고 남북관계 진전의 새로운 터닝포인트를 마련함을 목적으로 함",
+  "members": [
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "representative"
+    },
+    {
+      "name": "김한정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hanjeong-1963",
+      "role": "representative"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "더불어민주당",
+      "person_id": "yun-geonyeong-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강은미",
+      "party_name": "정의당",
+      "person_id": "gang-eunmi-1970",
+      "role": "member"
+    },
+    {
+      "name": "김민철",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mincheol-1967",
+      "role": "member"
+    },
+    {
+      "name": "김병주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeongju-1962",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "김주영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-juyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "김홍걸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-honggeol-1963",
+      "role": "member"
+    },
+    {
+      "name": "문정복",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jeongbok-1967",
+      "role": "member"
+    },
+    {
+      "name": "문진석",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jinseok-1962",
+      "role": "member"
+    },
+    {
+      "name": "박용진",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yongjin-1971",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "member"
+    },
+    {
+      "name": "오기형",
+      "party_name": "더불어민주당",
+      "person_id": "o-gihyeong-1966",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤영찬",
+      "party_name": "더불어민주당",
+      "person_id": "yun-yeongchan-1964",
+      "role": "member"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "member"
+    },
+    {
+      "name": "홍기원",
+      "party_name": "더불어민주당",
+      "person_id": "hong-giwon-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 21명 : 더불어민주당 20, 정의당 1"
+}

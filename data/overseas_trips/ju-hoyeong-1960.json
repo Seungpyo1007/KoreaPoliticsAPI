@@ -1,0 +1,24 @@
+{
+  "person_id": "ju-hoyeong-1960",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "제34차 한일포럼 참석",
+      "schedule": "2026. 7. 29.~ 7. 31.(의원별 상이)",
+      "from": "2026-07-29",
+      "to": "2026-07-31",
+      "destination": "일본",
+      "funded_by": "한국국제교류재단, 일본국제교류센터",
+      "report": true,
+      "with": [
+        "김영배",
+        "강경숙"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

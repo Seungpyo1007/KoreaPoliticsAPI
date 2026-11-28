@@ -1,0 +1,105 @@
+{
+  "id": "17-056",
+  "assembly": 17,
+  "name": "지속가능발전을위한환경정책연구회",
+  "field": "환경/에너지",
+  "purpose": "환경과 개발의 상호공존을 위한 입법적, 정책적 대응방안을 모색하고 환경친화적이고 지속가능한 국가의 발전을 도모하기 위한 국가정책의 비젼 제시를 목적으로 함.",
+  "members": [
+    {
+      "name": "이경재",
+      "party_name": "무소속",
+      "person_id": "i-gyeongjae-1941",
+      "role": "representative"
+    },
+    {
+      "name": "제종길",
+      "party_name": "통합민주당",
+      "person_id": "je-jonggil-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고희선",
+      "party_name": "한나라당",
+      "person_id": "go-huiseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "김덕룡",
+      "party_name": "한나라당",
+      "person_id": "gim-deokryong-1941",
+      "role": "member"
+    },
+    {
+      "name": "김형주",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyeongju-1963",
+      "role": "member"
+    },
+    {
+      "name": "박세환",
+      "party_name": "한나라당",
+      "person_id": "bak-sehwan-1957",
+      "role": "member"
+    },
+    {
+      "name": "배일도",
+      "party_name": "한나라당",
+      "person_id": "bae-ildo-1950",
+      "role": "member"
+    },
+    {
+      "name": "신상진",
+      "party_name": "한나라당",
+      "person_id": "sin-sangjin-1956",
+      "role": "member"
+    },
+    {
+      "name": "신중식",
+      "party_name": "통합민주당",
+      "person_id": "sin-jungsik-1940",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "한나라당",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "무소속",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "이종구",
+      "party_name": "한나라당",
+      "person_id": "i-jonggu-1950",
+      "role": "member"
+    },
+    {
+      "name": "정의화",
+      "party_name": "한나라당",
+      "person_id": "jeong-uihwa-1948",
+      "role": "member"
+    },
+    {
+      "name": "정진섭",
+      "party_name": "한나라당",
+      "person_id": "jeong-jinseop-1952",
+      "role": "member"
+    },
+    {
+      "name": "허천",
+      "party_name": "한나라당",
+      "person_id": "heo-cheon-1943",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 한나라당 10, 통합민주당 3, 무소속 2"
+}

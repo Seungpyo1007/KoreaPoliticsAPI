@@ -1,0 +1,75 @@
+{
+  "id": "16-010",
+  "assembly": 16,
+  "name": "국회관광진흥정책포럼",
+  "field": "교육/문화",
+  "purpose": "21세기 국가 전략산업인 관광산업의 발전을 도모하기 위하여 제반 연구, 토론, 현장활동을 수행함으로써 미래지향적인 관광정책의 수립과 바람직한 관광발전방향을 구축하는데 기여하고자 함.",
+  "members": [
+    {
+      "name": "배기선",
+      "party_name": "열린우리당",
+      "person_id": "bae-giseon-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김병호",
+      "party_name": "한나라당",
+      "person_id": "gim-byeongho-1943",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고진부",
+      "party_name": "새천년민주당",
+      "person_id": "go-jinbu-1946",
+      "role": "member"
+    },
+    {
+      "name": "김택기",
+      "party_name": "열린우리당",
+      "person_id": "gim-taekgi-1950",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "새천년민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "송광호",
+      "party_name": "한나라당",
+      "person_id": "song-gwangho-1942",
+      "role": "member"
+    },
+    {
+      "name": "송영길",
+      "party_name": "열린우리당",
+      "person_id": "song-yeonggil-1963",
+      "role": "member"
+    },
+    {
+      "name": "송영진",
+      "party_name": "열린우리당",
+      "person_id": "song-yeongjin-1947",
+      "role": "member"
+    },
+    {
+      "name": "유재규",
+      "party_name": "새천년민주당",
+      "person_id": "yu-jaegyu-1933",
+      "role": "member"
+    },
+    {
+      "name": "최용규",
+      "party_name": "열린우리당",
+      "person_id": "choe-yonggyu-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 열린우리당 5, 새천년민주당 3, 한나라당 2"
+}

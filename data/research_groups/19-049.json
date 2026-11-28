@@ -1,0 +1,99 @@
+{
+  "id": "19-049",
+  "assembly": 19,
+  "name": "생활체육과국민행복",
+  "field": "문화·관광",
+  "purpose": "생활체육 활성화를 통해 국민건강을 지키고 국민화합을 도모하며, 궁극적으로 국민의 삶의 질 향상을 통한 행복공동체 건설을 목표로 정치·경제·사회·문화 등 제반 영역의 정책개발과 실천을 선도함을 목적으로 함.",
+  "members": [
+    {
+      "name": "김장실",
+      "party_name": "새누리당",
+      "person_id": "gim-jangsil-1956",
+      "role": "representative"
+    },
+    {
+      "name": "서상기",
+      "party_name": "새누리당",
+      "person_id": "seo-sanggi-1946",
+      "role": "representative"
+    },
+    {
+      "name": "길정우",
+      "party_name": "새누리당",
+      "person_id": "gil-jeongu-1955",
+      "role": "member"
+    },
+    {
+      "name": "김광림",
+      "party_name": "새누리당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "member"
+    },
+    {
+      "name": "김기선",
+      "party_name": "새누리당",
+      "person_id": "gim-giseon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "새누리당",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "김태원",
+      "party_name": "새누리당",
+      "person_id": "gim-taewon-1951",
+      "role": "member"
+    },
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "member"
+    },
+    {
+      "name": "신학용",
+      "party_name": "국민의당",
+      "person_id": "sin-hakyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "유재중",
+      "party_name": "새누리당",
+      "person_id": "yu-jaejung-1956",
+      "role": "member"
+    },
+    {
+      "name": "이상일",
+      "party_name": "새누리당",
+      "person_id": "i-sangil-1961",
+      "role": "member"
+    },
+    {
+      "name": "이진복",
+      "party_name": "새누리당",
+      "person_id": "i-jinbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이학재",
+      "party_name": "새누리당",
+      "person_id": "i-hakjae-1964",
+      "role": "member"
+    },
+    {
+      "name": "조원진",
+      "party_name": "새누리당",
+      "person_id": "jo-wonjin-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 12, 국민의당 1, 더불어민주당 1"
+}

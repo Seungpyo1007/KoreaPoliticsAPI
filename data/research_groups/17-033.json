@@ -1,0 +1,69 @@
+{
+  "id": "17-033",
+  "assembly": 17,
+  "name": "국회환경경제연구회",
+  "field": "환경/에너지",
+  "purpose": "지속가능한 사회 달성을 위해 필수적인 환경자원, 에너지 문제에 대한 연구활동으로 범 국가적 대응방안을 모색하고 정책개발 및 입법활동을 추진하기 위함.",
+  "members": [
+    {
+      "name": "고진화",
+      "party_name": "한나라당",
+      "person_id": "go-jinhwa-1963",
+      "role": "representative"
+    },
+    {
+      "name": "신학용",
+      "party_name": "통합민주당",
+      "person_id": "sin-hakyong-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강봉균",
+      "party_name": "통합민주당",
+      "person_id": "gang-bonggyun-1943",
+      "role": "member"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "통합민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "한나라당",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "김원웅",
+      "party_name": "통합민주당",
+      "person_id": "gim-wonung-1944",
+      "role": "member"
+    },
+    {
+      "name": "오제세",
+      "party_name": "통합민주당",
+      "person_id": "o-jese-1949",
+      "role": "member"
+    },
+    {
+      "name": "임종석",
+      "party_name": "통합민주당",
+      "person_id": "im-jongseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "통합민주당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 통합민주당 7, 한나라당 2"
+}
