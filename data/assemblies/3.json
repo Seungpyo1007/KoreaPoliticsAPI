@@ -56,9 +56,96 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "자유당",
+      "regions": {
+        "서울": 5,
+        "경기": 16,
+        "강원": 8,
+        "충북": 8,
+        "충남": 17,
+        "전북": 10,
+        "전남": 15,
+        "경북": 17,
+        "경남": 17,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 114
+    },
+    {
+      "party_name": "민주국민당",
+      "regions": {
+        "서울": 3,
+        "경기": 1,
+        "충북": 1,
+        "전북": 2,
+        "전남": 3,
+        "경북": 3,
+        "경남": 2
+      },
+      "proportional": 0,
+      "total": 15
+    },
+    {
+      "party_name": "무소속",
+      "regions": {
+        "서울": 6,
+        "경기": 6,
+        "강원": 3,
+        "충북": 3,
+        "충남": 2,
+        "전북": 10,
+        "전남": 12,
+        "경북": 13,
+        "경남": 11,
+        "제주": 2
+      },
+      "proportional": 0,
+      "total": 68
+    },
+    {
+      "party_name": "대한국민당",
+      "regions": {
+        "서울": 2,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 3
+    },
+    {
+      "party_name": "국민회",
+      "regions": {
+        "강원": 1,
+        "경북": 1,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 3
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 16,
+        "경기": 23,
+        "강원": 12,
+        "충북": 12,
+        "충남": 19,
+        "전북": 22,
+        "전남": 30,
+        "경북": 34,
+        "경남": 32,
+        "제주": 3
+      },
+      "proportional": 0,
+      "total": 203
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

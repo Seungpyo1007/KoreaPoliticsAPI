@@ -92,9 +92,163 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "일민구락부",
+      "regions": {
+        "경기": 1,
+        "충남": 1,
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 3
+    },
+    {
+      "party_name": "여자국민당",
+      "regions": {
+        "전북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "사회당",
+      "regions": {
+        "서울": 1,
+        "경기": 1
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "불교",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "민주국민당",
+      "regions": {
+        "서울": 2,
+        "경기": 3,
+        "충북": 2,
+        "충남": 1,
+        "전북": 3,
+        "전남": 9,
+        "경북": 2,
+        "경남": 2
+      },
+      "proportional": 0,
+      "total": 24
+    },
+    {
+      "party_name": "민족자주연맹",
+      "regions": {
+        "서울": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "무소속",
+      "regions": {
+        "서울": 7,
+        "경기": 19,
+        "강원": 5,
+        "충북": 7,
+        "충남": 11,
+        "전북": 15,
+        "전남": 12,
+        "경북": 22,
+        "경남": 26,
+        "제주": 2
+      },
+      "proportional": 0,
+      "total": 126
+    },
+    {
+      "party_name": "대한청년단",
+      "regions": {
+        "강원": 1,
+        "전남": 3,
+        "경북": 4,
+        "경남": 2
+      },
+      "proportional": 0,
+      "total": 10
+    },
+    {
+      "party_name": "대한부인회",
+      "regions": {
+        "서울": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "대한노동총연맹",
+      "regions": {
+        "서울": 1,
+        "전북": 1,
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 3
+    },
+    {
+      "party_name": "대한국민당",
+      "regions": {
+        "서울": 2,
+        "경기": 6,
+        "강원": 4,
+        "충북": 3,
+        "충남": 3,
+        "전북": 1,
+        "전남": 2,
+        "경북": 3
+      },
+      "proportional": 0,
+      "total": 24
+    },
+    {
+      "party_name": "국민회",
+      "regions": {
+        "서울": 1,
+        "강원": 2,
+        "충남": 3,
+        "전북": 1,
+        "전남": 3,
+        "경북": 1,
+        "경남": 2,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 14
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 16,
+        "경기": 30,
+        "강원": 12,
+        "충북": 12,
+        "충남": 19,
+        "전북": 22,
+        "전남": 30,
+        "경북": 34,
+        "경남": 32,
+        "제주": 3
+      },
+      "proportional": 0,
+      "total": 210
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

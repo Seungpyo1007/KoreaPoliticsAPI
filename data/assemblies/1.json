@@ -68,9 +68,199 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "한국민주당",
+      "regions": {
+        "서울": 4,
+        "경기": 2,
+        "충북": 1,
+        "전북": 4,
+        "전남": 10,
+        "경북": 5,
+        "경남": 3
+      },
+      "proportional": 0,
+      "total": 29
+    },
+    {
+      "party_name": "한국독립당",
+      "regions": {
+        "경기": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "조선민주당",
+      "regions": {
+        "서울": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "조선민족청년단",
+      "regions": {
+        "전북": 2,
+        "전남": 1,
+        "경남": 3
+      },
+      "proportional": 0,
+      "total": 6
+    },
+    {
+      "party_name": "조선공화당",
+      "regions": {
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "전도회",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "부산일오구락부",
+      "regions": {
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "민족통일본부",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "무소속",
+      "regions": {
+        "서울": 2,
+        "경기": 16,
+        "강원": 5,
+        "충북": 8,
+        "충남": 8,
+        "전북": 8,
+        "전남": 9,
+        "경북": 11,
+        "경남": 17,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 85
+    },
+    {
+      "party_name": "대한청년단",
+      "regions": {
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "대한독립촉성농민총연맹",
+      "regions": {
+        "전북": 1,
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "대한독립촉성국민회",
+      "regions": {
+        "서울": 1,
+        "경기": 7,
+        "강원": 6,
+        "충북": 2,
+        "충남": 10,
+        "전북": 6,
+        "전남": 5,
+        "경북": 11,
+        "경남": 6,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 55
+    },
+    {
+      "party_name": "대한노동총연맹",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "대성회",
+      "regions": {
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "대동청년단",
+      "regions": {
+        "서울": 2,
+        "경기": 3,
+        "강원": 1,
+        "충북": 1,
+        "충남": 1,
+        "전북": 1,
+        "전남": 1,
+        "경북": 2
+      },
+      "proportional": 0,
+      "total": 12
+    },
+    {
+      "party_name": "단민당",
+      "regions": {
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "교육협회",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 10,
+        "경기": 29,
+        "강원": 12,
+        "충북": 12,
+        "충남": 19,
+        "전북": 22,
+        "전남": 29,
+        "경북": 33,
+        "경남": 31,
+        "제주": 3
+      },
+      "proportional": 0,
+      "total": 200
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",
