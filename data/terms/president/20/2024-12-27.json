@@ -1,0 +1,16 @@
+{
+  "office": "president/20",
+  "person_id": "choe-sangmok-1963",
+  "party_id": null,
+  "starts_on": "2024-12-27",
+  "ends_on": "2025-03-24",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "경제부총리 겸 기획재정부 장관으로 권한대행"
+}

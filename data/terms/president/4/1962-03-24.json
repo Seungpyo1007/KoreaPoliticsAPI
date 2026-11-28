@@ -1,0 +1,16 @@
+{
+  "office": "president/4",
+  "person_id": "bak-jeonghui-1917",
+  "party_id": null,
+  "starts_on": "1962-03-24",
+  "ends_on": "1963-12-17",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국가재건최고회의 의장으로 권한대행. 한국어 위키백과는 1962년 3월 22일부터 1963년 12월 16일까지로 적음"
+}

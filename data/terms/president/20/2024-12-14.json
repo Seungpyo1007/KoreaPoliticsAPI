@@ -1,0 +1,16 @@
+{
+  "office": "president/20",
+  "person_id": "han-deoksu-1949",
+  "party_id": null,
+  "starts_on": "2024-12-14",
+  "ends_on": "2024-12-27",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리로 권한대행. 탄핵소추로 대통령 직무가 정지된 기간"
+}
