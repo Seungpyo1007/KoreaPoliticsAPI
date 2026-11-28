@@ -1,8 +1,15 @@
 <p align="center">
-  <img src="site/logo.png" width="120" alt="DEMOCRACY 로고">
+  <img src="site/logo.png" width="160" alt="DEMOCRACY 앱 아이콘">
 </p>
 
 <h1 align="center">KoreaPoliticsAPI</h1>
+
+<p align="center">
+  <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/actions/workflows/validate.yml?query=branch%3Adevelop"><img src="https://github.com/Seungpyo1007/KoreaPoliticsAPI/actions/workflows/validate.yml/badge.svg?branch=develop" alt="validate"></a>
+  <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest"><img src="https://img.shields.io/github/v/release/Seungpyo1007/KoreaPoliticsAPI?color=2F5D50" alt="최신 릴리스"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue" alt="코드: MIT"></a>
+  <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-blue" alt="데이터: CC BY 4.0"></a>
+</p>
 
 [DEMOCRACY](https://github.com/Seungpyo1007/DEMOCRACY) 앱을 만들면서 직접 확인한 정치 데이터를 따로
 떼어 놓은 저장소입니다. 누가 언제 국회의원이었고 그때 어느 당이었는지는 국회나 선관위 API에 다 있을
