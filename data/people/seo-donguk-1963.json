@@ -5,6 +5,7 @@
   "external_ids": {
     "nec_huboids": [
       "100111262",
+      "100138285",
       "100147813"
     ]
   },
@@ -40,6 +41,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)울산광역시 남구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제5대 울산광역시의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -53,6 +70,14 @@
     },
     {
       "text": "동국대학교 사회과학대학원 행정학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "동국대학교 사회과학대학원 졸업 (행정학석사)",
       "from": null,
       "to": null,
       "source_urls": [

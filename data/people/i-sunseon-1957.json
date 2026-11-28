@@ -4,6 +4,7 @@
   "birth_year": 1957,
   "external_ids": {
     "nec_huboids": [
+      "100025503",
       "100114148"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "전.인제군기획감사실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현.재단법인인제군장학회이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한림성심대학 정보통신네트워크과 졸업(현 한림성심대학교)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한림성심대학 정보통신네트워크과 2년 재학",
       "from": null,
       "to": null,
       "source_urls": [

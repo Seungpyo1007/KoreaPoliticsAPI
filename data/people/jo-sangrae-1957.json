@@ -4,6 +4,7 @@
   "birth_year": 1957,
   "external_ids": {
     "nec_huboids": [
+      "100153522",
       "100162127"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(현)곡성군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)전라남도의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)곡성도정공장 대표",
       "from": null,
       "to": null,
       "source_urls": [

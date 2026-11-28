@@ -1,0 +1,43 @@
+{
+  "id": "choe-wansik-1955",
+  "name": "최완식",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100025400"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)안의중학교 총동문회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)함양군청 기획감사실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "진주산업대학교 밴처경영학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

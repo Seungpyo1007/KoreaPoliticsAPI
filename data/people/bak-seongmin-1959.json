@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "X3170462",
     "nec_huboids": [
+      "100025042",
       "100115778",
       "100152554"
     ]
@@ -57,6 +58,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "전)울산광역시 중구의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "전)2010.6.2.지방선거 한나라당 중구청장후보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -66,6 +83,14 @@
       "to": null,
       "source_urls": [
         "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=1&electionType=2&electionName=20200415&electionCode=2&cityCode=3100&proportionalRepresentationCode=-1&townCode=-1&sggCityCode=-1&x=0&y=0",
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "울산대학교 정책대학원 공공정책과 졸업(석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
     }

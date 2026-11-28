@@ -4,6 +4,7 @@
   "birth_year": 1945,
   "external_ids": {
     "nec_huboids": [
+      "100025310",
       "10042752",
       "10056535"
     ]
@@ -35,6 +36,14 @@
     },
     {
       "text": "자유민주연합서산.태안지구당부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)민선3·4기 태안군수",
       "from": null,
       "to": null,
       "source_urls": [

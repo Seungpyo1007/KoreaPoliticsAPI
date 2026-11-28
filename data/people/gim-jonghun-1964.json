@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "A935446Z",
     "nec_huboids": [
+      "100025033",
       "100138645"
     ]
   },
@@ -27,6 +28,22 @@
     },
     {
       "text": "(전)20대 대한민국 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "전)울산광역시의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현)친환경무상급식 추진 공동본부장",
       "from": null,
       "to": null,
       "source_urls": [

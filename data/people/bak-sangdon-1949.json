@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "WNQ9029K",
     "nec_huboids": [
+      "100135408",
       "100148331"
     ]
   },
@@ -51,6 +52,22 @@
     },
     {
       "text": "(현)천안시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제17, 18대 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대천시장",
       "from": null,
       "to": null,
       "source_urls": [

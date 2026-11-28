@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "I3B8061W",
     "nec_huboids": [
+      "100025129",
       "100115976",
       "100132428"
     ]
@@ -36,6 +37,22 @@
     },
     {
       "text": "(전)제18대국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "MBC 대표이사 사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "제18대 민주당 국회의원",
       "from": null,
       "to": null,
       "source_urls": [

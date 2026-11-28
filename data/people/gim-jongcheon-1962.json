@@ -1,0 +1,43 @@
+{
+  "id": "gim-jongcheon-1962",
+  "name": "김종천",
+  "birth_year": 1962,
+  "external_ids": {
+    "nec_huboids": [
+      "100120824"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제2대 포천시의회의원(산업건설위원장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제3대 포천시의회 전반기 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한국체육대학교 사회체육대학원 졸업 (체육학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

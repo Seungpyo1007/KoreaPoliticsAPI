@@ -1,0 +1,43 @@
+{
+  "id": "gang-seongho-1966",
+  "name": "강성호",
+  "birth_year": 1966,
+  "external_ids": {
+    "nec_huboids": [
+      "100025547"
+    ]
+  },
+  "career": [
+    {
+      "text": "대구광역시의원(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한나라당 서구청장후보(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "대구대학교 사회학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

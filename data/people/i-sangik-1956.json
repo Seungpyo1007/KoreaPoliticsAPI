@@ -4,6 +4,7 @@
   "birth_year": 1956,
   "external_ids": {
     "nec_huboids": [
+      "100136688",
       "100144980"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(현)백봉정치문화교육연구원 부원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 함평빛그린산단조성특별위원회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 전남도당 부위원장",
       "from": null,
       "to": null,
       "source_urls": [

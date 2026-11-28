@@ -4,6 +4,7 @@
   "birth_year": 1957,
   "external_ids": {
     "nec_huboids": [
+      "100101286",
       "100114834",
       "100131537"
     ]
@@ -32,6 +33,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)부산광역시 행정부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)행정안전부 지방행정국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -45,6 +62,14 @@
     },
     {
       "text": "인하대학교 대학원 행정학과 졸업(행정학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "서울대학교 행정대학원 행정학과 졸업(행정학 석사)",
       "from": null,
       "to": null,
       "source_urls": [

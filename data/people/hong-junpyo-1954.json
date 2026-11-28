@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "NAL4555X",
     "nec_huboids": [
+      "100103094",
       "100115675",
       "100147274"
     ]
@@ -100,6 +101,14 @@
     },
     {
       "text": "(전)한나라당 대표최고위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)15~18대 국회의원",
       "from": null,
       "to": null,
       "source_urls": [

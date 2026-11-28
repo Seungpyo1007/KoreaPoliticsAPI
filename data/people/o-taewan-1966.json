@@ -4,6 +4,7 @@
   "birth_year": 1966,
   "external_ids": {
     "nec_huboids": [
+      "100138274",
       "100147906",
       "100164784"
     ]
@@ -35,6 +36,22 @@
     },
     {
       "text": "(전)경상남도 정책단장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경남도청 정무특보(1급상당)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경상남도 정책단장(2급상당)",
       "from": null,
       "to": null,
       "source_urls": [

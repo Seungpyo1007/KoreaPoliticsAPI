@@ -4,6 +4,7 @@
   "birth_year": 1961,
   "external_ids": {
     "nec_huboids": [
+      "100136692",
       "100143573",
       "100159517"
     ]
@@ -32,11 +33,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)진안군 행정복지국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)진안읍장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "군산실업전문대학 관광과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "군산전문학교(현 서해대학) 관광과  졸업",
       "from": null,
       "to": null,
       "source_urls": [

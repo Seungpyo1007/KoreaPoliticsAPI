@@ -4,6 +4,7 @@
   "birth_year": 1962,
   "external_ids": {
     "nec_huboids": [
+      "100103123",
       "100114644"
     ]
   },
@@ -23,11 +24,27 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)동구청 지역교통과장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "서울대학교 행정대학원 졸업(행정학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "서울대학교 행정대학원졸(행정학 석사)",
       "from": null,
       "to": null,
       "source_urls": [

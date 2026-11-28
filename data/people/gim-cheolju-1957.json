@@ -4,6 +4,7 @@
   "birth_year": 1957,
   "external_ids": {
     "nec_huboids": [
+      "100101728",
       "100114962"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(현)제45대 무안군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 전라남도교육청 비서실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 제 7,8대 전라남도의회의원",
       "from": null,
       "to": null,
       "source_urls": [

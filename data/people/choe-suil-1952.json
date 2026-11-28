@@ -4,6 +4,7 @@
   "birth_year": 1952,
   "external_ids": {
     "nec_huboids": [
+      "100025415",
       "100115791"
     ]
   },
@@ -28,6 +29,14 @@
   "education": [
     {
       "text": "대구공업대학(인테리어디자인전공) 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "대구공업대학교 건축인테리어계열 졸업",
       "from": null,
       "to": null,
       "source_urls": [

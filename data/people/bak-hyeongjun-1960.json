@@ -5,6 +5,7 @@
   "external_ids": {
     "assembly_mona_cd": "OGA6675L",
     "nec_huboids": [
+      "100138228",
       "100149514"
     ]
   },
@@ -35,6 +36,22 @@
     },
     {
       "text": "(현)부산광역시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)17대 국회의원 (부산시 수영구)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)동아대 국제전문대학원 교수",
       "from": null,
       "to": null,
       "source_urls": [

@@ -4,6 +4,7 @@
   "birth_year": 1956,
   "external_ids": {
     "nec_huboids": [
+      "100103224",
       "100114898",
       "100131534"
     ]
@@ -24,6 +25,14 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)가평군청 행정공무원(33년근무)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -37,6 +46,14 @@
     },
     {
       "text": "한림전문대학(현 한림성심대학교) 지방행정과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한림전문대학 (현, 한림성심대학) 지방행정과 졸업",
       "from": null,
       "to": null,
       "source_urls": [

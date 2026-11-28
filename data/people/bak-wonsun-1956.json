@@ -4,6 +4,7 @@
   "birth_year": 1956,
   "external_ids": {
     "nec_huboids": [
+      "100025509",
       "100115591",
       "100131769"
     ]
@@ -40,6 +41,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)아름다운가게상임이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)희망제작소상임이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -53,6 +70,14 @@
     },
     {
       "text": "단국대학교 문리과대학 사학과 졸업(문학사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "단국대학교 사학과 졸업",
       "from": null,
       "to": null,
       "source_urls": [
