@@ -2,6 +2,12 @@
   "person_id": "an-sangsu-1946-2",
   "memberships": [
     {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-06-09",
+      "to": "2000-05-29"
+    },
+    {
       "assembly": 19,
       "committee": "농림축산식품해양수산위원회",
       "from": "2015-06-18",
