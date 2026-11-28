@@ -115,32 +115,32 @@
       <p class="small side-note">이 페이지의 모든 숫자와 기록은 아래와 같은 요청으로 불러온 것입니다. 가입이나 키 없이 브라우저나 <code>curl</code>로 바로 받을 수 있습니다.</p>
     </div>
     <div class="seg" id="types" role="tablist" aria-label="데이터 종류"><span class="seg-pill" aria-hidden="true"></span></div>
-    <div class="api">
-      <form class="ask" id="ask">
-        <label class="micro" for="rid">id</label>
-        <div class="ask-row">
-          <span class="path" id="path-prefix">/v1/terms/</span>
-          <input id="rid" autocomplete="off" spellcheck="false">
-        </div>
-        <p class="micro muted">예시</p>
-        <div class="ex" id="ex"></div>
-        <button class="cta" type="submit">열어 보기</button>
-        <div class="copy-row">
-          <code id="curl"></code>
-          <button type="button" class="ghost" id="copy">복사</button>
-        </div>
-      </form>
-      <div class="sheet" id="sheet" aria-live="polite">
-        <div class="sheet-head">
-          <p class="micro" id="sheet-status">응답</p>
+    <form class="req" id="ask">
+      <div class="req-bar">
+        <span class="verb">GET</span>
+        <span class="path" id="path-prefix">/v1/terms/</span>
+        <input id="rid" autocomplete="off" spellcheck="false" aria-label="레코드 id" placeholder="id">
+      </div>
+      <button class="cta" type="submit">열어 보기</button>
+    </form>
+    <div class="ex-row">
+      <span class="micro muted">예시</span>
+      <div class="ex" id="ex"></div>
+    </div>
+    <div class="sheet" id="sheet" aria-live="polite">
+      <div class="sheet-head">
+        <p class="res-status" id="sheet-status"><i class="res-dot" aria-hidden="true"></i><b>응답</b></p>
+        <div class="sheet-tools">
           <div class="seg seg-sm" id="view" role="tablist" aria-label="보기 방식">
             <span class="seg-pill" aria-hidden="true"></span>
             <button type="button" role="tab" aria-selected="true" data-view="table">항목</button>
             <button type="button" role="tab" aria-selected="false" data-view="json">JSON</button>
           </div>
+          <button type="button" class="ghost" id="copy">curl 복사</button>
         </div>
-        <div id="sheet-body"></div>
       </div>
+      <code class="req-line" id="curl"></code>
+      <div id="sheet-body"></div>
     </div>
   </section>
 

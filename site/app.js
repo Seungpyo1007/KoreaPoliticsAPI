@@ -351,7 +351,7 @@ const viewer = (() => {
 
   function value(v) {
     if (v === null || v === undefined) return '<span class="null">null</span>';
-    if (typeof v === "string") return /^https?:\/\//.test(v) ? `<a href="${esc(v)}" rel="noopener nofollow">${esc(decodeURI(v))}</a>` : esc(v);
+    if (typeof v === "string") return /^https?:\/\//.test(v) ? `<a href="${esc(v)}" title="${esc(decodeURI(v))}" rel="noopener nofollow">${esc(decodeURI(v))}</a>` : esc(v);
     if (typeof v !== "object") return esc(String(v));
     if (Array.isArray(v)) {
       if (!v.length) return '<span class="null">[]</span>';
@@ -371,7 +371,7 @@ const viewer = (() => {
   }
   function render() {
     if (!last) return;
-    if (!last.ok) { bodyEl.innerHTML = `<p class="empty">레코드가 없습니다. id를 확인해 주세요.</p>`; return; }
+    if (!last.ok) { bodyEl.innerHTML = `<p class="empty empty-res">이 주소에는 레코드가 없습니다. id를 확인하거나 위 예시를 눌러 보세요.</p>`; return; }
     const b = last.body;
     bodyEl.innerHTML = mode === "json"
       ? `<pre class="json">${json(b)}</pre>`
@@ -383,9 +383,14 @@ const viewer = (() => {
     const id = rid.value.trim().replace(/^\/|\/$/g, "");
     const path = `/v1/${type}${id ? "/" + id : ""}`;
     curl.textContent = `curl -s ${location.origin}${path}`;
-    status.textContent = "불러오는 중";
+    $$("button", ex).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
+    sheet.dataset.state = "loading";
+    status.innerHTML = '<i class="res-dot" aria-hidden="true"></i><b>…</b><span>불러오는 중</span>';
     try { last = await getJSON(fileOf(path)); } catch { last = { ok: false, status: 0 }; }
-    status.textContent = last.ok ? `200 · ${last.ms} ms · ${fmt(last.bytes)} B` : `${last.status || "연결 안 됨"} · ${path}`;
+    sheet.dataset.state = last.ok ? "ok" : "err";
+    status.innerHTML = last.ok
+      ? `<i class="res-dot" aria-hidden="true"></i><b>200 OK</b><span>${last.ms} ms · ${fmt(last.bytes)} B</span>`
+      : `<i class="res-dot" aria-hidden="true"></i><b>${last.status || "연결 안 됨"}</b><span>${last.status === 404 ? "없는 레코드" : "요청 실패"}</span>`;
     if (last.ok && Array.isArray(last.body?.results) && last.body.results.length > 3) {
       last = { ...last, body: { count: last.body.count, results: [...last.body.results.slice(0, 3), `… ${fmt(last.body.results.length - 3)}개 더`] } };
     }
@@ -398,7 +403,7 @@ const viewer = (() => {
     const btn = e.currentTarget;
     try { await navigator.clipboard.writeText(curl.textContent); btn.textContent = "복사함"; }
     catch { getSelection().selectAllChildren(curl); btn.textContent = "선택함"; }
-    setTimeout(() => (btn.textContent = "복사"), 1600);
+    setTimeout(() => (btn.textContent = "curl 복사"), 1600);
   });
   document.addEventListener("click", (e) => {
     const a = e.target.closest("[data-open]");
