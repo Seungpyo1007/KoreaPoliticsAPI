@@ -1,0 +1,123 @@
+{
+  "id": "16-033",
+  "assembly": 16,
+  "name": "국회통일시대산업정책연구회",
+  "field": "경제/재정",
+  "purpose": "남북간 화해ㆍ협력의 시대에 산업ㆍ에너지 분야의 교류 및 협력촉진 방안과 통일에 대비한 한반도 산업ㆍ에너지 정책을 연구하고 궁극적으로 21세기 한국 산업의 경쟁력 강화를 위한 새로운 산업 및 에너지ㆍ자원정책을국회차원에서 마련하고자 함.",
+  "members": [
+    {
+      "name": "맹형규",
+      "party_name": "한나라당",
+      "person_id": "maeng-hyeonggyu-1946",
+      "role": "representative"
+    },
+    {
+      "name": "김택기",
+      "party_name": "열린우리당",
+      "person_id": "gim-taekgi-1950",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강운태",
+      "party_name": "새천년민주당",
+      "person_id": "gang-untae-1948",
+      "role": "member"
+    },
+    {
+      "name": "권기술",
+      "party_name": "한나라당",
+      "person_id": "gwon-gisul-1938",
+      "role": "member"
+    },
+    {
+      "name": "김경천",
+      "party_name": "새천년민주당",
+      "person_id": "gim-gyeongcheon-1941",
+      "role": "member"
+    },
+    {
+      "name": "김방림",
+      "party_name": "새천년민주당",
+      "person_id": "gim-bangrim-1940",
+      "role": "member"
+    },
+    {
+      "name": "김종하",
+      "party_name": "한나라당",
+      "person_id": "gim-jongha-1934",
+      "role": "member"
+    },
+    {
+      "name": "김태식",
+      "party_name": "새천년민주당",
+      "person_id": "gim-taesik-1939",
+      "role": "member"
+    },
+    {
+      "name": "김황식",
+      "party_name": "무소속",
+      "person_id": "gim-hwangsik-1950",
+      "role": "member"
+    },
+    {
+      "name": "배기운",
+      "party_name": "새천년민주당",
+      "person_id": "bae-giun-1950",
+      "role": "member"
+    },
+    {
+      "name": "오장섭",
+      "party_name": "무소속",
+      "person_id": "o-jangseop-1947",
+      "role": "member"
+    },
+    {
+      "name": "이규택",
+      "party_name": "한나라당",
+      "person_id": "i-gyutaek-1942",
+      "role": "member"
+    },
+    {
+      "name": "이양희",
+      "party_name": "한나라당",
+      "person_id": "i-yanghui-1945",
+      "role": "member"
+    },
+    {
+      "name": "장태완",
+      "party_name": "새천년민주당",
+      "person_id": "jang-taewan-1931",
+      "role": "member"
+    },
+    {
+      "name": "전용원",
+      "party_name": "한나라당",
+      "person_id": "jeon-yongwon-1944",
+      "role": "member"
+    },
+    {
+      "name": "정철기",
+      "party_name": "새천년민주당",
+      "person_id": "jeong-cheolgi-1937",
+      "role": "member"
+    },
+    {
+      "name": "조성준",
+      "party_name": "열린우리당",
+      "person_id": "jo-seongjun-1948",
+      "role": "member"
+    },
+    {
+      "name": "조재환",
+      "party_name": "새천년민주당",
+      "person_id": "jo-jaehwan-1949",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 새천년민주당 8, 한나라당 6, 무소속 2, 열린우리당 2"
+}

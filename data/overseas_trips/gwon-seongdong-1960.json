@@ -1,0 +1,38 @@
+{
+  "person_id": "gwon-seongdong-1960",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "필리핀 신임대통령 취임식 경축 특사",
+      "schedule": "2022.6.28.~7.2.",
+      "from": "2022-06-28",
+      "to": "2022-07-02",
+      "destination": "필리핀",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "김선교",
+        "박형수",
+        "배준영",
+        "서일준",
+        "양금희",
+        "이주환"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "미주이민 120주년 기념행사 참석 및 윤석열 대통령 축전 전달",
+      "schedule": "2023.1.11.~1.17.",
+      "from": "2023-01-11",
+      "to": "2023-01-17",
+      "destination": "미국",
+      "funded_by": "하와이 한인회",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

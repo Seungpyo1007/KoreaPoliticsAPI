@@ -1,0 +1,24 @@
+{
+  "person_id": "i-byeongjin-1964",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한·중 상호 협력강화 및 우호적 관계발전을 위한 주요 의제교환 등",
+      "schedule": "2025. 8.14.~ 8.17.",
+      "from": "2025-08-14",
+      "to": "2025-08-17",
+      "destination": "중국",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "이재강",
+        "추미애"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

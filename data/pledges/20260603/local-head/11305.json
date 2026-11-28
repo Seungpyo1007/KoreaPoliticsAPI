@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11305",
+  "candidate": {
+    "name": "정창수",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeong-changsu-1969",
+    "nec_huboid": "100165736"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11305-01",
+      "title": "신강북선을 강남 직결 (가칭)동부선으로 업그레이드 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11305-02",
+      "title": "강북형 정비사업 신속 추진 지원단 신설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11305-03",
+      "title": "오현적환장 공원화 및 북서울 체육문화센터 복합개발",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11305-04",
+      "title": "북서울 꿈의숲 재조성(리모델링)",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11305-05",
+      "title": "시립 강북어린이병원 중단없는 추진",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1109/001_100165736_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 강북구 당선인 정창수 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

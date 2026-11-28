@@ -2,6 +2,8 @@
   "id": "an-yongdae-1915",
   "name": "안용대",
   "birth_year": 1915,
+  "name_hanja": "安龍大",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NL76279R"
   },
@@ -42,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

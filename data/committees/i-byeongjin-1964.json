@@ -1,0 +1,28 @@
+{
+  "person_id": "i-byeongjin-1964",
+  "memberships": [
+    {
+      "assembly": 22,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2024-06-10",
+      "to": "2026-01-08"
+    },
+    {
+      "assembly": 22,
+      "committee": "2025 아시아태평양경제협력체(APEC) 정상회의 지원 특별위원회",
+      "from": "2025-03-26",
+      "to": "2025-12-31"
+    },
+    {
+      "assembly": 22,
+      "committee": "예산결산특별위원회",
+      "from": "2025-06-27",
+      "to": "2026-01-08"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

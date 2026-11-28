@@ -1,0 +1,99 @@
+{
+  "id": "19-014",
+  "assembly": 19,
+  "name": "국회도시재생선진화포럼",
+  "field": "정치·행정",
+  "purpose": "노후·쇠퇴한 도시에 활력을 불어넣고 경쟁력을 갖춘 도시로 재창조하기 위하여, 친환경적이고 인간중심적인 도시재생의 발전방향을 모색하는 한편, 도시재생에 관한 벌률·제도·정책을 정비하고, 대안을 수립·제시하며, 관련 산업 및 학계와의 연구협력 네트워크를 강화하여 정책의 효율적 추진을 도모한다.",
+  "members": [
+    {
+      "name": "원혜영",
+      "party_name": "더불어민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "진영",
+      "party_name": "더불어민주당",
+      "person_id": "jin-yeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "이노근",
+      "party_name": "새누리당",
+      "person_id": "i-nogeun-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강동원",
+      "party_name": "무소속",
+      "person_id": "gang-dongwon-1953",
+      "role": "member"
+    },
+    {
+      "name": "경대수",
+      "party_name": "새누리당",
+      "person_id": "gyeong-daesu-1958",
+      "role": "member"
+    },
+    {
+      "name": "김종훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jonghun-1952",
+      "role": "member"
+    },
+    {
+      "name": "김태원",
+      "party_name": "새누리당",
+      "person_id": "gim-taewon-1951",
+      "role": "member"
+    },
+    {
+      "name": "김태흠",
+      "party_name": "새누리당",
+      "person_id": "gim-taeheum-1963",
+      "role": "member"
+    },
+    {
+      "name": "김희국",
+      "party_name": "새누리당",
+      "person_id": "gim-huiguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "류성걸",
+      "party_name": "무소속",
+      "person_id": "ryu-seonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "더불어민주당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이장우",
+      "party_name": "새누리당",
+      "person_id": "i-jangu-1965",
+      "role": "member"
+    },
+    {
+      "name": "주영순",
+      "party_name": "새누리당",
+      "person_id": "ju-yeongsun-1946",
+      "role": "member"
+    },
+    {
+      "name": "홍일표",
+      "party_name": "새누리당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 9, 더불어민주당 3, 무소속 2"
+}

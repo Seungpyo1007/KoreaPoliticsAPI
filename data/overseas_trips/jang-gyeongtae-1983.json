@@ -1,0 +1,38 @@
+{
+  "person_id": "jang-gyeongtae-1983",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "2023 한-호 정치차세대 지도자 교류사업",
+      "schedule": "2023.8.5.~8.12.",
+      "from": "2023-08-05",
+      "to": "2023-08-12",
+      "destination": "호주",
+      "funded_by": "한국국제교류재단\n\n호주정치교유연구회",
+      "report": true,
+      "with": [
+        "김예지",
+        "이용",
+        "최혜영"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한국청년의정 의원(국회 및 지방의회)대표단과 베트남 청년의원 간의 친선교류를 통한 한-베 의회외교 우호관계 증진을 도모",
+      "schedule": "2024.11.3~11.4/6.",
+      "from": "2024-11-03",
+      "to": "2024-11-04",
+      "destination": "베트남",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "이준석"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

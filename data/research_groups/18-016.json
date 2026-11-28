@@ -1,0 +1,87 @@
+{
+  "id": "18-016",
+  "assembly": 18,
+  "name": "국회한반도평화포럼",
+  "field": "통일·외교·안보",
+  "purpose": "남북관계의 새로운 해법을 제시한 6·15 공동선언 및 10·4선언 정신을 발전적으로 계승하고, 체계적이고 안정적인 남북관계 발전을 위한 정부의 일관된 정책기조 유지를 촉구하며, 평화적이고 미래지향적인 남북관계의 비전을 제시하고, 한반도 평화체제 구축 과정에서의 우리 정부의 적극적이고 능동적인 역할과 자주적인 접근을 제안함과 아울러 한반도 평화와 번영에 대한 국회의 책임과 역할을 새롭게 정립함으로써 남북한 평화통일의 진전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "박선숙",
+      "party_name": "민주통합당",
+      "person_id": "bak-seonsuk-1960",
+      "role": "representative"
+    },
+    {
+      "name": "백원우",
+      "party_name": "민주통합당",
+      "person_id": "baek-wonu-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동철",
+      "party_name": "민주통합당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "박상천",
+      "party_name": "민주통합당",
+      "person_id": "bak-sangcheon-1938",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "무소속",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "민주통합당",
+      "person_id": "bak-jiwon-1942",
+      "role": "member"
+    },
+    {
+      "name": "신낙균",
+      "party_name": "민주통합당",
+      "person_id": "sin-nakgyun-1941",
+      "role": "member"
+    },
+    {
+      "name": "유성엽",
+      "party_name": "무소속",
+      "person_id": "yu-seongyeop-1960",
+      "role": "member"
+    },
+    {
+      "name": "이정희",
+      "party_name": "통합진보당",
+      "person_id": "i-jeonghui-1969",
+      "role": "member"
+    },
+    {
+      "name": "조영택",
+      "party_name": "무소속",
+      "person_id": "jo-yeongtaek-1951",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "민주통합당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "민주통합당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 무소속 3, 통합진보당 1"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "i-gwanggil-1941",
+  "name": "이광길",
+  "birth_year": 1941,
+  "external_ids": {
+    "nec_huboids": [
+      "10042591"
+    ]
+  },
+  "career": [
+    {
+      "text": "와부새마을금고 이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "경기도의원역임(3,4대)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 법정대학 경제학과 3년 수학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

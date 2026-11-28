@@ -1,0 +1,142 @@
+{
+  "person_id": "choe-yeonggeun-1922",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "내무위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "농림위원회",
+      "from": "1963-12-24",
+      "to": "1964-10-05"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1964-05-22",
+      "to": "1965-02-26"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1964-10-05",
+      "to": "1964-10-19"
+    },
+    {
+      "assembly": 6,
+      "committee": "예산결산특별위원회",
+      "from": "1964-10-05",
+      "to": "1965-11-24"
+    },
+    {
+      "assembly": 6,
+      "committee": "농림위원회",
+      "from": "1964-10-19",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "지리산도벌사건조사특별위원회",
+      "from": "1964-12-07",
+      "to": "1965-02-25"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1965-04-16",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1965-12-22",
+      "to": "1966-02-24"
+    },
+    {
+      "assembly": 6,
+      "committee": "농림위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1966-06-16",
+      "to": "1966-10-14"
+    },
+    {
+      "assembly": 6,
+      "committee": "특정재벌밀수사건진상조사특별위원회",
+      "from": "1966-10-14",
+      "to": "1966-11-22"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1966-10-18",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "지역감정해소특별위원회",
+      "from": "1988-07-06",
+      "to": "1991-02-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1990-07-03",
+      "to": "1991-01-11"
+    },
+    {
+      "assembly": 13,
+      "committee": "대전국제무역산업박람회지원특별위원회",
+      "from": "1990-11-20",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1991-01-11",
+      "to": "1991-04-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1991-04-17",
+      "to": "1991-04-26"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1991-04-26",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "윤리특별위원회",
+      "from": "1991-10-22",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

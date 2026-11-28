@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41450",
+  "candidate": {
+    "name": "이현재",
+    "party_id": "gungminui-him",
+    "person_id": "i-hyeonjae-1949",
+    "nec_huboid": "100163196"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41450-01",
+      "title": "이현재가 시작한 하남 지하철, 5철시대 완성 총력",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41450-02",
+      "title": "2030년 10조 원 투자 유치",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41450-03",
+      "title": "최고의 교육, 2030년 주요대학 합격자 1000명 시대 달성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41450-04",
+      "title": "K-스타월드 및 국가정원 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41450-05",
+      "title": "세대를 아우르는 맞춤형 복지",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4131/001_100163196_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 하남시 당선인 이현재 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

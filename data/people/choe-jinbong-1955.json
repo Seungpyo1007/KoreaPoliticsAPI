@@ -4,6 +4,8 @@
   "birth_year": 1955,
   "external_ids": {
     "nec_huboids": [
+      "100135404",
+      "100146551",
       "100162254"
     ]
   },
@@ -18,6 +20,30 @@
     },
     {
       "text": "(현)부산시 구청장·군수협의회 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)부산시 구청장군수협의회 부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)부산시 중구의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)새마을운동 중구 지회장(8,9대)",
       "from": null,
       "to": null,
       "source_urls": [

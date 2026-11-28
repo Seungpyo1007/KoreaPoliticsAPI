@@ -1,0 +1,75 @@
+{
+  "id": "19-057",
+  "assembly": 19,
+  "name": "아이키우기좋은대한민국만들기와저출산·고령화극복을위한국회의원연구모임",
+  "field": "복지·노동·인권",
+  "purpose": "좋은 보육 환경 조성 및 저출산, 고령화 극복을 위한 입법적·정책적 대응 방안을 모색하고, 제도적 지원 대책과 실질적인 방안을 제시하는 데 그 목적을 둠.",
+  "members": [
+    {
+      "name": "김희정",
+      "party_name": "새누리당",
+      "person_id": "gim-huijeong-1971",
+      "role": "representative"
+    },
+    {
+      "name": "민병주",
+      "party_name": "새누리당",
+      "person_id": "min-byeongju-1959",
+      "role": "representative"
+    },
+    {
+      "name": "양승조",
+      "party_name": "더불어민주당",
+      "person_id": "yang-seungjo-1959",
+      "role": "representative"
+    },
+    {
+      "name": "박수현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-suhyeon-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김관영",
+      "party_name": "국민의당",
+      "person_id": "gim-gwanyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "국민의당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김태환",
+      "party_name": "무소속",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "이군현",
+      "party_name": "새누리당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "무소속",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 3, 새누리당 3, 국민의당 2, 무소속 2"
+}

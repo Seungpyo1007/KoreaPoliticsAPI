@@ -2,9 +2,15 @@
   "id": "heo-seongmu-1963",
   "name": "허성무",
   "birth_year": 1963,
+  "links": {
+    "facebook": "https://web.facebook.com/huhmooo",
+    "youtube": "https://www.youtube.com/@huhmooo/featured",
+    "blog": "https://blog.naver.com/huhmooo2/"
+  },
   "external_ids": {
     "assembly_mona_cd": "HHB5652A",
     "nec_huboids": [
+      "100121971",
       "100151066"
     ]
   },
@@ -24,6 +30,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전) 경상남도 정무부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 노무현대통령비서실 비서관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -34,10 +56,19 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "부산대학교 행정학과졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "i-cheolu-1960",
   "name": "이철우",
   "birth_year": 1960,
+  "name_hanja": "李哲禹",
+  "name_en": "Lee Chul Woo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "ZO74670Y"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

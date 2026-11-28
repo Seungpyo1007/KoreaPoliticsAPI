@@ -1,0 +1,76 @@
+{
+  "person_id": "jeong-dongho-1936",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "농림수산위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-07-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-07",
+      "to": "1989-01-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1989-01-18",
+      "to": "1989-01-31"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1989-02-02",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "농림수산위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1992-07-07",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "체신과학기술위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통신과학기술위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

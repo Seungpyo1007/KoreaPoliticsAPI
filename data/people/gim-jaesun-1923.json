@@ -2,6 +2,9 @@
   "id": "gim-jaesun-1923",
   "name": "김재순",
   "birth_year": 1923,
+  "name_hanja": "金在淳",
+  "name_en": "Kim, Jai-son",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NPZ9074T"
   },
@@ -138,7 +141,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

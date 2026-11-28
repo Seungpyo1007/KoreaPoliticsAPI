@@ -1,0 +1,42 @@
+{
+  "person_id": "jin-seonmi-1967",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "몽골과 교류협력 강화 및 우호친선 관계 증진",
+      "schedule": "2023.8.11.~8.14.",
+      "from": "2023-08-11",
+      "to": "2023-08-14",
+      "destination": "몽골",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "김태년",
+        "김두관",
+        "김회재",
+        "홍성국",
+        "윤상현",
+        "최승재"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.27.~ 7.31.",
+      "from": "2025-07-27",
+      "to": "2025-07-31",
+      "destination": "폴란드",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "박지원",
+        "어기구"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

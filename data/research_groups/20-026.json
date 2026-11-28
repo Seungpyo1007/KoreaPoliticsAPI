@@ -1,0 +1,75 @@
+{
+  "id": "20-026",
+  "assembly": 20,
+  "name": "국회제4차산업혁명포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "대한민국의 미래 후손들을 위한 차세대 먹거리 창출 위해 SW 중심사회 구축, ICBM 활성화, 융합형 인재 양성 위한 교육환경 개선, 국가기초과학과 R&D 혁신 등의 연구를 바탕으로 법과 제도 개선을 목적으로 함.",
+  "members": [
+    {
+      "name": "박경미",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gyeongmi-1965",
+      "role": "representative"
+    },
+    {
+      "name": "송희경",
+      "party_name": "미래통합당",
+      "person_id": "song-huigyeong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "신용현",
+      "party_name": "무소속",
+      "person_id": "sin-yonghyeon-1961",
+      "role": "representative"
+    },
+    {
+      "name": "신보라",
+      "party_name": "미래통합당",
+      "person_id": "sin-bora-1983",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "곽상도",
+      "party_name": "미래통합당",
+      "person_id": "gwak-sangdo-1959",
+      "role": "member"
+    },
+    {
+      "name": "김순례",
+      "party_name": "미래통합당",
+      "person_id": "gim-sunrye-1955",
+      "role": "member"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "미래통합당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "김종석",
+      "party_name": "미래통합당",
+      "person_id": "gim-jongseok-1955",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "미래통합당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 7, 더불어민주당 2, 무소속 1"
+}

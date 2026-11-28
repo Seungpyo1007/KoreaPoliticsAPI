@@ -2,6 +2,9 @@
   "id": "gim-seonggi-1935",
   "name": "김성기",
   "birth_year": 1935,
+  "name_hanja": "金聖基",
+  "name_en": "Kim, Sung-ky",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "47H78157"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -4,6 +4,9 @@
   "birth_year": 1957,
   "external_ids": {
     "nec_huboids": [
+      "100025476",
+      "100114740",
+      "100138894",
       "100162794"
     ]
   },
@@ -23,11 +26,59 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)행정안전부 상훈담당관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)서산시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)서산시 부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "숭실대학교 대학원 IT 정책경영학과 졸업 (공학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "숭실대학교 대학원 IT정책경영학과 졸업(공학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "숭실대학교 대학원 IT 정책 경영학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "숭실대학교대학원 IT정책경영학과 공학박사",
       "from": null,
       "to": null,
       "source_urls": [

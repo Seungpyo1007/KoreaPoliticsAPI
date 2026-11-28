@@ -4,6 +4,7 @@
   "birth_year": 1970,
   "external_ids": {
     "nec_huboids": [
+      "100144912",
       "100163194"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(현)강동구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)윤석열 대통령후보 선대본 여성본부 대변인단장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)국민의힘 강동갑 당협위원장",
       "from": null,
       "to": null,
       "source_urls": [

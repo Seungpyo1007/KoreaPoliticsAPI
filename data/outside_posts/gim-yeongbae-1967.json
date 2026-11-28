@@ -1,0 +1,87 @@
+{
+  "person_id": "gim-yeongbae-1967",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "사람사는세상 노무현재단",
+      "position": "상임 운영위원",
+      "decision": "겸직 가능",
+      "published_on": "2022-03-31"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)민주주의4.0연구원",
+      "position": "감사",
+      "decision": "겸직 가능",
+      "published_on": "2022-07-19"
+    },
+    {
+      "assembly": 21,
+      "organization": "사단법인 한중의원연맹",
+      "position": "이사(부회장)",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2023-05-15"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)민주주의4.0연구원",
+      "position": "감사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)선우재",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)한중의원연맹",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(재)사람사는세상 노무현재단",
+      "position": "상임운영위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "국회지역균형발전포럼",
+      "position": "상임공동대표",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "고려인/한인 이주160주년 기념사업 추진위원회",
+      "position": "공동추진위원장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-12-03"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)세계한인총연합회",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-12-12"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)한일친선협회중앙회",
+      "position": "부회장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-12-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

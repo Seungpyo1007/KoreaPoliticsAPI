@@ -1,0 +1,100 @@
+{
+  "person_id": "bak-gyedong-1952",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "문화공보위원회",
+      "from": "1992-10-02",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1993-03-06",
+      "to": "1993-09-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1993-09-02",
+      "to": "1993-09-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1993-09-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1993-11-11",
+      "to": "1993-12-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "여성특별위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김영란)임명동의에관한인사청문특별위원회",
+      "from": "2004-07-30",
+      "to": "2004-08-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "중국의고구려사왜곡대책특별위원회",
+      "from": "2004-12-14",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "헌법재판소재판관(조대현)선출에관한인사청문특위",
+      "from": "2005-06-28",
+      "to": "2005-07-06"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2007-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정보위원회",
+      "from": "2007-09-07",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

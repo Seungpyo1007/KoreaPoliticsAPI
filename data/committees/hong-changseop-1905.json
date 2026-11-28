@@ -1,0 +1,112 @@
+{
+  "person_id": "hong-changseop-1905",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "상공위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "농림위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1953-02-06",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 3,
+      "committee": "농림위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "농림위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "농림위원회",
+      "from": "1956-02-25",
+      "to": null
+    },
+    {
+      "assembly": 3,
+      "committee": "농림위원회",
+      "from": "1957-09-06",
+      "to": null
+    },
+    {
+      "assembly": 8,
+      "committee": "건설위원회",
+      "from": "1971-07-28",
+      "to": "1972-07-27"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1972-07-27",
+      "to": "1972-07-31"
+    },
+    {
+      "assembly": 8,
+      "committee": "건설위원회",
+      "from": "1972-07-31",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1976-10-16",
+      "to": "1976-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-06-24",
+      "to": "1977-07-06"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

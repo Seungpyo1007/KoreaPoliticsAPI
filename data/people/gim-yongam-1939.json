@@ -1,0 +1,43 @@
+{
+  "id": "gim-yongam-1939",
+  "name": "김용암",
+  "birth_year": 1939,
+  "external_ids": {
+    "nec_huboids": [
+      "10042522"
+    ]
+  },
+  "career": [
+    {
+      "text": "영양엽연초생산조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "새마을운동중앙협의회영양군지회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경기초급대학상과2년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

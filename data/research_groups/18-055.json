@@ -1,0 +1,123 @@
+{
+  "id": "18-055",
+  "assembly": 18,
+  "name": "지역균형발전연구모임",
+  "field": "정치·행정",
+  "purpose": "지역균형발전을 촉진할 수 있는 제도, 정책의 연구와 지방분권을 위한 행정분권, 재정분권, 자치계층구조의 조정 등에 대한 방안, 국내외 사례에 대한 비교연구를 통해 정책대안을 제시하고자 함",
+  "members": [
+    {
+      "name": "권경석",
+      "party_name": "새누리당",
+      "person_id": "gwon-gyeongseok-1946",
+      "role": "representative"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "민주통합당",
+      "person_id": "i-nakyeon-1952",
+      "role": "representative"
+    },
+    {
+      "name": "이상민",
+      "party_name": "민주통합당",
+      "person_id": "i-sangmin-1958",
+      "role": "representative"
+    },
+    {
+      "name": "권성동",
+      "party_name": "새누리당",
+      "person_id": "gwon-seongdong-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "새누리당",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "무소속",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "김정권",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonggwon-1960",
+      "role": "member"
+    },
+    {
+      "name": "김호연",
+      "party_name": "새누리당",
+      "person_id": "gim-hoyeon-1955",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "새누리당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "심대평",
+      "party_name": "자유선진당",
+      "person_id": "sim-daepyeong-1941",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "새누리당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "민주통합당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "윤영",
+      "party_name": "새누리당",
+      "person_id": "yun-yeong-1955",
+      "role": "member"
+    },
+    {
+      "name": "이강래",
+      "party_name": "민주통합당",
+      "person_id": "i-gangrae-1953",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "새누리당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "정의화",
+      "party_name": "새누리당",
+      "person_id": "jeong-uihwa-1948",
+      "role": "member"
+    },
+    {
+      "name": "조진래",
+      "party_name": "새누리당",
+      "person_id": "jo-jinrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "한기호",
+      "party_name": "새누리당",
+      "person_id": "han-giho-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 새누리당 12, 민주통합당 4, 무소속 1, 자유선진당 1"
+}

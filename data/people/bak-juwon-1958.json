@@ -1,0 +1,43 @@
+{
+  "id": "bak-juwon-1958",
+  "name": "박주원",
+  "birth_year": 1958,
+  "external_ids": {
+    "nec_huboids": [
+      "10056210"
+    ]
+  },
+  "career": [
+    {
+      "text": "고려대학교 법과대학 강사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "연세대학교 법무대학원 겸임교수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 대학원 박사과정 법학과 졸업 (법학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

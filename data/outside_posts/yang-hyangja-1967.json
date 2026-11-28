@@ -1,0 +1,24 @@
+{
+  "person_id": "yang-hyangja-1967",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "광주전남6월항쟁",
+      "position": "고문",
+      "decision": "겸직 가능",
+      "published_on": "2021-11-12"
+    },
+    {
+      "assembly": 21,
+      "organization": "대한전자공학회",
+      "position": "협동부회장",
+      "decision": "겸직 가능",
+      "published_on": "2021-11-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

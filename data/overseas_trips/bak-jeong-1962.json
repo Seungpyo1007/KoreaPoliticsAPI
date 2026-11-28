@@ -1,0 +1,37 @@
+{
+  "person_id": "bak-jeong-1962",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 8.24~ 8.27.",
+      "from": "2025-08-24",
+      "to": "2025-08-27",
+      "destination": "중국",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "김태년"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "감숙성 란저우시 인민정부 한·중 교류 증진",
+      "schedule": "2026. 4. 20. ~ 4. 22.",
+      "from": "2026-04-20",
+      "to": "2026-04-22",
+      "destination": "중국 감숙성 란저우시",
+      "funded_by": "중국 감숙성 란저우시",
+      "report": false,
+      "with": [
+        "김윤",
+        "소병훈"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

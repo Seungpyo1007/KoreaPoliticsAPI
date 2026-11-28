@@ -1,0 +1,124 @@
+{
+  "person_id": "yu-ilho-1955",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "보건복지가족위원회",
+      "from": "2008-08-26",
+      "to": "2009-08-24"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2009-08-24",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "세계박람회지원특별위원회",
+      "from": "2010-02-17",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2010-06-08",
+      "to": "2011-11-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "윤리특별위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "연금제도개선특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-12-31"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2011-05-23",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "기후변화대응·녹색성장특별위원회",
+      "from": "2011-07-18",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "외교통상통일위원회",
+      "from": "2011-11-01",
+      "to": "2011-11-04"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2011-11-04",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2011-12-31",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "장애인에 대한 성폭력 등 인권침해 방지대책특별위원회",
+      "from": "2012-03-26",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산·재정개혁 특별위원회",
+      "from": "2013-04-08",
+      "to": "2013-09-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2014-06-24",
+      "to": "2015-03-06"
+    },
+    {
+      "assembly": 19,
+      "committee": "대법관(박상옥) 임명동의에 관한 인사청문특별위원회",
+      "from": "2015-01-30",
+      "to": "2015-02-26"
+    },
+    {
+      "assembly": 19,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2015-03-06",
+      "to": "2015-07-27"
+    },
+    {
+      "assembly": 19,
+      "committee": "산업통상자원위원회",
+      "from": "2015-07-27",
+      "to": "2015-07-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2015-07-30",
+      "to": "2016-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

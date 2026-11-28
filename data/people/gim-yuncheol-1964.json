@@ -4,6 +4,7 @@
   "birth_year": 1964,
   "external_ids": {
     "nec_huboids": [
+      "100142478",
       "100161711"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전) 8,11대 경남도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)8,11대 경남도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)국민의힘경남도당 부위원장",
       "from": null,
       "to": null,
       "source_urls": [

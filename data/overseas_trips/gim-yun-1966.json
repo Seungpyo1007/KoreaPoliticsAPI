@@ -1,0 +1,63 @@
+{
+  "person_id": "gim-yun-1966",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한국-우즈베키스탄 보건의료 협력 강화",
+      "schedule": "2025. 8. 6.~ 8. 9.",
+      "from": "2025-08-06",
+      "to": "2025-08-09",
+      "destination": "우즈베키스탄",
+      "funded_by": "(사)국회국제보건의료포럼",
+      "report": false,
+      "with": [
+        "이수진"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "감숙성 란저우시 인민정부 한·중 교류 증진",
+      "schedule": "2026. 4. 20. ~ 4. 22.",
+      "from": "2026-04-20",
+      "to": "2026-04-22",
+      "destination": "중국 감숙성 란저우시",
+      "funded_by": "중국 감숙성 란저우시",
+      "report": false,
+      "with": [
+        "박정",
+        "소병훈"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "일본 도쿄 지역의료 헤외시찰",
+      "schedule": "2026. 5. 21. ~ 5. 22.",
+      "from": "2026-05-21",
+      "to": "2026-05-22",
+      "destination": "일본 도쿄",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "AI시대에 맞춰 로봇, 자율주행 사업 등 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026. 6. 16. ~ 6. 19.",
+      "from": "2026-06-16",
+      "to": "2026-06-19",
+      "destination": "중국",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "박민규",
+        "안태준",
+        "이연희",
+        "전진숙"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28200",
+  "candidate": {
+    "name": "이병래",
+    "party_id": "deobureo-minjudang",
+    "person_id": "i-byeongrae-1962",
+    "nec_huboid": "100154310"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28200-01",
+      "title": "미래를 여는 혁신경제도시 남동",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28200-02",
+      "title": "구민이 주인인 ‘참여자치도시’ 남동",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28200-03",
+      "title": "누구도 소외되지 않는 ‘기본사회도시’ 남동",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28200-04",
+      "title": "배우고 즐기며 성장하는 ‘미래활력도시’ 남동",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28200-05",
+      "title": "내 삶이 중심이 되는 ‘지속가능도시’ 남동",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2805/001_100154310_20260515_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 남동구 당선인 이병래 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

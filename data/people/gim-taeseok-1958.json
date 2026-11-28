@@ -4,6 +4,7 @@
   "birth_year": 1958,
   "external_ids": {
     "nec_huboids": [
+      "100122357",
       "100154670"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)여성가족부차관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)한국청소년활동진흥원 이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "미국 위스콘신주립대학교 공공정책·행정석사졸업(1990.9~1992.5)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "위스컨신주립대학교 공공정책·행정 석사 졸업(1990.9~1992.5)",
       "from": null,
       "to": null,
       "source_urls": [

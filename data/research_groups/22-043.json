@@ -1,0 +1,99 @@
+{
+  "id": "22-043",
+  "assembly": 22,
+  "name": "대전환시대 성장포럼",
+  "field": "경제·산업",
+  "purpose": "세계 경제질서와 공급망 재편과 기술·산업 전환 및 탄소중립시대를 맞아 미래성장전력을 연구하고 국가정책 수립 및 입법 활동을 능동적으로 함",
+  "members": [
+    {
+      "name": "박찬대",
+      "party_name": "더불어민주당",
+      "person_id": "bak-chandae-1967",
+      "role": "representative"
+    },
+    {
+      "name": "정진욱",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-jinuk-1964",
+      "role": "representative"
+    },
+    {
+      "name": "박희승",
+      "party_name": "더불어민주당",
+      "person_id": "bak-huiseung-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "곽상언",
+      "party_name": "더불어민주당",
+      "person_id": "gwak-sangeon-1971",
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "조국혁신당",
+      "person_id": "gim-jaewon-1975",
+      "role": "member"
+    },
+    {
+      "name": "김현정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonjeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "노종면",
+      "party_name": "더불어민주당",
+      "person_id": "no-jongmyeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "백승아",
+      "party_name": "더불어민주당",
+      "person_id": "baek-seunga-1985",
+      "role": "member"
+    },
+    {
+      "name": "이강일",
+      "party_name": "더불어민주당",
+      "person_id": "i-gangil-1967",
+      "role": "member"
+    },
+    {
+      "name": "이건태",
+      "party_name": "더불어민주당",
+      "person_id": "i-geontae-1966",
+      "role": "member"
+    },
+    {
+      "name": "이병진",
+      "party_name": "더불어민주당",
+      "person_id": "i-byeongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "이훈기",
+      "party_name": "더불어민주당",
+      "person_id": "i-hungi-1965",
+      "role": "member"
+    },
+    {
+      "name": "정준호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-junho-1980",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 더불어민주당 16, 조국혁신당 1"
+}

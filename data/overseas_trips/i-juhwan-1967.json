@@ -1,0 +1,60 @@
+{
+  "person_id": "i-juhwan-1967",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "필리핀 신임대통령 취임식 경축 특사",
+      "schedule": "2022.6.28.~7.2.",
+      "from": "2022-06-28",
+      "to": "2022-07-02",
+      "destination": "필리핀",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "권성동",
+        "김선교",
+        "박형수",
+        "배준영",
+        "서일준",
+        "양금희"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "세계 각지 한인경제인의 경제활동 지원 방안 모색/\n해외 한인 네트워크 확대로 상호 협력 및 역량 강화 모색",
+      "schedule": "2023.4.17.~4.19.",
+      "from": "2023-04-17",
+      "to": "2023-04-19",
+      "destination": "일본",
+      "funded_by": "(사단법인)세계한인무역협회/자비",
+      "report": true,
+      "with": [
+        "김영주",
+        "이원욱",
+        "고영인",
+        "김병욱",
+        "설훈",
+        "한무경"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "아시아국회의원물협의회(AAWC) 이사회 참석",
+      "schedule": "2023.5.22.~5.26.(25)",
+      "from": "2023-05-22",
+      "to": "2023-05-26",
+      "destination": "캄보디아",
+      "funded_by": "AVI(Asia Vision Institute)",
+      "report": false,
+      "with": [
+        "변재일",
+        "임종성"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

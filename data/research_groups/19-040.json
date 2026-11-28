@@ -1,0 +1,87 @@
+{
+  "id": "19-040",
+  "assembly": 19,
+  "name": "내일을생각하는국회의원모임",
+  "field": "재정·경제",
+  "purpose": "정치, 경제, 사회 각 분야의 개혁을 위한 정책방안을 연구하고, 그 연구 성과를 바탕으로 법과 제도를 개선하는 것을 목적으로 함.  경제민주화 및 보편적 복지실현에 중점을 둠.",
+  "members": [
+    {
+      "name": "김한길",
+      "party_name": "국민의당",
+      "person_id": "gim-hangil-1953",
+      "role": "representative"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권은희",
+      "party_name": "국민의당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "새누리당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "문병호",
+      "party_name": "국민의당",
+      "person_id": "mun-byeongho-1959",
+      "role": "member"
+    },
+    {
+      "name": "박광온",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gwangon-1957",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "우윤근",
+      "party_name": "더불어민주당",
+      "person_id": "u-yungeun-1957",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "국민의당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "최재천",
+      "party_name": "무소속",
+      "person_id": "choe-jaecheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "새누리당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 5, 국민의당 4, 새누리당 2, 무소속 1"
+}

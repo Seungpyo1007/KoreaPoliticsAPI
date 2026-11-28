@@ -2,6 +2,9 @@
   "id": "hwang-daebong-1930",
   "name": "황대봉",
   "birth_year": 1930,
+  "name_hanja": "黃大鳳",
+  "name_en": "Hang, Dae-bong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "GMC9494G"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

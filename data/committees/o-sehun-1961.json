@@ -1,0 +1,82 @@
+{
+  "person_id": "o-sehun-1961",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2000-06-16",
+      "to": "2001-08-10"
+    },
+    {
+      "assembly": 16,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2001-02-23",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "실업대책특별위원회",
+      "from": "2001-06-13",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-06-25",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2001-08-10",
+      "to": "2001-08-10"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2001-08-10",
+      "to": "2002-02-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2002-01-18",
+      "to": "2002-02-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "정무위원회",
+      "from": "2002-02-05",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국무총리후보자(고건)에관한인사청문특별위원회",
+      "from": "2003-02-08",
+      "to": "2003-02-26"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2003-04-03",
+      "to": "2003-07-01"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2004-01-12",
+      "to": "2004-03-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

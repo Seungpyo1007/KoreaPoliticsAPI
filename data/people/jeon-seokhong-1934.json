@@ -2,6 +2,9 @@
   "id": "jeon-seokhong-1934",
   "name": "전석홍",
   "birth_year": 1934,
+  "name_hanja": "全錫洪",
+  "name_en": "Jun, Suk-hong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "3ZQ9830G"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

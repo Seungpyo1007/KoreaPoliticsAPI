@@ -1,0 +1,130 @@
+{
+  "person_id": "jeong-chunsuk-1964",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "가습기살균제 사고 진상규명과 피해구제 및 재발방지 대책마련을 위한 국정조사특별위원회",
+      "from": "2016-07-05",
+      "to": "2016-10-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 특별위원회",
+      "from": "2017-01-03",
+      "to": "2017-07-11"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법재판소장(김이수) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-05-29",
+      "to": "2017-09-11"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2017-08-16",
+      "to": "2018-03-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2018-07-16",
+      "to": "2019-04-02"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2019-04-02",
+      "to": "2019-04-02"
+    },
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2019-04-02",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2019-08-21"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-07-31",
+      "to": "2019-08-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-11-07",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2020-04-21",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "여성가족위원회",
+      "from": "2020-06-15",
+      "to": "2021-09-01"
+    },
+    {
+      "assembly": 21,
+      "committee": "정치개혁 특별위원회",
+      "from": "2021-12-01",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

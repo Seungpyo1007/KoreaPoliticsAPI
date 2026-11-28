@@ -1,0 +1,87 @@
+{
+  "id": "22-037",
+  "assembly": 22,
+  "name": "국회노동포럼",
+  "field": "사회·문화",
+  "purpose": "모든 일하는 사람의 권리보호와 사회·경제적 지위 향상, 시대가 요구하는 새로운 노동체제 구축을 위하여 실질적 법제개선, 정책연구 및 연대활동을 수행하고자 함",
+  "members": [
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "representative"
+    },
+    {
+      "name": "신장식",
+      "party_name": "조국혁신당",
+      "person_id": "sin-jangsik-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이용우",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongu-1974",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태선",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taeseon-1979",
+      "role": "member"
+    },
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "member"
+    },
+    {
+      "name": "박해철",
+      "party_name": "더불어민주당",
+      "person_id": "bak-haecheol-1965",
+      "role": "member"
+    },
+    {
+      "name": "박홍배",
+      "party_name": "더불어민주당",
+      "person_id": "bak-hongbae-1972",
+      "role": "member"
+    },
+    {
+      "name": "백승아",
+      "party_name": "더불어민주당",
+      "person_id": "baek-seunga-1985",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "전종덕",
+      "party_name": "진보당",
+      "person_id": "jeon-jongdeok-1971",
+      "role": "member"
+    },
+    {
+      "name": "정혜경",
+      "party_name": "진보당",
+      "person_id": "jeong-hyegyeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "한창민",
+      "party_name": "사회민주당",
+      "person_id": "han-changmin-1973",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 8, 진보당 2, 사회민주당 1, 조국혁신당 1"
+}

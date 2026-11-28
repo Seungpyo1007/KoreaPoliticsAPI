@@ -1,0 +1,100 @@
+{
+  "person_id": "gim-myeongseop-1938",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1988-06-20",
+      "to": "1988-06-21"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-06-21",
+      "to": "1989-05-26"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-04"
+    },
+    {
+      "assembly": 15,
+      "committee": "재해대책특별위원회",
+      "from": "1996-08-14",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1996-09-10",
+      "to": "1996-12-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1998-04-30",
+      "to": "1998-05-04"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1998-05-04",
+      "to": "1998-05-07"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1998-05-07",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-07-27",
+      "to": "1999-08-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "정보위원회",
+      "from": "2000-06-16",
+      "to": "2001-10-04"
+    },
+    {
+      "assembly": 16,
+      "committee": "중앙선거관리위원회위원선출에관한인사청문특별위원회",
+      "from": "2002-02-21",
+      "to": "2002-02-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "장애인특별위원회",
+      "from": "2003-08-25",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

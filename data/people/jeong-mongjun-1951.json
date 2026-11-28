@@ -2,6 +2,9 @@
   "id": "jeong-mongjun-1951",
   "name": "정몽준",
   "birth_year": 1951,
+  "name_hanja": "鄭夢準",
+  "name_en": "CHUNG Mong Joon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5YX7831C"
   },
@@ -171,7 +174,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

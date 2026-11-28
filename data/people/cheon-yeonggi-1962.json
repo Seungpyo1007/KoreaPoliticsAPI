@@ -1,0 +1,43 @@
+{
+  "id": "cheon-yeonggi-1962",
+  "name": "천영기",
+  "birth_year": 1962,
+  "external_ids": {
+    "nec_huboids": [
+      "100138633"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)국민의힘 경남도당 대변인",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)부경대학교 건축공학과 겸임교수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울시립대학교 도시과학대학원 건축공학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

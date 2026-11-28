@@ -1,0 +1,52 @@
+{
+  "person_id": "an-gapjun-1926",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "법제사법위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "농수산위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "농수산위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1983-11-12",
+      "to": "1983-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "법제사법위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "법제사법위원회",
+      "from": "1987-05-15",
+      "to": "1987-06-12"
+    },
+    {
+      "assembly": 12,
+      "committee": "건설위원회",
+      "from": "1987-06-12",
+      "to": "1988-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,9 @@
   "id": "bak-minsik-1965",
   "name": "박민식",
   "birth_year": 1965,
+  "name_hanja": "朴敏植",
+  "name_en": "PARK Min-shik",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "P318485D"
   },
@@ -51,7 +54,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,43 @@
+{
+  "id": "yu-taeho-1963",
+  "name": "유태호",
+  "birth_year": 1963,
+  "external_ids": {
+    "nec_huboids": [
+      "100122875"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)태백시의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)태백교육공동체 대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "계명대학교 사회학과 2년 중퇴(1982. 3. 3. ~ 1984. 2. 28.)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

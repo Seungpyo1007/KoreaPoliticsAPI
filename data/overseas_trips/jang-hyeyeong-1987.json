@@ -1,0 +1,20 @@
+{
+  "person_id": "jang-hyeyeong-1987",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "아이슬란드 정치인과의 정치, 사회, 현안 인터뷰 등",
+      "schedule": "2021.10.22~10.29",
+      "from": "2021-10-22",
+      "to": "2021-10-29",
+      "destination": "아이슬란드",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

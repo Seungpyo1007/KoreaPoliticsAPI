@@ -1,0 +1,130 @@
+{
+  "person_id": "han-byeongchae-1933",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "국방위원회",
+      "from": "1971-07-28",
+      "to": "1971-08-13"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-07-28",
+      "to": "1971-07-28"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제과학위원회",
+      "from": "1971-08-13",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "예산결산특별위원회",
+      "from": "1971-10-22",
+      "to": "1971-12-02"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-12-02",
+      "to": "1971-12-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-12-16",
+      "to": "1971-12-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1972-01-17",
+      "to": "1972-02-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1972-02-29",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "법제사법위원회",
+      "from": "1976-03-15",
+      "to": "1978-07-22"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1976-11-05",
+      "to": "1976-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-06-24",
+      "to": "1977-07-06"
+    },
+    {
+      "assembly": 9,
+      "committee": "외무위원회",
+      "from": "1978-07-22",
+      "to": "1978-09-19"
+    },
+    {
+      "assembly": 9,
+      "committee": "법제사법위원회",
+      "from": "1978-09-19",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "상공위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1981-04-14",
+      "to": "1981-09-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "내무위원회",
+      "from": "1981-04-14",
+      "to": "1981-09-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1981-09-10",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

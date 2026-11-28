@@ -1,0 +1,22 @@
+{
+  "person_id": "mun-jinguk-1949",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "환경노동위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "환경노동위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

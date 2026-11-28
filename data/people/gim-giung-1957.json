@@ -1,0 +1,43 @@
+{
+  "id": "gim-giung-1957",
+  "name": "김기웅",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100140566"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)서천군수협조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)(자)해양선박 대표이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "공주대학교 경영행정대학원졸업(경영학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

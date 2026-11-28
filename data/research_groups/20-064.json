@@ -1,0 +1,81 @@
+{
+  "id": "20-064",
+  "assembly": 20,
+  "name": "한반도경제·문화포럼",
+  "field": "통일·외교·안보",
+  "purpose": "‘한반도 경제·문화’공동체를 구축하는 것은 21세기 해양과 대륙을 연결하는 ‘한국 주도의 유라시아 시대(Korea-Eurasia)’를 개척하는 길입니다. 한반도 경제·문화 공동체를 구축하는 것은 북한의 변화를 유도할 수 있는 유용한 지렛대 역할을 할 뿐 아니라 남북한이 상호 윈-윈하는 길입니다. 이에 국회차원에서 경제·문화 공동체를 연구하여 ‘한반도 경제·문화’의 법과 제도를 준비하고 한반도 평화체제를 구축하고자 합니다.",
+  "members": [
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "representative"
+    },
+    {
+      "name": "김한정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hanjeong-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "member"
+    },
+    {
+      "name": "김병기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggi-1961",
+      "role": "member"
+    },
+    {
+      "name": "김병욱",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonguk-1965",
+      "role": "member"
+    },
+    {
+      "name": "오영훈",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeonghun-1968",
+      "role": "member"
+    },
+    {
+      "name": "이용득",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongdeuk-1953",
+      "role": "member"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "미래한국당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    },
+    {
+      "name": "홍문종",
+      "party_name": "무소속",
+      "person_id": "hong-munjong-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 무소속 1, 미래한국당 1"
+}

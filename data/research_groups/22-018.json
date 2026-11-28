@@ -1,0 +1,87 @@
+{
+  "id": "22-018",
+  "assembly": 22,
+  "name": "국회 글로벌 지속가능발전·인도주의 포럼",
+  "field": "정치·행정",
+  "purpose": "글로벌 지속가능발전목표 달성, 글로벌 위기 대응 및 인도주의 실현, 평화-인권-기후위기 등 글로벌 가치 달성을 위해 대한민국 개발협력, 인도적 지원 및 공공외교의 발전 방향을 모색하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "안철수",
+      "party_name": "국민의힘",
+      "person_id": "an-cheolsu-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "representative"
+    },
+    {
+      "name": "이강일",
+      "party_name": "더불어민주당",
+      "person_id": "i-gangil-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강선우",
+      "party_name": "더불어민주당",
+      "person_id": "gang-seonu-1978",
+      "role": "member"
+    },
+    {
+      "name": "김병주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeongju-1962",
+      "role": "member"
+    },
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "member"
+    },
+    {
+      "name": "김태호",
+      "party_name": "국민의힘",
+      "person_id": "gim-taeho-1962",
+      "role": "member"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "이연희",
+      "party_name": "더불어민주당",
+      "person_id": "i-yeonhui-1966",
+      "role": "member"
+    },
+    {
+      "name": "이재강",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaegang-1962",
+      "role": "member"
+    },
+    {
+      "name": "장경태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-gyeongtae-1983",
+      "role": "member"
+    },
+    {
+      "name": "한준호",
+      "party_name": "더불어민주당",
+      "person_id": "han-junho-1974",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 10, 국민의힘 3, 무소속 1"
+}

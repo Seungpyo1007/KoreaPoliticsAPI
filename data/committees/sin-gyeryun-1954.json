@@ -1,0 +1,124 @@
+{
+  "person_id": "sin-gyeryun-1954",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "노동위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1993-12-16",
+      "to": "1995-03-18"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동환경위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-09-10"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경노동위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1995-09-19",
+      "to": "1995-11-21"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2000-06-16",
+      "to": "2001-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "공적자금의운용실태규명을위한국정조사특별위원회",
+      "from": "2000-12-23",
+      "to": "2001-01-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "미래전략특별위원회",
+      "from": "2001-03-02",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "중앙선거관리위원회위원선출에관한인사청문특별위원회",
+      "from": "2002-02-19",
+      "to": "2002-02-21"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2002-07-11",
+      "to": "2002-07-13"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2002-07-13",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2002-09-13",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2002-09-24",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2004-07-05",
+      "to": "2006-02-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "환경노동위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "기획재정위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

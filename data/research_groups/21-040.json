@@ -1,0 +1,81 @@
+{
+  "id": "21-040",
+  "assembly": 21,
+  "name": "동물복지국회포럼",
+  "field": "사회·문화",
+  "purpose": "동물복지 향상을 위한 제도·정책적 연구와 대안제시를 통해 인간과 동물의 조화로운 공준에 이바지하고자 함",
+  "members": [
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "representative"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "국민의힘",
+      "person_id": "i-heonseung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "representative"
+    },
+    {
+      "name": "강선우",
+      "party_name": "더불어민주당",
+      "person_id": "gang-seonu-1978",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기현",
+      "party_name": "국민의힘",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "문정복",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jeongbok-1967",
+      "role": "member"
+    },
+    {
+      "name": "심상정",
+      "party_name": "정의당",
+      "person_id": "sim-sangjeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "member"
+    },
+    {
+      "name": "한준호",
+      "party_name": "더불어민주당",
+      "person_id": "han-junho-1974",
+      "role": "member"
+    },
+    {
+      "name": "황운하",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-unha-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 국민의힘 2, 정의당 1"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "20-023",
+  "assembly": 20,
+  "name": "국회신재생에너지포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "인류의 위기를 불러올 기후변화 체제에 대응하기 위한 대안을 모색하고, 이를 위한 대안으로 신재생에너지원을 제안, 실천 및 정책 마련을 위한 토대 마련",
+  "members": [
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "representative"
+    },
+    {
+      "name": "전현희",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "representative"
+    },
+    {
+      "name": "이후삼",
+      "party_name": "더불어민주당",
+      "person_id": "i-husam-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김규환",
+      "party_name": "미래통합당",
+      "person_id": "gim-gyuhwan-1956",
+      "role": "member"
+    },
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "member"
+    },
+    {
+      "name": "민병두",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "member"
+    },
+    {
+      "name": "신창현",
+      "party_name": "더불어민주당",
+      "person_id": "sin-changhyeon-1953",
+      "role": "member"
+    },
+    {
+      "name": "안호영",
+      "party_name": "더불어민주당",
+      "person_id": "an-hoyeong-1965",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "미래통합당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "더불어민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "유동수",
+      "party_name": "더불어민주당",
+      "person_id": "yu-dongsu-1961",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 미래통합당 2"
+}

@@ -1,0 +1,34 @@
+{
+  "person_id": "gwon-yeongjin-1962",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "AKITA-한국IT연합대학교 개교 기념식 참석",
+      "schedule": "2024.9.18.~9.22.",
+      "from": "2024-09-18",
+      "to": "2024-09-22",
+      "destination": "우즈베키스탄",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "베트남 북남 고속철도사업 수주를 위한 (베)국회의장 등고위급 업무 협의",
+      "schedule": "2026. 10. 29.~ 11. 3.",
+      "from": "2026-10-29",
+      "to": "2026-11-03",
+      "destination": "베트남(하노이)",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "복기왕",
+        "손명수"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

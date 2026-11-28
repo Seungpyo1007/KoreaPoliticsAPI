@@ -1,0 +1,43 @@
+{
+  "id": "gim-dohyeon-1943",
+  "name": "김도현",
+  "birth_year": 1943,
+  "external_ids": {
+    "nec_huboids": [
+      "10056047"
+    ]
+  },
+  "career": [
+    {
+      "text": "문화체육부 차관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한나라당 강서갑 당원협의회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 정치학과 4학년 중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

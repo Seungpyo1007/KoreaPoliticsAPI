@@ -1,0 +1,60 @@
+{
+  "id": "gim-hoyeon-1943",
+  "name": "김호연",
+  "birth_year": 1943,
+  "external_ids": {
+    "nec_huboids": [
+      "10042676"
+    ]
+  },
+  "career": [
+    {
+      "text": "갈말농협조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "철원군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "새마을군지회장 갈말농협조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19950627&electionCode=4&cityCode=42&x=0&y=0"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "신철원고등학교중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "신철원종합고등학교퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19950627&electionCode=4&cityCode=42&x=0&y=0"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19950627&electionCode=4&cityCode=42&x=0&y=0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

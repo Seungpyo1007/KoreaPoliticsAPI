@@ -1,0 +1,75 @@
+{
+  "id": "19-029",
+  "assembly": 19,
+  "name": "국회장보고글로벌포럼",
+  "field": "재정·경제",
+  "purpose": "장보고 대사는 828년 청해진을 설치한 뒤 서남해안에서 할거하던 해적을 소탕하고 재당신라인과 재일신라인(한반도 도래인) 등을 연계하는 글로벌 무역네트워크를 구축, 동아시아 해상무역을 장악함으로써 ‘글로벌 경영’을 이룩함. 장보고 글로벌 포럼은 장보고 대사의 ‘글로벌 경영모델’을 재조명․재평가해 대한민국이 세계경제를 주도하고, 지역 및 국가발전에 이바지할 수 있는 방안을 모색하려는 것임.",
+  "members": [
+    {
+      "name": "박지원",
+      "party_name": "국민의당",
+      "person_id": "bak-jiwon-1942",
+      "role": "representative"
+    },
+    {
+      "name": "이주영",
+      "party_name": "새누리당",
+      "person_id": "i-juyeong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "장병완",
+      "party_name": "국민의당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김영록",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongrok-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김종태",
+      "party_name": "새누리당",
+      "person_id": "gim-jongtae-1949",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "민주당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "새누리당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "새누리당",
+      "person_id": "hong-munpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "member"
+    },
+    {
+      "name": "황주홍",
+      "party_name": "국민의당",
+      "person_id": "hwang-juhong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 새누리당 4, 국민의당 3, 더불어민주당 2, 민주당 1"
+}

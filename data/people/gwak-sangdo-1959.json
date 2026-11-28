@@ -2,6 +2,9 @@
   "id": "gwak-sangdo-1959",
   "name": "곽상도",
   "birth_year": 1959,
+  "name_hanja": "郭尙道",
+  "name_en": "KWAK SANGDO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "MHK9919B"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

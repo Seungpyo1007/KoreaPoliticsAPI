@@ -4,6 +4,7 @@
   "birth_year": 1966,
   "external_ids": {
     "nec_huboids": [
+      "100139791",
       "100161689"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)국민의힘 윤석열대통령후보 부산공동선대위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)동래구체육회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한국해양대학교 대학원 졸업(경제학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한국해양대학교 대학원졸업 (경제학석사)",
       "from": null,
       "to": null,
       "source_urls": [

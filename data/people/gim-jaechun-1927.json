@@ -2,6 +2,8 @@
   "id": "gim-jaechun-1927",
   "name": "김재춘",
   "birth_year": 1927,
+  "name_hanja": "金在春",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "XJ74722J"
   },
@@ -42,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

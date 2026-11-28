@@ -1,0 +1,43 @@
+{
+  "id": "gim-sangdon-1961",
+  "name": "김상돈",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "100129074"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 의왕시 4대, 5대, 6대시의회의원(6대 전반기의장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 제9대 경기도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 행정자치대학원 지방자치학과졸업(지방자치학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

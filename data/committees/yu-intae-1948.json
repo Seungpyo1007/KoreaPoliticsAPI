@@ -1,0 +1,148 @@
+{
+  "person_id": "yu-intae-1948",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1992-10-02",
+      "to": "1993-07-06"
+    },
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-07-06",
+      "to": "1993-07-08"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1993-07-08",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1994-06-28",
+      "to": "1994-07-13"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-12"
+    },
+    {
+      "assembly": 14,
+      "committee": "체신과학기술위원회",
+      "from": "1994-07-13",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통신과학기술위원회",
+      "from": "1995-03-03",
+      "to": "1996-01-06"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1995-09-19",
+      "to": "1995-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1996-01-06",
+      "to": "1996-01-26"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1996-01-26",
+      "to": "1996-01-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1996-01-27",
+      "to": "1996-02-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "통신과학기술위원회",
+      "from": "1996-02-05",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "중앙선거관리위원회위원(유승삼,제갈융우)선출에관한인사청문특별위원회",
+      "from": "2008-02-19",
+      "to": "2008-02-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통상통일위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "정보위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통일위원회",
+      "from": "2013-03-22",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국가정보원등 국가기관의 정치적 중립성 강화를 위한 제도개선 특별위원회",
+      "from": "2013-12-09",
+      "to": "2014-02-28"
+    },
+    {
+      "assembly": 19,
+      "committee": "교육문화체육관광위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "정치개혁 특별위원회",
+      "from": "2015-03-17",
+      "to": "2015-08-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "정치개혁 특별위원회",
+      "from": "2015-09-03",
+      "to": "2015-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

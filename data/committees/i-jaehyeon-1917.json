@@ -1,0 +1,28 @@
+{
+  "person_id": "i-jaehyeon-1917",
+  "memberships": [
+    {
+      "assembly": 4,
+      "committee": "보건사회위원회",
+      "from": "1958-06-17",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "태풍재해대책특별위원회",
+      "from": "1959-10-13",
+      "to": null
+    },
+    {
+      "assembly": 5,
+      "committee": "재정경제위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

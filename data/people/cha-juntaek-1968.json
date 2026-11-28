@@ -4,6 +4,8 @@
   "birth_year": 1968,
   "external_ids": {
     "nec_huboids": [
+      "100124540",
+      "100146763",
       "100161436"
     ]
   },
@@ -15,11 +17,51 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(현)부평구문화재단 이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제6대,7대 인천광역시의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 한국GM 대책특별위원회 위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "고려대학교 불어불문학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "고려대학교 문과대학 졸업(문학사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "美아메리칸대학교 국제관계대학졸업 문학석사(1994.9~2000.8)",
       "from": null,
       "to": null,
       "source_urls": [

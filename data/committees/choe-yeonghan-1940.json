@@ -1,0 +1,52 @@
+{
+  "person_id": "choe-yeonghan-1940",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "문화공보위원회",
+      "from": "1992-10-02",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경보전대책특별위원회",
+      "from": "1992-10-07",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1993-03-06",
+      "to": "1993-09-18"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1993-09-18",
+      "to": "1993-09-21"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1993-09-21",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

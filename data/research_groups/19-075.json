@@ -1,0 +1,81 @@
+{
+  "id": "19-075",
+  "assembly": 19,
+  "name": "해외동포무역경제포럼",
+  "field": "재정·경제",
+  "purpose": "전 세계에서 활동하고 있는 700만 해외동포의 경제적 역량을 극대화시키고 한 민족 경제공영권 구축과 세계 속의 한민족 경제, 문화를 공유하여 대한민국의 브랜드파워와 경쟁력을 함께 갖추기 위한 정책을 연구하여 국가경제 발전에 공헌하고 재외동포 사회와 경제발전에 이바지함을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "김정훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "representative"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "새누리당",
+      "person_id": "gim-doeup-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권성동",
+      "party_name": "새누리당",
+      "person_id": "gwon-seongdong-1960",
+      "role": "member"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonggon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김영우",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "김종훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jonghun-1952",
+      "role": "member"
+    },
+    {
+      "name": "나성린",
+      "party_name": "새누리당",
+      "person_id": "na-seongrin-1953",
+      "role": "member"
+    },
+    {
+      "name": "박대동",
+      "party_name": "새누리당",
+      "person_id": "bak-daedong-1951",
+      "role": "member"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "새누리당",
+      "person_id": "an-hongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "이상일",
+      "party_name": "새누리당",
+      "person_id": "i-sangil-1961",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "새누리당",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새누리당 10, 더불어민주당 1"
+}

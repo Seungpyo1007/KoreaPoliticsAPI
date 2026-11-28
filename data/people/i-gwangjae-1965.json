@@ -2,9 +2,19 @@
   "id": "i-gwangjae-1965",
   "name": "이광재",
   "birth_year": 1965,
+  "name_hanja": "李光宰",
+  "name_en": "LEE KWANGJAE",
+  "gender": "male",
+  "links": {
+    "twitter": "https://x.com/mr_yeskj",
+    "facebook": "https://web.facebook.com/kwangjae.today",
+    "youtube": "https://www.youtube.com/@kwangjaelee",
+    "blog": "https://blog.naver.com/lee_kwang_jae"
+  },
   "external_ids": {
     "assembly_mona_cd": "4A067125",
     "nec_huboids": [
+      "100021346",
       "100163279"
     ]
   },
@@ -64,6 +74,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "청와대 국정상황실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "17 · 18대 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -87,7 +113,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

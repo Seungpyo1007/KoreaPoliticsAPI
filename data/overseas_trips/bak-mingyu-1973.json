@@ -1,0 +1,26 @@
+{
+  "person_id": "bak-mingyu-1973",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "AI시대에 맞춰 로봇, 자율주행 사업 등 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026. 6. 16. ~ 6. 19.",
+      "from": "2026-06-16",
+      "to": "2026-06-19",
+      "destination": "중국",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김윤",
+        "안태준",
+        "이연희",
+        "전진숙"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

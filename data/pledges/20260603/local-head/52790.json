@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52790",
+  "candidate": {
+    "name": "심덕섭",
+    "party_id": "deobureo-minjudang",
+    "person_id": "sim-deokseop-1963",
+    "nec_huboid": "100159182"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52790-01",
+      "title": "로봇이 농사짓고, 농어촌기본소득이 효도합니다",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52790-02",
+      "title": "삼성이 가동되고, 바람과 햇빛이 군민연금이 되어 골목상권이 살아납니다",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52790-03",
+      "title": "2,000만 체류형 관광 경제시대로 대도약합니다",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52790-04",
+      "title": "길이 뚫리면 사람이 오고, 돈이 옵니다",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52790-05",
+      "title": "태어날 때부터 눈 감을 때까지 책임집니다",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5316/001_100159182_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 고창군 당선인 심덕섭 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

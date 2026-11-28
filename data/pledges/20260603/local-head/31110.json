@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/31110",
+  "candidate": {
+    "name": "김영길",
+    "party_id": "gungminui-him",
+    "person_id": "gim-yeonggil-1962",
+    "nec_huboid": "100162960"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-31110-01",
+      "title": "어린이전용도서관 및 키즈카페 건립",
+      "page": 1
+    },
+    {
+      "id": "l9-local-31110-02",
+      "title": "주택 재개발 재건축사업 적극 지원",
+      "page": 2
+    },
+    {
+      "id": "l9-local-31110-03",
+      "title": "개발제한구역 해제로 정주여건 개선",
+      "page": 3
+    },
+    {
+      "id": "l9-local-31110-04",
+      "title": "성안·약사 일반산업단지 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-31110-05",
+      "title": "도심융합특구 신속 추진",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3101/001_100162960_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 울산광역시 중구 당선인 김영길 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

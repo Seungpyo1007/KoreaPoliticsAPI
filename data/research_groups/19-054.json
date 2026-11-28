@@ -1,0 +1,75 @@
+{
+  "id": "19-054",
+  "assembly": 19,
+  "name": "소통과상생을위한헌법연구모임",
+  "field": "정치·행정",
+  "purpose": "여야간 갈등·대립을 지양하고 '소통과 상생의 정치'를 구현하기 위한 '정치구조 개혁 방안'을 모색하고 추진함으로써, '정치의 신뢰'를 회복하고 '한 단계 높은 의회주의'를 구현함을 목적으로 함.",
+  "members": [
+    {
+      "name": "우윤근",
+      "party_name": "더불어민주당",
+      "person_id": "u-yungeun-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gwangjin-1981",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "member"
+    },
+    {
+      "name": "이재오",
+      "party_name": "무소속",
+      "person_id": "i-jaeo-1945",
+      "role": "member"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "새누리당",
+      "person_id": "jang-yunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "국민의당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 6, 새누리당 2, 국민의당 1, 무소속 1"
+}

@@ -1,0 +1,64 @@
+{
+  "person_id": "yu-simin-1959",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2003-05-26",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "장애인특별위원회",
+      "from": "2003-08-25",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-07-05",
+      "to": "2004-07-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2004-07-29",
+      "to": "2004-08-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-08-04",
+      "to": "2005-04-18"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-04-18"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2005-04-18",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국민연금제도개선특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-12"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

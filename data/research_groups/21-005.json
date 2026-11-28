@@ -1,0 +1,81 @@
+{
+  "id": "21-005",
+  "assembly": 21,
+  "name": "국민통합포럼",
+  "field": "정치·행정",
+  "purpose": "대한민국의 고질적인 문제인 이념, 지역, 세대, 노사, 계층 등의 갈등에 대해 분석하고 해결채을 제시해 국민통합에 이바지함을 목적으로 함",
+  "members": [
+    {
+      "name": "정운천",
+      "party_name": "국민의힘",
+      "person_id": "jeong-uncheon-1954",
+      "role": "representative"
+    },
+    {
+      "name": "이태규",
+      "party_name": "국민의힘",
+      "person_id": "i-taegyu-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기현",
+      "party_name": "국민의힘",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "서정숙",
+      "party_name": "국민의힘",
+      "person_id": "seo-jeongsuk-1953",
+      "role": "member"
+    },
+    {
+      "name": "이철규",
+      "party_name": "국민의힘",
+      "person_id": "i-cheolgyu-1957",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "국민의힘",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    },
+    {
+      "name": "전주혜",
+      "party_name": "국민의힘",
+      "person_id": "jeon-juhye-1966",
+      "role": "member"
+    },
+    {
+      "name": "지성호",
+      "party_name": "국민의힘",
+      "person_id": "ji-seongho-1982",
+      "role": "member"
+    },
+    {
+      "name": "한기호",
+      "party_name": "국민의힘",
+      "person_id": "han-giho-1952",
+      "role": "member"
+    },
+    {
+      "name": "한무경",
+      "party_name": "국민의힘",
+      "person_id": "han-mugyeong-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 10, 더불어민주당 1"
+}

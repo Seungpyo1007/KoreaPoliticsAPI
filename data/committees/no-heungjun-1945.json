@@ -1,0 +1,40 @@
+{
+  "person_id": "no-heungjun-1945",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "세계잼버리지원특별위원회",
+      "from": "1989-03-02",
+      "to": "1990-01-22"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-11-04",
+      "to": "1991-12-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

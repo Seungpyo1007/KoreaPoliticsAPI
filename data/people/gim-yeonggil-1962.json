@@ -4,6 +4,7 @@
   "birth_year": 1962,
   "external_ids": {
     "nec_huboids": [
+      "100139427",
       "100162960"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)중구의회 의장(제5대 후반기,6대 전반기)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)십리대숲지킴이 운영위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "울산대학교 산업대학원 건축·도시학전공 졸업(공학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "울산대학교 지역개발학과 졸업",
       "from": null,
       "to": null,
       "source_urls": [

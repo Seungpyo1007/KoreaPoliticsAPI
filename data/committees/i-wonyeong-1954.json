@@ -1,0 +1,94 @@
+{
+  "person_id": "i-wonyeong-1954",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2004-07-05",
+      "to": "2004-12-03"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-12-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-12-02",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2004-12-03",
+      "to": "2004-12-10"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2004-12-10",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(양승태)임명동의에관한인사청문특별위원회",
+      "from": "2005-02-11",
+      "to": "2005-02-25"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김지형)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-01",
+      "to": "2005-11-15"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김황식)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-01",
+      "to": "2005-11-02"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(박시환)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-02",
+      "to": "2005-11-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김황식)임명동의에관한인사청문특별위원회",
+      "from": "2005-11-15",
+      "to": "2005-11-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2006-02-08",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년평창동계올림픽유치특별위원회",
+      "from": "2006-04-12",
+      "to": "2007-07-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

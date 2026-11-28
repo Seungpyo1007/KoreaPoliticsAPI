@@ -1,0 +1,93 @@
+{
+  "id": "18-007",
+  "assembly": 18,
+  "name": "국회기후변화에너지대책연구회",
+  "field": "환경·에너지",
+  "purpose": "기후변화·에너지대책을 위한 전략과 비전을 수립하고 각계 여론지도층을 형성하여 인류사회의 위협요인으로 다가오는 지구온난화 및 에너지 문제를 극복할 정책 및 법안 연구를 목적으로 함.",
+  "members": [
+    {
+      "name": "홍준표",
+      "party_name": "새누리당",
+      "person_id": "hong-junpyo-1954",
+      "role": "representative"
+    },
+    {
+      "name": "최경환",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "민주통합당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "김태환",
+      "party_name": "새누리당",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "새누리당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "새누리당",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "새누리당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "새누리당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    },
+    {
+      "name": "정옥임",
+      "party_name": "새누리당",
+      "person_id": "jeong-okim-1960",
+      "role": "member"
+    },
+    {
+      "name": "정진섭",
+      "party_name": "새누리당",
+      "person_id": "jeong-jinseop-1952",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "민주통합당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "조전혁",
+      "party_name": "새누리당",
+      "person_id": "jo-jeonhyeok-1960",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "새누리당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 11, 민주통합당 2"
+}

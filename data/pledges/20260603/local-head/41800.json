@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41800",
+  "candidate": {
+    "name": "김덕현",
+    "party_id": "gungminui-him",
+    "person_id": "gim-deokhyeon-1956",
+    "nec_huboid": "100161733"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41800-01",
+      "title": "서울~연천 고속도로 조기 착공",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41800-02",
+      "title": "2029, 전곡 에듀 헬스 케어센터 개관",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41800-03",
+      "title": "2029, AI 기반 그린 바이오 클로스터 조성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41800-04",
+      "title": "2029, 세계 구석기 엑스포 개최",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41800-05",
+      "title": "연천 세계 평화정원 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4142/001_100161733_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 연천군 당선인 김덕현 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

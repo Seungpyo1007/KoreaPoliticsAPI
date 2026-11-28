@@ -2,6 +2,9 @@
   "id": "gwak-yeongdal-1934",
   "name": "곽영달",
   "birth_year": 1934,
+  "name_hanja": "郭泳達",
+  "name_en": "Kwak, Young-dal",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5VB5225I"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

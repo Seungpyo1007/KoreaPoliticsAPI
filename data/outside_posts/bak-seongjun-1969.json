@@ -1,0 +1,31 @@
+{
+  "person_id": "bak-seongjun-1969",
+  "posts": [
+    {
+      "assembly": 21,
+      "organization": "한국스카우트연맹",
+      "position": "위원",
+      "decision": "겸직 가능",
+      "published_on": "2022-07-19"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)한중민간경제협력포럼",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2023-10-23"
+    },
+    {
+      "assembly": 22,
+      "organization": "유네스코한국위원회",
+      "position": "위원",
+      "decision": "국회의장의 지명",
+      "published_on": "2026-07-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

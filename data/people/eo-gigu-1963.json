@@ -2,6 +2,14 @@
   "id": "eo-gigu-1963",
   "name": "어기구",
   "birth_year": 1963,
+  "name_hanja": "魚基龜",
+  "name_en": "EOH KIYKU",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/ekkw2012",
+    "youtube": "https://www.youtube.com/@TV-wq9bi",
+    "blog": "https://blog.naver.com/PostList.naver?blogId=kiyku&amp;from=postList&amp;category"
+  },
   "external_ids": {
     "assembly_mona_cd": "8FB1535Y",
     "nec_huboids": [
@@ -85,7 +93,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,8 @@
   "id": "heo-yeongho-1900",
   "name": "허영호",
   "birth_year": 1900,
+  "name_hanja": "許永鎬",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "TR27951X"
   },
@@ -58,7 +60,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

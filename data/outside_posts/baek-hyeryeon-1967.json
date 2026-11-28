@@ -1,0 +1,38 @@
+{
+  "person_id": "baek-hyeryeon-1967",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(재)사람사는세상 노무현재단",
+      "position": "기획위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "수원 경제정의실천연합",
+      "position": "자문위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 21,
+      "organization": "노무현재단",
+      "position": "기획위원",
+      "decision": "겸직 가능",
+      "published_on": "2021-02-22"
+    },
+    {
+      "assembly": 22,
+      "organization": "경기도지사직 인수위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-07-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

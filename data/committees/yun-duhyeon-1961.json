@@ -1,0 +1,70 @@
+{
+  "person_id": "yun-duhyeon-1961",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2020-06-15",
+      "to": "2020-07-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "정무위원회",
+      "from": "2020-07-06",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2021-07-02",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "언론·미디어 제도개선 특별위원회",
+      "from": "2021-11-11",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-05-06",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-07-22",
+      "to": "2022-10-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-07-22",
+      "to": "2022-07-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(오석준) 임명동의에 관한 인사청문특별위원회",
+      "from": "2022-08-17",
+      "to": "2022-11-24"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-11-03",
+      "to": "2023-04-25"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

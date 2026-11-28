@@ -1,0 +1,16 @@
+{
+  "office": "president/9",
+  "person_id": "bak-jeonghui-1917",
+  "party_id": "minju-gonghwadang",
+  "starts_on": "1978-12-27",
+  "ends_on": "1979-10-26",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history09.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president09.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "통일주체국민회의에서 선출. 1979년 10월 26일 서거"
+}

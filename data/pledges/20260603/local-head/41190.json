@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41190",
+  "candidate": {
+    "name": "조용익",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jo-yongik-1966",
+    "nec_huboid": "100161476"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41190-01",
+      "title": "상동특별계획구역 AI 콤팩트 시티 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41190-02",
+      "title": "종합운동장 일원 도시혁신공간 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41190-03",
+      "title": "청년 취·창업 통합 지원센터 운영 및 청년드림센터 조성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41190-04",
+      "title": "부천형 키즈카페 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41190-05",
+      "title": "부천 반려견 테마파크 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4150/001_100161476_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 부천시 당선인 조용익 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

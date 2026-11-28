@@ -1,0 +1,81 @@
+{
+  "id": "19-048",
+  "assembly": 19,
+  "name": "생활정치실천의원모임",
+  "field": "복지·노동·인권",
+  "purpose": "민생중심 생활정치를 구현할 방안을 연구함으로써 생활밀착형 개혁정책을 수립하고 입법을 추진하며 이를 통해 국민의 정치에 대한 신뢰를 획득하는데 그 목적이 있음.",
+  "members": [
+    {
+      "name": "이미경",
+      "party_name": "더불어민주당",
+      "person_id": "i-migyeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "김용익",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongik-1952",
+      "role": "member"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "송호창",
+      "party_name": "더불어민주당",
+      "person_id": "song-hochang-1967",
+      "role": "member"
+    },
+    {
+      "name": "이에리사",
+      "party_name": "새누리당",
+      "person_id": "i-erisa-1954",
+      "role": "member"
+    },
+    {
+      "name": "장하나",
+      "party_name": "더불어민주당",
+      "person_id": "jang-hana-1977",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "함진규",
+      "party_name": "새누리당",
+      "person_id": "ham-jingyu-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 새누리당 2"
+}

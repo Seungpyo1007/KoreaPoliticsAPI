@@ -1,0 +1,30 @@
+{
+  "person_id": "yun-jugyeong-1959",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "윤학자 탄신 110주년 기념 한일친선 추모회 참석",
+      "schedule": "2022.10.30.~11.2.",
+      "from": "2022-10-30",
+      "to": "2022-11-02",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "매헌윤봉길의사 순국 90주년 기념 추모 참배 및 암장지 방문",
+      "schedule": "2022.12.13.~12.16.",
+      "from": "2022-12-13",
+      "to": "2022-12-16",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

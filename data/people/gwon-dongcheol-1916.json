@@ -2,6 +2,8 @@
   "id": "gwon-dongcheol-1916",
   "name": "권동철",
   "birth_year": 1916,
+  "name_hanja": "權東哲",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "QIP4141M"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

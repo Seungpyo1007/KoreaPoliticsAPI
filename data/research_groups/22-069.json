@@ -1,0 +1,117 @@
+{
+  "id": "22-069",
+  "assembly": 22,
+  "name": "지속 가능 성장을 위한 구조개혁 실천 포럼",
+  "field": "경제·산업",
+  "purpose": "청년의 미래와 소외계층의 배려, 중소·중견 기업 및 SOFTWARE(AI·바이오·반도체) 산업의 경쟁력 강화를 위해 현행 제도의 환경과 문제점을 진단하고 개혁안을 도출하고자 함",
+  "members": [
+    {
+      "name": "고동진",
+      "party_name": "국민의힘",
+      "person_id": "go-dongjin-1961",
+      "role": "representative"
+    },
+    {
+      "name": "안철수",
+      "party_name": "국민의힘",
+      "person_id": "an-cheolsu-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이상식",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangsik-1966",
+      "role": "representative"
+    },
+    {
+      "name": "이달희",
+      "party_name": "국민의힘",
+      "person_id": "i-dalhui-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강명구",
+      "party_name": "국민의힘",
+      "person_id": "gang-myeonggu-1977",
+      "role": "member"
+    },
+    {
+      "name": "김은혜",
+      "party_name": "국민의힘",
+      "person_id": "gim-eunhye-1971",
+      "role": "member"
+    },
+    {
+      "name": "김재섭",
+      "party_name": "국민의힘",
+      "person_id": "gim-jaeseop-1987",
+      "role": "member"
+    },
+    {
+      "name": "김종양",
+      "party_name": "국민의힘",
+      "person_id": "gim-jongyang-1961",
+      "role": "member"
+    },
+    {
+      "name": "박정훈",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeonghun-1971",
+      "role": "member"
+    },
+    {
+      "name": "배준영",
+      "party_name": "국민의힘",
+      "person_id": "bae-junyeong-1970",
+      "role": "member"
+    },
+    {
+      "name": "배현진",
+      "party_name": "국민의힘",
+      "person_id": "bae-hyeonjin-1983",
+      "role": "member"
+    },
+    {
+      "name": "서명옥",
+      "party_name": "국민의힘",
+      "person_id": "seo-myeongok-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤상현",
+      "party_name": "국민의힘",
+      "person_id": "yun-sanghyeon-1962",
+      "role": "member"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "member"
+    },
+    {
+      "name": "인요한",
+      "party_name": "국민의힘",
+      "person_id": "in-yohan-1959",
+      "role": "member"
+    },
+    {
+      "name": "장동혁",
+      "party_name": "국민의힘",
+      "person_id": "jang-donghyeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "최수진",
+      "party_name": "국민의힘",
+      "person_id": "choe-sujin-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 국민의힘 15, 더불어민주당 2"
+}

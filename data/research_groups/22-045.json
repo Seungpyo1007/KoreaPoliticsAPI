@@ -1,0 +1,75 @@
+{
+  "id": "22-045",
+  "assembly": 22,
+  "name": "대한민국 전환과 미래 포럼",
+  "field": "정치·행정",
+  "purpose": "대한민국의 지속가능성과 존망을 가르는 ‘초저출생’, ‘기후위기’, ‘지방소멸’, ‘저성장’이라는 네 가지 대위기를 초당적 관점에서 더 이상 미룰 수 없는 4대 미래 도전 의제로 정의하고 이를 극복하기 위한 학습과 대화로 접점을 찾으며 입법과 제도적 성과를 도출해 내고자 함",
+  "members": [
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "representative"
+    },
+    {
+      "name": "주호영",
+      "party_name": "국민의힘",
+      "person_id": "ju-hoyeong-1960",
+      "role": "representative"
+    },
+    {
+      "name": "안상훈",
+      "party_name": "국민의힘",
+      "person_id": "an-sanghun-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "오세희",
+      "party_name": "더불어민주당",
+      "person_id": "o-sehui-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "박균택",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gyuntaek-1966",
+      "role": "member"
+    },
+    {
+      "name": "박형수",
+      "party_name": "국민의힘",
+      "person_id": "bak-hyeongsu-1965",
+      "role": "member"
+    },
+    {
+      "name": "윤준병",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junbyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "임이자",
+      "party_name": "국민의힘",
+      "person_id": "im-ija-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 8, 국민의힘 5"
+}

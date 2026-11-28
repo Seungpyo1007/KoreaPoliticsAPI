@@ -2,6 +2,8 @@
   "id": "i-jeonghui-1904",
   "name": "이정희",
   "birth_year": 1904,
+  "name_hanja": "李正熙",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RN26636V"
   },
@@ -35,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

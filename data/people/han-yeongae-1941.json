@@ -2,6 +2,9 @@
   "id": "han-yeongae-1941",
   "name": "한영애",
   "birth_year": 1941,
+  "name_hanja": "韓英愛",
+  "name_en": "Han, Young-ae",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "TW15816B"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

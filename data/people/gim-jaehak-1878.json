@@ -2,6 +2,8 @@
   "id": "gim-jaehak-1878",
   "name": "김재학",
   "birth_year": 1878,
+  "name_hanja": "金載學",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "X898412T"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

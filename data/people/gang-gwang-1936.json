@@ -1,0 +1,43 @@
+{
+  "id": "gang-gwang-1936",
+  "name": "강광",
+  "birth_year": 1936,
+  "external_ids": {
+    "nec_huboids": [
+      "10056480"
+    ]
+  },
+  "career": [
+    {
+      "text": "전)새정치국민회의정읍시상임고문",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현)바르게살기운동정읍시협의회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 경제학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

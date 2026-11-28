@@ -2,6 +2,8 @@
   "id": "pyo-yangmun-1907",
   "name": "표양문",
   "birth_year": 1907,
+  "name_hanja": "表良文",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5HK7187K"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-02"

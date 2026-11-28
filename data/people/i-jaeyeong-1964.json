@@ -4,6 +4,7 @@
   "birth_year": 1964,
   "external_ids": {
     "nec_huboids": [
+      "100140100",
       "100162033"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)증평군부군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)충청북도재난안전실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "충북대학교 세종 국가정책대학원 정책학과 졸업(정책학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "충북대학교 세종국가정책대학원 졸업(정책학석사)",
       "from": null,
       "to": null,
       "source_urls": [

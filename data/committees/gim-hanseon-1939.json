@@ -1,0 +1,64 @@
+{
+  "person_id": "gim-hanseon-1939",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1981-04-14",
+      "to": "1982-05-25"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1982-05-06",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1982-05-21",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1982-05-25",
+      "to": "1982-06-19"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1982-06-19",
+      "to": "1983-03-11"
+    },
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1983-03-11",
+      "to": "1983-03-21"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1983-03-21",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1983-11-12",
+      "to": "1983-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

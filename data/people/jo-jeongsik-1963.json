@@ -2,6 +2,14 @@
   "id": "jo-jeongsik-1963",
   "name": "조정식",
   "birth_year": 1963,
+  "name_hanja": "趙正湜",
+  "name_en": "CHO JEONGSIK",
+  "gender": "male",
+  "links": {
+    "twitter": "https://x.com/chojs21",
+    "facebook": "https://web.facebook.com/chojs21",
+    "youtube": "https://www.youtube.com/c/조정식TV"
+  },
   "external_ids": {
     "assembly_mona_cd": "IN328264",
     "nec_huboids": [
@@ -143,7 +151,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,105 @@
+{
+  "id": "16-018",
+  "assembly": 16,
+  "name": "국회미래정책연구회",
+  "field": "정치/행정",
+  "purpose": "본 회는 새로운 세기, 새로운 남북변화시대를 창조적으로 이끌어가고 국가발전의 대응책을 마련하는 국회의 정책적 선도적역할을 다하기 위해 정책적 대안의 마련은 물론, 법적 제도적 장치의 강구를 모색하고자 함.",
+  "members": [
+    {
+      "name": "하순봉",
+      "party_name": "한나라당",
+      "person_id": "ha-sunbong-1941",
+      "role": "representative"
+    },
+    {
+      "name": "이강두",
+      "party_name": "한나라당",
+      "person_id": "i-gangdu-1937",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "도종이",
+      "party_name": "한나라당",
+      "person_id": "do-jongi-1941",
+      "role": "member"
+    },
+    {
+      "name": "박세환",
+      "party_name": "한나라당",
+      "person_id": "bak-sehwan-1940",
+      "role": "member"
+    },
+    {
+      "name": "박승국",
+      "party_name": "열린우리당",
+      "person_id": "bak-seungguk-1940",
+      "role": "member"
+    },
+    {
+      "name": "박종근",
+      "party_name": "한나라당",
+      "person_id": "bak-jonggeun-1937",
+      "role": "member"
+    },
+    {
+      "name": "백승홍",
+      "party_name": "한나라당",
+      "person_id": "baek-seunghong-1943",
+      "role": "member"
+    },
+    {
+      "name": "신영균",
+      "party_name": "한나라당",
+      "person_id": "sin-yeonggyun-1928",
+      "role": "member"
+    },
+    {
+      "name": "안택수",
+      "party_name": "한나라당",
+      "person_id": "an-taeksu-1943",
+      "role": "member"
+    },
+    {
+      "name": "윤영탁",
+      "party_name": "한나라당",
+      "person_id": "yun-yeongtak-1933",
+      "role": "member"
+    },
+    {
+      "name": "이규택",
+      "party_name": "한나라당",
+      "person_id": "i-gyutaek-1942",
+      "role": "member"
+    },
+    {
+      "name": "이원창",
+      "party_name": "한나라당",
+      "person_id": "i-wonchang-1942",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "한나라당",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "이재창",
+      "party_name": "한나라당",
+      "person_id": "i-jaechang-1936",
+      "role": "member"
+    },
+    {
+      "name": "주진우",
+      "party_name": "한나라당",
+      "person_id": "ju-jinu-1949",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 한나라당 14, 열린우리당 1"
+}

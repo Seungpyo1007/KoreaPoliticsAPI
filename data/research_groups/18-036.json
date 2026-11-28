@@ -1,0 +1,87 @@
+{
+  "id": "18-036",
+  "assembly": 18,
+  "name": "사회서비스포럼",
+  "field": "복지·노동·인권",
+  "purpose": "사회서비스의 현행 제도를 분석하고 개선방안을 모색하여 한국형 사회서비스 모델을 구축하고자 함",
+  "members": [
+    {
+      "name": "이혜훈",
+      "party_name": "새누리당",
+      "person_id": "i-hyehun-1964",
+      "role": "representative"
+    },
+    {
+      "name": "조정식",
+      "party_name": "민주통합당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김기현",
+      "party_name": "새누리당",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "김진표",
+      "party_name": "민주통합당",
+      "person_id": "gim-jinpyo-1947",
+      "role": "member"
+    },
+    {
+      "name": "김효석",
+      "party_name": "민주통합당",
+      "person_id": "gim-hyoseok-1949",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "민주통합당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "새누리당",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "민주통합당",
+      "person_id": "i-nakyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "장병완",
+      "party_name": "민주통합당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "member"
+    },
+    {
+      "name": "최인기",
+      "party_name": "무소속",
+      "person_id": "choe-ingi-1944",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "민주통합당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "최종원",
+      "party_name": "민주통합당",
+      "person_id": "choe-jongwon-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 새누리당 3, 무소속 1"
+}

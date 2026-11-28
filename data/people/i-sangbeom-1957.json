@@ -1,0 +1,43 @@
+{
+  "id": "i-sangbeom-1957",
+  "name": "이상범",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "10043025"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)민주노동당북구지구당지방자치위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "민주노총반핵특위위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "보은중학교중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

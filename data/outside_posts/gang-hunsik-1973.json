@@ -1,0 +1,38 @@
+{
+  "person_id": "gang-hunsik-1973",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "동국대학교 언론정보대학원",
+      "position": "겸임교수",
+      "decision": "겸직 불가(현재 진행 중인 강의에 대해서는 가능)",
+      "published_on": "2017-03-24"
+    },
+    {
+      "assembly": 21,
+      "organization": "(사)아시아정당국제회의 사무국",
+      "position": "등기이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-01-22"
+    },
+    {
+      "assembly": 22,
+      "organization": "(재)2027충청권 하계세계대학경기대회 조직위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "아시아정당국제회의 사무국",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

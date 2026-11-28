@@ -2,6 +2,8 @@
   "id": "gim-bonggi-1929",
   "name": "김봉기",
   "birth_year": 1929,
+  "name_hanja": "金鳳基",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7FD2399P"
   },
@@ -42,7 +44,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

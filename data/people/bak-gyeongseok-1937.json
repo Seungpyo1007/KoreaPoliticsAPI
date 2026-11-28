@@ -2,6 +2,9 @@
   "id": "bak-gyeongseok-1937",
   "name": "박경석",
   "birth_year": 1937,
+  "name_hanja": "朴敬錫",
+  "name_en": "Park, Kyung-suk",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "XWZ7959E"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

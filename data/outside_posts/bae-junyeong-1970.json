@@ -1,0 +1,17 @@
+{
+  "person_id": "bae-junyeong-1970",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "독립기념관",
+      "position": "이사",
+      "decision": "국회의장의 지명",
+      "published_on": "2024-07-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

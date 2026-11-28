@@ -2,9 +2,19 @@
   "id": "jo-eunhui-1961",
   "name": "조은희",
   "birth_year": 1961,
+  "name_hanja": "趙恩禧",
+  "name_en": "CHO EUNHEE",
+  "gender": "female",
+  "links": {
+    "facebook": "https://web.facebook.com/gracecho1127",
+    "youtube": "https://www.youtube.com/channel/UCeDCV1lNqEE9aKmn43RNxeA",
+    "blog": "https://blog.naver.com/gracecho1"
+  },
   "external_ids": {
     "assembly_mona_cd": "MQU41854",
     "nec_huboids": [
+      "100107277",
+      "100131512",
       "100138465",
       "100152989"
     ]
@@ -25,6 +35,38 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전) 서울시 정무부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 서초구청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)서울시 정무부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)청와대 문화관광비서관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -35,10 +77,28 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "서울대학교 대학원 국문학 석사(국어국문학 전공)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "단국대학교 대학원 행정학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

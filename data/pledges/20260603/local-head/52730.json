@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52730",
+  "candidate": {
+    "name": "황인홍",
+    "party_id": "deobureo-minjudang",
+    "person_id": "hwang-inhong-1956",
+    "nec_huboid": "100161544"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52730-01",
+      "title": "‘대한민국 기본사회 1번지’ 무주 실현",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52730-02",
+      "title": "현대로템의 조기 안착과 첨단 우주항공산업 생태계 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52730-03",
+      "title": "세계 태권도의 중심지 무주 완성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52730-04",
+      "title": "걱정 없는 농업, 돈 되는 무주농업 완성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52730-05",
+      "title": "‘며칠 더 머무는 무주’로 사계절 수익형 관광모델 완성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5312/001_100161544_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 무주군 당선인 황인홍 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

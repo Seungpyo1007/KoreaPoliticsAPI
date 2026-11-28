@@ -2,6 +2,9 @@
   "id": "i-daesun-1933",
   "name": "이대순",
   "birth_year": 1933,
+  "name_hanja": "李大淳",
+  "name_en": "Lee, Dai-soon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5PD4125X"
   },
@@ -51,7 +54,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

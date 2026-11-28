@@ -1,0 +1,16 @@
+{
+  "person_id": "gim-jonggyeong-1923",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1981-04-14",
+      "to": "1981-12-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

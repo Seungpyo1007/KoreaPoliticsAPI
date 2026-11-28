@@ -1,0 +1,70 @@
+{
+  "person_id": "chae-ibae-1975",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "청년미래 특별위원회",
+      "from": "2017-12-06",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2018-07-16",
+      "to": "2018-08-17"
+    },
+    {
+      "assembly": 20,
+      "committee": "법제사법위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2018-10-15"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김선수·노정희·이동원) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-07-17",
+      "to": "2018-07-24"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김선수·노정희·이동원) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-07-25",
+      "to": "2018-07-26"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-10-17",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김상환) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-11-23",
+      "to": "2018-12-27"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁 특별위원회",
+      "from": "2019-04-25",
+      "to": "2019-05-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "16-006",
+  "assembly": 16,
+  "name": "국제지식경제포럼",
+  "field": "정보통신/과학기술",
+  "purpose": "정보통신기술의 발달로 21세기 신(新)정보지식의 세계화추세에 발맞춰 이를 능동적으로 수용, 현재의 한국정치, 경제, 사회, 문화수준을 한 단계 더 높이고, 나아가 미래 세대의 올바른 가치관 정립을 위해, 국회차원에서 그 정책방향과 실천적방안을 연구하여 이를 국가정책에 반영하고자 함.",
+  "members": [
+    {
+      "name": "김영선",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongseon-1960",
+      "role": "representative"
+    },
+    {
+      "name": "조한천",
+      "party_name": "새천년민주당",
+      "person_id": "jo-hancheon-1942",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "한나라당",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김용환",
+      "party_name": "한나라당",
+      "person_id": "gim-yonghwan-1932",
+      "role": "member"
+    },
+    {
+      "name": "박진",
+      "party_name": "한나라당",
+      "person_id": "bak-jin-1956",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "한나라당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "신경식",
+      "party_name": "한나라당",
+      "person_id": "sin-gyeongsik-1938",
+      "role": "member"
+    },
+    {
+      "name": "이경재",
+      "party_name": "한나라당",
+      "person_id": "i-gyeongjae-1941",
+      "role": "member"
+    },
+    {
+      "name": "이우재",
+      "party_name": "열린우리당",
+      "person_id": "i-ujae-1936",
+      "role": "member"
+    },
+    {
+      "name": "이해구",
+      "party_name": "한나라당",
+      "person_id": "i-haegu-1937",
+      "role": "member"
+    },
+    {
+      "name": "이협",
+      "party_name": "새천년민주당",
+      "person_id": "i-hyeop-1941",
+      "role": "member"
+    },
+    {
+      "name": "조정무",
+      "party_name": "한나라당",
+      "person_id": "jo-jeongmu-1940",
+      "role": "member"
+    },
+    {
+      "name": "최돈웅",
+      "party_name": "한나라당",
+      "person_id": "choe-donung-1935",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 10, 새천년민주당 2, 열린우리당 1"
+}

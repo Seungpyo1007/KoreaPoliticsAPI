@@ -1,0 +1,69 @@
+{
+  "id": "19-030",
+  "assembly": 19,
+  "name": "국회장애인복지포럼",
+  "field": "복지·노동·인권",
+  "purpose": "우리 사회의 대표적 소외계층인 장애인을 비롯하여 노인, 아동, 다문화가정 등에 대한 정부의 사회복지서비스를 점검하고 향후 이들에 대한 지원을 강화하기 위한 국가적인 지원기반을 마련하기 위해 각종 토론회, 간담회, 설문조사 등을 실시하여 국회의 각종 입법 및 정책활동에 반영하기 위함.",
+  "members": [
+    {
+      "name": "최동익",
+      "party_name": "더불어민주당",
+      "person_id": "choe-dongik-1962",
+      "role": "representative"
+    },
+    {
+      "name": "김현",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeon-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gwangjin-1981",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "국민의당",
+      "person_id": "bak-jiwon-1942",
+      "role": "member"
+    },
+    {
+      "name": "백군기",
+      "party_name": "더불어민주당",
+      "person_id": "baek-gungi-1950",
+      "role": "member"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "새누리당",
+      "person_id": "an-hongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "무소속",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 5, 새누리당 2, 국민의당 1, 무소속 1"
+}

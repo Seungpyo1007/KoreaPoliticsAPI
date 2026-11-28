@@ -1,0 +1,17 @@
+{
+  "office": "president/4",
+  "person_id": "yun-boseon-1897",
+  "party_id": "minjudang-1955",
+  "starts_on": "1960-08-13",
+  "ends_on": "1962-03-24",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history04.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president04.jsp",
+    "https://www.uljin.go.kr/images/02_tour/sub04/pdf/gunji_90_%EC%A0%9C3%EA%B3%B5%ED%99%94%EA%B5%AD.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회에서 선출. 1962년 3월 24일부터 박정희 국가재건최고회의 의장이 권한을 대행해 그날을 끝나는 날로 둠"
+}

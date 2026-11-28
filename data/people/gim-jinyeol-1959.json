@@ -4,6 +4,7 @@
   "birth_year": 1959,
   "external_ids": {
     "nec_huboids": [
+      "100143405",
       "100162112"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전)군위축산협동조합 조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)군위축산업협동조합 조합장(6선)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)국민의힘 중앙위원회 상임 고문",
       "from": null,
       "to": null,
       "source_urls": [

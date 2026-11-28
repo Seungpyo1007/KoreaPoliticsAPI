@@ -1,0 +1,130 @@
+{
+  "person_id": "i-jonggu-1950",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-04-04",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "한·미자유무역협정(FTA)체결대책특별위",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2007-04-16",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "공기업관련대책특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-08-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "2012년 여수세계박람회지원특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "국제경기대회개최 및 유치지원특별위원회",
+      "from": "2010-02-18",
+      "to": "2011-08-22"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2010-06-08",
+      "to": "2011-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "평창동계올림픽 및 국제경기대회지원특별위원회",
+      "from": "2011-08-23",
+      "to": "2011-09-08"
+    },
+    {
+      "assembly": 20,
+      "committee": "기획재정위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "박근혜정부국정농단의혹진상규명국정조사특위",
+      "from": "2016-11-29",
+      "to": "2016-12-13"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 특별위원회",
+      "from": "2017-06-28",
+      "to": "2017-12-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "기획재정위원회",
+      "from": "2018-07-16",
+      "to": "2019-07-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2018-12-20",
+      "to": "2019-07-23"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2019-07-05",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

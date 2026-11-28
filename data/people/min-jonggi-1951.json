@@ -1,0 +1,43 @@
+{
+  "id": "min-jonggi-1951",
+  "name": "민종기",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "10056594"
+    ]
+  },
+  "career": [
+    {
+      "text": "천안시 부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)당진군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "호서대학교 경영학과 일반대학원 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

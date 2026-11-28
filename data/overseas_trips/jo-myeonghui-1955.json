@@ -1,0 +1,46 @@
+{
+  "person_id": "jo-myeonghui-1955",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "Philippine Space Agency측의 강연초청(한국의 우주개발 현황과 활용 전만)\n- 한국.필리핀 우주위성 협력 관계 증진 등",
+      "schedule": "2022.7.10~7.14.",
+      "from": "2022-07-10",
+      "to": "2022-07-14",
+      "destination": "필리핀",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 21,
+      "purpose": "한국.베트남 수교 30주년 기념 CICON Hanoi2022 및 월드블록체인서밋 마블스 호치민 2022 컨퍼런스 참석",
+      "schedule": "2022.12.20.~12.23.",
+      "from": "2022-12-20",
+      "to": "2022-12-23",
+      "destination": "베트남",
+      "funded_by": "코리아씨이오서밋",
+      "report": true,
+      "with": [
+        "양향자"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한국-인도 수교 50주년 기념 문화교류 행사 참석",
+      "schedule": "2023.3.19.~3.23.",
+      "from": "2023-03-19",
+      "to": "2023-03-23",
+      "destination": "인도",
+      "funded_by": "자비",
+      "report": false,
+      "with": [
+        "황보승희"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

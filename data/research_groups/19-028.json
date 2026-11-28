@@ -1,0 +1,87 @@
+{
+  "id": "19-028",
+  "assembly": 19,
+  "name": "국회인권포럼",
+  "field": "복지·노동·인권",
+  "purpose": "모든 인간은 타고난 존엄성과 남에게 양도할 수 없는 권리를 갖고 있다는 천부인권 정신에 기초하여, 이 정신의 확립이야말로 인류의 ''삶의 질''을 개선하는 기초임을 인식하고, 인권현장의 목소리에 귀를 기울여 정책수립과 입법에 반영함으로써 국내외 인권의 보호와 증진에 이바지하고자 함.",
+  "members": [
+    {
+      "name": "황우여",
+      "party_name": "새누리당",
+      "person_id": "hwang-uyeo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "홍일표",
+      "party_name": "새누리당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김장실",
+      "party_name": "새누리당",
+      "person_id": "gim-jangsil-1956",
+      "role": "member"
+    },
+    {
+      "name": "김진태",
+      "party_name": "새누리당",
+      "person_id": "gim-jintae-1964",
+      "role": "member"
+    },
+    {
+      "name": "노철래",
+      "party_name": "새누리당",
+      "person_id": "no-cheollae-1950",
+      "role": "member"
+    },
+    {
+      "name": "문대성",
+      "party_name": "새누리당",
+      "person_id": "mun-daeseong-1976",
+      "role": "member"
+    },
+    {
+      "name": "박맹우",
+      "party_name": "새누리당",
+      "person_id": "bak-maengu-1951",
+      "role": "member"
+    },
+    {
+      "name": "박인숙",
+      "party_name": "새누리당",
+      "person_id": "bak-insuk-1948",
+      "role": "member"
+    },
+    {
+      "name": "손인춘",
+      "party_name": "새누리당",
+      "person_id": "son-inchun-1959",
+      "role": "member"
+    },
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "장윤석",
+      "party_name": "새누리당",
+      "person_id": "jang-yunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "하태경",
+      "party_name": "새누리당",
+      "person_id": "ha-taegyeong-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 11, 더불어민주당 1"
+}

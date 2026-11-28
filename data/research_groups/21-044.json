@@ -1,0 +1,81 @@
+{
+  "id": "21-044",
+  "assembly": 21,
+  "name": "새로운사회의원경제연구모임",
+  "field": "경제·산업",
+  "purpose": "코로나19가 가져온 인류사적 대전화의 시기를 맞아 대한민국 경제계의 낡은 패러다임을 벗어나 혁신경제의 방향을 제대로 잡아가기 위해 필요한 분야가 어디인지, 필요한 법과 제도의 개선은 어떤 것이 있는지 공동의 노력으로 찾아나가 실질적인 법안 개정과 제도 개선 등을 이루어내고자 함",
+  "members": [
+    {
+      "name": "박용진",
+      "party_name": "더불어민주당",
+      "person_id": "bak-yongjin-1971",
+      "role": "representative"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "민병덕",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdeok-1970",
+      "role": "member"
+    },
+    {
+      "name": "박정하",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeongha-1966",
+      "role": "member"
+    },
+    {
+      "name": "양경규",
+      "party_name": "녹색정의당",
+      "person_id": "yang-gyeonggyu-1959",
+      "role": "member"
+    },
+    {
+      "name": "용혜인",
+      "party_name": "기본소득당",
+      "person_id": "yong-hyein-1990",
+      "role": "member"
+    },
+    {
+      "name": "이소영",
+      "party_name": "더불어민주당",
+      "person_id": "i-soyeong-1985",
+      "role": "member"
+    },
+    {
+      "name": "이은주",
+      "party_name": "정의당",
+      "person_id": "i-eunju-1969",
+      "role": "member"
+    },
+    {
+      "name": "이탄희",
+      "party_name": "더불어민주당",
+      "person_id": "i-tanhui-1978",
+      "role": "member"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "member"
+    },
+    {
+      "name": "허종식",
+      "party_name": "더불어민주당",
+      "person_id": "heo-jongsik-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 7, 국민의힘 1, 기본소득당 1, 녹색정의당 1, 정의당 1"
+}

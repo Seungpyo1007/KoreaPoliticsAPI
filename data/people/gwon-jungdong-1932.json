@@ -2,6 +2,9 @@
   "id": "gwon-jungdong-1932",
   "name": "권중동",
   "birth_year": 1932,
+  "name_hanja": "權重東",
+  "name_en": "Kwon, Joong-dong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "4SK30918"
   },
@@ -42,7 +45,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

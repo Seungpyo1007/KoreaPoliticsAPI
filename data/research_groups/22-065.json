@@ -1,0 +1,93 @@
+{
+  "id": "22-065",
+  "assembly": 22,
+  "name": "자유경제포럼",
+  "field": "정치·행정",
+  "purpose": "헌법적 가치를 수호하고 법치·인권, 안보·통일, 시장경제, 여성·청년 등 대한민국 사회전반의 다양한 문제 연구, 정책적 대응 방안 모색, 실질적인 방안 및 대안 제시",
+  "members": [
+    {
+      "name": "박대출",
+      "party_name": "국민의힘",
+      "person_id": "bak-daechul-1961",
+      "role": "representative"
+    },
+    {
+      "name": "서일준",
+      "party_name": "국민의힘",
+      "person_id": "seo-iljun-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김대식",
+      "party_name": "국민의힘",
+      "person_id": "gim-daesik-1962",
+      "role": "member"
+    },
+    {
+      "name": "김도읍",
+      "party_name": "국민의힘",
+      "person_id": "gim-doeup-1964",
+      "role": "member"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "김장겸",
+      "party_name": "국민의힘",
+      "person_id": "gim-janggyeom-1961",
+      "role": "member"
+    },
+    {
+      "name": "김주영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-juyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "유상범",
+      "party_name": "국민의힘",
+      "person_id": "yu-sangbeom-1966",
+      "role": "member"
+    },
+    {
+      "name": "유영하",
+      "party_name": "국민의힘",
+      "person_id": "yu-yeongha-1962",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "국민의힘",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    },
+    {
+      "name": "조정훈",
+      "party_name": "국민의힘",
+      "person_id": "jo-jeonghun-1972",
+      "role": "member"
+    },
+    {
+      "name": "주진우",
+      "party_name": "국민의힘",
+      "person_id": "ju-jinu-1975",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 국민의힘 12, 더불어민주당 1"
+}

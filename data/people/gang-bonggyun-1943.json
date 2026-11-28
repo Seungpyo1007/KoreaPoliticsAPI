@@ -2,6 +2,9 @@
   "id": "gang-bonggyun-1943",
   "name": "강봉균",
   "birth_year": 1943,
+  "name_hanja": "康奉均",
+  "name_en": "Kang Bong-Kyun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7PU7009N"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

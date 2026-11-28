@@ -2,6 +2,9 @@
   "id": "i-jaheon-1935",
   "name": "이자헌",
   "birth_year": 1935,
+  "name_hanja": "李慈憲",
+  "name_en": "Lee, Ja-hon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "A5I4284G"
   },
@@ -115,7 +118,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

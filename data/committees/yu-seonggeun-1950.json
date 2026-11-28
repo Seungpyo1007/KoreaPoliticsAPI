@@ -1,0 +1,64 @@
+{
+  "person_id": "yu-seonggeun-1950",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-06-16",
+      "to": "2001-05-16"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성특별위원회",
+      "from": "2000-06-16",
+      "to": "2002-03-07"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2000-06-16",
+      "to": "2000-08-18"
+    },
+    {
+      "assembly": 16,
+      "committee": "인사청문특별위원회(대법관)",
+      "from": "2000-06-27",
+      "to": "2000-07-10"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-08-18",
+      "to": "2000-08-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2000-08-19",
+      "to": "2002-05-24"
+    },
+    {
+      "assembly": 16,
+      "committee": "미래전략특별위원회",
+      "from": "2001-03-02",
+      "to": "2002-05-24"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-11-07",
+      "to": "2002-05-24"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2002-04-08",
+      "to": "2002-05-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

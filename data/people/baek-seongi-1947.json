@@ -1,0 +1,43 @@
+{
+  "id": "baek-seongi-1947",
+  "name": "백선기",
+  "birth_year": 1947,
+  "external_ids": {
+    "nec_huboids": [
+      "100113380"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)부산광역시 3선 시의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)부산시 공무원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경성대학교 교육대학원 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

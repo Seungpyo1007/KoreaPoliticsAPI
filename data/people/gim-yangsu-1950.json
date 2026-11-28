@@ -1,0 +1,43 @@
+{
+  "id": "gim-yangsu-1950",
+  "name": "김양수",
+  "birth_year": 1950,
+  "external_ids": {
+    "nec_huboids": [
+      "100016809"
+    ]
+  },
+  "career": [
+    {
+      "text": "무안군 부군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "전라남도 지방공무원 교육원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "목포대학교 (자치복지행정학 협동과정 자치행정 전공) 박사과정 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

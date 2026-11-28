@@ -1,0 +1,75 @@
+{
+  "id": "19-072",
+  "assembly": 19,
+  "name": "한반도경제·문화포럼",
+  "field": "통일·외교·안보",
+  "purpose": "21세기 해양과 대륙을 연결하는 한국 주도의 유라시아 시대를 개척하고 북한의 변화를 유도할 수 잇는 유용한 지렛대 역할 수행 및 남북한이 상호 윈-윈하기 위해 국회차원에서 경제 문화 공동체를 연구하여 한반도 경제문화의 법과 제도를 준비하고 한반도평화체제를 구축하고자함.",
+  "members": [
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "representative"
+    },
+    {
+      "name": "홍의락",
+      "party_name": "더불어민주당",
+      "person_id": "hong-uirak-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김현미",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "김희정",
+      "party_name": "새누리당",
+      "person_id": "gim-huijeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "문정림",
+      "party_name": "새누리당",
+      "person_id": "mun-jeongrim-1961",
+      "role": "member"
+    },
+    {
+      "name": "신정훈",
+      "party_name": "더불어민주당",
+      "person_id": "sin-jeonghun-1964",
+      "role": "member"
+    },
+    {
+      "name": "이언주",
+      "party_name": "더불어민주당",
+      "person_id": "i-eonju-1972",
+      "role": "member"
+    },
+    {
+      "name": "조명철",
+      "party_name": "새누리당",
+      "person_id": "jo-myeongcheol-1959",
+      "role": "member"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 새누리당 3"
+}

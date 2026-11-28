@@ -1,0 +1,43 @@
+{
+  "id": "choe-minho-1956",
+  "name": "최민호",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100141365"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)국무총리 비서실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)행정중심복합도시 건설청장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "단국대학교 대학원 졸업(행정학 박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

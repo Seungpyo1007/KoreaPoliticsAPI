@@ -2,6 +2,8 @@
   "id": "mun-yongju",
   "name": "문용주",
   "birth_year": 1933,
+  "name_hanja": "文龍珠",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "VL42775J"
   },
@@ -108,7 +110,8 @@
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
     "https://rokps.or.kr/profile/profile_view.asp?idx=226",
-    "https://www.yna.co.kr/view/AKR20260311076300505"
+    "https://www.yna.co.kr/view/AKR20260311076300505",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01",

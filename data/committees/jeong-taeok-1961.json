@@ -1,0 +1,88 @@
+{
+  "person_id": "jeong-taeok-1961",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "지방재정·분권 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "가습기살균제 사고 진상규명과 피해구제 및 재발방지 대책마련을 위한 국정조사특별위원회",
+      "from": "2016-07-22",
+      "to": "2016-10-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2016-12-29",
+      "to": "2017-12-19"
+    },
+    {
+      "assembly": 20,
+      "committee": "국무총리(이낙연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-05-16",
+      "to": "2017-05-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2017-05-30",
+      "to": "2017-06-08"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2017-08-16",
+      "to": "2018-03-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-08",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-07-31",
+      "to": "2019-08-12"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회 코로나19 대책 특별위원회",
+      "from": "2020-02-26",
+      "to": "2020-03-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

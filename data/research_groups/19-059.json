@@ -1,0 +1,81 @@
+{
+  "id": "19-059",
+  "assembly": 19,
+  "name": "일치를위한정치포럼",
+  "field": "정치·행정",
+  "purpose": "국제적인 네트워크를 지닌 「일치를 위한 정치운동」의 대한민국 국회의원 모임으로서 당론, 정치적 입장이나 이해에 우선해서 인류의 보편적 가치와 국익을 의정활동과 입법 활동의 기준으로 삼고, 이의 실현을 위해 정당을 초월한 국회의원간의 상호 이해와 협력을 확산시켜 대한민국 국회 내에 새로운 정치문화를 이루는데 기여하고자 함.",
+  "members": [
+    {
+      "name": "길정우",
+      "party_name": "새누리당",
+      "person_id": "gil-jeongu-1955",
+      "role": "representative"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonggon-1952",
+      "role": "representative"
+    },
+    {
+      "name": "이명수",
+      "party_name": "새누리당",
+      "person_id": "i-myeongsu-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "노영민",
+      "party_name": "더불어민주당",
+      "person_id": "no-yeongmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "문희상",
+      "party_name": "더불어민주당",
+      "person_id": "mun-huisang-1945",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "박윤옥",
+      "party_name": "새누리당",
+      "person_id": "bak-yunok-1949",
+      "role": "member"
+    },
+    {
+      "name": "신경림",
+      "party_name": "새누리당",
+      "person_id": "sin-gyeongrim-1954",
+      "role": "member"
+    },
+    {
+      "name": "유승우",
+      "party_name": "무소속",
+      "person_id": "yu-seungu-1948",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "새누리당",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "무소속",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새누리당 5, 더불어민주당 4, 무소속 2"
+}

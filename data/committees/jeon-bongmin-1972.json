@@ -1,0 +1,58 @@
+{
+  "person_id": "jeon-bongmin-1972",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-05-06",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "중앙선거관리위원회위원(남래진)선출에관한인사청문특별위원회",
+      "from": "2022-07-12",
+      "to": "2022-08-02"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-07-22",
+      "to": "2022-08-23"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-07-22",
+      "to": "2022-07-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "행정안전위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-09-07",
+      "to": "2023-04-25"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회 2030 부산세계박람회 유치지원 특별위원회",
+      "from": "2023-02-16",
+      "to": "2023-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

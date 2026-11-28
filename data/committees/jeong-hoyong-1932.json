@@ -1,0 +1,46 @@
+{
+  "person_id": "jeong-hoyong-1932",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1988-06-20",
+      "to": "1990-01-05"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-06",
+      "to": "1989-07-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1989-07-26",
+      "to": "1989-08-26"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1989-08-30",
+      "to": "1990-01-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "교통체신위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

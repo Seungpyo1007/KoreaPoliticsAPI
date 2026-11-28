@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26500",
+  "candidate": {
+    "name": "강성태",
+    "party_id": "gungminui-him",
+    "person_id": "gang-seongtae-1960",
+    "nec_huboid": "100160995"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26500-01",
+      "title": "세계적인 K- 문화도시 수영",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26500-02",
+      "title": "모두가 함께하는 건강도시 수영",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26500-03",
+      "title": "지역경제 살리는 경제도시 수영",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26500-04",
+      "title": "배움으로 성장하는 역사· 교육도시 수영",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26500-05",
+      "title": "지속 가능한 안전도시 수영",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2615/001_100160995_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 수영구 당선인 강성태 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

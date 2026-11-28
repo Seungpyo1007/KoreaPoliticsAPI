@@ -1,0 +1,81 @@
+{
+  "id": "22-070",
+  "assembly": 22,
+  "name": "한국경제의 글로벌 경쟁력 강화를 위한 모임",
+  "field": "경제·산업",
+  "purpose": "대한민국이 선진국으로 도약하고 안착하기 위해 빠르게 발전하고 있는 여러 신기술을 산업에 적용시키고 발전시켜 우리나라의 신기술과 산업이 세계로 뻗어나갈 수 있도록 입법·정책적으로 지원하고 대안을 마련하고자 함",
+  "members": [
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "representative"
+    },
+    {
+      "name": "유동수",
+      "party_name": "더불어민주당",
+      "person_id": "yu-dongsu-1961",
+      "role": "representative"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "국민의힘",
+      "person_id": "jo-baesuk-1956",
+      "role": "representative"
+    },
+    {
+      "name": "안도걸",
+      "party_name": "더불어민주당",
+      "person_id": "an-dogeol-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "임광현",
+      "party_name": "더불어민주당",
+      "person_id": "im-gwanghyeon-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "박준태",
+      "party_name": "국민의힘",
+      "person_id": "bak-juntae-1981",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "정일영",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-ilyeong-1957",
+      "role": "member"
+    },
+    {
+      "name": "조지연",
+      "party_name": "국민의힘",
+      "person_id": "jo-jiyeon-1987",
+      "role": "member"
+    },
+    {
+      "name": "최수진",
+      "party_name": "국민의힘",
+      "person_id": "choe-sujin-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 8, 국민의힘 4"
+}

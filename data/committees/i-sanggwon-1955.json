@@ -1,0 +1,70 @@
+{
+  "person_id": "i-sanggwon-1955",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2010-08-13",
+      "to": "2011-07-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(정동기) 임명동의에 관한 인사청문특별위원회",
+      "from": "2011-01-07",
+      "to": "2011-02-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "대법관(이상훈)임명동의에 관한 인사청문특별위원회",
+      "from": "2011-02-08",
+      "to": "2011-02-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "연금제도개선특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-12-31"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2011-05-23",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "법제사법위원회",
+      "from": "2011-07-29",
+      "to": "2011-08-11"
+    },
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2011-08-11",
+      "to": "2011-10-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "평창동계올림픽 및 국제경기대회지원특별위원회",
+      "from": "2011-09-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "외교통상통일위원회",
+      "from": "2011-10-25",
+      "to": "2011-10-26"
+    },
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2011-10-26",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11545",
+  "candidate": {
+    "name": "최기찬",
+    "party_id": "deobureo-minjudang",
+    "person_id": "choe-gichan-1958",
+    "nec_huboid": "100160192"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11545-01",
+      "title": "금천구-서울 착착 연결, ‘30분 통근 도시’ 프로젝트 참여",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11545-02",
+      "title": "달빛 어린이 의료체계 구축도시 금천",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11545-03",
+      "title": "교육, 기회의 평등 과정의 혁신",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11545-04",
+      "title": "생활의 혁신, 생활 중심 공약",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11545-05",
+      "title": "날로 변하는 스카이라인, 금천 도시개발 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1118/001_100160192_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 금천구 당선인 최기찬 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

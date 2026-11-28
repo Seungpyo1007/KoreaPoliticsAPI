@@ -1,0 +1,34 @@
+{
+  "person_id": "bak-myeonggwang-1945",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정보위원회",
+      "from": "2006-06-21",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

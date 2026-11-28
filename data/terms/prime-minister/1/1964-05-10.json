@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "jeong-ilgwon-1917",
+  "party_id": null,
+  "starts_on": "1964-05-10",
+  "ends_on": "1970-12-20",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime18.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

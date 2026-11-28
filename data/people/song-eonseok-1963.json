@@ -2,6 +2,9 @@
   "id": "song-eonseok-1963",
   "name": "송언석",
   "birth_year": 1963,
+  "name_hanja": "宋彦錫",
+  "name_en": "SONG EONSEOG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "6EN68926",
     "nec_huboids": [
@@ -62,7 +65,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

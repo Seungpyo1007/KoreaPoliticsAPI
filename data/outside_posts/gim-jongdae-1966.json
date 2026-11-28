@@ -1,0 +1,24 @@
+{
+  "person_id": "gim-jongdae-1966",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "흥사단민족운동본부도산통일연구소",
+      "position": "연구위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "군인권센터",
+      "position": "운영위원",
+      "decision": "겸직 가능",
+      "published_on": "2018-08-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

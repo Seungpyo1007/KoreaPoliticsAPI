@@ -1,0 +1,112 @@
+{
+  "person_id": "sin-donggeun-1961",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2017-05-30",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2018-07-16",
+      "to": "2019-06-19"
+    },
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2018-07-16",
+      "to": "2019-02-08"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법재판소장(유남석) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-09-07",
+      "to": "2018-09-20"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김상환) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-11-23",
+      "to": "2018-12-27"
+    },
+    {
+      "assembly": 20,
+      "committee": "문화체육관광위원회",
+      "from": "2019-02-08",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국무총리(정세균) 임명동의에 관한 인사청문특별위원회",
+      "from": "2019-12-26",
+      "to": "2020-01-13"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2020-06-15",
+      "to": "2021-05-17"
+    },
+    {
+      "assembly": 21,
+      "committee": "여성가족위원회",
+      "from": "2020-06-15",
+      "to": "2020-12-08"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(천대엽) 임명동의에 관한 인사청문특별위원회",
+      "from": "2021-04-19",
+      "to": "2021-04-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2021-05-17",
+      "to": "2021-05-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2021-05-26",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국무총리후보자(한덕수)에 관한 인사청문특별위원회",
+      "from": "2022-04-11",
+      "to": "2022-05-20"
+    },
+    {
+      "assembly": 21,
+      "committee": "기획재정위원회",
+      "from": "2022-07-22",
+      "to": "2023-06-14"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

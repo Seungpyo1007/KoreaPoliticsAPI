@@ -2,6 +2,14 @@
   "id": "jang-cheolmin-1983",
   "name": "장철민",
   "birth_year": 1983,
+  "name_hanja": "張喆敏",
+  "name_en": "JANG CHULMIN",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/JCM21st",
+    "youtube": "https://www.youtube.com/channel/UCw6T7K4TjXcN7qIQ72-mc-Q",
+    "blog": "https://blog.naver.com/jcm5440"
+  },
   "external_ids": {
     "assembly_mona_cd": "2NV6751W",
     "nec_huboids": [
@@ -54,7 +62,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

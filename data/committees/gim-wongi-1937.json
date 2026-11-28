@@ -1,0 +1,172 @@
+{
+  "person_id": "gim-wongi-1937",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "건설위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회운영위원회",
+      "from": "1979-07-04",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "내무위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1981-10-08",
+      "to": "1981-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1983-04-14",
+      "to": "1983-04-21"
+    },
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1983-04-21",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "경제과학위원회",
+      "from": "1988-06-20",
+      "to": "1989-09-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1988-06-20",
+      "to": "1990-02-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1989-09-18",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교체육위원회",
+      "from": "1990-07-03",
+      "to": "1991-05-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "교육체육청소년위원회",
+      "from": "1991-05-31",
+      "to": "1991-09-09"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1991-09-09",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공위원회",
+      "from": "1992-10-02",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "윤리특별위원회",
+      "from": "1992-10-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1993-03-06",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-06-28",
+      "to": "1994-12-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1994-12-05",
+      "to": "1994-12-17"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-12-17",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "산업자원위원회",
+      "from": "2000-06-16",
+      "to": "2001-06-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2001-06-27",
+      "to": "2001-06-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "산업자원위원회",
+      "from": "2001-06-27",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2002-07-11",
+      "to": "2003-10-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2003-10-31",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2008-05-09",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

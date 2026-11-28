@@ -1,0 +1,75 @@
+{
+  "id": "16-005",
+  "assembly": 16,
+  "name": "경제비전21",
+  "field": "경제/재정",
+  "purpose": "국회차원에서 우리나라 경제현안에 대한 분석을 통해 해결방안을 모색하고, 21세기 새로운 경제환경의 변화에 대처할 비전과 미래발전전략을 제시하며, 관련입법을 추진하여 국가경제발전에 기여함.",
+  "members": [
+    {
+      "name": "김만제",
+      "party_name": "한나라당",
+      "person_id": "gim-manje-1934",
+      "role": "representative"
+    },
+    {
+      "name": "박병윤",
+      "party_name": "새천년민주당",
+      "person_id": "bak-byeongyun-1941",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강성구",
+      "party_name": "한나라당",
+      "person_id": "gang-seonggu-1940",
+      "role": "member"
+    },
+    {
+      "name": "남궁석",
+      "party_name": "열린우리당",
+      "person_id": "namgung-seok-1938",
+      "role": "member"
+    },
+    {
+      "name": "도종이",
+      "party_name": "한나라당",
+      "person_id": "do-jongi-1941",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "열린우리당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이원형",
+      "party_name": "한나라당",
+      "person_id": "i-wonhyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "한나라당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "임태희",
+      "party_name": "한나라당",
+      "person_id": "im-taehui-1956",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "열린우리당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 한나라당 6, 열린우리당 3, 새천년민주당 1"
+}

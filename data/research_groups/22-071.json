@@ -1,0 +1,87 @@
+{
+  "id": "22-071",
+  "assembly": 22,
+  "name": "한반도 평화 네트워크",
+  "field": "정치·행정",
+  "purpose": "한반도 평화를 지지하는 주변국가 주요 인사와의 교류 및 네트워크 구축, 한반도를 둘러싼 국제 관계를 평화 중심으로 연구하고, 미래지향적 비전을 제시함으로써 능동적인 입법기관의 역할 제고",
+  "members": [
+    {
+      "name": "김영호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongho-1967",
+      "role": "representative"
+    },
+    {
+      "name": "오기형",
+      "party_name": "더불어민주당",
+      "person_id": "o-gihyeong-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동아",
+      "party_name": "더불어민주당",
+      "person_id": "gim-donga-1987",
+      "role": "member"
+    },
+    {
+      "name": "김준형",
+      "party_name": "조국혁신당",
+      "person_id": "gim-junhyeong-1963",
+      "role": "member"
+    },
+    {
+      "name": "김준환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhwan-1962",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "박상혁",
+      "party_name": "더불어민주당",
+      "person_id": "bak-sanghyeok-1973",
+      "role": "member"
+    },
+    {
+      "name": "윤종오",
+      "party_name": "진보당",
+      "person_id": "yun-jongo-1963",
+      "role": "member"
+    },
+    {
+      "name": "이병진",
+      "party_name": "더불어민주당",
+      "person_id": "i-byeongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이해식",
+      "party_name": "더불어민주당",
+      "person_id": "i-haesik-1963",
+      "role": "member"
+    },
+    {
+      "name": "채현일",
+      "party_name": "더불어민주당",
+      "person_id": "chae-hyeonil-1970",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 조국혁신당 1, 진보당 1"
+}

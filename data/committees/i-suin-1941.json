@@ -1,0 +1,82 @@
+{
+  "person_id": "i-suin-1941",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1990-11-19",
+      "to": "1991-04-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1991-04-17",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "재해대책특별위원회",
+      "from": "1996-08-14",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "환경노동위원회",
+      "from": "1998-08-17",
+      "to": "1999-05-11"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1999-05-11",
+      "to": "1999-06-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1999-06-17",
+      "to": "1999-07-09"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-07-09",
+      "to": "1999-07-10"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1999-07-10",
+      "to": "1999-07-20"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-07-20",
+      "to": "1999-10-21"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1999-10-21",
+      "to": "1999-11-26"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-11-26",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

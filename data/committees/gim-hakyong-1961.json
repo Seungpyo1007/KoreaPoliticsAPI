@@ -1,0 +1,118 @@
+{
+  "person_id": "gim-hakyong-1961",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "일자리창출 및 중소기업경쟁력특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2010-06-08",
+      "to": "2011-05-23"
+    },
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "법제사법위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2012-07-09",
+      "to": "2013-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국무총리실 산하 민간인 불법사찰 및 증거인멸 사건의 진상규명을 위한 국정조사특별위원회",
+      "from": "2012-07-26",
+      "to": "2013-12-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "정치개혁 특별위원회",
+      "from": "2013-12-12",
+      "to": "2014-01-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "정치개혁 특별위원회",
+      "from": "2014-02-04",
+      "to": "2014-02-28"
+    },
+    {
+      "assembly": 19,
+      "committee": "교육문화체육관광위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국방위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "저출산·고령화대책 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "환경노동위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2018-12-20"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2022-03-16",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(오석준) 임명동의에 관한 인사청문특별위원회",
+      "from": "2022-08-17",
+      "to": "2022-11-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,58 @@
+{
+  "person_id": "bae-myeongguk-1934",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-03-03",
+      "to": "1995-08-19"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1995-08-19",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,46 @@
+{
+  "person_id": "yang-hyangja-1967",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "기획재정위원회",
+      "from": "2020-06-15",
+      "to": "2022-04-07"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2020-06-15",
+      "to": "2021-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2022-04-07",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "첨단전략산업특별위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

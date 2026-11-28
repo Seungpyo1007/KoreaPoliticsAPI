@@ -1,0 +1,24 @@
+{
+  "person_id": "choe-minhui-1960",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.16.~ 7.19.",
+      "from": "2025-07-16",
+      "to": "2025-07-19",
+      "destination": "영국",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "박선원",
+        "추미애"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "20-059",
+  "assembly": 20,
+  "name": "통일을넘어유라시아로",
+  "field": "통일·외교·안보",
+  "purpose": "(1) 한반도 평화안정과 남북한 통일을 위한 여건 조성을 위해 입법적, 정책적 공론의 장을 마련하고자 함\n(2) 다가오는 통일시대와 동북아 물류중심시대를 맞이하여 철도운송 기반 확대를 통한 범유라시아 통합·교류 확대 추진\n(3) 남북한 접경지 개발 가속화 및 물류, 유통, 운송, 교통 등 국내 인프라분야 활성화 방안 연구",
+  "members": [
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "representative"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "미래통합당",
+      "person_id": "hong-munpyo-1947",
+      "role": "representative"
+    },
+    {
+      "name": "윤후덕",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hudeok-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고용진",
+      "party_name": "더불어민주당",
+      "person_id": "go-yongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "금태섭",
+      "party_name": "더불어민주당",
+      "person_id": "geum-taeseop-1967",
+      "role": "member"
+    },
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "member"
+    },
+    {
+      "name": "김영호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongho-1967",
+      "role": "member"
+    },
+    {
+      "name": "김정호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "미래통합당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "민경욱",
+      "party_name": "미래통합당",
+      "person_id": "min-gyeonguk-1963",
+      "role": "member"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "원유철",
+      "party_name": "미래통합당",
+      "person_id": "won-yucheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "민주평화당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "주승용",
+      "party_name": "바른미래당",
+      "person_id": "ju-seungyong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 8, 미래통합당 4, 민주평화당 1, 바른미래당 1"
+}

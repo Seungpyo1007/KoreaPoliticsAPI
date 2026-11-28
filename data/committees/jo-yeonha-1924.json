@@ -1,0 +1,58 @@
+{
+  "person_id": "jo-yeonha-1924",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "농림위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "농림위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-01-20",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-05-15",
+      "to": "1985-07-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "법제사법위원회",
+      "from": "1985-07-02",
+      "to": "1985-07-05"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-07-05",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

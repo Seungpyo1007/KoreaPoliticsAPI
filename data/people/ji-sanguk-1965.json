@@ -2,6 +2,9 @@
   "id": "ji-sanguk-1965",
   "name": "지상욱",
   "birth_year": 1965,
+  "name_hanja": "池尙昱",
+  "name_en": "JI SANGWUK",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5HG31863"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

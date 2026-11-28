@@ -1,0 +1,10 @@
+{
+  "id": "3",
+  "type": "president",
+  "name": "제3대 대통령",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history03.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

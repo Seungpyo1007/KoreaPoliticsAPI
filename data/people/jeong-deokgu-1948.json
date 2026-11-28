@@ -2,6 +2,9 @@
   "id": "jeong-deokgu-1948",
   "name": "정덕구",
   "birth_year": 1948,
+  "name_hanja": "鄭德龜",
+  "name_en": "Chung, Duck-Koo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "FOH4263F"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

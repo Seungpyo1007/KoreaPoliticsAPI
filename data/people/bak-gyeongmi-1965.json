@@ -2,6 +2,9 @@
   "id": "bak-gyeongmi-1965",
   "name": "박경미",
   "birth_year": 1965,
+  "name_hanja": "朴炅美",
+  "name_en": "PARK KYUNGMEE",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "JMD3241I"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

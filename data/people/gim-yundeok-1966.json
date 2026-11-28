@@ -2,6 +2,14 @@
   "id": "gim-yundeok-1966",
   "name": "김윤덕",
   "birth_year": 1966,
+  "name_hanja": "金潤德",
+  "name_en": "KIM YUNDUK",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/ydkim22",
+    "youtube": "https://www.youtube.com/@ydkim22",
+    "blog": "https://blog.naver.com/ydkim22"
+  },
   "external_ids": {
     "assembly_mona_cd": "JZY9937U",
     "nec_huboids": [
@@ -85,7 +93,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

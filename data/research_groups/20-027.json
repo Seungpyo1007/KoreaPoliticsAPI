@@ -1,0 +1,81 @@
+{
+  "id": "20-027",
+  "assembly": 20,
+  "name": "국회지구촌보건복지포럼",
+  "field": "복지·노동·인권",
+  "purpose": "국회지구촌보건복지포럼은 지구라는 좁은 공간에서 동 시대를 살아가는 지구촌 가족으로서 서로의 아픔을 치유하며 함께 공존하고자 하는 것이며, 우리 아이들에게 기아와 질병이 없는 고통 없는 세상을 물려주고자 지원방안 연구를 통해 아시아와 아프리카의 열악한 환경의 사람들을 직접 찾아가고, 만나서 공존공영의 길을 모색하고자 함.",
+  "members": [
+    {
+      "name": "전혜숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "representative"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "신상진",
+      "party_name": "미래통합당",
+      "person_id": "sin-sangjin-1956",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "오제세",
+      "party_name": "더불어민주당",
+      "person_id": "o-jese-1949",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "유재중",
+      "party_name": "미래통합당",
+      "person_id": "yu-jaejung-1956",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "더불어민주당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    },
+    {
+      "name": "표창원",
+      "party_name": "더불어민주당",
+      "person_id": "pyo-changwon-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 미래통합당 2"
+}

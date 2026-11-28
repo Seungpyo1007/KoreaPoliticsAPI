@@ -1,0 +1,43 @@
+{
+  "id": "i-jongyun-1951",
+  "name": "이종윤",
+  "birth_year": 1951,
+  "external_ids": {
+    "nec_huboids": [
+      "100016348"
+    ]
+  },
+  "career": [
+    {
+      "text": "전) 충청북도 바이오사업과 과장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "전) 청원군 부군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "청주농업고등학교 농업과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

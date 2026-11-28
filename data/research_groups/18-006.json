@@ -1,0 +1,93 @@
+{
+  "id": "18-006",
+  "assembly": 18,
+  "name": "국회금융정책연구회",
+  "field": "재정·경제",
+  "purpose": "우리나라 경제전반에 중대한 영향을 끼치는 금융정책에 대해 심도 있게 연구하고 향후 금융 규제 개선 및 급변하는 금융현실에 대한 정책적 대처방안을 마련하고자 함.",
+  "members": [
+    {
+      "name": "신학용",
+      "party_name": "민주통합당",
+      "person_id": "sin-hakyong-1952",
+      "role": "representative"
+    },
+    {
+      "name": "조전혁",
+      "party_name": "새누리당",
+      "person_id": "jo-jeonhyeok-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재균",
+      "party_name": "무소속",
+      "person_id": "gim-jaegyun-1952",
+      "role": "member"
+    },
+    {
+      "name": "남경필",
+      "party_name": "새누리당",
+      "person_id": "nam-gyeongpil-1965",
+      "role": "member"
+    },
+    {
+      "name": "박기춘",
+      "party_name": "민주통합당",
+      "person_id": "bak-gichun-1956",
+      "role": "member"
+    },
+    {
+      "name": "백재현",
+      "party_name": "민주통합당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "안경률",
+      "party_name": "새누리당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "민주통합당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "새누리당",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "유정복",
+      "party_name": "새누리당",
+      "person_id": "yu-jeongbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "전병헌",
+      "party_name": "민주통합당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "member"
+    },
+    {
+      "name": "최영희",
+      "party_name": "민주통합당",
+      "person_id": "choe-yeonghui-1950",
+      "role": "member"
+    },
+    {
+      "name": "홍일표",
+      "party_name": "새누리당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 민주통합당 6, 새누리당 6, 무소속 1"
+}

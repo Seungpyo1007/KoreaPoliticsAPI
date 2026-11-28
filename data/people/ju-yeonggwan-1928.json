@@ -2,6 +2,8 @@
   "id": "ju-yeonggwan-1928",
   "name": "주영관",
   "birth_year": 1928,
+  "name_hanja": "朱寧寬",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0C82789G"
   },
@@ -58,7 +60,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

@@ -1,0 +1,24 @@
+{
+  "person_id": "i-sohui-1986",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "한국신문윤리위원회",
+      "position": "윤리위원",
+      "decision": "국회의장의 추천·지명",
+      "published_on": "2026-05-04"
+    },
+    {
+      "assembly": 22,
+      "organization": "대한적십자사 전국대의원총회",
+      "position": "대의원",
+      "decision": "본회의 의결",
+      "published_on": "2026-10-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

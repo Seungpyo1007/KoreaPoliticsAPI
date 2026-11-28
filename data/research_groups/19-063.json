@@ -1,0 +1,81 @@
+{
+  "id": "19-063",
+  "assembly": 19,
+  "name": "지방자치포럼",
+  "field": "정치·행정",
+  "purpose": "세계화와 지방화는 이미 거부할 수 없는 큰 흐름임. 그 흐름의 중요한 축인 지방화를 성숙시키기 위해서는 풀뿌리 민주주의, 즉 지방자치를 더욱 튼튼히 해야함. 이런 흐름에 역행하지 않고 지방자치의 일꾼들이 소신껏 일할 수 있는 제도와 정책을 마련하는 것이 본 포럼의 핵심 목표임.",
+  "members": [
+    {
+      "name": "백재현",
+      "party_name": "더불어민주당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "representative"
+    },
+    {
+      "name": "유승우",
+      "party_name": "무소속",
+      "person_id": "yu-seungu-1948",
+      "role": "representative"
+    },
+    {
+      "name": "신동우",
+      "party_name": "새누리당",
+      "person_id": "sin-dongu-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김민기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-mingi-1966",
+      "role": "member"
+    },
+    {
+      "name": "김세연",
+      "party_name": "새누리당",
+      "person_id": "gim-seyeon-1972",
+      "role": "member"
+    },
+    {
+      "name": "노철래",
+      "party_name": "새누리당",
+      "person_id": "no-cheollae-1950",
+      "role": "member"
+    },
+    {
+      "name": "박남춘",
+      "party_name": "더불어민주당",
+      "person_id": "bak-namchun-1958",
+      "role": "member"
+    },
+    {
+      "name": "이노근",
+      "party_name": "새누리당",
+      "person_id": "i-nogeun-1954",
+      "role": "member"
+    },
+    {
+      "name": "이종진",
+      "party_name": "새누리당",
+      "person_id": "i-jongjin-1950",
+      "role": "member"
+    },
+    {
+      "name": "이채익",
+      "party_name": "새누리당",
+      "person_id": "i-chaeik-1955",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "새누리당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 새누리당 7, 더불어민주당 3, 무소속 1"
+}

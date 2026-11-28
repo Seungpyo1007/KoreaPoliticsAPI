@@ -2,6 +2,9 @@
   "id": "i-ganghui-1942",
   "name": "이강희",
   "birth_year": 1942,
+  "name_hanja": "李康熙",
+  "name_en": "Lee, Kang-hee",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "88J81936"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,30 @@
+{
+  "person_id": "cheon-haram-1986",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "미 국무부 국제방문자리더십프로그램(IVLP) 참석",
+      "schedule": "2024.7.20.~8.11.",
+      "from": "2024-07-20",
+      "to": "2024-08-11",
+      "destination": "미국",
+      "funded_by": "미국무부",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "안미생·안원생 지사 등 독립유공자 국내 봉환 추진을 위한 방문",
+      "schedule": "2025.12.6.~12.15.",
+      "from": "2025-12-06",
+      "to": "2025-12-15",
+      "destination": "미국",
+      "funded_by": "새크라멘토한인회",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

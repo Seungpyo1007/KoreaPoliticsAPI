@@ -1,0 +1,75 @@
+{
+  "person_id": "gim-woni-1968",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "부산세계박람회 유치지원 대통령 특사",
+      "schedule": "2023.3.19.~3.24.",
+      "from": "2023-03-19",
+      "to": "2023-03-24",
+      "destination": "파퓨아뉴기니",
+      "funded_by": "부산세게박람회유치지원단",
+      "report": true,
+      "with": [
+        "박병석",
+        "박상혁",
+        "박성중"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 유럽·유라시아 지역 한인경제인대회 참석",
+      "schedule": "2025. 6.17.~ 6.24.(의원별 상이)",
+      "from": "2025-06-17",
+      "to": "2025-06-24",
+      "destination": "헝가리, 튀르키예(의원별 상이)",
+      "funded_by": "(사) 세계한인무역협회",
+      "report": true,
+      "with": [
+        "강승규",
+        "박성민",
+        "정동만"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "에너지 전환에 관한 독일연방정부 고위급 교류 프로그램 참석",
+      "schedule": "2025.7.6.~7.12.(의원별 상이)",
+      "from": "2025-07-06",
+      "to": "2025-07-12",
+      "destination": "독일",
+      "funded_by": "독일연방정부",
+      "report": false,
+      "with": [
+        "강승규",
+        "김소희",
+        "김태선",
+        "박지혜",
+        "서왕진",
+        "안호영",
+        "이철규"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "덴마크·영국 해상풍력 관련 고위급 관계자 면담 및 산업 인프라 시찰",
+      "schedule": "2025. 8. 6.~ 8.13.",
+      "from": "2025-08-06",
+      "to": "2025-08-13",
+      "destination": "영국, 덴마크",
+      "funded_by": "주한덴마크대사관, 오션에너지패스웨이",
+      "report": false,
+      "with": [
+        "김정호",
+        "박지혜",
+        "박상웅",
+        "서일준"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

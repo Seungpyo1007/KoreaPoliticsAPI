@@ -1,0 +1,75 @@
+{
+  "id": "22-011",
+  "assembly": 22,
+  "name": "국제질서의 전환기 속 국가전략 포럼",
+  "field": "경제·산업",
+  "purpose": "코로나19 팬데믹, 러-우크라이나 전쟁, 미·중 패권 경쟁, 글로벌 경제 위기 등 급변하는 세계질서와 글로벌 공급망 재편에 효과적으로 대응하기 위한 국가전략 수립 및 대응방안 모색을 통해 국가경쟁력과 성장잠재력을 강화하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "김병주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeongju-1962",
+      "role": "representative"
+    },
+    {
+      "name": "이언주",
+      "party_name": "더불어민주당",
+      "person_id": "i-eonju-1972",
+      "role": "representative"
+    },
+    {
+      "name": "김준혁",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhyeok-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "부승찬",
+      "party_name": "더불어민주당",
+      "person_id": "bu-seungchan-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김원이",
+      "party_name": "더불어민주당",
+      "person_id": "gim-woni-1968",
+      "role": "member"
+    },
+    {
+      "name": "김정호",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jeongho-1960",
+      "role": "member"
+    },
+    {
+      "name": "문정복",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jeongbok-1967",
+      "role": "member"
+    },
+    {
+      "name": "이상식",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangsik-1966",
+      "role": "member"
+    },
+    {
+      "name": "이성권",
+      "party_name": "국민의힘",
+      "person_id": "i-seonggwon-1968",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 국민의힘 1"
+}

@@ -2,6 +2,9 @@
   "id": "jo-sunseung-1929",
   "name": "조순승",
   "birth_year": 1929,
+  "name_hanja": "趙淳昇",
+  "name_en": "Cho, Soon-sung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "RAU77180"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

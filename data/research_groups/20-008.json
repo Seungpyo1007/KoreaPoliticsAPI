@@ -1,0 +1,75 @@
+{
+  "id": "20-008",
+  "assembly": 20,
+  "name": "국회 국가재조포럼",
+  "field": "정치·행정",
+  "purpose": "정권이 바뀔 때마다 국가비전이 바뀌는 현재 상황을 비판적으로 진단하고 대한민국의 백년대계(百年大計)를 준비해야 함. 국가를 다시 건설한다는 국가 재조(再造)의 정신을 바탕으로 어느 한 영역에 집중하는 것을 지양하고 보다 큰 틀에서 정치, 경제, 사회 각 영역이 유기적으로 결합해 제도적 정합성(institutional complementarities)을 갖춘 비전을 제시하기 위한 포럼임.",
+  "members": [
+    {
+      "name": "김두관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-dugwan-1959",
+      "role": "representative"
+    },
+    {
+      "name": "박성중",
+      "party_name": "미래통합당",
+      "person_id": "bak-seongjung-1958",
+      "role": "representative"
+    },
+    {
+      "name": "윤영일",
+      "party_name": "대안신당",
+      "person_id": "yun-yeongil-1957",
+      "role": "representative"
+    },
+    {
+      "name": "윤한홍",
+      "party_name": "미래통합당",
+      "person_id": "yun-hanhong-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이종배",
+      "party_name": "미래통합당",
+      "person_id": "i-jongbae-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박순자",
+      "party_name": "미래통합당",
+      "person_id": "bak-sunja-1958",
+      "role": "member"
+    },
+    {
+      "name": "성일종",
+      "party_name": "미래통합당",
+      "person_id": "seong-iljong-1963",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "미래통합당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "이은재",
+      "party_name": "미래통합당",
+      "person_id": "i-eunjae-1952",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "미래통합당",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 8, 대안신당 1, 더불어민주당 1"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bak-hyeonguk-1959",
+  "name": "박현국",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100141528"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제10대 한국농업경영인 봉화군연합회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경상북도의회 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동양대학교 경영학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

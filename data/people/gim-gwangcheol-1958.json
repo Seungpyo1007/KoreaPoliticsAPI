@@ -1,0 +1,43 @@
+{
+  "id": "gim-gwangcheol-1958",
+  "name": "김광철",
+  "birth_year": 1958,
+  "external_ids": {
+    "nec_huboids": [
+      "100127881"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)연천군의회 제 3,4대 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경기도의회 제 8,9대 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "대진대학교 통일대학원 석사과정 (통일학)휴학중",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,8 @@
   "id": "choe-jungil-1913",
   "name": "최준길",
   "birth_year": 1913,
+  "name_hanja": "崔駿吉",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8AB5034R"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

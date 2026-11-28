@@ -1,0 +1,105 @@
+{
+  "id": "19-051",
+  "assembly": 19,
+  "name": "서민금융활성화및소상공인지원포럼",
+  "field": "재정·경제",
+  "purpose": "서민금융 및 소상공인 지원을 위한 입법적·정책적 대응 방안을 모색하고, 제도적 지원 대책과 실질적인 방안을 제시함.",
+  "members": [
+    {
+      "name": "오제세",
+      "party_name": "더불어민주당",
+      "person_id": "o-jese-1949",
+      "role": "representative"
+    },
+    {
+      "name": "이한구",
+      "party_name": "새누리당",
+      "person_id": "i-hangu-1945",
+      "role": "representative"
+    },
+    {
+      "name": "김세연",
+      "party_name": "새누리당",
+      "person_id": "gim-seyeon-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기윤",
+      "party_name": "새누리당",
+      "person_id": "gang-giyun-1960",
+      "role": "member"
+    },
+    {
+      "name": "김기선",
+      "party_name": "새누리당",
+      "person_id": "gim-giseon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김진태",
+      "party_name": "새누리당",
+      "person_id": "gim-jintae-1964",
+      "role": "member"
+    },
+    {
+      "name": "안효대",
+      "party_name": "새누리당",
+      "person_id": "an-hyodae-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "새누리당",
+      "person_id": "yun-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "이군현",
+      "party_name": "새누리당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이우현",
+      "party_name": "새누리당",
+      "person_id": "i-uhyeon-1957",
+      "role": "member"
+    },
+    {
+      "name": "이재오",
+      "party_name": "무소속",
+      "person_id": "i-jaeo-1945",
+      "role": "member"
+    },
+    {
+      "name": "이채익",
+      "party_name": "새누리당",
+      "person_id": "i-chaeik-1955",
+      "role": "member"
+    },
+    {
+      "name": "임내현",
+      "party_name": "국민의당",
+      "person_id": "im-naehyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "새누리당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정우택",
+      "party_name": "새누리당",
+      "person_id": "jeong-utaek-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새누리당 12, 국민의당 1, 더불어민주당 1, 무소속 1"
+}

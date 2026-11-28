@@ -1,0 +1,87 @@
+{
+  "id": "16-044",
+  "assembly": 16,
+  "name": "독도사랑모임",
+  "field": "농림/해양수산",
+  "purpose": "독도의 정치ㆍ경제적, 환경ㆍ생태적 중요성과 가치를 보다 확고히 하고 독도의 체계적, 환경친화적 유인도로서의 기반구축을 위한 연구ㆍ지원과 국내외 홍보활동.",
+  "members": [
+    {
+      "name": "윤한도",
+      "party_name": "한나라당",
+      "person_id": "yun-hando-1937",
+      "role": "representative"
+    },
+    {
+      "name": "김학송",
+      "party_name": "한나라당",
+      "person_id": "gim-haksong-1952",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김무성",
+      "party_name": "한나라당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김영일",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongil-1942",
+      "role": "member"
+    },
+    {
+      "name": "김정부",
+      "party_name": "한나라당",
+      "person_id": "gim-jeongbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "나오연",
+      "party_name": "무소속",
+      "person_id": "na-oyeon-1932",
+      "role": "member"
+    },
+    {
+      "name": "안동선",
+      "party_name": "새천년민주당",
+      "person_id": "an-dongseon-1935",
+      "role": "member"
+    },
+    {
+      "name": "이방호",
+      "party_name": "한나라당",
+      "person_id": "i-bangho-1945",
+      "role": "member"
+    },
+    {
+      "name": "이완구",
+      "party_name": "한나라당",
+      "person_id": "i-wangu-1950",
+      "role": "member"
+    },
+    {
+      "name": "정창화",
+      "party_name": "한나라당",
+      "person_id": "jeong-changhwa-1940",
+      "role": "member"
+    },
+    {
+      "name": "주진우",
+      "party_name": "한나라당",
+      "person_id": "ju-jinu-1949",
+      "role": "member"
+    },
+    {
+      "name": "최병국",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongguk-1942",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 10, 무소속 1, 새천년민주당 1"
+}

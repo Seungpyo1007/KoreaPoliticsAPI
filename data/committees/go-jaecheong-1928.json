@@ -1,0 +1,106 @@
+{
+  "person_id": "go-jaecheong-1928",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1976-03-15",
+      "to": "1978-07-22"
+    },
+    {
+      "assembly": 9,
+      "committee": "법제사법위원회",
+      "from": "1978-07-22",
+      "to": "1978-09-19"
+    },
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1978-09-18",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "재무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1981-04-14",
+      "to": "1982-02-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1981-04-14",
+      "to": "1982-03-01"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1982-03-06",
+      "to": "1982-05-12"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1982-05-12",
+      "to": "1982-05-28"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1982-05-28",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

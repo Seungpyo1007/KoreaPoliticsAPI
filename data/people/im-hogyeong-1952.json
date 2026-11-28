@@ -1,0 +1,43 @@
+{
+  "id": "im-hogyeong-1952",
+  "name": "임호경",
+  "birth_year": 1952,
+  "external_ids": {
+    "nec_huboids": [
+      "10042916"
+    ]
+  },
+  "career": [
+    {
+      "text": "대한석탄공사노동조합화순지부장(25∼27대)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)전라남도의회 경제건설위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "조선대학교정책대학원지방행정학과2년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

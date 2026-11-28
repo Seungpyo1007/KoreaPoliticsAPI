@@ -1,0 +1,63 @@
+{
+  "id": "19-010",
+  "assembly": 19,
+  "name": "국회과학기술혁신포럼",
+  "field": "교육·과학기술",
+  "purpose": "21세기 과학기술시대, 신성장동력으로서 과학기술 및 산업을 육성하여 과학기술을 통한 국가발전과 국민복리 향상에 기여하는 것을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "서상기",
+      "party_name": "새누리당",
+      "person_id": "seo-sanggi-1946",
+      "role": "representative"
+    },
+    {
+      "name": "박인숙",
+      "party_name": "새누리당",
+      "person_id": "bak-insuk-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권은희",
+      "party_name": "무소속",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "새누리당",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "안민석",
+      "party_name": "더불어민주당",
+      "person_id": "an-minseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "이종진",
+      "party_name": "새누리당",
+      "person_id": "i-jongjin-1950",
+      "role": "member"
+    },
+    {
+      "name": "전하진",
+      "party_name": "새누리당",
+      "person_id": "jeon-hajin-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 8명 : 새누리당 5, 더불어민주당 2, 무소속 1"
+}

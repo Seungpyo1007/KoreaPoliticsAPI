@@ -1,0 +1,40 @@
+{
+  "person_id": "gang-huichan-1938",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "상공위원회",
+      "from": "1992-10-02",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1993-03-06",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

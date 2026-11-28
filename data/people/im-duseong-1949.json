@@ -2,6 +2,9 @@
   "id": "im-duseong-1949",
   "name": "임두성",
   "birth_year": 1949,
+  "name_hanja": "林斗成",
+  "name_en": "Lim Doo Sung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "7NN1740A"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

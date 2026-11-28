@@ -1,0 +1,87 @@
+{
+  "id": "18-037",
+  "assembly": 18,
+  "name": "생활정치실천의원모임",
+  "field": "복지·노동·인권",
+  "purpose": "생활정치의 의미와 방안을 연구하고 식생활, 주거, 교육, 물가, 의료 등 민생과 직결된 현안들을 깊이 있게 분석하고 대안을 제시함으로써 생산적인 의정활동의 모범을 창출하기 위함.",
+  "members": [
+    {
+      "name": "이미경",
+      "party_name": "민주통합당",
+      "person_id": "i-migyeong-1950",
+      "role": "representative"
+    },
+    {
+      "name": "박은수",
+      "party_name": "민주통합당",
+      "person_id": "bak-eunsu-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기정",
+      "party_name": "민주통합당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "김상희",
+      "party_name": "민주통합당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "김성순",
+      "party_name": "민주통합당",
+      "person_id": "gim-seongsun-1940",
+      "role": "member"
+    },
+    {
+      "name": "박순자",
+      "party_name": "새누리당",
+      "person_id": "bak-sunja-1958",
+      "role": "member"
+    },
+    {
+      "name": "신낙균",
+      "party_name": "민주통합당",
+      "person_id": "sin-nakgyun-1941",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "민주통합당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "이성남",
+      "party_name": "민주통합당",
+      "person_id": "i-seongnam-1947",
+      "role": "member"
+    },
+    {
+      "name": "이용섭",
+      "party_name": "민주통합당",
+      "person_id": "i-yongseop-1951",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "민주통합당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 10, 새누리당 2"
+}

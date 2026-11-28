@@ -1,0 +1,69 @@
+{
+  "id": "19-060",
+  "assembly": 19,
+  "name": "지구환경국회의원포럼",
+  "field": "환경·에너지",
+  "purpose": "환경문제, 특히 기후변화 대응을 위한 의회 차원의 협력·지원, 전호의 활동을 위한 국내 및 국제적 노력에 참여, 지구환경 보호를 위하여 국회의원들의 공동 노력을 통한 국가수반 또는 의회의 의욕적인 정치적 리더십 지원, 기타 국제적 유대 강화를 위한 활동 등을 목적으로 함.",
+  "members": [
+    {
+      "name": "유기준",
+      "party_name": "새누리당",
+      "person_id": "yu-gijun-1959",
+      "role": "representative"
+    },
+    {
+      "name": "박성호",
+      "party_name": "새누리당",
+      "person_id": "bak-seongho-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김명연",
+      "party_name": "새누리당",
+      "person_id": "gim-myeongyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김한표",
+      "party_name": "새누리당",
+      "person_id": "gim-hanpyo-1954",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "정의화",
+      "party_name": "무소속",
+      "person_id": "jeong-uihwa-1948",
+      "role": "member"
+    },
+    {
+      "name": "최봉홍",
+      "party_name": "새누리당",
+      "person_id": "choe-bonghong-1942",
+      "role": "member"
+    },
+    {
+      "name": "홍지만",
+      "party_name": "새누리당",
+      "person_id": "hong-jiman-1968",
+      "role": "member"
+    },
+    {
+      "name": "황진하",
+      "party_name": "새누리당",
+      "person_id": "hwang-jinha-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 새누리당 7, 더불어민주당 1, 무소속 1"
+}

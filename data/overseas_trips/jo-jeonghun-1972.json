@@ -1,0 +1,23 @@
+{
+  "person_id": "jo-jeonghun-1972",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한.일 미래비전대화 포럼 참석",
+      "schedule": "2022.12.14.(15)~12.17.",
+      "from": null,
+      "to": null,
+      "destination": "일본",
+      "funded_by": "국민대학교 일본학연구소",
+      "report": true,
+      "with": [
+        "태영호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

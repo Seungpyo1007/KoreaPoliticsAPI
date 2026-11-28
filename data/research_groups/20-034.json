@@ -1,0 +1,81 @@
+{
+  "id": "20-034",
+  "assembly": 20,
+  "name": "도시재생·전략포럼",
+  "field": "정치·행정",
+  "purpose": "저출산, 고령화 등 사회·경제적 여건 변화에 따라 기존의 쇠퇴하고 노후화된 도시지역에 대해 사회통합도시, 자족도시 등 친환경적 도시재창조 전략 수립과 변화하는 부동산시장에 선제적으로 대응하고, 1인주거 및 청년, 사회초년생, 신혼부부, 노인 등 연령층에 따른 다양한 정책대안 발굴을 위해 심도있는 논의와 실천가능한 정책으로 이루어지도록 함.",
+  "members": [
+    {
+      "name": "김현아",
+      "party_name": "미래통합당",
+      "person_id": "gim-hyeona-1969",
+      "role": "representative"
+    },
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김관영",
+      "party_name": "무소속",
+      "person_id": "gim-gwanyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김영우",
+      "party_name": "미래통합당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "미래통합당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    },
+    {
+      "name": "정양석",
+      "party_name": "미래통합당",
+      "person_id": "jeong-yangseok-1958",
+      "role": "member"
+    },
+    {
+      "name": "정점식",
+      "party_name": "미래통합당",
+      "person_id": "jeong-jeomsik-1965",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "미래통합당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "미래통합당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "최인호",
+      "party_name": "더불어민주당",
+      "person_id": "choe-inho-1966",
+      "role": "member"
+    },
+    {
+      "name": "하태경",
+      "party_name": "미래통합당",
+      "person_id": "ha-taegyeong-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 미래통합당 8, 더불어민주당 2, 무소속 1"
+}

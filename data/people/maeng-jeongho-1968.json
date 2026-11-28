@@ -1,0 +1,43 @@
+{
+  "id": "maeng-jeongho-1968",
+  "name": "맹정호",
+  "birth_year": 1968,
+  "external_ids": {
+    "nec_huboids": [
+      "100124004"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)노무현대통령비서실 정무기획 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)충남도의회 재선의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "충남대학교 국어국문학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

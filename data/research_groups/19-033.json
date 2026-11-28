@@ -1,0 +1,87 @@
+{
+  "id": "19-033",
+  "assembly": 19,
+  "name": "국회통일외교안보포럼",
+  "field": "통일·외교·안보",
+  "purpose": "동북아 안정과 평화유지를 위해 외교, 안보, 국방, 한반도 주변국과의 동맹관계 등 동북아와 한반도 평화 및 안보에 관련된 다양한 사안들을 연구",
+  "members": [
+    {
+      "name": "정문헌",
+      "party_name": "새누리당",
+      "person_id": "jeong-munheon-1966",
+      "role": "representative"
+    },
+    {
+      "name": "한기호",
+      "party_name": "새누리당",
+      "person_id": "han-giho-1952",
+      "role": "representative"
+    },
+    {
+      "name": "황진하",
+      "party_name": "새누리당",
+      "person_id": "hwang-jinha-1946",
+      "role": "representative"
+    },
+    {
+      "name": "김성찬",
+      "party_name": "새누리당",
+      "person_id": "gim-seongchan-1954",
+      "role": "member"
+    },
+    {
+      "name": "김종태",
+      "party_name": "새누리당",
+      "person_id": "gim-jongtae-1949",
+      "role": "member"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "더불어민주당",
+      "person_id": "gim-chunjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "김회선",
+      "party_name": "새누리당",
+      "person_id": "gim-hoeseon-1955",
+      "role": "member"
+    },
+    {
+      "name": "백군기",
+      "party_name": "더불어민주당",
+      "person_id": "baek-gungi-1950",
+      "role": "member"
+    },
+    {
+      "name": "송영근",
+      "party_name": "새누리당",
+      "person_id": "song-yeonggeun-1947",
+      "role": "member"
+    },
+    {
+      "name": "유기준",
+      "party_name": "새누리당",
+      "person_id": "yu-gijun-1959",
+      "role": "member"
+    },
+    {
+      "name": "정수성",
+      "party_name": "새누리당",
+      "person_id": "jeong-suseong-1946",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 9, 더불어민주당 3"
+}

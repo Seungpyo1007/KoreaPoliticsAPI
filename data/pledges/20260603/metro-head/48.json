@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/48",
+  "candidate": {
+    "name": "박완수",
+    "party_id": "gungminui-him",
+    "person_id": "bak-wansu-1955",
+    "nec_huboid": "100162958"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-48-01",
+      "title": "행복 UP 복지 - 경남도민 멤버십 카드",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-48-02",
+      "title": "경남과 대도시를 잇는 G-버스 도입 추진",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-48-03",
+      "title": "글로벌 제조 피지컬 AI 기반 확충",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-48-04",
+      "title": "경남 청년연금",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-48-05",
+      "title": "경남 여성 HPV 접종 사업",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4800/001_100162958_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 경상남도 당선인 박완수 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

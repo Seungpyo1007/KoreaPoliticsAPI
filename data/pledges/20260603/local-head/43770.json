@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43770",
+  "candidate": {
+    "name": "조병옥",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jo-byeongok-1958",
+    "nec_huboid": "100162677"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43770-01",
+      "title": "우량기업 투자유치(10조원) 및 양질의 일자리 창출(10,000명)",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43770-02",
+      "title": "365일 걱정 없는 스마트 안전도시 건설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43770-03",
+      "title": "음성형 기본사회 서비스 지원 확대(음성형 햇빛마을 소득 등)",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43770-04",
+      "title": "교육발전특별도시 음성 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43770-05",
+      "title": "청년친화도시 지정(청년인구 비율 5% 확대)",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4310/001_100162677_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 음성군 당선인 조병옥 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

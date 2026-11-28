@@ -1,0 +1,88 @@
+{
+  "person_id": "choe-donung-1935",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-07-31",
+      "to": "1971-08-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-11-18",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "재정경제위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "국회운영위원회",
+      "from": "1995-05-04",
+      "to": "1995-05-08"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2000-06-16",
+      "to": "2001-09-03"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2001-10-27",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년평창동계올림픽유치특별위원회",
+      "from": "2002-11-14",
+      "to": "2003-07-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

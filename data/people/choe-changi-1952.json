@@ -1,0 +1,43 @@
+{
+  "id": "choe-changi-1952",
+  "name": "최찬기",
+  "birth_year": 1952,
+  "external_ids": {
+    "nec_huboids": [
+      "10056622"
+    ]
+  },
+  "career": [
+    {
+      "text": "(재)사랑의 장기기증운동 부산지역본부 각막은행장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "부산 YMCA 이사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동아대학교 동북아국제대학원 재학중(국제학박사 과정)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

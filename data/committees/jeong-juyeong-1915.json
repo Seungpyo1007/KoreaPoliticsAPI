@@ -1,0 +1,16 @@
+{
+  "person_id": "jeong-juyeong-1915",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1992-10-02",
+      "to": "1993-02-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

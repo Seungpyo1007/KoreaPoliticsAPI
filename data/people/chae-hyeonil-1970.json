@@ -2,9 +2,15 @@
   "id": "chae-hyeonil-1970",
   "name": "채현일",
   "birth_year": 1970,
+  "links": {
+    "facebook": "https://web.facebook.com/hyunil.chai",
+    "youtube": "https://www.youtube.com/@TV-yr2qq",
+    "blog": "https://blog.naver.com/ydp2018"
+  },
   "external_ids": {
     "assembly_mona_cd": "1S05899F",
     "nec_huboids": [
+      "100121429",
       "100151142"
     ]
   },
@@ -24,6 +30,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)문재인대통령 청와대 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)박원순 서울시장 정무보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -34,10 +56,19 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "서울대학교 사회과학대학 정치학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "bak-jongwan-1939",
   "name": "박종완",
   "birth_year": 1939,
+  "name_hanja": "朴鍾浣",
+  "name_en": "Park Jeong-when",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "PKC2242M",
     "nec_huboids": [
@@ -38,7 +41,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

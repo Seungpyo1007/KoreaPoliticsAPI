@@ -2,6 +2,10 @@
   "id": "jeong-yeonuk-1965",
   "name": "정연욱",
   "birth_year": 1965,
+  "links": {
+    "facebook": "https://web.facebook.com/onlysuyeong",
+    "blog": "https://blog.naver.com/only_suyeong"
+  },
   "external_ids": {
     "assembly_mona_cd": "8XE7026P",
     "nec_huboids": [
@@ -37,7 +41,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

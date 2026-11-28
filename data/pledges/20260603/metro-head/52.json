@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/52",
+  "candidate": {
+    "name": "이원택",
+    "party_id": "deobureo-minjudang",
+    "person_id": "i-wontaek-1970",
+    "nec_huboid": "100163170"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-52-01",
+      "title": "국제에너지 도시 조성과 첨단산업 육성으로 전북 산업구조 대 전환",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-52-02",
+      "title": "피지컬 AI 실증·테스트베드 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-52-03",
+      "title": "새만금 핵심 SOC 이재명 정부 임기내 완공 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-52-04",
+      "title": "도민주권 정부 실현",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-52-05",
+      "title": "지갑은 채우고 골목은 살리는 ‘체감형 경제’ 실현",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5300/001_100163170_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 전북특별자치도 당선인 이원택 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

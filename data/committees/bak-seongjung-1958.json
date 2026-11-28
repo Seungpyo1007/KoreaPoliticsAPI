@@ -1,0 +1,76 @@
+{
+  "person_id": "bak-seongjung-1958",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "안전행정위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2016-06-13",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "저출산·고령화대책 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2016-12-29",
+      "to": "2017-06-19"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2018-07-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "공공부문 채용비리 의혹과 관련된 국정조사특별위원회",
+      "from": "2018-12-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2020-06-29",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "언론·미디어 제도개선 특별위원회",
+      "from": "2021-11-11",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

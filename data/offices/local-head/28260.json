@@ -1,0 +1,23 @@
+{
+  "id": "28260",
+  "type": "local-head",
+  "name": "서구",
+  "sido": "인천광역시",
+  "period": {
+    "starts_on": null,
+    "ends_on": "2026-07-01",
+    "source_urls": [
+      "https://www.code.go.kr/stdcode/regCodeL.do"
+    ],
+    "checked_at": "2026-11-28"
+  },
+  "successor": "28275",
+  "source_urls": [
+    "https://www.code.go.kr/stdcode/regCodeL.do",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4",
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "법정동코드 28260. 2026-07-01 서해구(28275)와 검단구(28290)로 나뉘면서 없어짐. 선관위가 9회 서해구 선거구를 서구로 적어서 successor는 서해구로 둠"
+}

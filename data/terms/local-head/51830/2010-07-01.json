@@ -1,0 +1,17 @@
+{
+  "office": "local-head/51830",
+  "person_id": "i-jinho-1946",
+  "party_id": "hannaradang-1997",
+  "starts_on": "2010-07-01",
+  "ends_on": "2011-02-23",
+  "how": "elected",
+  "election_id": "20100602",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://ko.wikipedia.org/wiki/양양군수"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "공직선거법 위반 당선무효 확정. 끝나는 날 출처가 하나뿐임"
+}

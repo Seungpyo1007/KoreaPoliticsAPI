@@ -2,6 +2,9 @@
   "id": "mun-donghwan-1921",
   "name": "문동환",
   "birth_year": 1921,
+  "name_hanja": "文東煥",
+  "name_en": "Moon Tong-hwan",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "OJJ2363Y"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

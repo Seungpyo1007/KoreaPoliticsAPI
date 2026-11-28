@@ -1,0 +1,22 @@
+{
+  "person_id": "im-gwanghyeon-1969",
+  "memberships": [
+    {
+      "assembly": 22,
+      "committee": "국회운영위원회",
+      "from": "2024-06-10",
+      "to": "2024-08-30"
+    },
+    {
+      "assembly": 22,
+      "committee": "기획재정위원회",
+      "from": "2024-06-10",
+      "to": "2025-07-22"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

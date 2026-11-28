@@ -2,6 +2,8 @@
   "id": "ji-jeongdo-1925",
   "name": "지정도",
   "birth_year": 1925,
+  "name_hanja": "池精道",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "S686687E"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

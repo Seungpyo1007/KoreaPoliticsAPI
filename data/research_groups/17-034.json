@@ -1,0 +1,87 @@
+{
+  "id": "17-034",
+  "assembly": 17,
+  "name": "국회환경포럼",
+  "field": "환경/에너지",
+  "purpose": "GMO에 대한 국제적 규제실태를 살피고 우리 현실에 맞는 법적 정책적 대응방안을 수립하여 적절한 대응방안을 마련하고자 함.",
+  "members": [
+    {
+      "name": "이상열",
+      "party_name": "무소속",
+      "person_id": "i-sangyeol-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김송자",
+      "party_name": "통합민주당",
+      "person_id": "gim-songja-1940",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광원",
+      "party_name": "한나라당",
+      "person_id": "gim-gwangwon-1940",
+      "role": "member"
+    },
+    {
+      "name": "김용갑",
+      "party_name": "한나라당",
+      "person_id": "gim-yonggap-1936",
+      "role": "member"
+    },
+    {
+      "name": "김학원",
+      "party_name": "한나라당",
+      "person_id": "gim-hakwon-1947",
+      "role": "member"
+    },
+    {
+      "name": "박진",
+      "party_name": "한나라당",
+      "person_id": "bak-jin-1956",
+      "role": "member"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "통합민주당",
+      "person_id": "i-nakyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이방호",
+      "party_name": "한나라당",
+      "person_id": "i-bangho-1945",
+      "role": "member"
+    },
+    {
+      "name": "이상배",
+      "party_name": "한나라당",
+      "person_id": "i-sangbae-1939",
+      "role": "member"
+    },
+    {
+      "name": "이재창",
+      "party_name": "한나라당",
+      "person_id": "i-jaechang-1936",
+      "role": "member"
+    },
+    {
+      "name": "조순형",
+      "party_name": "자유선진당",
+      "person_id": "jo-sunhyeong-1935",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "한나라당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 8, 통합민주당 2, 무소속 1, 자유선진당 1"
+}

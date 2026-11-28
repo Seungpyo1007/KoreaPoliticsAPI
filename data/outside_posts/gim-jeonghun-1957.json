@@ -1,0 +1,31 @@
+{
+  "person_id": "gim-jeonghun-1957",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)한국-쿠웨이트 친선협회",
+      "position": "회장",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(재)미군한국전참전용사 지원재단",
+      "position": "이사장",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "중국 흑룡강성 목당강시",
+      "position": "우호선전대사",
+      "decision": "겸직 가능",
+      "published_on": "2017-06-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

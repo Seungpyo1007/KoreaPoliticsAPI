@@ -1,0 +1,75 @@
+{
+  "id": "19-073",
+  "assembly": 19,
+  "name": "한반도경제전략연구회",
+  "field": "통일·외교·안보",
+  "purpose": "한반도 통합과 번영을 위한 통일비전과 미래발전전략인 ''한반도경제전략'' 추진을 위하여 구체적인 입법적·제도적·사회적 준비를 체계적으로 연구하는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "박완주",
+      "party_name": "더불어민주당",
+      "person_id": "bak-wanju-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재원",
+      "party_name": "새누리당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "유은혜",
+      "party_name": "더불어민주당",
+      "person_id": "yu-eunhye-1962",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "더불어민주당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    },
+    {
+      "name": "하태경",
+      "party_name": "새누리당",
+      "person_id": "ha-taegyeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "홍의락",
+      "party_name": "더불어민주당",
+      "person_id": "hong-uirak-1955",
+      "role": "member"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 새누리당 2"
+}

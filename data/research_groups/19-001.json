@@ -1,0 +1,87 @@
+{
+  "id": "19-001",
+  "assembly": 19,
+  "name": "경제민주화와복지국가연구회",
+  "field": "재정·경제",
+  "purpose": "정치적 민주화를 넘은 경제민주화를 위한 법제도 정비, 동반성장을 위한 대중소기업 상생을 위한 정책, 99%국민을 위한 분수경제론, 보편적복지국가 실현을 위한 조세 및 재정정책 연구와 OECD 사례연구를 통한 대한민국의 나아갈 길 제언",
+  "members": [
+    {
+      "name": "전병헌",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "representative"
+    },
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강기정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "나경원",
+      "party_name": "새누리당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "박민수",
+      "party_name": "더불어민주당",
+      "person_id": "bak-minsu-1964",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "민주당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "윤호중",
+      "party_name": "더불어민주당",
+      "person_id": "yun-hojung-1963",
+      "role": "member"
+    },
+    {
+      "name": "이상직",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangjik-1963",
+      "role": "member"
+    },
+    {
+      "name": "임내현",
+      "party_name": "국민의당",
+      "person_id": "im-naehyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "홍문종",
+      "party_name": "새누리당",
+      "person_id": "hong-munjong-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 8, 새누리당 2, 국민의당 1, 민주당 1"
+}

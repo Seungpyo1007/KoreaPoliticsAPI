@@ -1,0 +1,160 @@
+{
+  "person_id": "gim-jeongsu-1937",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1981-05-16",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1981-10-08",
+      "to": "1981-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1985-05-15",
+      "to": "1985-11-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1986-01-29",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1986-11-06",
+      "to": "1986-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1987-08-14",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1988-01-18",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-09-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1988-10-04",
+      "to": "1988-12-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1990-06-19",
+      "to": "1991-09-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1991-09-06",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육체육청소년위원회",
+      "from": "1992-07-07",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1993-03-06",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "재정경제위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "재정경제위원회",
+      "from": "1996-07-08",
+      "to": "1997-11-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1997-11-14",
+      "to": "1997-11-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "재정경제위원회",
+      "from": "1997-11-15",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

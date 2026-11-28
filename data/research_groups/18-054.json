@@ -1,0 +1,87 @@
+{
+  "id": "18-054",
+  "assembly": 18,
+  "name": "지속가능발전을위한환경정책연구회",
+  "field": "환경·에너지",
+  "purpose": "보존과 개발 · 자연과 기술 · 현재와 미래의 조화를 통한 지속가능발전을 이루어 나가기 위해 국회차원의 입법적·정책적 대응방안을 모색하여 환경 및 지속가능성과 관련한 국가발전을 도모하고자 함.",
+  "members": [
+    {
+      "name": "이경재",
+      "party_name": "새누리당",
+      "person_id": "i-gyeongjae-1941",
+      "role": "representative"
+    },
+    {
+      "name": "오제세",
+      "party_name": "민주통합당",
+      "person_id": "o-jese-1949",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태호",
+      "party_name": "새누리당",
+      "person_id": "gim-taeho-1962",
+      "role": "member"
+    },
+    {
+      "name": "송훈석",
+      "party_name": "민주통합당",
+      "person_id": "song-hunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "신상진",
+      "party_name": "새누리당",
+      "person_id": "sin-sangjin-1956",
+      "role": "member"
+    },
+    {
+      "name": "유정복",
+      "party_name": "새누리당",
+      "person_id": "yu-jeongbok-1957",
+      "role": "member"
+    },
+    {
+      "name": "이용경",
+      "party_name": "창조한국당",
+      "person_id": "i-yonggyeong-1943",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "새누리당",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "이학재",
+      "party_name": "새누리당",
+      "person_id": "i-hakjae-1964",
+      "role": "member"
+    },
+    {
+      "name": "최경희",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghui-1947",
+      "role": "member"
+    },
+    {
+      "name": "허천",
+      "party_name": "무소속",
+      "person_id": "heo-cheon-1943",
+      "role": "member"
+    },
+    {
+      "name": "허태열",
+      "party_name": "새누리당",
+      "person_id": "heo-taeyeol-1945",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 8, 민주통합당 2, 무소속 1, 창조한국당 1"
+}

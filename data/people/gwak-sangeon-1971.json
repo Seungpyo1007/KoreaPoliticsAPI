@@ -2,6 +2,12 @@
   "id": "gwak-sangeon-1971",
   "name": "곽상언",
   "birth_year": 1971,
+  "links": {
+    "twitter": "https://x.com/kwaksangeon",
+    "facebook": "https://web.facebook.com/kwaksangeon",
+    "youtube": "https://www.youtube.com/kwaksangeonTV",
+    "blog": "https://blog.naver.com/kwaksangeon"
+  },
   "external_ids": {
     "assembly_mona_cd": "FIE6569O",
     "nec_huboids": [
@@ -37,7 +43,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

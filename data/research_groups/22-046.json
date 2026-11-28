@@ -1,0 +1,75 @@
+{
+  "id": "22-046",
+  "assembly": 22,
+  "name": "동물복지국회포럼",
+  "field": "사회·문화",
+  "purpose": "동물복지 향상을 위한 제도와 정책 연구, 대안제시, 폭넓은 연대와 협력 활동을 통해 인간과 동물의 조화로운 공존에 이바지하고자 함.",
+  "members": [
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "representative"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "국민의힘",
+      "person_id": "i-heonseung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "representative"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고민정",
+      "party_name": "더불어민주당",
+      "person_id": "go-minjeong-1979",
+      "role": "member"
+    },
+    {
+      "name": "김예지",
+      "party_name": "국민의힘",
+      "person_id": "gim-yeji-1980",
+      "role": "member"
+    },
+    {
+      "name": "서영석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "성일종",
+      "party_name": "국민의힘",
+      "person_id": "seong-iljong-1963",
+      "role": "member"
+    },
+    {
+      "name": "염태영",
+      "party_name": "더불어민주당",
+      "person_id": "yeom-taeyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 국민의힘 3"
+}

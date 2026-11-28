@@ -1,0 +1,16 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "jang-doyeong-1923",
+  "party_id": null,
+  "starts_on": "1961-05-20",
+  "ends_on": "1961-07-02",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime13.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국가재건최고회의 시기의 내각수반. 국무총리실 역대총리 목록에 들어 있어 같이 둠"
+}

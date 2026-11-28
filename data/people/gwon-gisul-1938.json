@@ -2,6 +2,9 @@
   "id": "gwon-gisul-1938",
   "name": "권기술",
   "birth_year": 1938,
+  "name_hanja": "權琪述",
+  "name_en": "Kwon, Ki-sool",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WJC7553A"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

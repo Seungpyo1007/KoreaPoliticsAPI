@@ -1,0 +1,22 @@
+{
+  "person_id": "gim-maenggon-1945",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2004-07-05",
+      "to": "2005-03-25"
+    },
+    {
+      "assembly": 17,
+      "committee": "규제개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-03-25"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

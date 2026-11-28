@@ -2,6 +2,9 @@
   "id": "gim-byeonggwan-1973",
   "name": "김병관",
   "birth_year": 1973,
+  "name_hanja": "金炳官",
+  "name_en": "KIM BYOUNGGWAN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "QB390802"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

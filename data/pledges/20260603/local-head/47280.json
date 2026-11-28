@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47280",
+  "candidate": {
+    "name": "김학홍",
+    "party_id": "gungminui-him",
+    "person_id": "gim-hakhong-1966",
+    "nec_huboid": "100154216"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47280-01",
+      "title": "도시가스 동지역 전면 확대 및 조기시행",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47280-02",
+      "title": "첨단 유통센터(사과공판장) 건립 및 오미자르네상스 프로젝트 추진",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47280-03",
+      "title": "지속가능한 노인 일자리 확충 및'어르신 삼시세끼' 프로젝트 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47280-04",
+      "title": "국제 규격의 실내 종합체육관 건립",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47280-05",
+      "title": "구도심 복합주거단지 개발",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4711/001_100154216_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 문경시 당선인 김학홍 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

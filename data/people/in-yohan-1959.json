@@ -2,6 +2,9 @@
   "id": "in-yohan-1959",
   "name": "인요한",
   "birth_year": 1959,
+  "name_hanja": "印曜翰",
+  "name_en": "IHN YOHAN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "B7789327",
     "nec_huboids": [
@@ -40,7 +43,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

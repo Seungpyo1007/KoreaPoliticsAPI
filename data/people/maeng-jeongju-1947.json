@@ -1,0 +1,43 @@
+{
+  "id": "maeng-jeongju-1947",
+  "name": "맹정주",
+  "birth_year": 1947,
+  "external_ids": {
+    "nec_huboids": [
+      "10056286"
+    ]
+  },
+  "career": [
+    {
+      "text": "경제기획원 예산총괄심의관(행정고시 10회 합격)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "국무총리실 경제행정 조정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 상과대학 경제학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

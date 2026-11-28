@@ -4,6 +4,7 @@
   "birth_year": 1965,
   "external_ids": {
     "nec_huboids": [
+      "100141435",
       "100160682"
     ]
   },
@@ -23,11 +24,35 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)경상북도의회 교육위원회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제20대 대선 국민의힘 선거대책본부 4050중년의힘 특별위원회 경북위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "영남대학교 경영대학원 졸업(경영학석사(인사조직))",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "영남대학교 경영대학원 경영학과 인사조직전공 졸업(경영학석사)",
       "from": null,
       "to": null,
       "source_urls": [

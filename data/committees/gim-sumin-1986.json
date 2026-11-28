@@ -1,0 +1,58 @@
+{
+  "person_id": "gim-sumin-1986",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "산업통상자원위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "4차 산업혁명 특별위원회",
+      "from": "2017-12-06",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국토교통위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2018-07-16",
+      "to": "2020-03-19"
+    },
+    {
+      "assembly": 20,
+      "committee": "문화체육관광위원회",
+      "from": "2018-07-18",
+      "to": "2020-03-19"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2020-03-19"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-08-06",
+      "to": "2019-08-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

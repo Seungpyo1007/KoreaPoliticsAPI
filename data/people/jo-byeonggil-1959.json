@@ -1,0 +1,43 @@
+{
+  "id": "jo-byeonggil-1959",
+  "name": "조병길",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100146335"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)사상구의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)사상구청 기획감사실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "부산개방대학 건축공학과 졸업 (현, 부경대학교)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11560",
+  "candidate": {
+    "name": "조유진",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jo-yujin-1966",
+    "nec_huboid": "100155777"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11560-01",
+      "title": "천하제일 민주주의",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11560-02",
+      "title": "천하제일 명품도시",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11560-03",
+      "title": "천하제일 경제활력 창업특구",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11560-04",
+      "title": "천하제일 문화중심 국제도시",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11560-05",
+      "title": "천하제일 혁신적인 교육 및 복지행정",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1119/001_100155777_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 영등포구 당선인 조유진 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

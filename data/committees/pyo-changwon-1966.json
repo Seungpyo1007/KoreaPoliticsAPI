@@ -1,0 +1,94 @@
+{
+  "person_id": "pyo-changwon-1966",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "안전행정위원회",
+      "from": "2016-06-13",
+      "to": "2017-06-22"
+    },
+    {
+      "assembly": 20,
+      "committee": "윤리특별위원회",
+      "from": "2016-06-13",
+      "to": "2017-02-16"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2017-06-22",
+      "to": "2017-07-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "안전행정위원회",
+      "from": "2017-07-05",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "재난안전 대책 특별위원회",
+      "from": "2017-12-06",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "감사원장(최재형) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-12-15",
+      "to": "2017-12-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "법제사법위원회",
+      "from": "2018-05-25",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "법제사법위원회",
+      "from": "2018-07-16",
+      "to": "2019-12-09"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-08-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-06-19",
+      "to": "2019-10-22"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2019-12-09",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

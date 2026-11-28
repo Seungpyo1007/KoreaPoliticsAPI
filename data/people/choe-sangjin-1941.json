@@ -2,6 +2,9 @@
   "id": "choe-sangjin-1941",
   "name": "최상진",
   "birth_year": 1941,
+  "name_hanja": "崔祥鎭",
+  "name_en": "Choi, Sang-jin",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "YN365468"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

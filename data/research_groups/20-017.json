@@ -1,0 +1,75 @@
+{
+  "id": "20-017",
+  "assembly": 20,
+  "name": "국회물관리연구회",
+  "field": "교육·과학기술·환경",
+  "purpose": "가. 기후변화 및 도시화, 4차(물) 산업혁명 등 급변하는 환경에 지속 가능한 새로운 물관리 패러다임 확립\n나. 새로운 패러다임에 입각한 지속가능 물관리의 정책연구 활동 및 법안 제개정 등 추진\n다. 도시, 농촌, 산림, 섬 등 맞춤형 물관리를 위한 구체적인 action plan 제시",
+  "members": [
+    {
+      "name": "주승용",
+      "party_name": "바른미래당",
+      "person_id": "ju-seungyong-1952",
+      "role": "representative"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경진",
+      "party_name": "무소속",
+      "person_id": "gim-gyeongjin-1966",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "바른미래당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "박주현",
+      "party_name": "바른미래당",
+      "person_id": "bak-juhyeon-1963",
+      "role": "member"
+    },
+    {
+      "name": "손금주",
+      "party_name": "더불어민주당",
+      "person_id": "son-geumju-1971",
+      "role": "member"
+    },
+    {
+      "name": "이용주",
+      "party_name": "무소속",
+      "person_id": "i-yongju-1968",
+      "role": "member"
+    },
+    {
+      "name": "정동영",
+      "party_name": "민주평화당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "최도자",
+      "party_name": "바른미래당",
+      "person_id": "choe-doja-1955",
+      "role": "member"
+    },
+    {
+      "name": "최운열",
+      "party_name": "더불어민주당",
+      "person_id": "choe-unyeol-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 바른미래당 4, 더불어민주당 3, 무소속 2, 민주평화당 1"
+}

@@ -2,6 +2,9 @@
   "id": "gim-hoejae-1962",
   "name": "김회재",
   "birth_year": 1962,
+  "name_hanja": "金會在",
+  "name_en": "KIM HOIJAE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "M6H1705E"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

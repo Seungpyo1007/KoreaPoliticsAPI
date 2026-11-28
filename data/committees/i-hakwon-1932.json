@@ -1,0 +1,59 @@
+{
+  "person_id": "i-hakwon-1932",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1992-10-02",
+      "to": "1992-11-18"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동위원회",
+      "from": "1992-11-19",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1992-11-20",
+      "to": "1993-07-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "농림수산위원회",
+      "from": "1993-07-05",
+      "to": "1993-11-10"
+    },
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-11-10",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "삼풍백화점붕괴사건조사특별위원회",
+      "from": "1995-07-08",
+      "to": "1995-07-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료에서 시작일이 끝난 날보다 늦은 행은 뺌"
+}

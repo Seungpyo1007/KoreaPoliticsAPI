@@ -1,0 +1,105 @@
+{
+  "id": "19-041",
+  "assembly": 19,
+  "name": "대중문화&미디어연구회",
+  "field": "문화·관광",
+  "purpose": "''문화의 세기''라고 불리는 21세기에 문화강국 코리아를 실현하기 위해 대중문화산업의 경쟁력 뒷받침, 누구에게나 평등한 미디어 접근권 실현, 문화 복지사회의 토대 조성, 대중문화 컨텐츠 확산, 국회 차원의 한류 확산 지원을 추진하고자 함.",
+  "members": [
+    {
+      "name": "홍문종",
+      "party_name": "새누리당",
+      "person_id": "hong-munjong-1955",
+      "role": "representative"
+    },
+    {
+      "name": "함진규",
+      "party_name": "새누리당",
+      "person_id": "ham-jingyu-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김명연",
+      "party_name": "새누리당",
+      "person_id": "gim-myeongyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김정록",
+      "party_name": "새누리당",
+      "person_id": "gim-jeongrok-1951",
+      "role": "member"
+    },
+    {
+      "name": "민병주",
+      "party_name": "새누리당",
+      "person_id": "min-byeongju-1959",
+      "role": "member"
+    },
+    {
+      "name": "박대출",
+      "party_name": "새누리당",
+      "person_id": "bak-daechul-1961",
+      "role": "member"
+    },
+    {
+      "name": "박명재",
+      "party_name": "새누리당",
+      "person_id": "bak-myeongjae-1947",
+      "role": "member"
+    },
+    {
+      "name": "박창식",
+      "party_name": "새누리당",
+      "person_id": "bak-changsik-1959",
+      "role": "member"
+    },
+    {
+      "name": "신의진",
+      "party_name": "새누리당",
+      "person_id": "sin-uijin-1964",
+      "role": "member"
+    },
+    {
+      "name": "이군현",
+      "party_name": "새누리당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이상일",
+      "party_name": "새누리당",
+      "person_id": "i-sangil-1961",
+      "role": "member"
+    },
+    {
+      "name": "이에리사",
+      "party_name": "새누리당",
+      "person_id": "i-erisa-1954",
+      "role": "member"
+    },
+    {
+      "name": "장정은",
+      "party_name": "새누리당",
+      "person_id": "jang-jeongeun-1967",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새누리당 13, 더불어민주당 2"
+}

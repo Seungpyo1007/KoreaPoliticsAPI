@@ -2,6 +2,9 @@
   "id": "i-yong-1978",
   "name": "이용",
   "birth_year": 1978,
+  "name_hanja": "李鏞",
+  "name_en": "LEE YONG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "5UN9725L"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,43 @@
+{
+  "id": "gim-jongcheon-1972",
+  "name": "김종천",
+  "birth_year": 1972,
+  "external_ids": {
+    "nec_huboids": [
+      "100121894"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)제6회 지방선거 새정치민주연합 과천시장 후보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)변호사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 공과대학 조선해양공학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

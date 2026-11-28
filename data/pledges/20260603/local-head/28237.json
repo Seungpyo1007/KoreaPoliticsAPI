@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28237",
+  "candidate": {
+    "name": "차준택",
+    "party_id": "deobureo-minjudang",
+    "person_id": "cha-juntaek-1968",
+    "nec_huboid": "100161436"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28237-01",
+      "title": "미래로 이어지는 굴포천",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28237-02",
+      "title": "재개발·재건축 원스탑 지원센터 설치",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28237-03",
+      "title": "부평역 GTX-B 복합환승센터 조성 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28237-04",
+      "title": "부평 서북권역 랜드마크, 1113공병단 대형복합시설 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28237-05",
+      "title": "부평의 거대한 변화, 캠프마켓 공원 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2806/001_100161436_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 부평구 당선인 차준택 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

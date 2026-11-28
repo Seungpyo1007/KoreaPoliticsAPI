@@ -2,6 +2,9 @@
   "id": "gang-seokho-1955",
   "name": "강석호",
   "birth_year": 1955,
+  "name_hanja": "姜碩鎬",
+  "name_en": "KANG SEOKHO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8I61593E"
   },
@@ -75,7 +78,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

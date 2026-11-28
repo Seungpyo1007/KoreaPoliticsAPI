@@ -1,0 +1,17 @@
+{
+  "office": "local-head/11380",
+  "person_id": "no-jaedong-1941",
+  "party_id": "hannaradang-1997",
+  "starts_on": "2001-04-26",
+  "ends_on": "2002-06-30",
+  "how": "by-election",
+  "election_id": "20010426",
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/노재동",
+    "https://ko.wikipedia.org/wiki/2001%EB%85%84%20%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%9E%AC%EB%B3%B4%EA%B6%90%EC%84%A0%EA%B1%B0",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "재보궐선거 당선. 공직선거법 제14조 제3항 단서에 따라 선거일을 시작일로 둠. 끝나는 날은 전임자의 남은 임기. 당선 출처가 하나뿐임"
+}

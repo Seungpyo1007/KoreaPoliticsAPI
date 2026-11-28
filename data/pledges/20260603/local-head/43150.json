@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43150",
+  "candidate": {
+    "name": "이상천",
+    "party_id": "deobureo-minjudang",
+    "person_id": "i-sangcheon-1961",
+    "nec_huboid": "100153952"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43150-01",
+      "title": "100만평 산업단지, 미래 먹거리 기반조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43150-02",
+      "title": "삶을 돌보는 약속, 생활밀착형 복지 확대",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43150-03",
+      "title": "국가 공공기관 이전 등 제천유치 총력",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43150-04",
+      "title": "청년정착으로 중심상권의 활력화 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43150-05",
+      "title": "랜드마크 변화 제천시 메이크업(makeup)",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4304/001_100153952_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 제천시 당선인 이상천 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43130",
+  "candidate": {
+    "name": "이동석",
+    "party_id": "gungminui-him",
+    "person_id": "i-dongseok-1985",
+    "nec_huboid": "100154335"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43130-01",
+      "title": "충주관광공사 설립",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43130-02",
+      "title": "전문의순환진료",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43130-03",
+      "title": "초·중·고 학생아침밥 지원",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43130-04",
+      "title": "반도체부품산업 유치",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43130-05",
+      "title": "무임교통확대",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4303/001_100154335_20260515_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 충주시 당선인 이동석 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

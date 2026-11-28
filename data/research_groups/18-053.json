@@ -1,0 +1,87 @@
+{
+  "id": "18-053",
+  "assembly": 18,
+  "name": "지방자치발전연구회",
+  "field": "정치·행정",
+  "purpose": "지방자치제도의 효율적 운영을 통한 내실 있는 지방자치를 도모하기 위하여 발전적 지방자치모델에 대한 심도 있는 연구 분석을 하고, 지방의 자생력 확보를 통한 지방화 촉진을 위한 구체적 정책대안을 마련·제시함으로써 지방의 발전과 국가의 발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "김성조",
+      "party_name": "무소속",
+      "person_id": "gim-seongjo-1958",
+      "role": "representative"
+    },
+    {
+      "name": "권영진",
+      "party_name": "새누리당",
+      "person_id": "gwon-yeongjin-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김유정",
+      "party_name": "민주통합당",
+      "person_id": "gim-yujeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김정권",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonggwon-1960",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "새누리당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "심대평",
+      "party_name": "자유선진당",
+      "person_id": "sim-daepyeong-1941",
+      "role": "member"
+    },
+    {
+      "name": "이명규",
+      "party_name": "무소속",
+      "person_id": "i-myeonggyu-1956",
+      "role": "member"
+    },
+    {
+      "name": "이철우",
+      "party_name": "새누리당",
+      "person_id": "i-cheolu-1955",
+      "role": "member"
+    },
+    {
+      "name": "이학재",
+      "party_name": "새누리당",
+      "person_id": "i-hakjae-1964",
+      "role": "member"
+    },
+    {
+      "name": "정해걸",
+      "party_name": "새누리당",
+      "person_id": "jeong-haegeol-1939",
+      "role": "member"
+    },
+    {
+      "name": "허천",
+      "party_name": "무소속",
+      "person_id": "heo-cheon-1943",
+      "role": "member"
+    },
+    {
+      "name": "황영철",
+      "party_name": "새누리당",
+      "person_id": "hwang-yeongcheol-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 7, 무소속 3, 민주통합당 1, 자유선진당 1"
+}

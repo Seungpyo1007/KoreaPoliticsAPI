@@ -1,0 +1,75 @@
+{
+  "id": "19-002",
+  "assembly": 19,
+  "name": "공정경쟁과사회안전망포럼",
+  "field": "복지·노동·인권",
+  "purpose": "경제·사회·교육·보건복지 등 전 분야에 걸쳐 양극화 현상이 심화된 상황에서 보건의료·복지·가족정책 전반을 체계적으로 연구하기 위한 국회의원연구모임으로, 재벌 중심의 편중된 경제사회구조 개혁, 대-중소기업의 상생 방안, 교육의 기회균등, 조세 정의 실현 등 공정경쟁체제를 마련하는 한편, 일자리 창출과 고용안정, 기초보장제도 확충, 건강보험제도 보장성 강화,  보육·교육·보건의료 서비스 분야에서 보편적복지확충 등 사회안전망 강화를 위하여 다양한 방안을 모색하고, 입법·정책에 반영함으로써 국민의 행복과 발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "김기준",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gijun-1957",
+      "role": "representative"
+    },
+    {
+      "name": "이언주",
+      "party_name": "더불어민주당",
+      "person_id": "i-eonju-1972",
+      "role": "representative"
+    },
+    {
+      "name": "김승남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungnam-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성태",
+      "party_name": "새누리당",
+      "person_id": "gim-seongtae-1958",
+      "role": "member"
+    },
+    {
+      "name": "김영환",
+      "party_name": "국민의당",
+      "person_id": "gim-yeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "김희정",
+      "party_name": "새누리당",
+      "person_id": "gim-huijeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "더불어민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "최원식",
+      "party_name": "국민의당",
+      "person_id": "choe-wonsik-1963",
+      "role": "member"
+    },
+    {
+      "name": "홍지만",
+      "party_name": "새누리당",
+      "person_id": "hong-jiman-1968",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 5, 새누리당 3, 국민의당 2"
+}

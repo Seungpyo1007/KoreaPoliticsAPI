@@ -1,0 +1,38 @@
+{
+  "person_id": "gim-juyeong-1961",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "(사)민족민주열사희생자 추모(기념)단체 연대회의",
+      "position": "추모위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-09-26"
+    },
+    {
+      "assembly": 22,
+      "organization": "아시아평화와역사교육연대",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-09-26"
+    },
+    {
+      "assembly": 22,
+      "organization": "김복동의 희망",
+      "position": "김복동 100세 기념사업 추진위원장",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-09-29"
+    },
+    {
+      "assembly": 22,
+      "organization": "경기도 2027년 전국체육대회 및 전국장애인체육대회 조직위원회",
+      "position": "고문",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-11-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

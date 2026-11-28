@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47940",
+  "candidate": {
+    "name": "남한권",
+    "party_id": null,
+    "person_id": "nam-hangwon-1960",
+    "nec_huboid": "100163336"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47940-01",
+      "title": "울릉공항으로 열어젖힐 전천후 교통 혁명",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47940-02",
+      "title": "특별법으로 채워나가는 든든한 정주환경 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47940-03",
+      "title": "머무르는 자연생태 관광시대",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47940-04",
+      "title": "스마트 에너지로 밝혀질 자립형 안심 도시",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47940-05",
+      "title": "전생애 돌봄으로 활력 넘치는 복지",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4703/001_100163336_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 울릉군 당선인 남한권 (무소속). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

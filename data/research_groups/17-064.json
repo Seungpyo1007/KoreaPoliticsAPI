@@ -1,0 +1,81 @@
+{
+  "id": "17-064",
+  "assembly": 17,
+  "name": "해외동포무역경제포럼",
+  "field": "재정/경제",
+  "purpose": "급변하는 지식정보화시대를 맞아 전세계에 산재한 600만 해외교포의 경제적 역량 강화 및 한민족 경제공영권 구축을 위한 정책 연구",
+  "members": [
+    {
+      "name": "이규택",
+      "party_name": "친박연대",
+      "person_id": "i-gyutaek-1942",
+      "role": "representative"
+    },
+    {
+      "name": "안경률",
+      "party_name": "한나라당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "통합민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "김기현",
+      "party_name": "한나라당",
+      "person_id": "gim-gihyeon-1959",
+      "role": "member"
+    },
+    {
+      "name": "김형오",
+      "party_name": "한나라당",
+      "person_id": "gim-hyeongo-1947",
+      "role": "member"
+    },
+    {
+      "name": "이인제",
+      "party_name": "무소속",
+      "person_id": "i-inje-1948",
+      "role": "member"
+    },
+    {
+      "name": "이재창",
+      "party_name": "한나라당",
+      "person_id": "i-jaechang-1936",
+      "role": "member"
+    },
+    {
+      "name": "이진구",
+      "party_name": "한나라당",
+      "person_id": "i-jingu-1940",
+      "role": "member"
+    },
+    {
+      "name": "정장선",
+      "party_name": "통합민주당",
+      "person_id": "jeong-jangseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "정형근",
+      "party_name": "한나라당",
+      "person_id": "jeong-hyeonggeun-1945",
+      "role": "member"
+    },
+    {
+      "name": "최철국",
+      "party_name": "통합민주당",
+      "person_id": "choe-cheolguk-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 6, 통합민주당 3, 무소속 1, 친박연대 1"
+}

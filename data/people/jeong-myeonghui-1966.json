@@ -4,6 +4,7 @@
   "birth_year": 1966,
   "external_ids": {
     "nec_huboids": [
+      "100121399",
       "100156818"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전) 제7대 부산광역시의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)부산광역시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제19대 대선 문재인대통령후보 부산선대위 정책민원해결본부장         ",
       "from": null,
       "to": null,
       "source_urls": [

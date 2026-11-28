@@ -1,0 +1,22 @@
+{
+  "person_id": "i-jongjun-1907",
+  "memberships": [
+    {
+      "assembly": 4,
+      "committee": "태풍재해대책특별위원회",
+      "from": "1959-10-13",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "재정경제위원회",
+      "from": "1959-10-14",
+      "to": null
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

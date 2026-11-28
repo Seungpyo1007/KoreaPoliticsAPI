@@ -1,0 +1,43 @@
+{
+  "id": "jo-jeonghwa-1964",
+  "name": "조정화",
+  "birth_year": 1964,
+  "external_ids": {
+    "nec_huboids": [
+      "10055922"
+    ]
+  },
+  "career": [
+    {
+      "text": "한나라당 이회창 대통령후보 전략기획 보좌역",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "엄호성 의원 국회입법 보좌관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "부산외국어대학교 법학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

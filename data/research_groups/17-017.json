@@ -1,0 +1,99 @@
+{
+  "id": "17-017",
+  "assembly": 17,
+  "name": "국회민생경제연구회",
+  "field": "재정/경제",
+  "purpose": "공공서비스, 복지, 교육, 환경, 건설, 교통체제 등 민생경제 관련 분야에 관한 연구활동을 통한 입법활동과 정책개발을 목적으로 함.",
+  "members": [
+    {
+      "name": "이석현",
+      "party_name": "통합민주당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "representative"
+    },
+    {
+      "name": "우제창",
+      "party_name": "통합민주당",
+      "person_id": "u-jechang-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동철",
+      "party_name": "통합민주당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "통합민주당",
+      "person_id": "gim-seonggon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "통합민주당",
+      "person_id": "gim-chunjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "한나라당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "우윤근",
+      "party_name": "통합민주당",
+      "person_id": "u-yungeun-1957",
+      "role": "member"
+    },
+    {
+      "name": "이목희",
+      "party_name": "통합민주당",
+      "person_id": "i-mokhui-1953",
+      "role": "member"
+    },
+    {
+      "name": "이원영",
+      "party_name": "통합민주당",
+      "person_id": "i-wonyeong-1954",
+      "role": "member"
+    },
+    {
+      "name": "장경수",
+      "party_name": "통합민주당",
+      "person_id": "jang-gyeongsu-1959",
+      "role": "member"
+    },
+    {
+      "name": "정성호",
+      "party_name": "통합민주당",
+      "person_id": "jeong-seongho-1962",
+      "role": "member"
+    },
+    {
+      "name": "조일현",
+      "party_name": "통합민주당",
+      "person_id": "jo-ilhyeon-1955",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "한나라당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "최재천",
+      "party_name": "통합민주당",
+      "person_id": "choe-jaecheon-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 통합민주당 12, 한나라당 2"
+}

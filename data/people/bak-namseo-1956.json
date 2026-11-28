@@ -1,0 +1,43 @@
+{
+  "id": "bak-namseo-1956",
+  "name": "박남서",
+  "birth_year": 1956,
+  "external_ids": {
+    "nec_huboids": [
+      "100139501"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 영주시의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 국민의힘 영주시당원협의회 수석부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "건국대학교 농축대학원 산림자원개발학과 졸업(농학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

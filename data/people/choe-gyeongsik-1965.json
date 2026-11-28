@@ -1,0 +1,43 @@
+{
+  "id": "choe-gyeongsik-1965",
+  "name": "최경식",
+  "birth_year": 1965,
+  "external_ids": {
+    "nec_huboids": [
+      "100140206"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)더불어민주당 중앙당 정책위원회 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)대통령소속 자치분권위원회 전문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "원광대학교 대학원 박사과정 졸업(소방학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

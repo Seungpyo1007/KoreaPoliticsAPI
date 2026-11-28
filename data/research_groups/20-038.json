@@ -1,0 +1,75 @@
+{
+  "id": "20-038",
+  "assembly": 20,
+  "name": "미래도시창생과재생을위한국회의원연구모임",
+  "field": "정치·행정",
+  "purpose": "인류문명이 도시를 통해 이루어졌고, 도시는 인류문명의 발달과 함께 진화 및 지속적으로 변화발전하고 있다. 현재 도시는 삶의 질 측면에서 지속가능하게 인간의 생활을 윤택하게 할 수 있는 새로운 모델이 필요한 시점이다, 교통, 주택, 자원, 환경 등 각종 도시에서 발생하는 문제점을 해소할 수 있는 방향의 새로운 모델로의 도시 재구성을 통해 조화로운 사회질서를 구현하고 삶의 질 측면에서 성장 지속가능한 신재생 미래도시 관련 분야를 연구하고자 한다.",
+  "members": [
+    {
+      "name": "박재호",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jaeho-1959",
+      "role": "representative"
+    },
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "representative"
+    },
+    {
+      "name": "강병원",
+      "party_name": "더불어민주당",
+      "person_id": "gang-byeongwon-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고용진",
+      "party_name": "더불어민주당",
+      "person_id": "go-yongjin-1964",
+      "role": "member"
+    },
+    {
+      "name": "김철민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-cheolmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "김현아",
+      "party_name": "미래통합당",
+      "person_id": "gim-hyeona-1969",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "member"
+    },
+    {
+      "name": "송기헌",
+      "party_name": "더불어민주당",
+      "person_id": "song-giheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "미래한국당",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 미래통합당 1, 미래한국당 1"
+}

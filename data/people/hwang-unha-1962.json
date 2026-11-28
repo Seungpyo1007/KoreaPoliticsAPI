@@ -2,6 +2,12 @@
   "id": "hwang-unha-1962",
   "name": "황운하",
   "birth_year": 1962,
+  "name_hanja": "黃雲夏",
+  "name_en": "HWANG UNHA",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/unha.hwang"
+  },
   "external_ids": {
     "assembly_mona_cd": "0YT3774N",
     "nec_huboids": [
@@ -64,7 +70,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

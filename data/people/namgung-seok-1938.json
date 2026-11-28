@@ -2,6 +2,9 @@
   "id": "namgung-seok-1938",
   "name": "남궁석",
   "birth_year": 1938,
+  "name_hanja": "南宮晳",
+  "name_en": "Nam Goong-seuk",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "T8T6598Q"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

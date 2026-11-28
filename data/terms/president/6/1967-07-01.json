@@ -1,0 +1,15 @@
+{
+  "office": "president/6",
+  "person_id": "bak-jeonghui-1917",
+  "party_id": "minju-gonghwadang",
+  "starts_on": "1967-07-01",
+  "ends_on": "1971-06-30",
+  "how": "elected",
+  "election_id": "19670503",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history06.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president06.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

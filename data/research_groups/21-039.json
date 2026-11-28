@@ -1,0 +1,81 @@
+{
+  "id": "21-039",
+  "assembly": 21,
+  "name": "독일협치 연구포럼",
+  "field": "정치·행정",
+  "purpose": "독일 의회의 협치, 우리정치에 참고할 만한 구체적 사례 연구",
+  "members": [
+    {
+      "name": "김종민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-jongmin-1964",
+      "role": "representative"
+    },
+    {
+      "name": "박수영",
+      "party_name": "국민의힘",
+      "person_id": "bak-suyeong-1964",
+      "role": "representative"
+    },
+    {
+      "name": "양기대",
+      "party_name": "더불어민주당",
+      "person_id": "yang-gidae-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "최형두",
+      "party_name": "국민의힘",
+      "person_id": "choe-hyeongdu-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김미애",
+      "party_name": "국민의힘",
+      "person_id": "gim-miae-1969",
+      "role": "member"
+    },
+    {
+      "name": "김영배",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongbae-1967",
+      "role": "member"
+    },
+    {
+      "name": "박정하",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeongha-1966",
+      "role": "member"
+    },
+    {
+      "name": "양정숙",
+      "party_name": "무소속",
+      "person_id": "yang-jeongsuk-1965",
+      "role": "member"
+    },
+    {
+      "name": "이상민",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "이인선",
+      "party_name": "국민의힘",
+      "person_id": "i-inseon-1959",
+      "role": "member"
+    },
+    {
+      "name": "조은희",
+      "party_name": "국민의힘",
+      "person_id": "jo-eunhui-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 6, 더불어민주당 4, 무소속 1"
+}

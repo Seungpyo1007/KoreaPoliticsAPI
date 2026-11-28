@@ -2,6 +2,9 @@
   "id": "gim-gyeongman-1962",
   "name": "김경만",
   "birth_year": 1962,
+  "name_hanja": "金京萬",
+  "name_en": "KIM KYUNGMAN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "1BX7234U"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

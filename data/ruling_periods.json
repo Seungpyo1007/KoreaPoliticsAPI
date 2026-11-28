@@ -1,6 +1,307 @@
 {
-  "checked_at": "2026-10-07",
+  "checked_at": "2026-11-28",
   "periods": [
+    {
+      "starts_on": "1948-07-24",
+      "ends_on": "1951-12-01",
+      "party_id": null,
+      "president": "이승만",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president01.jsp"
+      ],
+      "note": "국회에서 무소속으로 선출. 자유당 창당 전까지 여당 없음"
+    },
+    {
+      "starts_on": "1951-12-01",
+      "ends_on": "1960-04-27",
+      "party_id": "jayudang-1951",
+      "president": "이승만",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/president/history01.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036784",
+        "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9C%A0%EB%8B%B9_%28%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+      ],
+      "note": "이승만이 총재로 창당한 자유당"
+    },
+    {
+      "starts_on": "1960-04-27",
+      "ends_on": "1960-08-13",
+      "party_id": null,
+      "president": "허정 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://theme.archives.go.kr/next/419/info01.do?menuId=02",
+        "https://www.pa.go.kr/online_contents/inauguration/president04.jsp"
+      ],
+      "note": "1960-04-27 이승만 사퇴서 제출. 대통령이 없어 여당 없음"
+    },
+    {
+      "starts_on": "1960-08-13",
+      "ends_on": "1961-05-16",
+      "party_id": "minjudang-1955",
+      "president": "윤보선",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president04.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036782",
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%281955%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+      ],
+      "note": "내각책임제라 장면 내각의 민주당을 여당으로 둠. 윤보선은 1961년 2월 신민당으로 옮김"
+    },
+    {
+      "starts_on": "1961-05-16",
+      "ends_on": "1962-03-24",
+      "party_id": null,
+      "president": "윤보선",
+      "source_urls": [
+        "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1961",
+        "https://www.uljin.go.kr/images/02_tour/sub04/pdf/gunji_90_%EC%A0%9C3%EA%B3%B5%ED%99%94%EA%B5%AD.pdf"
+      ],
+      "note": "5·16 군사정변 뒤 국가재건최고회의가 통치. 정당 활동 금지로 여당 없음"
+    },
+    {
+      "starts_on": "1962-03-24",
+      "ends_on": "1963-12-17",
+      "party_id": null,
+      "president": "박정희 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://www.uljin.go.kr/images/02_tour/sub04/pdf/gunji_90_%EC%A0%9C3%EA%B3%B5%ED%99%94%EA%B5%AD.pdf",
+        "https://www.pa.go.kr/online_contents/inauguration/president05.jsp"
+      ],
+      "note": "윤보선 사임 뒤 국가재건최고회의 의장이 대행"
+    },
+    {
+      "starts_on": "1963-12-17",
+      "ends_on": "1979-10-26",
+      "party_id": "minju-gonghwadang",
+      "president": "박정희",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president05.jsp",
+        "https://www.pa.go.kr/online_contents/president/history05.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036758",
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EA%B3%B5%ED%99%94%EB%8B%B9_%28%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+      ]
+    },
+    {
+      "starts_on": "1979-10-26",
+      "ends_on": "1979-12-21",
+      "party_id": null,
+      "president": "최규하 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/president/history05.jsp",
+        "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1979"
+      ],
+      "note": "10·26 사건으로 궐위. 국무총리 최규하가 대행"
+    },
+    {
+      "starts_on": "1979-12-21",
+      "ends_on": "1980-08-16",
+      "party_id": null,
+      "president": "최규하",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president10.jsp",
+        "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1979",
+        "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1980"
+      ],
+      "note": "최규하는 무소속"
+    },
+    {
+      "starts_on": "1980-08-16",
+      "ends_on": "1980-09-01",
+      "party_id": null,
+      "president": "박충훈 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://theme.archives.go.kr/next/chronology/yearRecord.do?year=1980",
+        "https://www.pa.go.kr/online_contents/inauguration/president11.jsp"
+      ],
+      "note": "최규하 사임 뒤 국무총리 서리 박충훈이 대행"
+    },
+    {
+      "starts_on": "1980-09-01",
+      "ends_on": "1981-01-15",
+      "party_id": null,
+      "president": "전두환",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president11.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036763",
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EC%A0%95%EC%9D%98%EB%8B%B9"
+      ],
+      "note": "민주정의당 창당 전까지 여당 없음"
+    },
+    {
+      "starts_on": "1981-01-15",
+      "ends_on": "1988-02-25",
+      "party_id": "minju-jeonguidang",
+      "president": "전두환",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president12.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036763",
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EC%A0%95%EC%9D%98%EB%8B%B9"
+      ]
+    },
+    {
+      "starts_on": "1988-02-25",
+      "ends_on": "1990-01-22",
+      "party_id": "minju-jeonguidang",
+      "president": "노태우",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president13.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036763",
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EC%A0%95%EC%9D%98%EB%8B%B9"
+      ]
+    },
+    {
+      "starts_on": "1990-01-22",
+      "ends_on": "1992-09-18",
+      "party_id": "minju-jayudang",
+      "president": "노태우",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president13.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036762",
+        "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%95%9C%EA%B5%AD%EB%8B%B9"
+      ],
+      "note": "3당 합당"
+    },
+    {
+      "starts_on": "1992-09-18",
+      "ends_on": "1993-02-25",
+      "party_id": null,
+      "president": "노태우",
+      "source_urls": [
+        "https://www.seoul.co.kr/news/1992/09/19/19920919001001",
+        "https://weekly.khan.co.kr/article/13859"
+      ],
+      "note": "1992-09-18 탈당 선언. 탈당 절차는 10-05에 마침"
+    },
+    {
+      "starts_on": "1993-02-25",
+      "ends_on": "1995-12-06",
+      "party_id": "minju-jayudang",
+      "president": "김영삼",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president14.jsp",
+        "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036762",
+        "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%95%9C%EA%B5%AD%EB%8B%B9"
+      ]
+    },
+    {
+      "starts_on": "1995-12-06",
+      "ends_on": "1997-11-07",
+      "party_id": "sinhangukdang",
+      "president": "김영삼",
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%95%9C%EA%B5%AD%EB%8B%B9",
+        "https://www.pa.go.kr/online_contents/inauguration/president14.jsp"
+      ],
+      "note": "민주자유당이 신한국당으로 당명 변경"
+    },
+    {
+      "starts_on": "1997-11-07",
+      "ends_on": "1998-02-25",
+      "party_id": null,
+      "president": "김영삼",
+      "source_urls": [
+        "https://www.seoul.co.kr/news/1997/11/08/19971108004003"
+      ],
+      "note": "1997-11-07 신한국당 탈당"
+    },
+    {
+      "starts_on": "1998-02-25",
+      "ends_on": "2000-01-20",
+      "party_id": "saejeongchi-gungminhoeui",
+      "president": "김대중",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://ko.wikipedia.org/wiki/%EC%83%88%EC%A0%95%EC%B9%98%EA%B5%AD%EB%AF%BC%ED%9A%8C%EC%9D%98"
+      ]
+    },
+    {
+      "starts_on": "2000-01-20",
+      "ends_on": "2002-05-06",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp"
+      ],
+      "note": "새정치국민회의가 새천년민주당으로 바뀜"
+    },
+    {
+      "starts_on": "2002-05-06",
+      "ends_on": "2003-02-25",
+      "party_id": null,
+      "president": "김대중",
+      "source_urls": [
+        "https://www.seoul.co.kr/news/2002/05/07/20020507004001",
+        "https://pressian.com/pages/articles/70033"
+      ],
+      "note": "2002-05-06 민주당 탈당"
+    },
+    {
+      "starts_on": "2003-02-25",
+      "ends_on": "2003-09-29",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "노무현",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president16.jsp",
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+      ]
+    },
+    {
+      "starts_on": "2003-09-29",
+      "ends_on": "2004-05-20",
+      "party_id": null,
+      "president": "노무현",
+      "source_urls": [
+        "https://v.daum.net/v/20160903130105124"
+      ],
+      "note": "2003-09-29 민주당 탈당"
+    },
+    {
+      "starts_on": "2004-05-20",
+      "ends_on": "2007-02-28",
+      "party_id": "yeollin-uridang",
+      "president": "노무현",
+      "source_urls": [
+        "https://www.khan.co.kr/article/200405210841451",
+        "https://www.khan.co.kr/article/200702281819501"
+      ],
+      "note": "2004-05-20 열린우리당 입당"
+    },
+    {
+      "starts_on": "2007-02-28",
+      "ends_on": "2008-02-25",
+      "party_id": null,
+      "president": "노무현",
+      "source_urls": [
+        "https://www.khan.co.kr/article/200702281819501",
+        "https://www.newdaily.co.kr/site/data/html/2007/02/28/2007022800016.amp.html"
+      ],
+      "note": "2007-02-28 열린우리당 탈당 공식화. 신고서 서명은 02-27"
+    },
+    {
+      "starts_on": "2008-02-25",
+      "ends_on": "2012-02-13",
+      "party_id": "hannaradang-1997",
+      "president": "이명박",
+      "source_urls": [
+        "https://www.pa.go.kr/online_contents/inauguration/president17.jsp",
+        "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9C%A0%ED%95%9C%EA%B5%AD%EB%8B%B9"
+      ]
+    },
+    {
+      "starts_on": "2012-02-13",
+      "ends_on": "2013-02-25",
+      "party_id": "saenuridang",
+      "president": "이명박",
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EC%9E%90%EC%9C%A0%ED%95%9C%EA%B5%AD%EB%8B%B9",
+        "https://www.pa.go.kr/online_contents/inauguration/president17.jsp"
+      ],
+      "note": "한나라당이 새누리당으로 당명 변경"
+    },
     {
       "starts_on": "2013-02-25",
       "ends_on": "2017-02-13",

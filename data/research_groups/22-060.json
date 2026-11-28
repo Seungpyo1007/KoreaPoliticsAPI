@@ -1,0 +1,75 @@
+{
+  "id": "22-060",
+  "assembly": 22,
+  "name": "역사정의포럼",
+  "field": "정치·행정",
+  "purpose": "역사정의를 바로 세워, 역사를 통한 국가비전을 수립하기 위한 구체적이고 체계적인 입법적·제도적·사회적·교육적 연구 수행",
+  "members": [
+    {
+      "name": "김용만",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongman-1986",
+      "role": "representative"
+    },
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": "i-sujin-1969",
+      "role": "representative"
+    },
+    {
+      "name": "정진욱",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-jinuk-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김동아",
+      "party_name": "더불어민주당",
+      "person_id": "gim-donga-1987",
+      "role": "member"
+    },
+    {
+      "name": "김준혁",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhyeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "문진석",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jinseok-1962",
+      "role": "member"
+    },
+    {
+      "name": "소병훈",
+      "party_name": "더불어민주당",
+      "person_id": "so-byeonghun-1954",
+      "role": "member"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "member"
+    },
+    {
+      "name": "전종덕",
+      "party_name": "진보당",
+      "person_id": "jeon-jongdeok-1971",
+      "role": "member"
+    },
+    {
+      "name": "조인철",
+      "party_name": "더불어민주당",
+      "person_id": "jo-incheol-1964",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 진보당 1"
+}

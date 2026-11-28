@@ -1,0 +1,16 @@
+{
+  "office": "president/7",
+  "person_id": "bak-jeonghui-1917",
+  "party_id": "minju-gonghwadang",
+  "starts_on": "1971-07-01",
+  "ends_on": "1972-12-26",
+  "how": "elected",
+  "election_id": "19710427",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history07.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president07.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "유신헌법에 따라 1972년 12월 27일 제8대 취임 전날까지로 둠"
+}

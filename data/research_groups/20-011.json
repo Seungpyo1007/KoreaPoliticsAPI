@@ -1,0 +1,75 @@
+{
+  "id": "20-011",
+  "assembly": 20,
+  "name": "국회기후변화포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "기후변화 대응을 위한 정책·입법 발전 및 범국민적 인식 제고 및 실천 독려",
+  "members": [
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "representative"
+    },
+    {
+      "name": "홍일표",
+      "party_name": "미래통합당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "representative"
+    },
+    {
+      "name": "이정미",
+      "party_name": "정의당",
+      "person_id": "i-jeongmi-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김두관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-dugwan-1959",
+      "role": "member"
+    },
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "박완주",
+      "party_name": "더불어민주당",
+      "person_id": "bak-wanju-1966",
+      "role": "member"
+    },
+    {
+      "name": "원혜영",
+      "party_name": "더불어민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "더불어민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "더불어민주당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 미래통합당 1, 정의당 1"
+}

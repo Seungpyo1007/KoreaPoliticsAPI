@@ -1,0 +1,43 @@
+{
+  "id": "jeong-songhak-1953",
+  "name": "정송학",
+  "birth_year": 1953,
+  "external_ids": {
+    "nec_huboids": [
+      "10056191"
+    ]
+  },
+  "career": [
+    {
+      "text": "후지제록스호남(주)대표이사 사장(전)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(사)한국청소년운동연합 부총재",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 대학원 법학과 석사3기 재학중",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

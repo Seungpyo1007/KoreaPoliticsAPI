@@ -1,0 +1,76 @@
+{
+  "person_id": "gim-yeongsuk-1943",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "남북관계발전특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "중국의고구려사왜곡대책특별위원회",
+      "from": "2004-12-14",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2005-06-09",
+      "to": "2005-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2005-07-28",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년평창동계올림픽유치특별위원회",
+      "from": "2006-04-12",
+      "to": "2007-07-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "민족화해와번영을위한남북평화통일특별위원회",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-07-28",
+      "to": "2006-08-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-09-07",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,52 @@
+{
+  "person_id": "gim-yongseong-1924",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "법제사법위원회",
+      "from": "1960-10-13",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1975-03-11",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1975-09-23",
+      "to": "1975-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "보건사회위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

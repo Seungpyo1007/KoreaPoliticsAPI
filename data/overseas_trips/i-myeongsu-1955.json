@@ -1,0 +1,20 @@
+{
+  "person_id": "i-myeongsu-1955",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "동북아시아 평화발전과 한반도 통일국제포럼 참석",
+      "schedule": "2022.9.20.~9.23.",
+      "from": "2022-09-20",
+      "to": "2022-09-23",
+      "destination": "몽골",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

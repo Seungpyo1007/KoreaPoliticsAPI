@@ -2,6 +2,9 @@
   "id": "i-seungcheol-1964",
   "name": "이승철",
   "birth_year": 1964,
+  "name_hanja": "李承哲",
+  "name_en": "Lee Seung-chul",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "XHJ97828"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

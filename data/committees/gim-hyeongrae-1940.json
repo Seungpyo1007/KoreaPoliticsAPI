@@ -1,0 +1,82 @@
+{
+  "person_id": "gim-hyeongrae-1940",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1981-04-14",
+      "to": "1982-04-30"
+    },
+    {
+      "assembly": 11,
+      "committee": "내무위원회",
+      "from": "1982-04-30",
+      "to": "1982-05-03"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1982-05-03",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-10-12",
+      "to": "1982-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "1985-05-14",
+      "to": "1985-05-15"
+    },
+    {
+      "assembly": 12,
+      "committee": "건설위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "건설위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1987-05-15",
+      "to": "1988-01-18"
+    },
+    {
+      "assembly": 12,
+      "committee": "상공위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-08-10",
+      "to": "1987-08-14"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

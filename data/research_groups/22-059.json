@@ -1,0 +1,93 @@
+{
+  "id": "22-059",
+  "assembly": 22,
+  "name": "약자의눈",
+  "field": "사회·문화",
+  "purpose": "가. 사회적 약자에 대한 사회적 안전망 확충\n\n나. 개인의 문제를 넘어 사회환경에 의해 만들어진 복합적 현상에 대응",
+  "members": [
+    {
+      "name": "강득구",
+      "party_name": "더불어민주당",
+      "person_id": "gang-deukgu-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김민석",
+      "party_name": "더불어민주당",
+      "person_id": "gim-minseok-1964",
+      "role": "representative"
+    },
+    {
+      "name": "강경숙",
+      "party_name": "조국혁신당",
+      "person_id": "gang-gyeongsuk-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김예지",
+      "party_name": "국민의힘",
+      "person_id": "gim-yeji-1980",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강선우",
+      "party_name": "더불어민주당",
+      "person_id": "gang-seonu-1978",
+      "role": "member"
+    },
+    {
+      "name": "김현",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "박성준",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seongjun-1969",
+      "role": "member"
+    },
+    {
+      "name": "서미화",
+      "party_name": "더불어민주당",
+      "person_id": "seo-mihwa-1967",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "신성범",
+      "party_name": "국민의힘",
+      "person_id": "sin-seongbeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "이정헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongheon-1971",
+      "role": "member"
+    },
+    {
+      "name": "채현일",
+      "party_name": "더불어민주당",
+      "person_id": "chae-hyeonil-1970",
+      "role": "member"
+    },
+    {
+      "name": "최민희",
+      "party_name": "더불어민주당",
+      "person_id": "choe-minhui-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 더불어민주당 13, 국민의힘 2, 조국혁신당 1"
+}

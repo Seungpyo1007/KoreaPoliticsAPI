@@ -1,0 +1,141 @@
+{
+  "id": "18-047",
+  "assembly": 18,
+  "name": "아시아문화·경제포럼",
+  "field": "통일·외교·안보",
+  "purpose": "아시아 문화·경제포럼은 역동적으로 발전하고 있는 21세기 ''아시아 시대''를 맞아 대한민국의 국익 창출을 위해 문화를 통한 아시아 네트워킹, 글로벌 코리아를 위한 아시아 경제협력, 한류를 통한 의원외교를 추진하고자 함.",
+  "members": [
+    {
+      "name": "박진",
+      "party_name": "새누리당",
+      "person_id": "bak-jin-1956",
+      "role": "representative"
+    },
+    {
+      "name": "정양석",
+      "party_name": "새누리당",
+      "person_id": "jeong-yangseok-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강승규",
+      "party_name": "새누리당",
+      "person_id": "gang-seunggyu-1963",
+      "role": "member"
+    },
+    {
+      "name": "강용석",
+      "party_name": "무소속",
+      "person_id": "gang-yongseok-1969",
+      "role": "member"
+    },
+    {
+      "name": "김광림",
+      "party_name": "새누리당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "member"
+    },
+    {
+      "name": "김세연",
+      "party_name": "새누리당",
+      "person_id": "gim-seyeon-1972",
+      "role": "member"
+    },
+    {
+      "name": "김정",
+      "party_name": "새누리당",
+      "person_id": "gim-jeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "민주통합당",
+      "person_id": "gim-chunjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "노철래",
+      "party_name": "새누리당",
+      "person_id": "no-cheollae-1950",
+      "role": "member"
+    },
+    {
+      "name": "박선영",
+      "party_name": "자유선진당",
+      "person_id": "bak-seonyeong-1956",
+      "role": "member"
+    },
+    {
+      "name": "박준선",
+      "party_name": "새누리당",
+      "person_id": "bak-junseon-1966",
+      "role": "member"
+    },
+    {
+      "name": "신지호",
+      "party_name": "새누리당",
+      "person_id": "sin-jiho-1963",
+      "role": "member"
+    },
+    {
+      "name": "안형환",
+      "party_name": "새누리당",
+      "person_id": "an-hyeonghwan-1963",
+      "role": "member"
+    },
+    {
+      "name": "우제창",
+      "party_name": "민주통합당",
+      "person_id": "u-jechang-1963",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "새누리당",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "이한성",
+      "party_name": "새누리당",
+      "person_id": "i-hanseong-1957",
+      "role": "member"
+    },
+    {
+      "name": "임동규",
+      "party_name": "새누리당",
+      "person_id": "im-donggyu-1944",
+      "role": "member"
+    },
+    {
+      "name": "정옥임",
+      "party_name": "새누리당",
+      "person_id": "jeong-okim-1960",
+      "role": "member"
+    },
+    {
+      "name": "조해진",
+      "party_name": "새누리당",
+      "person_id": "jo-haejin-1963",
+      "role": "member"
+    },
+    {
+      "name": "홍정욱",
+      "party_name": "새누리당",
+      "person_id": "hong-jeonguk-1970",
+      "role": "member"
+    },
+    {
+      "name": "황영철",
+      "party_name": "새누리당",
+      "person_id": "hwang-yeongcheol-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 21명 : 새누리당 17, 민주통합당 2, 무소속 1, 자유선진당 1"
+}

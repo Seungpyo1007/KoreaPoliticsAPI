@@ -2,6 +2,9 @@
   "id": "choe-gyeonghwan-1959",
   "name": "최경환",
   "birth_year": 1959,
+  "name_hanja": "崔敬煥",
+  "name_en": "CHOI GYUNGHWAN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "KA04352K"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

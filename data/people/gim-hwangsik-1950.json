@@ -2,8 +2,14 @@
   "id": "gim-hwangsik-1950",
   "name": "김황식",
   "birth_year": 1950,
+  "name_hanja": "金晃植",
+  "name_en": "kim hwang-sik",
+  "gender": "male",
   "external_ids": {
-    "assembly_mona_cd": "GLY9970V"
+    "assembly_mona_cd": "GLY9970V",
+    "nec_huboids": [
+      "10056137"
+    ]
   },
   "career": [
     {
@@ -53,6 +59,22 @@
       "source_urls": [
         "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
       ]
+    },
+    {
+      "text": "(전)16대 국회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)증권감독원 근무",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -79,10 +101,20 @@
       "source_urls": [
         "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
       ]
+    },
+    {
+      "text": "성균관대학교 경영대학원 졸업(경영학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

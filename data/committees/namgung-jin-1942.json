@@ -1,0 +1,94 @@
+{
+  "person_id": "namgung-jin-1942",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1993-01-20",
+      "to": "1993-01-26"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1993-01-26",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1995-03-03",
+      "to": "1996-02-12"
+    },
+    {
+      "assembly": 14,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1995-03-18",
+      "to": "1995-09-21"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1996-02-12",
+      "to": "1996-02-15"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1996-02-15",
+      "to": "1996-03-02"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-05"
+    },
+    {
+      "assembly": 15,
+      "committee": "통신과학기술위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "과학기술정보통신위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-04-10",
+      "to": "1999-04-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -2,6 +2,11 @@
   "id": "seo-wangjin-1964",
   "name": "서왕진",
   "birth_year": 1964,
+  "links": {
+    "facebook": "https://web.facebook.com/wangjin.seo",
+    "youtube": "https://www.youtube.com/@서왕진TV/featured",
+    "blog": "https://blog.naver.com/wjseo21"
+  },
   "external_ids": {
     "assembly_mona_cd": "80C5885Z",
     "nec_huboids": [
@@ -58,7 +63,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-11-02"

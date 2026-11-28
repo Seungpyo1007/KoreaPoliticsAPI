@@ -1,0 +1,43 @@
+{
+  "person_id": "i-wonuk-1963",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "상호교류 및 주요현안 논의 등을 통하여 정치,경제,사회, 문화 드으 여러분야에 있어 양국 간의 이해증진과 협력 강화",
+      "schedule": "2022.12.28.~12.31.",
+      "from": "2022-12-28",
+      "to": "2022-12-31",
+      "destination": "대만",
+      "funded_by": "대만 외교부",
+      "report": false,
+      "with": [
+        "조경태",
+        "정우택",
+        "이달곤"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "세계 각지 한인경제인의 경제활동 지원 방안 모색/\n해외 한인 네트워크 확대로 상호 협력 및 역량 강화 모색",
+      "schedule": "2023.4.17.~4.19.",
+      "from": "2023-04-17",
+      "to": "2023-04-19",
+      "destination": "일본",
+      "funded_by": "(사단법인)세계한인무역협회/자비",
+      "report": true,
+      "with": [
+        "김영주",
+        "고영인",
+        "김병욱",
+        "설훈",
+        "이주환",
+        "한무경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

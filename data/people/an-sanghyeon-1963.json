@@ -2,6 +2,8 @@
   "id": "an-sanghyeon-1963",
   "name": "안상현",
   "birth_year": 1963,
+  "name_hanja": "安相賢",
+  "name_en": "An Sang-hyun",
   "external_ids": {
     "assembly_mona_cd": "7GA3057C",
     "nec_huboids": [
@@ -38,8 +40,10 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
-  "checked_at": "2026-10-22"
+  "checked_at": "2026-10-22",
+  "note": "국회 인적사항 자료는 성별을 여로 적었지만 역대 여성 국회의원 현황 16대 명단에는 없어서 성별은 비워 둠"
 }

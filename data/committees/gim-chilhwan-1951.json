@@ -1,0 +1,70 @@
+{
+  "person_id": "gim-chilhwan-1951",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "통상산업위원회",
+      "from": "1996-07-08",
+      "to": "1996-07-26"
+    },
+    {
+      "assembly": 15,
+      "committee": "여성특별위원회",
+      "from": "1996-07-25",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1996-07-26",
+      "to": "1996-07-31"
+    },
+    {
+      "assembly": 15,
+      "committee": "통상산업위원회",
+      "from": "1996-07-31",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "여성특별위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-08-20",
+      "to": "1998-08-22"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-10-16",
+      "to": "1998-11-18"
+    },
+    {
+      "assembly": 15,
+      "committee": "IMF환란원인규명과경제위기진상조사를위한국정조사특별위원회",
+      "from": "1999-01-07",
+      "to": "1999-02-09"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

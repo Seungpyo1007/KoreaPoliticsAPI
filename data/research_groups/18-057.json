@@ -1,0 +1,93 @@
+{
+  "id": "18-057",
+  "assembly": 18,
+  "name": "클린디젤자동차포럼",
+  "field": "환경·에너지",
+  "purpose": "클린 디젤 자동차 관련 기술을 세계적 수준으로 높이기 위해 전문가 및 업계의 애로사항, 정부정책의 시정사항 등에 관한 생생한 현장의 목소리를 청취하여 정책에 반영하고 우리나라가 갖고 있는 디젤엔진 부분의 세계적 우위를 내수시장뿐만 아니라 세계시장에서도 보여줄 수 있도록 법적·제도적 장치를 마련하여 국가경제 발전에 앞장서고자 함.",
+  "members": [
+    {
+      "name": "이명규",
+      "party_name": "무소속",
+      "person_id": "i-myeonggyu-1956",
+      "role": "representative"
+    },
+    {
+      "name": "김기현",
+      "party_name": "새누리당",
+      "person_id": "gim-gihyeon-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권경석",
+      "party_name": "새누리당",
+      "person_id": "gwon-gyeongseok-1946",
+      "role": "member"
+    },
+    {
+      "name": "백성운",
+      "party_name": "새누리당",
+      "person_id": "baek-seongun-1949",
+      "role": "member"
+    },
+    {
+      "name": "신상진",
+      "party_name": "새누리당",
+      "person_id": "sin-sangjin-1956",
+      "role": "member"
+    },
+    {
+      "name": "유기준",
+      "party_name": "새누리당",
+      "person_id": "yu-gijun-1959",
+      "role": "member"
+    },
+    {
+      "name": "유정현",
+      "party_name": "무소속",
+      "person_id": "yu-jeonghyeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "이상득",
+      "party_name": "새누리당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "이정선",
+      "party_name": "새누리당",
+      "person_id": "i-jeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "정영희",
+      "party_name": "새누리당",
+      "person_id": "jeong-yeonghui-1945",
+      "role": "member"
+    },
+    {
+      "name": "정태근",
+      "party_name": "무소속",
+      "person_id": "jeong-taegeun-1964",
+      "role": "member"
+    },
+    {
+      "name": "조승수",
+      "party_name": "통합진보당",
+      "person_id": "jo-seungsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "최구식",
+      "party_name": "무소속",
+      "person_id": "choe-gusik-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 새누리당 8, 무소속 4, 통합진보당 1"
+}

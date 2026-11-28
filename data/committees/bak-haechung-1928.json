@@ -1,0 +1,118 @@
+{
+  "person_id": "bak-haechung-1928",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "국방위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "건설위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-07-28",
+      "to": "1972-01-20"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-12-23",
+      "to": "1972-01-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-02-29",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "교통체신위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1973-03-16",
+      "to": "1973-09-04"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1973-10-04",
+      "to": "1973-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "교통체신위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1976-10-16",
+      "to": "1976-11-05"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-06-24",
+      "to": "1977-07-06"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "교통체신위원회",
+      "from": "1979-03-20",
+      "to": "1980-08-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    },
+    {
+      "assembly": 12,
+      "committee": "상공위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1985-08-26",
+      "to": "1985-08-31"
+    },
+    {
+      "assembly": 12,
+      "committee": "상공위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-10-05",
+      "to": "1987-10-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

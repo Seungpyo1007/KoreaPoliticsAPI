@@ -1,0 +1,75 @@
+{
+  "id": "19-052",
+  "assembly": 19,
+  "name": "성평등정책연구포럼",
+  "field": "복지·노동·인권",
+  "purpose": "정치·경제·사회 영역에서 성주류화를 위한 정책 및 방안 마련",
+  "members": [
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "representative"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "representative"
+    },
+    {
+      "name": "전정희",
+      "party_name": "국민의당",
+      "person_id": "jeon-jeonghui-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "박윤옥",
+      "party_name": "새누리당",
+      "person_id": "bak-yunok-1949",
+      "role": "member"
+    },
+    {
+      "name": "박혜자",
+      "party_name": "더불어민주당",
+      "person_id": "bak-hyeja-1956",
+      "role": "member"
+    },
+    {
+      "name": "배재정",
+      "party_name": "더불어민주당",
+      "person_id": "bae-jaejeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "이미경",
+      "party_name": "더불어민주당",
+      "person_id": "i-migyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    },
+    {
+      "name": "황인자",
+      "party_name": "새누리당",
+      "person_id": "hwang-inja-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 새누리당 2, 국민의당 1"
+}

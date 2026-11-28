@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41170",
+  "candidate": {
+    "name": "최대호",
+    "party_id": "deobureo-minjudang",
+    "person_id": "choe-daeho-1958",
+    "nec_huboid": "100161957"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41170-01",
+      "title": "공약 제목: 위례과천선 및 서울서부선의 안양권 연장",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41170-02",
+      "title": "공약 제목: 박달스마트시티 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41170-03",
+      "title": "공약 제목: 안양권 경부선철도 지하화 및 지상공간 복합개발",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41170-04",
+      "title": "공약 제목: 평촌신도시, 명품 신도시로 재탄생",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41170-05",
+      "title": "공약 제목 : 안양천 국가정원 승격",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4110/001_100161957_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 안양시 당선인 최대호 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

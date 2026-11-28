@@ -1,0 +1,43 @@
+{
+  "id": "mun-junhui-1959",
+  "name": "문준희",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100127412"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)경상남도의회의원(8대,9대)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)자유한국당 여의도연구소 정책자문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경남대학교 행정대학원 정치외교학과 졸업(정치학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

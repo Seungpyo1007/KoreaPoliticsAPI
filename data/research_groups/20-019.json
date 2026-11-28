@@ -1,0 +1,69 @@
+{
+  "id": "20-019",
+  "assembly": 20,
+  "name": "국회바이오경제포럼",
+  "field": "교육·과학기술·환경",
+  "purpose": "정부, 학계, 산업계, 입법부를 연계하여 국회 차원에서 바이오산업 분야의 제도적 미비점이나 법률 개정 사항 등을 발굴하고 이에 대한 정책적 대안을 도출하여 궁극적으로 바이오산업을 활성화시키고 국가 경쟁력 강화 및 경제 발전을 도모함을 목적으로 함",
+  "members": [
+    {
+      "name": "박인숙",
+      "party_name": "미래통합당",
+      "person_id": "bak-insuk-1948",
+      "role": "representative"
+    },
+    {
+      "name": "오제세",
+      "party_name": "더불어민주당",
+      "person_id": "o-jese-1949",
+      "role": "representative"
+    },
+    {
+      "name": "성일종",
+      "party_name": "미래통합당",
+      "person_id": "seong-iljong-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "김승희",
+      "party_name": "미래통합당",
+      "person_id": "gim-seunghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "유승민",
+      "party_name": "미래통합당",
+      "person_id": "yu-seungmin-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤종필",
+      "party_name": "미래통합당",
+      "person_id": "yun-jongpil-1953",
+      "role": "member"
+    },
+    {
+      "name": "정우택",
+      "party_name": "미래통합당",
+      "person_id": "jeong-utaek-1953",
+      "role": "member"
+    },
+    {
+      "name": "정운천",
+      "party_name": "미래한국당",
+      "person_id": "jeong-uncheon-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 미래통합당 6, 더불어민주당 1, 무소속 1, 미래한국당 1"
+}

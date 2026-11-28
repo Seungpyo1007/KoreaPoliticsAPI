@@ -1,0 +1,43 @@
+{
+  "id": "mun-gyeongbok-1955",
+  "name": "문경복",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100140333"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)인천광역시 건설교통국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)국립 인천대학교 사무처장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인하대학교 대학원 졸업(도시계획학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

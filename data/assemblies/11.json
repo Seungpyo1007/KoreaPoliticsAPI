@@ -80,9 +80,159 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "한 국 기 민 당",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "한 국 국 민 당",
+      "regions": {
+        "서울": 1,
+        "경기": 1,
+        "강원": 2,
+        "충북": 3,
+        "충남": 2,
+        "전남": 1,
+        "경북": 5,
+        "경남": 3
+      },
+      "proportional": 7,
+      "total": 25
+    },
+    {
+      "party_name": "통 일 민 족 당",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "안 민 당",
+      "regions": {
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "신 정 당",
+      "regions": {
+        "경기": 1,
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "사 회 당",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "민 주 한 국 당",
+      "regions": {
+        "서울": 11,
+        "부산": 5,
+        "경기": 10,
+        "강원": 4,
+        "충북": 1,
+        "충남": 5,
+        "전북": 6,
+        "전남": 9,
+        "경북": 5,
+        "경남": 1
+      },
+      "proportional": 24,
+      "total": 81
+    },
+    {
+      "party_name": "민 주 정 의 당",
+      "regions": {
+        "서울": 14,
+        "부산": 6,
+        "경기": 12,
+        "강원": 6,
+        "충북": 4,
+        "충남": 8,
+        "전북": 7,
+        "전남": 10,
+        "경북": 13,
+        "경남": 10
+      },
+      "proportional": 61,
+      "total": 151
+    },
+    {
+      "party_name": "민 주 사 회 당",
+      "regions": {
+        "서울": 1,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "민 주 농 민 당",
+      "regions": {
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "민 권 당",
+      "regions": {
+        "부산": 1,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "무 소 속",
+      "regions": {
+        "서울": 1,
+        "충남": 1,
+        "전북": 1,
+        "경북": 3,
+        "경남": 3,
+        "제주": 2
+      },
+      "proportional": 0,
+      "total": 11
+    },
+    {
+      "party_name": "단 일 독 립 당",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 28,
+        "부산": 12,
+        "경기": 24,
+        "강원": 12,
+        "충북": 8,
+        "충남": 16,
+        "전북": 14,
+        "전남": 22,
+        "경북": 26,
+        "경남": 20,
+        "제주": 2
+      },
+      "proportional": 92,
+      "total": 276
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

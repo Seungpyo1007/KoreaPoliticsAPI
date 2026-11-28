@@ -1,0 +1,89 @@
+{
+  "person_id": "jeong-jinseok-1960",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한미동맹 및 재외동포 간담회",
+      "schedule": "2021. 9.22 ~ 9.26",
+      "from": "2021-09-22",
+      "to": "2021-09-26",
+      "destination": "미국",
+      "funded_by": "국민의힘(민간단체)",
+      "report": false,
+      "with": [
+        "김석기",
+        "서범수",
+        "조태용",
+        "태영호",
+        "허은아"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한.일정책협의 대표단",
+      "schedule": "2022.4.24.~4.28.",
+      "from": "2022-04-24",
+      "to": "2022-04-28",
+      "destination": "일본",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "김석기"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "미 국무부 초청 국제 방문자 리더십 프로그램(IVLP) 참석",
+      "schedule": "2022.8.20.~8.28.",
+      "from": "2022-08-20",
+      "to": "2022-08-28",
+      "destination": "미국",
+      "funded_by": "미 국무부(외국정부)",
+      "report": false,
+      "with": [
+        "김석기",
+        "김정재",
+        "김한정",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한일의원연맹 일정 및 아베국장",
+      "schedule": "2022.9.26.~9.28.",
+      "from": "2022-09-26",
+      "to": "2022-09-28",
+      "destination": "일본",
+      "funded_by": "외교부(국가기관)\n\n*한일의원연맹 사업은 신고대상 아님.",
+      "report": true
+    },
+    {
+      "assembly": 21,
+      "purpose": "브라질 대통령 취임식 경축 특사",
+      "schedule": "2022.12.30.~1.6.",
+      "from": "2022-12-30",
+      "to": "2023-01-06",
+      "destination": "브라질",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "서일준"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "제7차 한-일 안보 전략대화 참석",
+      "schedule": "2023.7.4.~7.6.",
+      "from": "2023-07-04",
+      "to": "2023-07-06",
+      "destination": "일본",
+      "funded_by": "국제정책연구원",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

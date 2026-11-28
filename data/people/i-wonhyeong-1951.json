@@ -2,6 +2,9 @@
   "id": "i-wonhyeong-1951",
   "name": "이원형",
   "birth_year": 1951,
+  "name_hanja": "李源炯",
+  "name_en": "Lee Won-hyung",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "91155917"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,40 @@
+{
+  "person_id": "yun-yeojun-1939",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2000-06-16",
+      "to": "2000-08-18"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-08-18",
+      "to": "2000-08-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2000-08-19",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "남북관계발전지원특별위원회",
+      "from": "2000-12-21",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "보건복지위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

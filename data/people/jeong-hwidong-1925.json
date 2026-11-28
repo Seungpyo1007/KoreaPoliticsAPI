@@ -2,6 +2,9 @@
   "id": "jeong-hwidong-1925",
   "name": "정휘동",
   "birth_year": 1925,
+  "name_hanja": "鄭輝東",
+  "name_en": "Chung, Hui-dong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UJT7682U"
   },
@@ -59,7 +62,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

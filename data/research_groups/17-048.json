@@ -1,0 +1,87 @@
+{
+  "id": "17-048",
+  "assembly": 17,
+  "name": "선진헌법연구회",
+  "field": "정치/행정",
+  "purpose": "역사와 미래를 포괄하여 당위와 규범을 담고 있는 헌법정신과 통치 및 가치질서에 대한 규범의 심층적 연구를 통해 한국의 올바른 미래상을 구축함으로써, 국민을 통합하고 자율적 다원적 민주적인 사회구조를 진작시키며, 생산적이고 활성화된 바른 정치를 정착시키는 데 기여하고자 함.",
+  "members": [
+    {
+      "name": "김재원",
+      "party_name": "한나라당",
+      "person_id": "gim-jaewon-1964",
+      "role": "representative"
+    },
+    {
+      "name": "주호영",
+      "party_name": "한나라당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강재섭",
+      "party_name": "한나라당",
+      "person_id": "gang-jaeseop-1948",
+      "role": "member"
+    },
+    {
+      "name": "김태환",
+      "party_name": "무소속",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "문희",
+      "party_name": "한나라당",
+      "person_id": "mun-hui-1936",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "통합민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "이상득",
+      "party_name": "한나라당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "member"
+    },
+    {
+      "name": "이상배",
+      "party_name": "한나라당",
+      "person_id": "i-sangbae-1939",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "한나라당",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "조일현",
+      "party_name": "통합민주당",
+      "person_id": "jo-ilhyeon-1955",
+      "role": "member"
+    },
+    {
+      "name": "최병국",
+      "party_name": "한나라당",
+      "person_id": "choe-byeongguk-1942",
+      "role": "member"
+    },
+    {
+      "name": "최연희",
+      "party_name": "무소속",
+      "person_id": "choe-yeonhui-1944",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 8, 무소속 2, 통합민주당 2"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "20-028",
+  "assembly": 20,
+  "name": "국회철강포럼",
+  "field": "재정·경제",
+  "purpose": "국가 기간산업이자 주력산업인 철강산업이 글로벌 금융위기 이후 세계경제의 성장세가 약화되면서 철강수요둔화 및 공급과잉으로 인해 국내 철강업계가 어려운 상황에 직면하고 있음. 이로 인해 국가경쟁력 악화와 국내경기의 침체는 물론 지역사회의 세수와 고용에 직접적인 영향으로 지역경제의 위기로 연결되고 있는 상황임. 이에 다양한 이해관계자와 전문가들이 모여 한국철강산업의 지속가능한 발전을 위한 제도와 정책을 마련하는 것이 본 포럼의 핵심 목표임.",
+  "members": [
+    {
+      "name": "박명재",
+      "party_name": "미래통합당",
+      "person_id": "bak-myeongjae-1947",
+      "role": "representative"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "representative"
+    },
+    {
+      "name": "정인화",
+      "party_name": "무소속",
+      "person_id": "jeong-inhwa-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성찬",
+      "party_name": "미래한국당",
+      "person_id": "gim-seongchan-1954",
+      "role": "member"
+    },
+    {
+      "name": "김정재",
+      "party_name": "미래통합당",
+      "person_id": "gim-jeongjae-1966",
+      "role": "member"
+    },
+    {
+      "name": "박광온",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gwangon-1957",
+      "role": "member"
+    },
+    {
+      "name": "백승주",
+      "party_name": "미래통합당",
+      "person_id": "baek-seungju-1961",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "미래통합당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "유재중",
+      "party_name": "미래통합당",
+      "person_id": "yu-jaejung-1956",
+      "role": "member"
+    },
+    {
+      "name": "이정현",
+      "party_name": "무소속",
+      "person_id": "i-jeonghyeon-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 5, 더불어민주당 2, 무소속 2, 미래한국당 1"
+}

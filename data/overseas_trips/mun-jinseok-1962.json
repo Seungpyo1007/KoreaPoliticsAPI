@@ -1,0 +1,30 @@
+{
+  "person_id": "mun-jinseok-1962",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "K-TREND VINA EXPO 2026 산업박람회 행사 참석",
+      "schedule": "2026. 6. 25. ~ 6. 29.",
+      "from": "2026-06-25",
+      "to": "2026-06-29",
+      "destination": "베트남",
+      "funded_by": "자부담",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "제7차 한베미래포럼 참석",
+      "schedule": "2026. 6. 29.~ 7. 2.",
+      "from": "2026-06-29",
+      "to": "2026-07-02",
+      "destination": "베트남",
+      "funded_by": "한국국제교류재단(외교부 산하 공공기관), VASS(베트남사회과학원), 주)베트남대한민국대사관",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

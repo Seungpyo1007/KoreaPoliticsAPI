@@ -1,0 +1,160 @@
+{
+  "person_id": "gim-deokryong-1941",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-06",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "윤리특별위원회",
+      "from": "1991-10-22",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "여성특별위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "재무위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "재정경제위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "국방위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2000-06-16",
+      "to": "2001-07-11"
+    },
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2001-07-11",
+      "to": "2001-07-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2001-07-12",
+      "to": "2001-08-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2001-08-27",
+      "to": "2001-08-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2001-08-28",
+      "to": "2001-08-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2001-08-29",
+      "to": "2001-08-30"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2001-08-30",
+      "to": "2002-04-11"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2002-04-11",
+      "to": "2002-04-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2002-04-12",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2004-07-05",
+      "to": "2005-04-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-07-05",
+      "to": "2005-04-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "정보위원회",
+      "from": "2004-07-05",
+      "to": "2005-03-24"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2005-04-04",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

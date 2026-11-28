@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51810",
+  "candidate": {
+    "name": "최상기",
+    "party_id": "deobureo-minjudang",
+    "person_id": "choe-sanggi-1955",
+    "nec_huboid": "100163065"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51810-01",
+      "title": "사람이 모이고, 관광객이 머무는 정원도시 인제",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51810-02",
+      "title": "만든 시설을 제대로 쓰겠습니다",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51810-03",
+      "title": "인제 전체를 하나의 정원도시로 만들겠습니다",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51810-04",
+      "title": "지역경제를 더 돌게 하겠습니다",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51810-05",
+      "title": "군민과 군인가족의 생활을 더 편하게 하겠습니다",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5211/001_100163065_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 인제군 당선인 최상기 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

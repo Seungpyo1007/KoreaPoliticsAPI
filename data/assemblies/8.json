@@ -56,9 +56,81 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "신 민 당",
+      "regions": {
+        "서울": 18,
+        "부산": 6,
+        "경기": 4,
+        "강원": 1,
+        "충북": 2,
+        "충남": 4,
+        "전북": 6,
+        "전남": 7,
+        "경북": 8,
+        "경남": 9
+      },
+      "proportional": 24,
+      "total": 89
+    },
+    {
+      "party_name": "민 중 당",
+      "regions": {
+        "경기": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "민 주 공 화 당",
+      "regions": {
+        "서울": 1,
+        "부산": 2,
+        "경기": 11,
+        "강원": 8,
+        "충북": 6,
+        "충남": 11,
+        "전북": 6,
+        "전남": 15,
+        "경북": 15,
+        "경남": 9,
+        "제주": 2
+      },
+      "proportional": 27,
+      "total": 113
+    },
+    {
+      "party_name": "국 민 당",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 19,
+        "부산": 8,
+        "경기": 16,
+        "강원": 9,
+        "충북": 8,
+        "충남": 15,
+        "전북": 12,
+        "전남": 22,
+        "경북": 24,
+        "경남": 18,
+        "제주": 2
+      },
+      "proportional": 51,
+      "total": 204
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

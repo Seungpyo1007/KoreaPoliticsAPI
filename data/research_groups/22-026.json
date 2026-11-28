@@ -1,0 +1,81 @@
+{
+  "id": "22-026",
+  "assembly": 22,
+  "name": "국회 미디어발전 포럼 0503",
+  "field": "사회·문화",
+  "purpose": "언론·미디어발전을 위한 제도개선 및 입법 과제를 검토하고 대안을 연구하여 궁극적으로 언론·미디어발전에 기여하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "김현",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeon-1965",
+      "role": "representative"
+    },
+    {
+      "name": "신장식",
+      "party_name": "조국혁신당",
+      "person_id": "sin-jangsik-1971",
+      "role": "representative"
+    },
+    {
+      "name": "최민희",
+      "party_name": "더불어민주당",
+      "person_id": "choe-minhui-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김우영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-uyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "노종면",
+      "party_name": "더불어민주당",
+      "person_id": "no-jongmyeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "양문석",
+      "party_name": "더불어민주당",
+      "person_id": "yang-munseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "이정헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-jeongheon-1971",
+      "role": "member"
+    },
+    {
+      "name": "이준석",
+      "party_name": "개혁신당",
+      "person_id": "i-junseok-1985",
+      "role": "member"
+    },
+    {
+      "name": "이훈기",
+      "party_name": "더불어민주당",
+      "person_id": "i-hungi-1965",
+      "role": "member"
+    },
+    {
+      "name": "전현희",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "member"
+    },
+    {
+      "name": "차지호",
+      "party_name": "더불어민주당",
+      "person_id": "cha-jiho-1980",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 개혁신당 1, 조국혁신당 1"
+}

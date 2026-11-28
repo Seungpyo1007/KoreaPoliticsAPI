@@ -1,0 +1,87 @@
+{
+  "id": "18-029",
+  "assembly": 18,
+  "name": "미래도시포럼",
+  "field": "정치·행정",
+  "purpose": "지방행정의 선진화를 모색하여 살기 좋은 미래의 도시를 만들기 위함",
+  "members": [
+    {
+      "name": "이은재",
+      "party_name": "새누리당",
+      "person_id": "i-eunjae-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김희철",
+      "party_name": "무소속",
+      "person_id": "gim-huicheol-1947",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성순",
+      "party_name": "민주통합당",
+      "person_id": "gim-seongsun-1940",
+      "role": "member"
+    },
+    {
+      "name": "김소남",
+      "party_name": "새누리당",
+      "person_id": "gim-sonam-1949",
+      "role": "member"
+    },
+    {
+      "name": "박보환",
+      "party_name": "새누리당",
+      "person_id": "bak-bohwan-1956",
+      "role": "member"
+    },
+    {
+      "name": "신영수",
+      "party_name": "새누리당",
+      "person_id": "sin-yeongsu-1951",
+      "role": "member"
+    },
+    {
+      "name": "윤석용",
+      "party_name": "새누리당",
+      "person_id": "yun-seokyong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이범래",
+      "party_name": "새누리당",
+      "person_id": "i-beomrae-1959",
+      "role": "member"
+    },
+    {
+      "name": "이춘식",
+      "party_name": "새누리당",
+      "person_id": "i-chunsik-1949",
+      "role": "member"
+    },
+    {
+      "name": "조문환",
+      "party_name": "새누리당",
+      "person_id": "jo-munhwan-1959",
+      "role": "member"
+    },
+    {
+      "name": "주광덕",
+      "party_name": "새누리당",
+      "person_id": "ju-gwangdeok-1960",
+      "role": "member"
+    },
+    {
+      "name": "홍일표",
+      "party_name": "새누리당",
+      "person_id": "hong-ilpyo-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 10, 무소속 1, 민주통합당 1"
+}

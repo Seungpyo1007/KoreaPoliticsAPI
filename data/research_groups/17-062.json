@@ -1,0 +1,99 @@
+{
+  "id": "17-062",
+  "assembly": 17,
+  "name": "한류연구회",
+  "field": "재정/경제",
+  "purpose": "한류연구를 통해 지금의 한류가 올바른 방향으로 확산되도록 함은 물론이고, 한류를 문화현상으로만 파악하지 않고 경제와 외교의 관점에서 파악해서 한류의 발전을 위한 정책개발과 정책수립을 목적으로 함.",
+  "members": [
+    {
+      "name": "최구식",
+      "party_name": "무소속",
+      "person_id": "choe-gusik-1960",
+      "role": "representative"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "통합민주당",
+      "person_id": "gim-chunjin-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고흥길",
+      "party_name": "한나라당",
+      "person_id": "go-heunggil-1944",
+      "role": "member"
+    },
+    {
+      "name": "공성진",
+      "party_name": "한나라당",
+      "person_id": "gong-seongjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "권경석",
+      "party_name": "한나라당",
+      "person_id": "gwon-gyeongseok-1946",
+      "role": "member"
+    },
+    {
+      "name": "김양수",
+      "party_name": "한나라당",
+      "person_id": "gim-yangsu-1960",
+      "role": "member"
+    },
+    {
+      "name": "김정권",
+      "party_name": "한나라당",
+      "person_id": "gim-jeonggwon-1960",
+      "role": "member"
+    },
+    {
+      "name": "유기준",
+      "party_name": "무소속",
+      "person_id": "yu-gijun-1959",
+      "role": "member"
+    },
+    {
+      "name": "윤원호",
+      "party_name": "통합민주당",
+      "person_id": "yun-wonho-1943",
+      "role": "member"
+    },
+    {
+      "name": "이성구",
+      "party_name": "한나라당",
+      "person_id": "i-seonggu-1942",
+      "role": "member"
+    },
+    {
+      "name": "전여옥",
+      "party_name": "한나라당",
+      "person_id": "jeon-yeook-1959",
+      "role": "member"
+    },
+    {
+      "name": "정문헌",
+      "party_name": "한나라당",
+      "person_id": "jeong-munheon-1966",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "한나라당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "홍재형",
+      "party_name": "통합민주당",
+      "person_id": "hong-jaehyeong-1938",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 한나라당 9, 통합민주당 3, 무소속 2"
+}

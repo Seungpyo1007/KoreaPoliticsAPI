@@ -26,6 +26,9 @@ Deno.test("classify maps folders to kinds", () => {
   assertEquals(classify("data/assemblies/22.json")?.kind, "assembly");
   assertEquals(classify("data/events/2016-12-09_impeachment.json")?.kind, "event");
   assertEquals(classify("data/tips/ruling-party.json")?.parts, ["ruling-party"]);
+  assertEquals(classify("data/committees/gim-minseok-1964.json")?.kind, "committee");
+  assertEquals(classify("data/outside_posts/gim-minseok-1964.json")?.kind, "outside_post");
+  assertEquals(classify("data/research_groups/22-001.json")?.parts, ["22-001"]);
   assertEquals(classify("data/tips/term/ruling-party.json"), null);
   assertEquals(classify("data/people/a/b.json"), null);
 });
@@ -116,6 +119,28 @@ Deno.test("a term's party existed on its election day", () => {
   assertEquals(checkTime([party, term("1980-10-27")]).length, 1);
   assertEquals(checkTime([party, term("1981-04-11")]).length, 1);
   assertEquals(checkTime([party, term("1981-04-11", "19801001")]), []);
+});
+
+Deno.test("a term stays inside its office's period", () => {
+  const office = (id: string, extra = {}): Rec => ({
+    path: id,
+    kind: "office",
+    data: { type: "local-head", id, ...extra },
+  });
+  const masan = office("48160", {
+    period: { starts_on: null, ends_on: "2010-07-01" },
+    successor: "48120",
+  });
+  const term = (starts_on: string, ends_on: string | null): Rec => ({
+    path: starts_on,
+    kind: "term",
+    data: { office: "local-head/48160", starts_on, ends_on, how: "elected", election_id: null },
+  });
+  assertEquals(checkTime([masan, term("2006-07-01", "2010-07-01")]), []);
+  assertEquals(checkTime([masan, term("2006-07-01", null)]).length, 1);
+  assertEquals(checkTime([masan, term("2010-07-01", "2014-07-01")]).length, 1);
+  assertEquals(checkRefs([masan, office("48120")]), []);
+  assertEquals(checkRefs([masan]).length, 1);
 });
 
 Deno.test("ruling periods leave no gap", () => {

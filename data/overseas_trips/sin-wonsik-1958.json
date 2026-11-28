@@ -1,0 +1,20 @@
+{
+  "person_id": "sin-wonsik-1958",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "대통령 NATO 및 폴란드 방문 특별수행",
+      "schedule": "2023.7.10~7.15.",
+      "from": "2023-07-10",
+      "to": "2023-07-15",
+      "destination": "폴란드, 리투아니아",
+      "funded_by": "외교부",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

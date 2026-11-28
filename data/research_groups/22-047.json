@@ -1,0 +1,93 @@
+{
+  "id": "22-047",
+  "assembly": 22,
+  "name": "동북아 평화공존 포럼",
+  "field": "정치·행정",
+  "purpose": "동북아의 평화공존과 한반도 평화정착, 국익 실현을 위한 의원외교활동의 전형을 창출하고자 함",
+  "members": [
+    {
+      "name": "정동영",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-dongyeong-1953",
+      "role": "representative"
+    },
+    {
+      "name": "위성락",
+      "party_name": "더불어민주당",
+      "person_id": "wi-seongrak-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "정준호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-junho-1980",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김문수",
+      "party_name": "더불어민주당",
+      "person_id": "gim-munsu-1968",
+      "role": "member"
+    },
+    {
+      "name": "김병주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeongju-1962",
+      "role": "member"
+    },
+    {
+      "name": "김상욱",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanguk-1980",
+      "role": "member"
+    },
+    {
+      "name": "박지원",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "양부남",
+      "party_name": "더불어민주당",
+      "person_id": "yang-bunam-1961",
+      "role": "member"
+    },
+    {
+      "name": "이성윤",
+      "party_name": "더불어민주당",
+      "person_id": "i-seongyun-1962",
+      "role": "member"
+    },
+    {
+      "name": "이언주",
+      "party_name": "더불어민주당",
+      "person_id": "i-eonju-1972",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "장경태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-gyeongtae-1983",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "국민의힘",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 13, 국민의힘 1"
+}

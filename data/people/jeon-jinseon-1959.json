@@ -4,6 +4,7 @@
   "birth_year": 1959,
   "external_ids": {
     "nec_huboids": [
+      "100141210",
       "100162432"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(현)양평군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)양평경찰서장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)제8대 양평군의회 의장",
       "from": null,
       "to": null,
       "source_urls": [

@@ -1,0 +1,38 @@
+{
+  "person_id": "yang-geumhui-1961",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "필리핀 신임대통령 취임식 경축 특사",
+      "schedule": "2022.6.28.~7.2.",
+      "from": "2022-06-28",
+      "to": "2022-07-02",
+      "destination": "필리핀",
+      "funded_by": "외교부(국가기관)",
+      "report": true,
+      "with": [
+        "권성동",
+        "김선교",
+        "박형수",
+        "배준영",
+        "서일준",
+        "이주환"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한독수교 140주년 기념행사 참석",
+      "schedule": "2023.7.6.~7.10.",
+      "from": "2023-07-06",
+      "to": "2023-07-10",
+      "destination": "독일",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,78 @@
+{
+  "person_id": "gim-geon-1966",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "Trans-Pacific Dialouge 2025 초청",
+      "schedule": "2025.2.19.~2.26.(의원별 입출국일 상이)",
+      "from": "2025-02-19",
+      "to": "2025-02-26",
+      "destination": "미국",
+      "funded_by": "(재) 최종현학술원",
+      "report": true,
+      "with": [
+        "최형두",
+        "위성락",
+        "이언주"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 EAF 한중고위급협력대화 참석을 위한 중국 방문",
+      "schedule": "2025.6.30.~7.3.(의원별 상이)",
+      "from": "2025-06-30",
+      "to": "2025-07-03",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김태호",
+        "부승찬",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "제25차 한중고위지도자포럼 참석을 위한 중국 방문",
+      "schedule": "2025. 7.28.~ 7.30.",
+      "from": "2025-07-28",
+      "to": "2025-07-30",
+      "destination": "중국",
+      "funded_by": "(사)21세기한중교류협회",
+      "report": true,
+      "with": [
+        "홍기원"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "북경대학교 토론회 참석",
+      "schedule": "2025. 9. 5.~ 9. 7.",
+      "from": "2025-09-05",
+      "to": "2025-09-07",
+      "destination": "중국",
+      "funded_by": "북경대학교 한반도연구센터",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "최종현학술원 주관 컨퍼런스 참석",
+      "schedule": "2026.2.15.~2.24.(의원별 상이)",
+      "from": "2026-02-15",
+      "to": "2026-02-24",
+      "destination": "미국",
+      "funded_by": "재단법인 최종현학술원(민간 비영리단체)",
+      "report": true,
+      "with": [
+        "박지혜",
+        "차지호",
+        "최형두"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

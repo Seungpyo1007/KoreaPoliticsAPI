@@ -1,0 +1,43 @@
+{
+  "id": "gim-hyogyeom-1953",
+  "name": "김효겸",
+  "birth_year": 1953,
+  "external_ids": {
+    "nec_huboids": [
+      "10056349"
+    ]
+  },
+  "career": [
+    {
+      "text": "현 관악구의회의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "현 한나라당 서울시당 부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경복대학 건축과 1년재학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

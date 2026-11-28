@@ -2,6 +2,15 @@
   "id": "nam-insun-1958",
   "name": "남인순",
   "birth_year": 1958,
+  "name_hanja": "南仁順",
+  "name_en": "NAM INSOON",
+  "gender": "female",
+  "links": {
+    "twitter": "https://x.com/nisoon",
+    "facebook": "https://web.facebook.com/nisoon",
+    "youtube": "https://www.youtube.com/user/flynisoon",
+    "blog": "https://blog.naver.com/nisoon"
+  },
   "external_ids": {
     "assembly_mona_cd": "04T3751T",
     "nec_huboids": [
@@ -95,7 +104,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

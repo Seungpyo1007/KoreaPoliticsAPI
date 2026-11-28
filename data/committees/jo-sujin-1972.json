@@ -1,0 +1,82 @@
+{
+  "person_id": "jo-sujin-1972",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "교육위원회",
+      "from": "2020-06-29",
+      "to": "2020-07-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2020-07-06",
+      "to": "2021-06-08"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2020-07-06",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(이흥구) 임명동의에 관한 인사청문특별위원회",
+      "from": "2020-08-24",
+      "to": "2020-09-07"
+    },
+    {
+      "assembly": 21,
+      "committee": "국무총리(김부겸) 임명동의에 관한 인사청문특별위원회",
+      "from": "2021-04-23",
+      "to": "2021-05-13"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2022-07-22",
+      "to": "2024-04-30"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-07-22",
+      "to": "2022-07-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "형사사법체계개혁특별위원회",
+      "from": "2022-08-02",
+      "to": "2023-05-31"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-08-17",
+      "to": "2023-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "용산이태원참사진상규명과재발방지를위한국정조사특별위원회",
+      "from": "2022-11-24",
+      "to": "2023-01-17"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "환경노동위원회",
+      "from": "2024-04-30",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

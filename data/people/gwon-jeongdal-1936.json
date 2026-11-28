@@ -2,6 +2,9 @@
   "id": "gwon-jeongdal-1936",
   "name": "권정달",
   "birth_year": 1936,
+  "name_hanja": "權正達",
+  "name_en": "Kwon, Jong-dal",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "LO357547"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,99 @@
+{
+  "id": "22-052",
+  "assembly": 22,
+  "name": "미래정당혁신연구회",
+  "field": "정치·행정",
+  "purpose": "1) 현대 민주주의가 직면하고 있는 정당정치의 위기에 대응하고, 정치혁신을 통한 국민의 정치참여 활성화 방안 마련\n\n2) 정당의 민주주의를 회복하고, 미래 지향적인 정책개발 및 국민과의 소통 강화를 통해 대한민국 정치혁신을 주도하는 역할을 수행하고자 함",
+  "members": [
+    {
+      "name": "김동아",
+      "party_name": "더불어민주당",
+      "person_id": "gim-donga-1987",
+      "role": "representative"
+    },
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "representative"
+    },
+    {
+      "name": "권향엽",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-hyangyeop-1968",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기표",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gipyo-1972",
+      "role": "member"
+    },
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "member"
+    },
+    {
+      "name": "김우영",
+      "party_name": "더불어민주당",
+      "person_id": "gim-uyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김준혁",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhyeok-1969",
+      "role": "member"
+    },
+    {
+      "name": "김현",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "손솔",
+      "party_name": "진보당",
+      "person_id": "son-sol-1995",
+      "role": "member"
+    },
+    {
+      "name": "양문석",
+      "party_name": "더불어민주당",
+      "person_id": "yang-munseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "이광희",
+      "party_name": "더불어민주당",
+      "person_id": "i-gwanghui-1963",
+      "role": "member"
+    },
+    {
+      "name": "이재강",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaegang-1962",
+      "role": "member"
+    },
+    {
+      "name": "정춘생",
+      "party_name": "조국혁신당",
+      "person_id": "jeong-chunsaeng-1969",
+      "role": "member"
+    },
+    {
+      "name": "조계원",
+      "party_name": "더불어민주당",
+      "person_id": "jo-gyewon-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 더불어민주당 14, 조국혁신당 1, 진보당 1"
+}

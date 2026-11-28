@@ -1,0 +1,93 @@
+{
+  "id": "22-053",
+  "assembly": 22,
+  "name": "민생과 혁신을 위한 개혁행동 포럼",
+  "field": "경제·산업",
+  "purpose": "선제적이고 실질적인 현장 중심의 민생개혁 활동을 통해 구조화되고 심화하고 있는 민생위기를 극복하고, 우리 경제의 지속가능성과 탄력성을 확보하고 나아가 민생을 중심으로 하는 새로운 정치문화 형성에 기여하고자 함.",
+  "members": [
+    {
+      "name": "김남근",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namgeun-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김용만",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongman-1986",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김남희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-namhui-1978",
+      "role": "member"
+    },
+    {
+      "name": "김윤",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yun-1966",
+      "role": "member"
+    },
+    {
+      "name": "김준환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-junhwan-1962",
+      "role": "member"
+    },
+    {
+      "name": "노종면",
+      "party_name": "더불어민주당",
+      "person_id": "no-jongmyeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "백승아",
+      "party_name": "더불어민주당",
+      "person_id": "baek-seunga-1985",
+      "role": "member"
+    },
+    {
+      "name": "이주희",
+      "party_name": "더불어민주당",
+      "person_id": "i-juhui-1978",
+      "role": "member"
+    },
+    {
+      "name": "이훈기",
+      "party_name": "더불어민주당",
+      "person_id": "i-hungi-1965",
+      "role": "member"
+    },
+    {
+      "name": "임광현",
+      "party_name": "더불어민주당",
+      "person_id": "im-gwanghyeon-1969",
+      "role": "member"
+    },
+    {
+      "name": "전은수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-eunsu-1984",
+      "role": "member"
+    },
+    {
+      "name": "한창민",
+      "party_name": "사회민주당",
+      "person_id": "han-changmin-1973",
+      "role": "member"
+    },
+    {
+      "name": "황정아",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-jeonga-1977",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 12, 사회민주당 1"
+}

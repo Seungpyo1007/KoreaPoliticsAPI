@@ -1,0 +1,87 @@
+{
+  "id": "22-038",
+  "assembly": 22,
+  "name": "국회세계한인경제포럼",
+  "field": "경제·산업",
+  "purpose": "세계한인경제인 상호화합 및 유기적 협력체계 도모, 민간 통상협력 및 글로벌 인재 양성",
+  "members": [
+    {
+      "name": "김성원",
+      "party_name": "국민의힘",
+      "person_id": "gim-seongwon-1973",
+      "role": "representative"
+    },
+    {
+      "name": "최형두",
+      "party_name": "국민의힘",
+      "person_id": "choe-hyeongdu-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김상훈",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanghun-1963",
+      "role": "member"
+    },
+    {
+      "name": "김석기",
+      "party_name": "국민의힘",
+      "person_id": "gim-seokgi-1954",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "국민의힘",
+      "person_id": "gim-yongtae-1990",
+      "role": "member"
+    },
+    {
+      "name": "김종양",
+      "party_name": "국민의힘",
+      "person_id": "gim-jongyang-1961",
+      "role": "member"
+    },
+    {
+      "name": "김태호",
+      "party_name": "국민의힘",
+      "person_id": "gim-taeho-1962",
+      "role": "member"
+    },
+    {
+      "name": "박수영",
+      "party_name": "국민의힘",
+      "person_id": "bak-suyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "박정하",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeongha-1966",
+      "role": "member"
+    },
+    {
+      "name": "박정훈",
+      "party_name": "국민의힘",
+      "person_id": "bak-jeonghun-1971",
+      "role": "member"
+    },
+    {
+      "name": "배현진",
+      "party_name": "국민의힘",
+      "person_id": "bae-hyeonjin-1983",
+      "role": "member"
+    },
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 국민의힘 11, 더불어민주당 1"
+}

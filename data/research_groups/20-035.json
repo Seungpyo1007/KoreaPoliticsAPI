@@ -1,0 +1,81 @@
+{
+  "id": "20-035",
+  "assembly": 20,
+  "name": "동물복지국회포럼",
+  "field": "복지·노동·인권",
+  "purpose": "모든 생명을 존중하고 인간과 동물이 조화롭게 공존하는 사회를 위해 노력",
+  "members": [
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "representative"
+    },
+    {
+      "name": "이헌승",
+      "party_name": "미래통합당",
+      "person_id": "i-heonseung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "황주홍",
+      "party_name": "민주평화당",
+      "person_id": "hwang-juhong-1952",
+      "role": "representative"
+    },
+    {
+      "name": "윤준호",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junho-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김한정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hanjeong-1963",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "신경민",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeongmin-1953",
+      "role": "member"
+    },
+    {
+      "name": "이상돈",
+      "party_name": "무소속",
+      "person_id": "i-sangdon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 무소속 1, 미래통합당 1, 민주평화당 1"
+}

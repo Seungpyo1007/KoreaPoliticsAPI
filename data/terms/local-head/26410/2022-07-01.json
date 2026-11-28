@@ -1,0 +1,18 @@
+{
+  "office": "local-head/26410",
+  "person_id": "gim-jaeyun-1958",
+  "party_id": "gungminui-him",
+  "starts_on": "2022-07-01",
+  "ends_on": "2024-06-25",
+  "how": "elected",
+  "election_id": "20220601",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.twig24.com/news/local_bs/2024/10/14/20241014500075",
+    "https://ko.wikipedia.org/wiki/김재윤_(1958년)"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "사망"
+}

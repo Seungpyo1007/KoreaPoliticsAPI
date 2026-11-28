@@ -1,0 +1,40 @@
+{
+  "person_id": "jo-jeongje-1936",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1981-04-14",
+      "to": "1982-01-21"
+    },
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1982-01-21",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-10-12",
+      "to": "1982-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "제24회서울올림픽대회지원특별위원회",
+      "from": "1983-04-23",
+      "to": "1985-04-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

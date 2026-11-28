@@ -1,0 +1,28 @@
+{
+  "person_id": "bak-dongmyo-1922",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "건설위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

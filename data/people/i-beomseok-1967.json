@@ -1,0 +1,43 @@
+{
+  "id": "i-beomseok-1967",
+  "name": "이범석",
+  "birth_year": 1967,
+  "external_ids": {
+    "nec_huboids": [
+      "100139366"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)청주시장 권한대행(부시장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)행정안전부 지역발전정책관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "충북대학교 행정대학원(석사) 행정학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

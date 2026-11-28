@@ -2,6 +2,9 @@
   "id": "bak-seil-1948",
   "name": "박세일",
   "birth_year": 1948,
+  "name_hanja": "朴世逸",
+  "name_en": "Park Se Il",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "U0H3584N"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

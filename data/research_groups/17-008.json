@@ -1,0 +1,87 @@
+{
+  "id": "17-008",
+  "assembly": 17,
+  "name": "국회FTA포럼",
+  "field": "외교",
+  "purpose": "FTA 체결을 통해 우리 경제의 해외시장 진출을 확대하고 국가간 협력강화를 통한 경제동맹 관계구축으로 대외 경쟁력을 강화시키되 FTA 체결로 인해 파생되는 취약 부문에 대한 지원책 수립 등을 연구하기 위함",
+  "members": [
+    {
+      "name": "김명자",
+      "party_name": "통합민주당",
+      "person_id": "gim-myeongja-1944",
+      "role": "representative"
+    },
+    {
+      "name": "정문헌",
+      "party_name": "한나라당",
+      "person_id": "jeong-munheon-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박영선",
+      "party_name": "통합민주당",
+      "person_id": "bak-yeongseon-1960",
+      "role": "member"
+    },
+    {
+      "name": "백원우",
+      "party_name": "통합민주당",
+      "person_id": "baek-wonu-1966",
+      "role": "member"
+    },
+    {
+      "name": "이광재",
+      "party_name": "통합민주당",
+      "person_id": "i-gwangjae-1965",
+      "role": "member"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "통합민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "이혜훈",
+      "party_name": "한나라당",
+      "person_id": "i-hyehun-1964",
+      "role": "member"
+    },
+    {
+      "name": "임종석",
+      "party_name": "통합민주당",
+      "person_id": "im-jongseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "한나라당",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "정의용",
+      "party_name": "통합민주당",
+      "person_id": "jeong-uiyong-1946",
+      "role": "member"
+    },
+    {
+      "name": "조성태",
+      "party_name": "통합민주당",
+      "person_id": "jo-seongtae-1942",
+      "role": "member"
+    },
+    {
+      "name": "황진하",
+      "party_name": "한나라당",
+      "person_id": "hwang-jinha-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 8, 한나라당 4"
+}

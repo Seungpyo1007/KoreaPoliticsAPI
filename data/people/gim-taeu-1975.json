@@ -1,0 +1,43 @@
+{
+  "id": "gim-taeu-1975",
+  "name": "김태우",
+  "birth_year": 1975,
+  "external_ids": {
+    "nec_huboids": [
+      "100141936"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)미래통합당(현 국민의힘) 강서을 국회의원 후보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)국민의힘 중앙위원회 공익제보분과 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "경상대학교 법학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

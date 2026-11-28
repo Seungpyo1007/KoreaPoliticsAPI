@@ -2,6 +2,9 @@
   "id": "gim-jaeyun-1965",
   "name": "김재윤",
   "birth_year": 1965,
+  "name_hanja": "金才允",
+  "name_en": "KIM Jae Yun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "R724713H"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

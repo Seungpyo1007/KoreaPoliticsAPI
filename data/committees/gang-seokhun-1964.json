@@ -1,0 +1,64 @@
+{
+  "person_id": "gang-seokhun-1964",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "창조경제활성화 특별위원회",
+      "from": "2014-02-14",
+      "to": "2015-06-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "기획재정위원회",
+      "from": "2014-06-24",
+      "to": "2015-07-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "공무원연금개혁 특별위원회",
+      "from": "2015-01-12",
+      "to": "2015-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "서민주거복지 특별위원회",
+      "from": "2015-01-14",
+      "to": "2015-06-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2015-07-10",
+      "to": "2015-07-15"
+    },
+    {
+      "assembly": 19,
+      "committee": "기획재정위원회",
+      "from": "2015-07-15",
+      "to": "2016-05-19"
+    },
+    {
+      "assembly": 19,
+      "committee": "공적연금 강화와 노후빈곤 해소를 위한 특별위원회",
+      "from": "2015-08-10",
+      "to": "2015-11-25"
+    },
+    {
+      "assembly": 19,
+      "committee": "서민주거복지 특별위원회",
+      "from": "2015-09-03",
+      "to": "2015-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

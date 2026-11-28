@@ -1,0 +1,15 @@
+{
+  "office": "prime-minister/1",
+  "person_id": "han-myeongsuk-1944",
+  "party_id": null,
+  "starts_on": "2006-04-20",
+  "ends_on": "2007-03-06",
+  "how": "appointed",
+  "election_id": null,
+  "source_urls": [
+    "https://www.opm.go.kr/opm/prime/past-oversea.do",
+    "https://www.opm.go.kr/opm/_item/prime65.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

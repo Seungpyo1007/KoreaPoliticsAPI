@@ -2,6 +2,9 @@
   "id": "son-bongsuk-1944",
   "name": "손봉숙",
   "birth_year": 1944,
+  "name_hanja": "孫鳳淑",
+  "name_en": "Sohn, Bong-scuk",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "Z7A57920"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

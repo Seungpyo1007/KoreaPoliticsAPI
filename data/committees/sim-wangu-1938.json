@@ -1,0 +1,100 @@
+{
+  "person_id": "sim-wangu-1938",
+  "memberships": [
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1985-11-14",
+      "to": "1985-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "상공위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "지역감정해소특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-12-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1988-10-05",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "양대부정선거조사특별위원회",
+      "from": "1989-02-02",
+      "to": "1989-02-11"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1989-09-08",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1990-06-19",
+      "to": "1990-08-16"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1990-07-03",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-08-16",
+      "to": "1990-08-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1990-08-30",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

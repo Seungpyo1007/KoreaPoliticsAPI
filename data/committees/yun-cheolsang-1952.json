@@ -1,0 +1,112 @@
+{
+  "person_id": "yun-cheolsang-1952",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "농림수산위원회",
+      "from": "1996-07-08",
+      "to": "1996-08-07"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1996-08-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1998-08-17",
+      "to": "1999-09-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-10-16",
+      "to": "1998-12-09"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-04-10",
+      "to": "1999-04-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1999-07-15",
+      "to": "1999-12-30"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "1999-09-27",
+      "to": "1999-09-28"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1999-09-28",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1999-12-30",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-06-25",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-09-12",
+      "to": "2003-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2002-11-09",
+      "to": "2003-12-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "2003년대구하계유니버시아드대회지원특별위원회",
+      "from": "2003-04-23",
+      "to": "2003-08-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2003-06-05",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "과거사진상규명에관한특별위원회",
+      "from": "2003-11-14",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

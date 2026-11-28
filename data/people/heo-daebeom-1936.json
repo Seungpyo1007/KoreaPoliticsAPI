@@ -2,6 +2,9 @@
   "id": "heo-daebeom-1936",
   "name": "허대범",
   "birth_year": 1936,
+  "name_hanja": "許大梵",
+  "name_en": "Hur, Dae-bom",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "IH12492Y"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,93 @@
+{
+  "id": "17-018",
+  "assembly": 17,
+  "name": "국회바다포럼",
+  "field": "환경/에너지",
+  "purpose": "해양수산관련 정책논의 및 대안입법 추진을 통한 우리나라의 해양강국 입국에의 기여를 목적으로 함.",
+  "members": [
+    {
+      "name": "이영호",
+      "party_name": "통합민주당",
+      "person_id": "i-yeongho-1959",
+      "role": "representative"
+    },
+    {
+      "name": "김명주",
+      "party_name": "무소속",
+      "person_id": "gim-myeongju-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재윤",
+      "party_name": "통합민주당",
+      "person_id": "gim-jaeyun-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광원",
+      "party_name": "한나라당",
+      "person_id": "gim-gwangwon-1940",
+      "role": "member"
+    },
+    {
+      "name": "김성곤",
+      "party_name": "통합민주당",
+      "person_id": "gim-seonggon-1952",
+      "role": "member"
+    },
+    {
+      "name": "문학진",
+      "party_name": "통합민주당",
+      "person_id": "mun-hakjin-1954",
+      "role": "member"
+    },
+    {
+      "name": "서혜석",
+      "party_name": "통합민주당",
+      "person_id": "seo-hyeseok-1953",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "통합민주당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "이원영",
+      "party_name": "통합민주당",
+      "person_id": "i-wonyeong-1954",
+      "role": "member"
+    },
+    {
+      "name": "제종길",
+      "party_name": "통합민주당",
+      "person_id": "je-jonggil-1955",
+      "role": "member"
+    },
+    {
+      "name": "채일병",
+      "party_name": "통합민주당",
+      "person_id": "chae-ilbyeong-1947",
+      "role": "member"
+    },
+    {
+      "name": "한광원",
+      "party_name": "통합민주당",
+      "person_id": "han-gwangwon-1957",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "통합민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 통합민주당 11, 무소속 1, 한나라당 1"
+}

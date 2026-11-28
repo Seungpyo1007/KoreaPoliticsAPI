@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26440",
+  "candidate": {
+    "name": "박상준",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-sangjun-1981",
+    "nec_huboid": "100156803"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26440-01",
+      "title": "강서 교통망 통합 프로젝트",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26440-02",
+      "title": "해양수도 부산의 핵심도시, 강서해양혁신지구 선포",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26440-03",
+      "title": "부울경메가시티의 중심! 광역 거점 도시 완성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26440-04",
+      "title": "구민의 곁으로! 강서구청사 이전 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26440-05",
+      "title": "강서구 교육국제화특구 추진 (교육부)",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2613/001_100156803_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 강서구 당선인 박상준 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

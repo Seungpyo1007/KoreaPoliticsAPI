@@ -1,0 +1,64 @@
+{
+  "person_id": "jang-jeongsuk-1952",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2016-06-13",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "안전행정위원회",
+      "from": "2016-06-13",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "지방재정·분권 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2017-05-29",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2018-07-16",
+      "to": "2020-02-21"
+    },
+    {
+      "assembly": 20,
+      "committee": "행정안전위원회",
+      "from": "2020-02-21",
+      "to": "2020-03-10"
+    },
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2020-03-10",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2020-04-17",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정보위원회",
+      "from": "2020-04-17",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -4,6 +4,8 @@
   "birth_year": 1968,
   "external_ids": {
     "nec_huboids": [
+      "100121306",
+      "100153562",
       "100163850"
     ]
   },
@@ -23,11 +25,59 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)아산시부시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 정책위 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 아산시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현) 더불어민주당 정책위원회 상임부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "센트럴미시간대학교 공공행정학(석사) 졸업 (2010.8~2012.12)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "센트럴미시간대학교 공공행정학(석사) 졸업(2010. 8. ~ 2012. 12.)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "센트럴미시간대학교 공공행정학 (석사)졸업(2010. 8. ~ 2012. 12.)",
       "from": null,
       "to": null,
       "source_urls": [

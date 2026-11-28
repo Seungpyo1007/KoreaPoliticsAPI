@@ -4,6 +4,8 @@
   "birth_year": 1956,
   "external_ids": {
     "nec_huboids": [
+      "100129551",
+      "100146394",
       "100160346"
     ]
   },
@@ -18,6 +20,22 @@
     },
     {
       "text": "(전)대구광역시의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제7대 대구광역시의회 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제3대 대구광역시 중구의회 의장",
       "from": null,
       "to": null,
       "source_urls": [

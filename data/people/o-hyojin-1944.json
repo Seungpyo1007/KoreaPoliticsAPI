@@ -1,0 +1,43 @@
+{
+  "id": "o-hyojin-1944",
+  "name": "오효진",
+  "birth_year": 1944,
+  "external_ids": {
+    "nec_huboids": [
+      "10042705"
+    ]
+  },
+  "career": [
+    {
+      "text": "조선일보 사회부장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "정부대변인 겸 공보실장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "서울대학교 대학원 국문과 2년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

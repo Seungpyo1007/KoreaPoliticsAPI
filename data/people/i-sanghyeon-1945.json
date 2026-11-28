@@ -2,6 +2,9 @@
   "id": "i-sanghyeon-1945",
   "name": "이상현",
   "birth_year": 1945,
+  "name_hanja": "李相賢",
+  "name_en": "Lee, Sang-hyun",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "8BD6108P"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

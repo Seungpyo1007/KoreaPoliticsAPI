@@ -1,0 +1,20 @@
+{
+  "person_id": "yu-yongwon-1964",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "의원 외교 활동",
+      "schedule": "2025. 8.31.~ 9. 6.",
+      "from": "2025-08-31",
+      "to": "2025-09-06",
+      "destination": "미국",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

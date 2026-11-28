@@ -1,0 +1,43 @@
+{
+  "id": "heo-inhwan-1968",
+  "name": "허인환",
+  "birth_year": 1968,
+  "external_ids": {
+    "nec_huboids": [
+      "100124656"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 인천시의원(산업위원장)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 국회의원 보좌관 (16,17대)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인천대학교 행정대학원 정책개발학과 졸업(행정학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

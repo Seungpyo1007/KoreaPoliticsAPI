@@ -1,0 +1,74 @@
+{
+  "person_id": "gang-seunggyu-1963",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "제28회 세계한국어웅변대회 명예대회장 직 수행",
+      "schedule": "2024.8.15.~8.17.",
+      "from": "2024-08-15",
+      "to": "2024-08-17",
+      "destination": "라오스",
+      "funded_by": "(사)한국스피치웅변협회",
+      "report": true
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 유럽·유라시아 지역 한인경제인대회 참석",
+      "schedule": "2025. 6.17.~ 6.24.(의원별 상이)",
+      "from": "2025-06-17",
+      "to": "2025-06-24",
+      "destination": "헝가리, 튀르키예(의원별 상이)",
+      "funded_by": "(사) 세계한인무역협회",
+      "report": true,
+      "with": [
+        "김원이",
+        "박성민",
+        "정동만"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "에너지 전환에 관한 독일연방정부 고위급 교류 프로그램 참석",
+      "schedule": "2025.7.6.~7.12.(의원별 상이)",
+      "from": "2025-07-06",
+      "to": "2025-07-12",
+      "destination": "독일",
+      "funded_by": "독일연방정부",
+      "report": false,
+      "with": [
+        "김소희",
+        "김원이",
+        "김태선",
+        "박지혜",
+        "서왕진",
+        "안호영",
+        "이철규"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "동서남아 지역경제인대회 in 싱가포르 대회 참석",
+      "schedule": "2026. 8. 12. ~ 8. 16.",
+      "from": "2026-08-12",
+      "to": "2026-08-16",
+      "destination": "싱가포르",
+      "funded_by": "세계한인경제무역협회(World-OKTA)",
+      "report": true
+    },
+    {
+      "assembly": 22,
+      "purpose": "제30차 월드옥타 세계한인경제인 참석",
+      "schedule": "2026. 10. 8.~ 10. 10.",
+      "from": "2026-10-08",
+      "to": "2026-10-10",
+      "destination": "중국",
+      "funded_by": "세계한인무역협회",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

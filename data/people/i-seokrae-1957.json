@@ -1,0 +1,43 @@
+{
+  "id": "i-seokrae-1957",
+  "name": "이석래",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100019030"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)농협 중앙회 비상임이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)한국 마사회 비상임이사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "삼척대학교 전자상경제학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

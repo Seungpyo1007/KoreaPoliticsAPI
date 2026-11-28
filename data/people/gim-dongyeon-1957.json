@@ -1,0 +1,43 @@
+{
+  "id": "gim-dongyeon-1957",
+  "name": "김동연",
+  "birth_year": 1957,
+  "external_ids": {
+    "nec_huboids": [
+      "100145752"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 경제부총리 겸 기획재정부 장관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 아주대학교 총장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "미국 미시간대학교 대학원 졸업(정책학박사, 1989. 9. ~ 1993. 6.)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

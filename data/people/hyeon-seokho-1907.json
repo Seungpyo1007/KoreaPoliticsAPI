@@ -2,6 +2,8 @@
   "id": "hyeon-seokho-1907",
   "name": "현석호",
   "birth_year": 1907,
+  "name_hanja": "玄錫虎",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "W3A5272E"
   },
@@ -43,7 +45,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

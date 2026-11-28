@@ -1,0 +1,22 @@
+{
+  "person_id": "yu-minsang-1921",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "국회상임위원회위원정수에관한규칙중개정안기초특별위원회",
+      "from": "1973-03-13",
+      "to": "1973-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "경제과학위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

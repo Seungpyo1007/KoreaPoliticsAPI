@@ -1,0 +1,85 @@
+{
+  "person_id": "gim-taeho-1962",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한미동맹 70주년 기념 동아시아재단-우드로윌슨센터 공개세미나 참석",
+      "schedule": "2023.6.19.~6.25.",
+      "from": "2023-06-19",
+      "to": "2023-06-25",
+      "destination": "미국",
+      "funded_by": "동아시아재단(민간 법인단체 등)",
+      "report": true,
+      "with": [
+        "최형두",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "국제보건에서 한국의 리더십 확대를 위한 영국과 제네바 국제보건 기구 방문",
+      "schedule": "2025.2.23~3.1.",
+      "from": "2025-02-23",
+      "to": "2025-03-01",
+      "destination": "영국, 스위스",
+      "funded_by": "Open Philanthropy",
+      "report": false,
+      "with": [
+        "이재정",
+        "조정식",
+        "안철수"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 EAF 한중고위급협력대화 참석을 위한 중국 방문",
+      "schedule": "2025.6.30.~7.3.(의원별 상이)",
+      "from": "2025-06-30",
+      "to": "2025-07-03",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김건",
+        "부승찬",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "한국 글로벌보건 리더십 확대를 위한 아프리카 방문",
+      "schedule": "2025. 9.18.~ 9.24.",
+      "from": "2025-09-18",
+      "to": "2025-09-24",
+      "destination": "우간다",
+      "funded_by": "Malaria No More",
+      "report": false,
+      "with": [
+        "박홍배",
+        "백혜련",
+        "이강일",
+        "이재정",
+        "조정식"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "동북아 정세 변화에 대한 한중 간 의견 교환 및 양국 관계 발전을 위한 공공외교 활동",
+      "schedule": "2026. 7. 5. ~ 7. 8.",
+      "from": "2026-07-05",
+      "to": "2026-07-08",
+      "destination": "중국",
+      "funded_by": "동아시아재단",
+      "report": true,
+      "with": [
+        "김소희",
+        "이재정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

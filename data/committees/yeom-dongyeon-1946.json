@@ -1,0 +1,46 @@
+{
+  "person_id": "yeom-dongyeon-1946",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "남북관계발전특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2006-06-20",
+      "to": "2007-05-02"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2007-05-02",
+      "to": "2007-06-13"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2007-06-13",
+      "to": "2007-08-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위",
+      "from": "2007-08-29",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

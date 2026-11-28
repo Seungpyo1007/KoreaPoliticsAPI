@@ -1,0 +1,87 @@
+{
+  "id": "19-020",
+  "assembly": 19,
+  "name": "국회민주주의와복지국가연구회",
+  "field": "복지·노동·인권",
+  "purpose": "지속가능하고 성숙한 민주주의 시스템을 연구하여 MB정부가 들어선 이후 후퇴한 민주주의를 정상회복하고 복지국가를 통한 경제민주화를 앞당기기 위함.",
+  "members": [
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "민병두",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "유은혜",
+      "party_name": "더불어민주당",
+      "person_id": "yu-eunhye-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김재원",
+      "party_name": "새누리당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "박광온",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gwangon-1957",
+      "role": "member"
+    },
+    {
+      "name": "신경민",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeongmin-1953",
+      "role": "member"
+    },
+    {
+      "name": "이인영",
+      "party_name": "더불어민주당",
+      "person_id": "i-inyeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    },
+    {
+      "name": "최재천",
+      "party_name": "무소속",
+      "person_id": "choe-jaecheon-1963",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "member"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 무소속 1, 새누리당 1"
+}

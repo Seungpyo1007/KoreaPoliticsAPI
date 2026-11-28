@@ -1,0 +1,81 @@
+{
+  "id": "22-023",
+  "assembly": 22,
+  "name": "국회 대중문화미디어연구회",
+  "field": "사회·문화",
+  "purpose": "K-OTT와 미디어콘텐츠 산업의 글로벌 성장을 위한 법제도 지원을 통해 대한민국 국가 경쟁력 제고",
+  "members": [
+    {
+      "name": "이헌승",
+      "party_name": "국민의힘",
+      "person_id": "i-heonseung-1963",
+      "role": "representative"
+    },
+    {
+      "name": "황희",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-hui-1967",
+      "role": "representative"
+    },
+    {
+      "name": "곽규택",
+      "party_name": "국민의힘",
+      "person_id": "gwak-gyutaek-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "구자근",
+      "party_name": "국민의힘",
+      "person_id": "gu-jageun-1967",
+      "role": "member"
+    },
+    {
+      "name": "김정재",
+      "party_name": "국민의힘",
+      "person_id": "gim-jeongjae-1966",
+      "role": "member"
+    },
+    {
+      "name": "김종양",
+      "party_name": "국민의힘",
+      "person_id": "gim-jongyang-1961",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "박덕흠",
+      "party_name": "국민의힘",
+      "person_id": "bak-deokheum-1953",
+      "role": "member"
+    },
+    {
+      "name": "이양수",
+      "party_name": "국민의힘",
+      "person_id": "i-yangsu-1967",
+      "role": "member"
+    },
+    {
+      "name": "정동만",
+      "party_name": "국민의힘",
+      "person_id": "jeong-dongman-1965",
+      "role": "member"
+    },
+    {
+      "name": "정점식",
+      "party_name": "국민의힘",
+      "person_id": "jeong-jeomsik-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 9, 더불어민주당 2"
+}

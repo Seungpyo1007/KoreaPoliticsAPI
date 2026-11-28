@@ -2,6 +2,8 @@
   "id": "gim-changgyu-1920",
   "name": "김창규",
   "birth_year": 1920,
+  "name_hanja": "金昌圭",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "0MB11286"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

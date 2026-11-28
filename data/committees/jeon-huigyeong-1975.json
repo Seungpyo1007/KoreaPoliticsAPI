@@ -1,0 +1,82 @@
+{
+  "person_id": "jeon-huigyeong-1975",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "윤리특별위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "가습기살균제 사고 진상규명과 피해구제 및 재발방지 대책마련을 위한 국정조사특별위원회",
+      "from": "2016-07-05",
+      "to": "2016-10-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치발전 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김재형) 임명동의에 관한 인사청문특별위원회",
+      "from": "2016-08-04",
+      "to": "2016-08-11"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법원장(김명수) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-08-30",
+      "to": "2017-09-21"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2017-11-03",
+      "to": "2017-11-07"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육위원회",
+      "from": "2018-07-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "공공부문 채용비리 의혹과 관련된 국정조사특별위원회",
+      "from": "2018-12-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2018-12-31",
+      "to": "2019-01-28"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

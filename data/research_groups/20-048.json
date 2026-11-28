@@ -1,0 +1,87 @@
+{
+  "id": "20-048",
+  "assembly": 20,
+  "name": "서민금융활성화및소상공인지원포럼",
+  "field": "재정·경제",
+  "purpose": "?서민의 경제적 지원을 통한 자립 갱생 지원\n?서민금융활성화를 통한 지속성장 추구\n?지역네트워크를 이용한 지역사회 개발\n?한국형 금융협동조합 확립으로 금융이용 확대",
+  "members": [
+    {
+      "name": "오제세",
+      "party_name": "더불어민주당",
+      "person_id": "o-jese-1949",
+      "role": "representative"
+    },
+    {
+      "name": "이종구",
+      "party_name": "미래통합당",
+      "person_id": "i-jonggu-1950",
+      "role": "representative"
+    },
+    {
+      "name": "김광수",
+      "party_name": "민주평화당",
+      "person_id": "gim-gwangsu-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기선",
+      "party_name": "미래통합당",
+      "person_id": "gim-giseon-1952",
+      "role": "member"
+    },
+    {
+      "name": "김선동",
+      "party_name": "미래통합당",
+      "person_id": "gim-seondong-1963",
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "미래통합당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "백재현",
+      "party_name": "더불어민주당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "어기구",
+      "party_name": "더불어민주당",
+      "person_id": "eo-gigu-1963",
+      "role": "member"
+    },
+    {
+      "name": "이채익",
+      "party_name": "미래통합당",
+      "person_id": "i-chaeik-1955",
+      "role": "member"
+    },
+    {
+      "name": "정유섭",
+      "party_name": "미래통합당",
+      "person_id": "jeong-yuseop-1954",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "대안신당",
+      "person_id": null,
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 미래통합당 6, 더불어민주당 4, 대안신당 1, 민주평화당 1"
+}

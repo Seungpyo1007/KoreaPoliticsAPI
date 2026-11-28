@@ -1,0 +1,59 @@
+{
+  "person_id": "i-cheolgyu-1957",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "정당외교 활동",
+      "schedule": "2023.7.10~7.16",
+      "from": "2023-07-10",
+      "to": "2023-07-16",
+      "destination": "미국",
+      "funded_by": "국민의힘",
+      "report": false,
+      "with": [
+        "강민국",
+        "구자근",
+        "김기현",
+        "김석기",
+        "유상범"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "평화 오디세이 2025 참석을 위한 중국 방문",
+      "schedule": "2025.6.29.~7.2.(의원별 상이)",
+      "from": "2025-06-29",
+      "to": "2025-07-02",
+      "destination": "중국",
+      "funded_by": "한반도평화만들기",
+      "report": true,
+      "with": [
+        "정동영"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "에너지 전환에 관한 독일연방정부 고위급 교류 프로그램 참석",
+      "schedule": "2025.7.6.~7.12.(의원별 상이)",
+      "from": "2025-07-06",
+      "to": "2025-07-12",
+      "destination": "독일",
+      "funded_by": "독일연방정부",
+      "report": false,
+      "with": [
+        "강승규",
+        "김소희",
+        "김원이",
+        "김태선",
+        "박지혜",
+        "서왕진",
+        "안호영"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,38 @@
+{
+  "person_id": "jeon-jongdeok-1971",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "양곡정책 방향과 TRQ쌀 문제 해결방안 모색",
+      "schedule": "2025. 5.27.~ 5.28.",
+      "from": "2025-05-27",
+      "to": "2025-05-28",
+      "destination": "일본",
+      "funded_by": "자비",
+      "report": false
+    },
+    {
+      "assembly": 22,
+      "purpose": "지역의사 근무병원 시찰과 일본 의회 면담",
+      "schedule": "2026. 7. 5. ~ 7. 7.",
+      "from": "2026-07-05",
+      "to": "2026-07-07",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김영배",
+        "남인순",
+        "서미화",
+        "이수진",
+        "임미애",
+        "백선희"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

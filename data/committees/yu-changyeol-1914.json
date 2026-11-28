@@ -1,0 +1,34 @@
+{
+  "person_id": "yu-changyeol-1914",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1963-12-24",
+      "to": "1964-06-02"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1964-06-02",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "국공유지등부정불하진상조사특별위원회",
+      "from": "1964-06-27",
+      "to": "1965-01-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

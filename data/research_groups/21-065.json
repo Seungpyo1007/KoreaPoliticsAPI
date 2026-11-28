@@ -1,0 +1,117 @@
+{
+  "id": "21-065",
+  "assembly": 21,
+  "name": "혁신적 포용국가 미래비전",
+  "field": "경제·산업",
+  "purpose": "○ 모든 국민이 함께 성장하는 따뜻한 번영의 길 모색\n\n○ 한국사회의 포용성을 높이고, 혁신적인 사회로 이행하는 기반 구축",
+  "members": [
+    {
+      "name": "박광온",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gwangon-1957",
+      "role": "representative"
+    },
+    {
+      "name": "권칠승",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-chilseung-1965",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongju-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강민정",
+      "party_name": "더불어민주당",
+      "person_id": "gang-minjeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "고민정",
+      "party_name": "더불어민주당",
+      "person_id": "go-minjeong-1979",
+      "role": "member"
+    },
+    {
+      "name": "김승원",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seungwon-1969",
+      "role": "member"
+    },
+    {
+      "name": "송재호",
+      "party_name": "더불어민주당",
+      "person_id": "song-jaeho-1960",
+      "role": "member"
+    },
+    {
+      "name": "양향자",
+      "party_name": "한국의희망",
+      "person_id": "yang-hyangja-1967",
+      "role": "member"
+    },
+    {
+      "name": "윤영찬",
+      "party_name": "더불어민주당",
+      "person_id": "yun-yeongchan-1964",
+      "role": "member"
+    },
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "member"
+    },
+    {
+      "name": "이장섭",
+      "party_name": "더불어민주당",
+      "person_id": "i-jangseop-1963",
+      "role": "member"
+    },
+    {
+      "name": "임오경",
+      "party_name": "더불어민주당",
+      "person_id": "im-ogyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "임호선",
+      "party_name": "더불어민주당",
+      "person_id": "im-hoseon-1964",
+      "role": "member"
+    },
+    {
+      "name": "정필모",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-pilmo-1958",
+      "role": "member"
+    },
+    {
+      "name": "조명희",
+      "party_name": "국민의힘",
+      "person_id": "jo-myeonghui-1955",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "더불어민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    },
+    {
+      "name": "홍성국",
+      "party_name": "더불어민주당",
+      "person_id": "hong-seongguk-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 더불어민주당 16, 국민의힘 1, 한국의희망 1"
+}

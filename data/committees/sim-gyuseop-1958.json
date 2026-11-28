@@ -1,0 +1,64 @@
+{
+  "person_id": "sim-gyuseop-1958",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2000-06-16",
+      "to": "2001-02-20"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2001-02-13",
+      "to": "2002-01-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2001-02-20",
+      "to": "2001-02-21"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2001-02-21",
+      "to": "2001-12-21"
+    },
+    {
+      "assembly": 16,
+      "committee": "미래전략특별위원회",
+      "from": "2001-03-02",
+      "to": "2002-01-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-08-28",
+      "to": "2001-08-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2001-09-17",
+      "to": "2002-01-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2001-12-21",
+      "to": "2001-12-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2001-12-27",
+      "to": "2002-01-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "20-007",
+  "assembly": 20,
+  "name": "국민의먹고사는문제해결을위한의원연구모임",
+  "field": "재정·경제",
+  "purpose": "우리나라 경제 전반과 국민의 먹고사는 문제에 직결된 사안들에 대해 심도 깊은 연구를 통해, 국민의 실제 삶과 직결된 먹고사는 문제의 실질적인 해결을 위한 방안과 정책 마련",
+  "members": [
+    {
+      "name": "송영길",
+      "party_name": "더불어민주당",
+      "person_id": "song-yeonggil-1963",
+      "role": "representative"
+    },
+    {
+      "name": "이종구",
+      "party_name": "미래통합당",
+      "person_id": "i-jonggu-1950",
+      "role": "representative"
+    },
+    {
+      "name": "박찬대",
+      "party_name": "더불어민주당",
+      "person_id": "bak-chandae-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "신동근",
+      "party_name": "더불어민주당",
+      "person_id": "sin-donggeun-1961",
+      "role": "member"
+    },
+    {
+      "name": "유동수",
+      "party_name": "더불어민주당",
+      "person_id": "yu-dongsu-1961",
+      "role": "member"
+    },
+    {
+      "name": "윤관석",
+      "party_name": "더불어민주당",
+      "person_id": "yun-gwanseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤준호",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junho-1967",
+      "role": "member"
+    },
+    {
+      "name": "이용주",
+      "party_name": "무소속",
+      "person_id": "i-yongju-1968",
+      "role": "member"
+    },
+    {
+      "name": "정태옥",
+      "party_name": "미래통합당",
+      "person_id": "jeong-taeok-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 8, 미래통합당 2, 무소속 1"
+}

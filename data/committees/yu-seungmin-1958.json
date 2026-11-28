@@ -1,0 +1,148 @@
+{
+  "person_id": "yu-seungmin-1958",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-04-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2004-07-05",
+      "to": "2004-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2004-07-27",
+      "to": "2004-08-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2004-08-09",
+      "to": "2005-10-12"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2005-10-31",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-08-04",
+      "to": "2007-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국군부대의유엔레바논평화유지군(UNIFIL)파견연장동의안심사특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-07-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "국방위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국가균형발전 및 행정중심복합도시대책특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "천안함 침몰사건 진상조사특별위원회",
+      "from": "2010-05-12",
+      "to": "2010-06-27"
+    },
+    {
+      "assembly": 18,
+      "committee": "국방위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2010-06-08",
+      "to": "2011-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "공항·발전소·액화천연가스인수기지주변대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국방위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통일위원회",
+      "from": "2014-06-24",
+      "to": "2015-03-03"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2015-02-12",
+      "to": "2015-07-24"
+    },
+    {
+      "assembly": 19,
+      "committee": "정보위원회",
+      "from": "2015-02-12",
+      "to": "2015-07-14"
+    },
+    {
+      "assembly": 19,
+      "committee": "국방위원회",
+      "from": "2015-03-03",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "기획재정위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "기획재정위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

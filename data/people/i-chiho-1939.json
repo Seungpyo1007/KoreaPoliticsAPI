@@ -2,6 +2,9 @@
   "id": "i-chiho-1939",
   "name": "이치호",
   "birth_year": 1939,
+  "name_hanja": "李致浩",
+  "name_en": "Rhee, Chi-ho",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "P1G3654N"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

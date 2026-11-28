@@ -1,0 +1,99 @@
+{
+  "id": "22-036",
+  "assembly": 22,
+  "name": "국회기후변화포럼",
+  "field": "사회·문화",
+  "purpose": "기후변화 정책 및 입법 거버넌스를 지향하며, 국회의원, 정책결정자, 이해당사자, 전문가 등이 함께 참여하여 기후변화 대응을 위한 국가정책의 발전을 도모하고 범국민적인 실천을 증진하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "정희용",
+      "party_name": "국민의힘",
+      "person_id": "jeong-huiyong-1976",
+      "role": "representative"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "representative"
+    },
+    {
+      "name": "김성회",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghoe-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김기표",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gipyo-1972",
+      "role": "member"
+    },
+    {
+      "name": "김용태",
+      "party_name": "국민의힘",
+      "person_id": "gim-yongtae-1990",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "염태영",
+      "party_name": "더불어민주당",
+      "person_id": "yeom-taeyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "이소영",
+      "party_name": "더불어민주당",
+      "person_id": "i-soyeong-1985",
+      "role": "member"
+    },
+    {
+      "name": "전은수",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-eunsu-1984",
+      "role": "member"
+    },
+    {
+      "name": "정혜경",
+      "party_name": "진보당",
+      "person_id": "jeong-hyegyeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "더불어민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 11, 국민의힘 2, 진보당 1"
+}

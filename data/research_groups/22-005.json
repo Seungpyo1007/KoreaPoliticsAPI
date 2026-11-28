@@ -1,0 +1,111 @@
+{
+  "id": "22-005",
+  "assembly": 22,
+  "name": "국가 미래비전 포럼",
+  "field": "정치·행정",
+  "purpose": "대한민국의 지속·발전 가능한 성장동력을 확보하기 위해 국제정세를 분석하고 국가 미래비전 연구를 하고자 함.",
+  "members": [
+    {
+      "name": "조정식",
+      "party_name": "더불어민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "representative"
+    },
+    {
+      "name": "정태호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-taeho-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "권영진",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongjin-1962",
+      "role": "member"
+    },
+    {
+      "name": "김병기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggi-1961",
+      "role": "member"
+    },
+    {
+      "name": "문대림",
+      "party_name": "더불어민주당",
+      "person_id": "mun-daerim-1965",
+      "role": "member"
+    },
+    {
+      "name": "박선원",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seonwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "박성준",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seongjun-1969",
+      "role": "member"
+    },
+    {
+      "name": "손명수",
+      "party_name": "더불어민주당",
+      "person_id": "son-myeongsu-1966",
+      "role": "member"
+    },
+    {
+      "name": "안도걸",
+      "party_name": "더불어민주당",
+      "person_id": "an-dogeol-1965",
+      "role": "member"
+    },
+    {
+      "name": "오세희",
+      "party_name": "더불어민주당",
+      "person_id": "o-sehui-1955",
+      "role": "member"
+    },
+    {
+      "name": "정을호",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-eulho-1971",
+      "role": "member"
+    },
+    {
+      "name": "정진욱",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-jinuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "더불어민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    },
+    {
+      "name": "황명선",
+      "party_name": "더불어민주당",
+      "person_id": "hwang-myeongseon-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 16명 : 더불어민주당 14, 국민의힘 2"
+}

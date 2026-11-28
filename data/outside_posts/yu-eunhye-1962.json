@@ -1,0 +1,31 @@
+{
+  "person_id": "yu-eunhye-1962",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "(사)사랑의 자전거",
+      "position": "이사",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(재)김근태의평화와상생을위한한반도재단",
+      "position": "이사",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(재)더미래연구소",
+      "position": "이사",
+      "decision": "겸직 가능",
+      "published_on": "2018-08-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

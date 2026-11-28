@@ -1,0 +1,16 @@
+{
+  "office": "president/3",
+  "person_id": "gwak-sanghun-1896",
+  "party_id": null,
+  "starts_on": "1960-06-16",
+  "ends_on": "1960-06-23",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "민의원 의장으로 권한대행"
+}

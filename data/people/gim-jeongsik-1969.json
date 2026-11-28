@@ -4,6 +4,7 @@
   "birth_year": 1969,
   "external_ids": {
     "nec_huboids": [
+      "100124295",
       "100156594"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전)더불어민주당 중앙위원회 중앙위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)더불어민주당 중앙당 정책위원회 부의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)남구시설관리공단 경영본부장",
       "from": null,
       "to": null,
       "source_urls": [

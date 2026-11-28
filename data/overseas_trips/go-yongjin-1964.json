@@ -1,0 +1,26 @@
+{
+  "person_id": "go-yongjin-1964",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한-중 경제외교 및 싱크탱크 간담회",
+      "schedule": "2023.6.12.~6.15.",
+      "from": "2023-06-12",
+      "to": "2023-06-15",
+      "destination": "중국",
+      "funded_by": "중국 외교부(외국정부)",
+      "report": false,
+      "with": [
+        "김태년",
+        "홍익표",
+        "홍기원",
+        "홍성국"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-021",
+  "assembly": 21,
+  "name": "국회 미래정책연구회",
+  "field": "경제·산업",
+  "purpose": "4차산업혁명의 가속화와 미래의 다변화 사회에 대응하기 위해 사회 전분야에 대한 정책 및 법제 연구를 수행함으로써 국가의 지속적인 성장과 건강한 발전에 기여함을 목적",
+  "members": [
+    {
+      "name": "노웅래",
+      "party_name": "더불어민주당",
+      "person_id": "no-ungrae-1957",
+      "role": "representative"
+    },
+    {
+      "name": "박진",
+      "party_name": "국민의힘",
+      "person_id": "bak-jin-1956",
+      "role": "representative"
+    },
+    {
+      "name": "성일종",
+      "party_name": "국민의힘",
+      "person_id": "seong-iljong-1963",
+      "role": "representative"
+    },
+    {
+      "name": "김영식",
+      "party_name": "국민의힘",
+      "person_id": "gim-yeongsik-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "배준영",
+      "party_name": "국민의힘",
+      "person_id": "bae-junyeong-1970",
+      "role": "member"
+    },
+    {
+      "name": "서범수",
+      "party_name": "국민의힘",
+      "person_id": "seo-beomsu-1963",
+      "role": "member"
+    },
+    {
+      "name": "유상범",
+      "party_name": "국민의힘",
+      "person_id": "yu-sangbeom-1966",
+      "role": "member"
+    },
+    {
+      "name": "이인선",
+      "party_name": "국민의힘",
+      "person_id": "i-inseon-1959",
+      "role": "member"
+    },
+    {
+      "name": "이장섭",
+      "party_name": "더불어민주당",
+      "person_id": "i-jangseop-1963",
+      "role": "member"
+    },
+    {
+      "name": "홍석준",
+      "party_name": "국민의힘",
+      "person_id": "hong-seokjun-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 국민의힘 8, 더불어민주당 2"
+}

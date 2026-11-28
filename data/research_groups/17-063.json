@@ -1,0 +1,87 @@
+{
+  "id": "17-063",
+  "assembly": 17,
+  "name": "한민족평화네트워크",
+  "field": "통일",
+  "purpose": "동북아의 평화정착과 한반도의 통일을 위한 다각적인 활동전개를 목적으로 함.",
+  "members": [
+    {
+      "name": "고진화",
+      "party_name": "한나라당",
+      "person_id": "go-jinhwa-1963",
+      "role": "representative"
+    },
+    {
+      "name": "이화영",
+      "party_name": "통합민주당",
+      "person_id": "i-hwayeong-1963",
+      "role": "representative"
+    },
+    {
+      "name": "배일도",
+      "party_name": "한나라당",
+      "person_id": "bae-ildo-1950",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "조정식",
+      "party_name": "통합민주당",
+      "person_id": "jo-jeongsik-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김현미",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "김형주",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyeongju-1963",
+      "role": "member"
+    },
+    {
+      "name": "민병두",
+      "party_name": "통합민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "member"
+    },
+    {
+      "name": "박계동",
+      "party_name": "한나라당",
+      "person_id": "bak-gyedong-1952",
+      "role": "member"
+    },
+    {
+      "name": "서갑원",
+      "party_name": "통합민주당",
+      "person_id": "seo-gapwon-1962",
+      "role": "member"
+    },
+    {
+      "name": "이기우",
+      "party_name": "통합민주당",
+      "person_id": "i-giu-1966",
+      "role": "member"
+    },
+    {
+      "name": "이영순",
+      "party_name": "민주노동당",
+      "person_id": "i-yeongsun-1962",
+      "role": "member"
+    },
+    {
+      "name": "이재웅",
+      "party_name": "한나라당",
+      "person_id": "i-jaeung-1953",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 통합민주당 7, 한나라당 4, 민주노동당 1"
+}

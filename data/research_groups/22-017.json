@@ -1,0 +1,87 @@
+{
+  "id": "22-017",
+  "assembly": 22,
+  "name": "국회 공정사회포럼",
+  "field": "정치·행정",
+  "purpose": "정치·행정분야에 대한 다양한 연구활동과 삼권분립의 헌법 이념을 구현할 수 있는 법, 제도적 정책을 개발하고 관련 입법을 통해 공정사회 구현에 기여하고자 함",
+  "members": [
+    {
+      "name": "김용민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongmin-1976",
+      "role": "representative"
+    },
+    {
+      "name": "민형배",
+      "party_name": "더불어민주당",
+      "person_id": "min-hyeongbae-1961",
+      "role": "representative"
+    },
+    {
+      "name": "장경태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-gyeongtae-1983",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강준현",
+      "party_name": "더불어민주당",
+      "person_id": "gang-junhyeon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김문수",
+      "party_name": "더불어민주당",
+      "person_id": "gim-munsu-1968",
+      "role": "member"
+    },
+    {
+      "name": "김현정",
+      "party_name": "더불어민주당",
+      "person_id": "gim-hyeonjeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "모경종",
+      "party_name": "더불어민주당",
+      "person_id": "mo-gyeongjong-1989",
+      "role": "member"
+    },
+    {
+      "name": "문정복",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jeongbok-1967",
+      "role": "member"
+    },
+    {
+      "name": "부승찬",
+      "party_name": "더불어민주당",
+      "person_id": "bu-seungchan-1970",
+      "role": "member"
+    },
+    {
+      "name": "조계원",
+      "party_name": "더불어민주당",
+      "person_id": "jo-gyewon-1966",
+      "role": "member"
+    },
+    {
+      "name": "한민수",
+      "party_name": "더불어민주당",
+      "person_id": "han-minsu-1969",
+      "role": "member"
+    },
+    {
+      "name": "황운하",
+      "party_name": "조국혁신당",
+      "person_id": "hwang-unha-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 12, 조국혁신당 1"
+}

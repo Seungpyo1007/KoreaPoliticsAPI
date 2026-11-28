@@ -2,6 +2,8 @@
   "id": "hong-ikpyo-1910",
   "name": "홍익표",
   "birth_year": 1910,
+  "name_hanja": "洪翼杓",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "3AA37867"
   },
@@ -83,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "baek-seongun-1949",
   "name": "백성운",
   "birth_year": 1949,
+  "name_hanja": "白成雲",
+  "name_en": "Paik Sung Woon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "TVF5566E"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

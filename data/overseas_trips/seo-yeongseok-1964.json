@@ -1,0 +1,23 @@
+{
+  "person_id": "seo-yeongseok-1964",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한·일 양국 간 만화·웹툰 산업 교류",
+      "schedule": "2026. 7. 5. ~ 7. 7.",
+      "from": "2026-07-05",
+      "to": "2026-07-07",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "김재원"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

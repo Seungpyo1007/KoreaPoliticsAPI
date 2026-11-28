@@ -4,6 +4,7 @@
   "birth_year": 1967,
   "external_ids": {
     "nec_huboids": [
+      "100140104",
       "100162205"
     ]
   },
@@ -18,6 +19,14 @@
     },
     {
       "text": "(전)부산광역시의회 제5·6·7대 의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)부산광역시의회 부의장",
       "from": null,
       "to": null,
       "source_urls": [

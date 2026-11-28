@@ -1,0 +1,49 @@
+{
+  "person_id": "gim-yongmin-1976",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "스탠퍼드대 방문 및 주요 학계·산업계 인사 면담을 위한 미국 방문",
+      "schedule": "2025.10.7.~10.12.",
+      "from": "2025-10-07",
+      "to": "2025-10-12",
+      "destination": "미국",
+      "funded_by": "Hillwood, SFR(Stock Farm Road)",
+      "report": false,
+      "with": [
+        "김준혁",
+        "이언주",
+        "전용기"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "- 독일 검찰청 및 경찰청을 방문하여 형사사법제도 운영 현황과 수사절차를 조사하고, 양국의 제도 운영 경험을 비교·검토\n- 독일 연방의회의 입법 및 의정 활동 운영 현황을 파악하고, 의회 제도와 주요 정책 현안에 대한 의견을 교환",
+      "schedule": "2026. 6. 6. ~ 6. 12.",
+      "from": "2026-06-06",
+      "to": "2026-06-12",
+      "destination": null,
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "박성준",
+        "박은정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "교황청 성직자부 장관인 유흥식 추기경 예방",
+      "schedule": "2026. 8. 22. ~ 8. 27.",
+      "from": "2026-08-22",
+      "to": "2026-08-27",
+      "destination": "이탈리아(바티칸)",
+      "funded_by": "자부담",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

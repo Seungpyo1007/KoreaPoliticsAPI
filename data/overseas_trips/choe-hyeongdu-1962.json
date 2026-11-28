@@ -1,0 +1,85 @@
+{
+  "person_id": "choe-hyeongdu-1962",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한미동맹 70주년 기념 동아시아재단-우드로윌슨센터 공개세미나 참석",
+      "schedule": "2023.6.19.~6.25.",
+      "from": "2023-06-19",
+      "to": "2023-06-25",
+      "destination": "미국",
+      "funded_by": "동아시아재단(민간 법인단체 등)",
+      "report": true,
+      "with": [
+        "김태호",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "주요 국제보건 다자기구의 에티오피아 보건사업 현장 방문을 통한 공적개발원조 효과에 대한 이해 제고 및 국제보건협력 방안 모색",
+      "schedule": "2023.10.31.~11. 5.",
+      "from": "2023-10-31",
+      "to": "2023-11-05",
+      "destination": "에티오피아",
+      "funded_by": "오픈필란트로피(외국의공공. 민간기관 등)",
+      "report": false,
+      "with": [
+        "윤호중",
+        "이재정",
+        "이용선",
+        "안철수"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "Trans-Pacific Dialouge 2025 초청",
+      "schedule": "2025.2.19.~2.26.(의원별 입출국일 상이)",
+      "from": "2025-02-19",
+      "to": "2025-02-26",
+      "destination": "미국",
+      "funded_by": "(재) 최종현학술원",
+      "report": true,
+      "with": [
+        "김건",
+        "위성락",
+        "이언주"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "2025 EAF(East Asia Foundation) 한일고위급전략대화 참석",
+      "schedule": "2025. 8.24.~ 8.26.(의원별 상이)",
+      "from": "2025-08-24",
+      "to": "2025-08-26",
+      "destination": "일본",
+      "funded_by": "(재)동아시아재단",
+      "report": true,
+      "with": [
+        "김상욱",
+        "김영배",
+        "이성권"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "최종현학술원 주관 컨퍼런스 참석",
+      "schedule": "2026.2.15.~2.24.(의원별 상이)",
+      "from": "2026-02-15",
+      "to": "2026-02-24",
+      "destination": "미국",
+      "funded_by": "재단법인 최종현학술원(민간 비영리단체)",
+      "report": true,
+      "with": [
+        "김건",
+        "박지혜",
+        "차지호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

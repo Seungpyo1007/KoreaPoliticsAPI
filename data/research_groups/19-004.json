@@ -1,0 +1,141 @@
+{
+  "id": "19-004",
+  "assembly": 19,
+  "name": "국가재정연구포럼",
+  "field": "재정·경제",
+  "purpose": "대한민국 국가재정의 안정성을 유지하면서도 증가하는 복지수요를 포함한 다양한 재정수요를 충당할 수 있는 정책 연구활동을 목적으로 함.",
+  "members": [
+    {
+      "name": "나성린",
+      "party_name": "새누리당",
+      "person_id": "na-seongrin-1953",
+      "role": "representative"
+    },
+    {
+      "name": "장병완",
+      "party_name": "국민의당",
+      "person_id": "jang-byeongwan-1952",
+      "role": "representative"
+    },
+    {
+      "name": "김관영",
+      "party_name": "국민의당",
+      "person_id": "gim-gwanyeong-1969",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강길부",
+      "party_name": "무소속",
+      "person_id": "gang-gilbu-1942",
+      "role": "member"
+    },
+    {
+      "name": "강석호",
+      "party_name": "새누리당",
+      "person_id": "gang-seokho-1955",
+      "role": "member"
+    },
+    {
+      "name": "김광림",
+      "party_name": "새누리당",
+      "person_id": "gim-gwangrim-1948",
+      "role": "member"
+    },
+    {
+      "name": "김종훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jonghun-1952",
+      "role": "member"
+    },
+    {
+      "name": "류성걸",
+      "party_name": "무소속",
+      "person_id": "ryu-seonggeol-1957",
+      "role": "member"
+    },
+    {
+      "name": "박명재",
+      "party_name": "새누리당",
+      "person_id": "bak-myeongjae-1947",
+      "role": "member"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "백재현",
+      "party_name": "더불어민주당",
+      "person_id": "baek-jaehyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "여상규",
+      "party_name": "새누리당",
+      "person_id": "yeo-sanggyu-1948",
+      "role": "member"
+    },
+    {
+      "name": "오영식",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeongsik-1967",
+      "role": "member"
+    },
+    {
+      "name": "이만우",
+      "party_name": "새누리당",
+      "person_id": "i-manu-1950",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "새누리당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이완영",
+      "party_name": "새누리당",
+      "person_id": "i-wanyeong-1957",
+      "role": "member"
+    },
+    {
+      "name": "이종훈",
+      "party_name": "새누리당",
+      "person_id": "i-jonghun-1960",
+      "role": "member"
+    },
+    {
+      "name": "이한구",
+      "party_name": "새누리당",
+      "person_id": "i-hangu-1945",
+      "role": "member"
+    },
+    {
+      "name": "임내현",
+      "party_name": "국민의당",
+      "person_id": "im-naehyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "정두언",
+      "party_name": "새누리당",
+      "person_id": "jeong-dueon-1957",
+      "role": "member"
+    },
+    {
+      "name": "정수성",
+      "party_name": "새누리당",
+      "person_id": "jeong-suseong-1946",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 21명 : 새누리당 13, 국민의당 3, 더불어민주당 3, 무소속 2"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "20-050",
+  "assembly": 20,
+  "name": "아동·여성·인권정책포럼",
+  "field": "복지·노동·인권",
+  "purpose": "성평등 정책, 아동·여성의 권리 향상 및 인권 증진을 위한 제도개선 방안 마련",
+  "members": [
+    {
+      "name": "권미혁",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-mihyeok-1959",
+      "role": "representative"
+    },
+    {
+      "name": "정춘숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-chunsuk-1964",
+      "role": "representative"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "신용현",
+      "party_name": "무소속",
+      "person_id": "sin-yonghyeon-1961",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    },
+    {
+      "name": "표창원",
+      "party_name": "더불어민주당",
+      "person_id": "pyo-changwon-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 8, 무소속 1"
+}

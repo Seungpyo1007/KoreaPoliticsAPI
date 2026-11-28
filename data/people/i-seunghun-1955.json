@@ -1,0 +1,43 @@
+{
+  "id": "i-seunghun-1955",
+  "name": "이승훈",
+  "birth_year": 1955,
+  "external_ids": {
+    "nec_huboids": [
+      "100103645"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 충청북도 정무부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 대통령비서실 산업정책비서관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "미국 메릴랜드대학교 대학원(85.가을학기~87.봄학기)(공공정책석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

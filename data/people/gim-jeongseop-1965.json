@@ -1,0 +1,43 @@
+{
+  "id": "gim-jeongseop-1965",
+  "name": "김정섭",
+  "birth_year": 1965,
+  "external_ids": {
+    "nec_huboids": [
+      "100121592"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 청와대 비서관(부대변인)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 충남역사문화연구원장 직무대행",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 정치외교학과 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

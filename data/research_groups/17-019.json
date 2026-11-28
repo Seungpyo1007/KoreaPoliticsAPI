@@ -1,0 +1,117 @@
+{
+  "id": "17-019",
+  "assembly": 17,
+  "name": "국회바른정치실천연구회",
+  "field": "정치/행정",
+  "purpose": "바른정치실천을 위한 각종 법적∙제도적 대안을 모색하는 한편, 선진 민주주의 국가들의 정당∙의회제도 및 관행을 연구하고자 함.",
+  "members": [
+    {
+      "name": "이강래",
+      "party_name": "통합민주당",
+      "person_id": "i-gangrae-1953",
+      "role": "representative"
+    },
+    {
+      "name": "이종걸",
+      "party_name": "통합민주당",
+      "person_id": "i-jonggeol-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고경화",
+      "party_name": "한나라당",
+      "person_id": "go-gyeonghwa-1962",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "통합민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "김한길",
+      "party_name": "통합민주당",
+      "person_id": "gim-hangil-1953",
+      "role": "member"
+    },
+    {
+      "name": "김현미",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyeonmi-1962",
+      "role": "member"
+    },
+    {
+      "name": "김효석",
+      "party_name": "통합민주당",
+      "person_id": "gim-hyoseok-1949",
+      "role": "member"
+    },
+    {
+      "name": "노현송",
+      "party_name": "통합민주당",
+      "person_id": "no-hyeonsong-1954",
+      "role": "member"
+    },
+    {
+      "name": "민병두",
+      "party_name": "통합민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "통합민주당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "전병헌",
+      "party_name": "통합민주당",
+      "person_id": "jeon-byeongheon-1958",
+      "role": "member"
+    },
+    {
+      "name": "정동채",
+      "party_name": "통합민주당",
+      "person_id": "jeong-dongchae-1950",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "통합민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "채수찬",
+      "party_name": "통합민주당",
+      "person_id": "chae-suchan-1955",
+      "role": "member"
+    },
+    {
+      "name": "천정배",
+      "party_name": "통합민주당",
+      "person_id": "cheon-jeongbae-1954",
+      "role": "member"
+    },
+    {
+      "name": "최성",
+      "party_name": "통합민주당",
+      "person_id": "choe-seong-1963",
+      "role": "member"
+    },
+    {
+      "name": "최용규",
+      "party_name": "통합민주당",
+      "person_id": "choe-yonggyu-1956",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 17명 : 통합민주당 16, 한나라당 1"
+}

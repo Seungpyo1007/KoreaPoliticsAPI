@@ -1,0 +1,64 @@
+{
+  "person_id": "gim-gwangsu-1958",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2016-07-05",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "저출산·고령화대책 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "국무총리(이낙연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-05-16",
+      "to": "2017-05-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-05-16",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "보건복지위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "공공부문 채용비리 의혹과 관련된 국정조사특별위원회",
+      "from": "2018-12-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회 코로나19 대책 특별위원회",
+      "from": "2020-02-26",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

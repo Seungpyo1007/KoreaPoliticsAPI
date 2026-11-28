@@ -1,0 +1,46 @@
+{
+  "person_id": "bak-mingi-1912",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "법제사법위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "법제사법위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "농림위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "농림위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 5,
+      "committee": "농림위원회",
+      "from": "1960-10-02",
+      "to": "1961-04-13"
+    },
+    {
+      "assembly": 5,
+      "committee": "재정경제위원회",
+      "from": "1961-04-13",
+      "to": "1961-05-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

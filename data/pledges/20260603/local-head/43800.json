@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43800",
+  "candidate": {
+    "name": "김문근",
+    "party_id": "gungminui-him",
+    "person_id": "gim-mungeun-1957",
+    "nec_huboid": "100161025"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43800-01",
+      "title": "미래 신도시 못골 개발 및 구) KBS중계소 부지 개발",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43800-02",
+      "title": "단양읍내 주차난 해소",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43800-03",
+      "title": "노인복지 3대 사업",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43800-04",
+      "title": "단양읍 공공용지 미래공간으로 재창조",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43800-05",
+      "title": "단양, 매포 민영아파트 유치",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4305/001_100161025_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 단양군 당선인 김문근 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

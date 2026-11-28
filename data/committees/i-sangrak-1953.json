@@ -1,0 +1,28 @@
+{
+  "person_id": "i-sangrak-1953",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-07-05",
+      "to": "2004-12-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "일자리창출을위한특별위원회",
+      "from": "2004-09-03",
+      "to": "2004-12-10"
+    },
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2004-12-09",
+      "to": "2004-12-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

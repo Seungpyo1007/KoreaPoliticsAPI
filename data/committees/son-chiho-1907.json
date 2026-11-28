@@ -1,0 +1,16 @@
+{
+  "person_id": "son-chiho-1907",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "국방위원회",
+      "from": "1960-10-02",
+      "to": "1960-12-13"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

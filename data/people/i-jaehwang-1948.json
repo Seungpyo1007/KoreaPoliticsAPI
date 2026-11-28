@@ -2,6 +2,9 @@
   "id": "i-jaehwang-1948",
   "name": "이재황",
   "birth_year": 1948,
+  "name_hanja": "李在晃",
+  "name_en": "Lee Jae-hwang",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "NIH2967M"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

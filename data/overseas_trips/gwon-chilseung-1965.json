@@ -1,0 +1,23 @@
+{
+  "person_id": "gwon-chilseung-1965",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.30.~ 8. 2.",
+      "from": "2025-07-30",
+      "to": "2025-08-02",
+      "destination": "독일",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "김영배"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

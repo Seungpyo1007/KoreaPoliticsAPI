@@ -2,6 +2,9 @@
   "id": "gim-yeongjin-1947",
   "name": "김영진",
   "birth_year": 1947,
+  "name_hanja": "金泳鎭",
+  "name_en": "Kim Young Jin",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "BCO6264C"
   },
@@ -123,7 +126,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

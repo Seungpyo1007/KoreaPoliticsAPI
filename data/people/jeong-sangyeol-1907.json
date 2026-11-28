@@ -2,6 +2,8 @@
   "id": "jeong-sangyeol-1907",
   "name": "정상열",
   "birth_year": 1907,
+  "name_hanja": "鄭相烈",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "CBY2504E"
   },
@@ -34,7 +36,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

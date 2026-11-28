@@ -1,0 +1,43 @@
+{
+  "id": "gim-jindong-1949",
+  "name": "김진동",
+  "birth_year": 1949,
+  "external_ids": {
+    "nec_huboids": [
+      "10042866"
+    ]
+  },
+  "career": [
+    {
+      "text": "동해시축구협회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "강원도의회 기획행정위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "연세대 행정대학원 석사과정 2년수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

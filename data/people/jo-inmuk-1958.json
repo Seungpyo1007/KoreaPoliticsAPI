@@ -1,0 +1,43 @@
+{
+  "id": "jo-inmuk-1958",
+  "name": "조인묵",
+  "birth_year": 1958,
+  "external_ids": {
+    "nec_huboids": [
+      "100127831"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)문재인 대통령후보 강원도 영서북부 선대위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)강원도 녹색국장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "숭실대학교 대학원 평생교육학과 졸업(교육학박사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

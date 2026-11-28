@@ -1,0 +1,123 @@
+{
+  "id": "18-061",
+  "assembly": 18,
+  "name": "해외동포무역경제포럼",
+  "field": "재정·경제",
+  "purpose": "급변하는 지식정보화 시대를 맞아 우리나라가 동북아를 넘어 세계속의 경제강국으로 발전하기 위하여 전 세계에 산재한 600만 해외교포의 경제적 역량을 극대화 시키고 한민족 경제공영권 구축과 세계속의 한민족 경제·문화시대를 구현하기 위한 정책을 연구함으로써 국가 경제 발전에 공헌하고 해외교포사회의 경제발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "안경률",
+      "party_name": "새누리당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "representative"
+    },
+    {
+      "name": "임해규",
+      "party_name": "새누리당",
+      "person_id": "im-haegyu-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성회",
+      "party_name": "새누리당",
+      "person_id": "gim-seonghoe-1956",
+      "role": "member"
+    },
+    {
+      "name": "김정훈",
+      "party_name": "새누리당",
+      "person_id": "gim-jeonghun-1957",
+      "role": "member"
+    },
+    {
+      "name": "박상은",
+      "party_name": "새누리당",
+      "person_id": "bak-sangeun-1949",
+      "role": "member"
+    },
+    {
+      "name": "배은희",
+      "party_name": "새누리당",
+      "person_id": "bae-eunhui-1959",
+      "role": "member"
+    },
+    {
+      "name": "백성운",
+      "party_name": "새누리당",
+      "person_id": "baek-seongun-1949",
+      "role": "member"
+    },
+    {
+      "name": "신학용",
+      "party_name": "민주통합당",
+      "person_id": "sin-hakyong-1952",
+      "role": "member"
+    },
+    {
+      "name": "오제세",
+      "party_name": "민주통합당",
+      "person_id": "o-jese-1949",
+      "role": "member"
+    },
+    {
+      "name": "이군현",
+      "party_name": "새누리당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이종혁",
+      "party_name": "새누리당",
+      "person_id": "i-jonghyeok-1956",
+      "role": "member"
+    },
+    {
+      "name": "이춘식",
+      "party_name": "새누리당",
+      "person_id": "i-chunsik-1949",
+      "role": "member"
+    },
+    {
+      "name": "임동규",
+      "party_name": "새누리당",
+      "person_id": "im-donggyu-1944",
+      "role": "member"
+    },
+    {
+      "name": "장제원",
+      "party_name": "새누리당",
+      "person_id": "jang-jewon-1967",
+      "role": "member"
+    },
+    {
+      "name": "조원진",
+      "party_name": "새누리당",
+      "person_id": "jo-wonjin-1959",
+      "role": "member"
+    },
+    {
+      "name": "최경희",
+      "party_name": "새누리당",
+      "person_id": "choe-gyeonghui-1947",
+      "role": "member"
+    },
+    {
+      "name": "최규식",
+      "party_name": "민주통합당",
+      "person_id": "choe-gyusik-1953",
+      "role": "member"
+    },
+    {
+      "name": "현기환",
+      "party_name": "새누리당",
+      "person_id": "hyeon-gihwan-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 18명 : 새누리당 15, 민주통합당 3"
+}

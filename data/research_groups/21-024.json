@@ -1,0 +1,81 @@
+{
+  "id": "21-024",
+  "assembly": 21,
+  "name": "국회 시민정치포럼",
+  "field": "정치·행정",
+  "purpose": "· 각 사회 분야 참여민주주의와 시민정치 활성화를 위한 입법 및 제도 개선방안 연구\n\n· 국회와 시민들의 정책적 소통을 통한 입법 성과 및 사례 개발",
+  "members": [
+    {
+      "name": "이은주",
+      "party_name": "정의당",
+      "person_id": "i-eunju-1969",
+      "role": "representative"
+    },
+    {
+      "name": "천준호",
+      "party_name": "더불어민주당",
+      "person_id": "cheon-junho-1971",
+      "role": "representative"
+    },
+    {
+      "name": "이동주",
+      "party_name": "더불어민주당",
+      "person_id": "i-dongju-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "member"
+    },
+    {
+      "name": "양이원영",
+      "party_name": "더불어민주당",
+      "person_id": "yang-iwonyeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "윤준병",
+      "party_name": "더불어민주당",
+      "person_id": "yun-junbyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "이성만",
+      "party_name": "무소속",
+      "person_id": "i-seongman-1961",
+      "role": "member"
+    },
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 무소속 1, 정의당 1"
+}

@@ -2,6 +2,9 @@
   "id": "i-dongwon-1926",
   "name": "이동원",
   "birth_year": 1926,
+  "name_hanja": "李東元",
+  "name_en": "Lee, Tong-won",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "QAG4768Q"
   },
@@ -90,7 +93,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,69 @@
+{
+  "person_id": "gim-hanjeong-1963",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "더불어민주당 한반도 TF 대표단 방미",
+      "schedule": "2020.11.16~11.20",
+      "from": "2020-11-16",
+      "to": "2020-11-20",
+      "destination": "미국",
+      "funded_by": "더불어민주당(민간단체)",
+      "report": false,
+      "with": [
+        "송영길",
+        "윤건영",
+        "김병기"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "미 국무부 초청 국제 방문자 리더십 프로그램(IVLP) 참석",
+      "schedule": "2022.8.20.~8.28.",
+      "from": "2022-08-20",
+      "to": "2022-08-28",
+      "destination": "미국",
+      "funded_by": "미 국무부(외국정부)",
+      "report": false,
+      "with": [
+        "정진석",
+        "김석기",
+        "김정재",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "미래지향적 한일관계를 위한 라운드테이블 참석",
+      "schedule": "2022.11.18.~11.20.",
+      "from": "2022-11-18",
+      "to": "2022-11-20",
+      "destination": "일본",
+      "funded_by": "세종연구소, 토다기념국제평화연구소",
+      "report": true,
+      "with": [
+        "김정재",
+        "전혜숙"
+      ]
+    },
+    {
+      "assembly": 21,
+      "purpose": "한-일 국제보건 의원 협회의 참석",
+      "schedule": "2023.6.8.~2023.6.10.",
+      "from": "2023-06-08",
+      "to": "2023-06-10",
+      "destination": "일본",
+      "funded_by": "오픈 필란트로비(외국의 공공민간기관 등)",
+      "report": false,
+      "with": [
+        "강선우",
+        "이재정"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

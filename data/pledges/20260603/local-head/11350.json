@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11350",
+  "candidate": {
+    "name": "서준오",
+    "party_id": "deobureo-minjudang",
+    "person_id": "seo-juno-1975",
+    "nec_huboid": "100155624"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11350-01",
+      "title": "창동차량기지 일대 '서울디지털바이오시티(S-DBC)' 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11350-02",
+      "title": "광운대역세권 개발을 통한 동북권 거점 신중심 완성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11350-03",
+      "title": "노후 주거지 신속 재건축·재개발 원스톱 지원체계 마련",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11350-04",
+      "title": "GTX-C 노선 조기준공 및 SRT 의정부 연장 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11350-05",
+      "title": "당현천 상류구간 복원 및 4호선 지상구간 방음터널 설치 추진",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1111/001_100155624_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 노원구 당선인 서준오 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

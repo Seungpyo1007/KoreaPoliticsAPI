@@ -1,0 +1,40 @@
+{
+  "person_id": "ji-jonggeol-1929",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1973-10-04",
+      "to": "1973-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1974-10-16",
+      "to": "1974-12-01"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1975-09-23",
+      "to": "1975-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1976-03-15",
+      "to": "1977-12-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

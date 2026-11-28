@@ -1,0 +1,37 @@
+{
+  "person_id": "son-myeongsu-1966",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "이재명 대통령 EU 특사 파견",
+      "schedule": "2025. 7.14~ 7.17",
+      "from": "2025-07-14",
+      "to": "2025-07-17",
+      "destination": "벨기에",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "전현희"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "베트남 북남 고속철도사업 수주를 위한 (베)국회의장 등고위급 업무 협의",
+      "schedule": "2026. 10. 29.~ 11. 3.",
+      "from": "2026-10-29",
+      "to": "2026-11-03",
+      "destination": "베트남(하노이)",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "복기왕",
+        "권영진"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

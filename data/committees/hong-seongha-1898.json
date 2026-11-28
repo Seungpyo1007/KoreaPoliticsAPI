@@ -1,0 +1,16 @@
+{
+  "person_id": "hong-seongha-1898",
+  "memberships": [
+    {
+      "assembly": 1,
+      "committee": "재정경제위원회",
+      "from": "1949-12-21",
+      "to": "1950-05-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

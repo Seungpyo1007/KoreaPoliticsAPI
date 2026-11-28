@@ -2,6 +2,9 @@
   "id": "bak-seonsuk-1960",
   "name": "박선숙",
   "birth_year": 1960,
+  "name_hanja": "朴仙淑",
+  "name_en": "PARK SUNSOOK",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "MC32279F"
   },
@@ -50,7 +53,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

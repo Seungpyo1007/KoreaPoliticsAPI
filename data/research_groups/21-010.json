@@ -1,0 +1,75 @@
+{
+  "id": "21-010",
+  "assembly": 21,
+  "name": "국회 「존엄한 삶을 위한 웰다잉 연구회」",
+  "field": "사회·문화",
+  "purpose": "아름답고 존엄한 죽을을 위한 법적·제도적 토대 구성 및 이와 관련한 사회적 분위기 장착",
+  "members": [
+    {
+      "name": "김상훈",
+      "party_name": "국민의힘",
+      "person_id": "gim-sanghun-1963",
+      "role": "representative"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "서영석",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeongseok-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성환",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seonghwan-1965",
+      "role": "member"
+    },
+    {
+      "name": "문진석",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jinseok-1962",
+      "role": "member"
+    },
+    {
+      "name": "박상혁",
+      "party_name": "더불어민주당",
+      "person_id": "bak-sanghyeok-1973",
+      "role": "member"
+    },
+    {
+      "name": "백종헌",
+      "party_name": "국민의힘",
+      "person_id": "baek-jongheon-1962",
+      "role": "member"
+    },
+    {
+      "name": "신현영",
+      "party_name": "더불어민주당",
+      "person_id": "sin-hyeonyeong-1980",
+      "role": "member"
+    },
+    {
+      "name": "양경숙",
+      "party_name": "더불어민주당",
+      "person_id": "yang-gyeongsuk-1962",
+      "role": "member"
+    },
+    {
+      "name": "허영",
+      "party_name": "더불어민주당",
+      "person_id": "heo-yeong-1970",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 국민의힘 2"
+}

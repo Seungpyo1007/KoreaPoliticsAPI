@@ -63,9 +63,120 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "통 일 국 민 당",
+      "regions": {
+        "서울": 2,
+        "대구": 2,
+        "경기": 5,
+        "강원": 4,
+        "충북": 2,
+        "충남": 4,
+        "경북": 2,
+        "경남": 3
+      },
+      "proportional": 7,
+      "total": 31
+    },
+    {
+      "party_name": "신 정 당",
+      "regions": {
+        "서울": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "민 중 당",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "민 주 자 유 당",
+      "regions": {
+        "서울": 16,
+        "부산": 15,
+        "대구": 8,
+        "인천": 5,
+        "대전": 1,
+        "경기": 18,
+        "강원": 8,
+        "충북": 6,
+        "충남": 7,
+        "전북": 2,
+        "경북": 14,
+        "경남": 16
+      },
+      "proportional": 33,
+      "total": 149
+    },
+    {
+      "party_name": "민 주 당",
+      "regions": {
+        "서울": 25,
+        "인천": 1,
+        "광주": 6,
+        "대전": 2,
+        "경기": 8,
+        "충북": 1,
+        "충남": 1,
+        "전북": 12,
+        "전남": 19
+      },
+      "proportional": 22,
+      "total": 97
+    },
+    {
+      "party_name": "무 소 속",
+      "regions": {
+        "부산": 1,
+        "대구": 1,
+        "인천": 1,
+        "대전": 2,
+        "강원": 2,
+        "충남": 2,
+        "경북": 5,
+        "경남": 4,
+        "제주": 3
+      },
+      "proportional": 0,
+      "total": 21
+    },
+    {
+      "party_name": "공 명 민 주 당",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 44,
+        "부산": 16,
+        "대구": 11,
+        "인천": 7,
+        "광주": 6,
+        "대전": 5,
+        "경기": 31,
+        "강원": 14,
+        "충북": 9,
+        "충남": 14,
+        "전북": 14,
+        "전남": 19,
+        "경북": 21,
+        "경남": 23,
+        "제주": 3
+      },
+      "proportional": 62,
+      "total": 299
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

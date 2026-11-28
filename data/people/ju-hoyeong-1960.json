@@ -2,6 +2,13 @@
   "id": "ju-hoyeong-1960",
   "name": "주호영",
   "birth_year": 1960,
+  "name_hanja": "朱豪英",
+  "name_en": "JOO HOYOUNG",
+  "gender": "male",
+  "links": {
+    "twitter": "https://twitter.com/@sangtoil",
+    "facebook": "https://web.facebook.com/@sangtoil"
+  },
   "external_ids": {
     "assembly_mona_cd": "8SV6917G",
     "nec_huboids": [
@@ -143,7 +150,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

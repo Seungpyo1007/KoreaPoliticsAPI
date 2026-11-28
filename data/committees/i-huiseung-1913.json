@@ -1,0 +1,52 @@
+{
+  "person_id": "i-huiseung-1913",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "예산결산특별위원회",
+      "from": "1964-10-05",
+      "to": "1965-11-24"
+    },
+    {
+      "assembly": 6,
+      "committee": "한일간조약과제협정비준동의안심사특별위원회",
+      "from": "1965-08-03",
+      "to": "1965-08-11"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1965-12-22",
+      "to": "1966-09-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1965-12-22",
+      "to": "1967-05-10"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1966-11-08",
+      "to": "1967-05-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

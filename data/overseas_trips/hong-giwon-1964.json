@@ -1,0 +1,64 @@
+{
+  "person_id": "hong-giwon-1964",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "한-중 경제외교 및 싱크탱크 간담회",
+      "schedule": "2023.6.12.~6.15.",
+      "from": "2023-06-12",
+      "to": "2023-06-15",
+      "destination": "중국",
+      "funded_by": "중국 외교부(외국정부)",
+      "report": false,
+      "with": [
+        "김태년",
+        "고용진",
+        "홍익표",
+        "홍성국"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "제25차 한중고위지도자포럼 참석을 위한 중국 방문",
+      "schedule": "2025. 7.28.~ 7.30.",
+      "from": "2025-07-28",
+      "to": "2025-07-30",
+      "destination": "중국",
+      "funded_by": "(사)21세기한중교류협회",
+      "report": true,
+      "with": [
+        "김건"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "캔버라 펠로우십 프로그램(Canberra Fellowships Program) 참석",
+      "schedule": "2026.3.7.~3.12.",
+      "from": "2026-03-07",
+      "to": "2026-03-12",
+      "destination": "호주(캔버라, 시드니)",
+      "funded_by": "호주정부",
+      "report": false,
+      "with": [
+        "박선원",
+        "부승찬",
+        "이재정"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "재캄보디아한인회 창립 30주년 기념행사 참석",
+      "schedule": "2026. 8. 27. ~ 8. 30.",
+      "from": "2026-08-27",
+      "to": "2026-08-30",
+      "destination": "캄보디아",
+      "funded_by": "캄보디아한인회, 자부담",
+      "report": true
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

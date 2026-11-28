@@ -1,0 +1,38 @@
+{
+  "person_id": "i-dongseop-1956",
+  "posts": [
+    {
+      "assembly": 20,
+      "organization": "유네스코한국위원회",
+      "position": "위원",
+      "decision": "겸직 가능",
+      "published_on": "2017-01-11"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)생활체육 세계태권도 연맹",
+      "position": "법인이사",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)세계태권도선교회",
+      "position": "법인이사",
+      "decision": "사직권고",
+      "published_on": "2017-06-23"
+    },
+    {
+      "assembly": 20,
+      "organization": "(사)국회의원태권도연맹",
+      "position": "총재",
+      "decision": "겸직 가능",
+      "published_on": "2018-05-04"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

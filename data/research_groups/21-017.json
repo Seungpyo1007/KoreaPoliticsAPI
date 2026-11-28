@@ -1,0 +1,75 @@
+{
+  "id": "21-017",
+  "assembly": 21,
+  "name": "국회 디지털 혁신과 미래 포럼",
+  "field": "정치·행정",
+  "purpose": "4차 산업혁명으로 데이터, AI, 엣지 컴퓨팅 등 다양한 디지털 혁신 기술이 증가하고 있음. 이미 해외는 혁신기술이 가져올 사회 변화 대응을 위한 각종 정책과 규제도입에 나서고 있음. 이에 국내외 혁신기술 변화에 필요한 정책을 연구하고, 미래 노동과 일자리 그리고 교육 등 디지털 혁신으로 인한 미래 사회 대응을 위한 방안 마련을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "박대수",
+      "party_name": "국민의힘",
+      "person_id": "bak-daesu-1960",
+      "role": "representative"
+    },
+    {
+      "name": "윤영찬",
+      "party_name": "더불어민주당",
+      "person_id": "yun-yeongchan-1964",
+      "role": "representative"
+    },
+    {
+      "name": "김남국",
+      "party_name": "무소속",
+      "person_id": "gim-namguk-1982",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경만",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeongman-1962",
+      "role": "member"
+    },
+    {
+      "name": "김의겸",
+      "party_name": "더불어민주당",
+      "person_id": "gim-uigyeom-1963",
+      "role": "member"
+    },
+    {
+      "name": "김철민",
+      "party_name": "더불어민주당",
+      "person_id": "gim-cheolmin-1957",
+      "role": "member"
+    },
+    {
+      "name": "오영환",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeonghwan-1988",
+      "role": "member"
+    },
+    {
+      "name": "이용빈",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongbin-1964",
+      "role": "member"
+    },
+    {
+      "name": "정필모",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-pilmo-1958",
+      "role": "member"
+    },
+    {
+      "name": "홍정민",
+      "party_name": "더불어민주당",
+      "person_id": "hong-jeongmin-1978",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 국민의힘 1, 무소속 1"
+}

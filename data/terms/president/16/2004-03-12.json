@@ -1,0 +1,16 @@
+{
+  "office": "president/16",
+  "person_id": "go-geon-1938",
+  "party_id": null,
+  "starts_on": "2004-03-12",
+  "ends_on": "2004-05-14",
+  "how": "acting",
+  "election_id": null,
+  "source_urls": [
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+    "https://ko.wikipedia.org/wiki/대한민국_대통령_목록"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국무총리로 권한대행. 탄핵소추로 대통령 직무가 정지된 기간"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "20-033",
+  "assembly": 20,
+  "name": "대한민국미래혁신포럼",
+  "field": "정치·행정",
+  "purpose": "본회는 대한민국이 세계 속의 선진강국으로 성장발전해 나갈 수 있도록 의회차원의 정치경제사회문화 등 각 분야별 미래 비전을 모색하고, 그 연구성과를 바탕으로 혁신과제의 입법화와 실천을 통해 대한민국 미래성장의 원동력 확보를 목적으로 한다.",
+  "members": [
+    {
+      "name": "김학용",
+      "party_name": "미래통합당",
+      "person_id": "gim-hakyong-1961",
+      "role": "representative"
+    },
+    {
+      "name": "김종석",
+      "party_name": "미래통합당",
+      "person_id": "gim-jongseok-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김성원",
+      "party_name": "미래통합당",
+      "person_id": "gim-seongwon-1973",
+      "role": "member"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "박성중",
+      "party_name": "미래통합당",
+      "person_id": "bak-seongjung-1958",
+      "role": "member"
+    },
+    {
+      "name": "송석준",
+      "party_name": "미래통합당",
+      "person_id": "song-seokjun-1964",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "미래통합당",
+      "person_id": "an-sangsu-1946-2",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "미래통합당",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "이현재",
+      "party_name": "미래통합당",
+      "person_id": "i-hyeonjae-1949",
+      "role": "member"
+    },
+    {
+      "name": "전희경",
+      "party_name": "미래통합당",
+      "person_id": "jeon-huigyeong-1975",
+      "role": "member"
+    },
+    {
+      "name": "정병국",
+      "party_name": "미래통합당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "미래통합당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 미래통합당 11, 더불어민주당 2"
+}

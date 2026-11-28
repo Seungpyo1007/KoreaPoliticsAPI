@@ -1,0 +1,28 @@
+{
+  "person_id": "in-yohan-1959",
+  "memberships": [
+    {
+      "assembly": 22,
+      "committee": "보건복지위원회",
+      "from": "2024-06-10",
+      "to": "2024-06-26"
+    },
+    {
+      "assembly": 22,
+      "committee": "외교통일위원회",
+      "from": "2024-06-26",
+      "to": "2025-12-15"
+    },
+    {
+      "assembly": 22,
+      "committee": "문화체육관광위원회",
+      "from": "2025-12-15",
+      "to": "2026-01-09"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "19-034",
+  "assembly": 19,
+  "name": "국회한류연구회",
+  "field": "문화·관광",
+  "purpose": "한류문화 발전과 활성화를 위한 국회의원들의 제도적 연구 및 정책과제 발굴을 위한 연구를 목적으로 함.",
+  "members": [
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "representative"
+    },
+    {
+      "name": "정병국",
+      "party_name": "새누리당",
+      "person_id": "jeong-byeongguk-1958",
+      "role": "representative"
+    },
+    {
+      "name": "박창식",
+      "party_name": "새누리당",
+      "person_id": "bak-changsik-1959",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "전순옥",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-sunok-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "최민희",
+      "party_name": "더불어민주당",
+      "person_id": "choe-minhui-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "길정우",
+      "party_name": "새누리당",
+      "person_id": "gil-jeongu-1955",
+      "role": "member"
+    },
+    {
+      "name": "김영우",
+      "party_name": "새누리당",
+      "person_id": "gim-yeongu-1967",
+      "role": "member"
+    },
+    {
+      "name": "김우남",
+      "party_name": "더불어민주당",
+      "person_id": "gim-unam-1955",
+      "role": "member"
+    },
+    {
+      "name": "김한길",
+      "party_name": "국민의당",
+      "person_id": "gim-hangil-1953",
+      "role": "member"
+    },
+    {
+      "name": "박남춘",
+      "party_name": "더불어민주당",
+      "person_id": "bak-namchun-1958",
+      "role": "member"
+    },
+    {
+      "name": "박범계",
+      "party_name": "더불어민주당",
+      "person_id": "bak-beomgye-1963",
+      "role": "member"
+    },
+    {
+      "name": "유일호",
+      "party_name": "새누리당",
+      "person_id": "yu-ilho-1955",
+      "role": "member"
+    },
+    {
+      "name": "이상직",
+      "party_name": "더불어민주당",
+      "person_id": "i-sangjik-1963",
+      "role": "member"
+    },
+    {
+      "name": "이운룡",
+      "party_name": "새누리당",
+      "person_id": "i-unryong-1961",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 더불어민주당 7, 새누리당 6, 국민의당 1"
+}

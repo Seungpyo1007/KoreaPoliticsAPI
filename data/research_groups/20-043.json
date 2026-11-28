@@ -1,0 +1,75 @@
+{
+  "id": "20-043",
+  "assembly": 20,
+  "name": "민생경제와사회적합의포럼",
+  "field": "복지·노동·인권",
+  "purpose": "한국경제의 새로운 도약을 위해 민생 경제문제의 해결이 시급한 시점에 와있음. 이에 우리사회에 산적해 있는 민생경제문제와 그 해결방안은 무엇인지를 명확히 하고 이에 대한 법제도 개선방안을 마련하고, 장기적으로는 미래 지향적인 대안성장전략을 마련하는 것이 제20대국회에 부여된 중요한 의무임. 이에 민생경제문제 해결을 위한 입법과 대안성장전략을 함께 고민하면서 사회적 주체들이 자율적으로 다양한 민생, 경제문제들에 대해 협의하고 합의하는 틀을 모색하고자 함.",
+  "members": [
+    {
+      "name": "민병두",
+      "party_name": "더불어민주당",
+      "person_id": "min-byeongdu-1958",
+      "role": "representative"
+    },
+    {
+      "name": "이용득",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongdeuk-1953",
+      "role": "representative"
+    },
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "채이배",
+      "party_name": "바른미래당",
+      "person_id": "chae-ibae-1975",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김관영",
+      "party_name": "무소속",
+      "person_id": "gim-gwanyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "김영주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongju-1955",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "조응천",
+      "party_name": "더불어민주당",
+      "person_id": "jo-eungcheon-1962",
+      "role": "member"
+    },
+    {
+      "name": "최재성",
+      "party_name": "더불어민주당",
+      "person_id": "choe-jaeseong-1965",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 무소속 1, 바른미래당 1"
+}

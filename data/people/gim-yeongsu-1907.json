@@ -2,6 +2,8 @@
   "id": "gim-yeongsu-1907",
   "name": "김영수",
   "birth_year": 1907,
+  "name_hanja": "金永修",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "G0F73951"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

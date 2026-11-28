@@ -2,6 +2,13 @@
   "id": "gim-doeup-1964",
   "name": "김도읍",
   "birth_year": 1964,
+  "name_hanja": "金度邑",
+  "name_en": "KIM DOEUP",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/ldek3525",
+    "blog": "https://blog.naver.com/ldek3525"
+  },
   "external_ids": {
     "assembly_mona_cd": "LH97552Q",
     "nec_huboids": [
@@ -95,7 +102,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

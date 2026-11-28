@@ -1,0 +1,184 @@
+{
+  "person_id": "i-jeongmu-1941",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1988-06-20",
+      "to": "1989-12-12"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-08-23"
+    },
+    {
+      "assembly": 13,
+      "committee": "양대부정선거조사특별위원회",
+      "from": "1988-12-15",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1989-09-08",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "건설위원회",
+      "from": "1989-12-12",
+      "to": "1989-12-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1989-12-14",
+      "to": "1989-12-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1989-12-18",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1989-12-19",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-06-19",
+      "to": "1990-08-21"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1990-07-12",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-08-21",
+      "to": "1990-08-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-08-30",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1990-11-17",
+      "to": "1990-11-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-11-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-06"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화체육공보위원회",
+      "from": "1996-07-08",
+      "to": "1996-07-31"
+    },
+    {
+      "assembly": 15,
+      "committee": "정보위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-06"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1996-07-31",
+      "to": "1996-12-23"
+    },
+    {
+      "assembly": 15,
+      "committee": "통상산업위원회",
+      "from": "1996-12-23",
+      "to": "1997-01-09"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1997-01-09",
+      "to": "1997-03-10"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화체육공보위원회",
+      "from": "1997-03-10",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "건설교통위원회",
+      "from": "1998-05-08",
+      "to": "1998-05-08"
+    },
+    {
+      "assembly": 15,
+      "committee": "재정경제위원회",
+      "from": "1998-05-08",
+      "to": "1998-05-11"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1998-05-11",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-08-17",
+      "to": "1998-12-08"
+    },
+    {
+      "assembly": 15,
+      "committee": "정무위원회",
+      "from": "1998-12-08",
+      "to": "1998-12-18"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-12-18",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

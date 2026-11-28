@@ -1,0 +1,75 @@
+{
+  "id": "17-059",
+  "assembly": 17,
+  "name": "탈핵과대안적전력정책연구모임",
+  "field": "과학기술",
+  "purpose": "핵 발전 확대정책의 전환을 위해 재생가능 에너지개발과 에너지 효율화사업, 에너지절약 등 수요관리에 대한 연구를 하여 대안적인 전력정책으로의 전환을 도모하기 위함.",
+  "members": [
+    {
+      "name": "천영세",
+      "party_name": "민주노동당",
+      "person_id": "cheon-yeongse-1943",
+      "role": "representative"
+    },
+    {
+      "name": "강기갑",
+      "party_name": "민주노동당",
+      "person_id": "gang-gigap-1953",
+      "role": "member"
+    },
+    {
+      "name": "강기정",
+      "party_name": "통합민주당",
+      "person_id": "gang-gijeong-1964",
+      "role": "member"
+    },
+    {
+      "name": "권영길",
+      "party_name": "민주노동당",
+      "person_id": "gwon-yeonggil-1941",
+      "role": "member"
+    },
+    {
+      "name": "김재윤",
+      "party_name": "통합민주당",
+      "person_id": "gim-jaeyun-1965",
+      "role": "member"
+    },
+    {
+      "name": "이영순",
+      "party_name": "민주노동당",
+      "person_id": "i-yeongsun-1962",
+      "role": "member"
+    },
+    {
+      "name": "지병문",
+      "party_name": "통합민주당",
+      "person_id": "ji-byeongmun-1953",
+      "role": "member"
+    },
+    {
+      "name": "최순영",
+      "party_name": "민주노동당",
+      "person_id": "choe-sunyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "현애자",
+      "party_name": "민주노동당",
+      "person_id": "hyeon-aeja-1962",
+      "role": "member"
+    },
+    {
+      "name": "홍미영",
+      "party_name": "통합민주당",
+      "person_id": "hong-miyeong-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 민주노동당 6, 통합민주당 4"
+}

@@ -1,0 +1,56 @@
+{
+  "person_id": "gim-juyeong-1961",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "부산세계박람회 유치지원 대통령 특사",
+      "schedule": "2022.11.2.~11.9.",
+      "from": "2022-11-02",
+      "to": "2022-11-09",
+      "destination": "크로아티아, 슬로베니아",
+      "funded_by": "부산세계박람회 유치지원단",
+      "report": true,
+      "with": [
+        "박병석",
+        "박재호",
+        "김형동"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.22. ~ 7.25.",
+      "from": "2025-07-22",
+      "to": "2025-07-25",
+      "destination": "캐나다",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "김병주",
+        "맹성규"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "관동대지진 조선인·중국인 학살 100주년 희생자 추모대회 참석",
+      "schedule": "2026. 8. 31. ~ 9. 1.",
+      "from": "2026-08-31",
+      "to": "2026-09-01",
+      "destination": "일본",
+      "funded_by": "자부담",
+      "report": false,
+      "with": [
+        "윤건영",
+        "윤후덕",
+        "이용선",
+        "이학영",
+        "정혜경"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,142 @@
+{
+  "person_id": "gim-hangil-1953",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "여성특별위원회",
+      "from": "1996-07-10",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1997-09-05",
+      "to": "1997-09-24"
+    },
+    {
+      "assembly": 15,
+      "committee": "여성특별위원회",
+      "from": "1998-08-17",
+      "to": "1999-03-03"
+    },
+    {
+      "assembly": 15,
+      "committee": "재정경제위원회",
+      "from": "1998-08-17",
+      "to": "1998-11-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1998-11-14",
+      "to": "1999-03-03"
+    },
+    {
+      "assembly": 16,
+      "committee": "국방위원회",
+      "from": "2000-06-16",
+      "to": "2000-10-09"
+    },
+    {
+      "assembly": 16,
+      "committee": "정보위원회",
+      "from": "2000-06-16",
+      "to": "2000-10-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "이라크내테러집단에의한한국인피살사건관련진상조사특별위원회",
+      "from": "2004-06-30",
+      "to": "2004-07-12"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "신행정수도의건설을위한특별조치법위헌결정후속대책및지역균형발전특별위원회",
+      "from": "2004-12-21",
+      "to": "2005-05-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-01-31",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정보위원회",
+      "from": "2006-01-31",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-03"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-18"
+    },
+    {
+      "assembly": 17,
+      "committee": "정보위원회",
+      "from": "2006-06-20",
+      "to": "2007-01-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2007-04-18",
+      "to": "2007-09-18"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2007-09-18",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2013-03-22",
+      "to": "2013-10-02"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통일위원회",
+      "from": "2013-10-02",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통일위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

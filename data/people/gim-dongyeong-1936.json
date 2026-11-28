@@ -2,6 +2,9 @@
   "id": "gim-dongyeong-1936",
   "name": "김동영",
   "birth_year": 1936,
+  "name_hanja": "金東英",
+  "name_en": "Kim, Dong-yong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "AMY93771"
   },
@@ -106,7 +109,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

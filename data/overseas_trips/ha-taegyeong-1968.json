@@ -1,0 +1,23 @@
+{
+  "person_id": "ha-taegyeong-1968",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "2023 한-중 고위지도자 포럼",
+      "schedule": "2023.8.21.~8.23.",
+      "from": "2023-08-21",
+      "to": "2023-08-23",
+      "destination": "중국",
+      "funded_by": "21세기한중교류협회\n\n중국인민외교학회",
+      "report": true,
+      "with": [
+        "이용호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

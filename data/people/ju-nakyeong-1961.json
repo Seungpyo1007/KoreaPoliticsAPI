@@ -4,6 +4,8 @@
   "birth_year": 1961,
   "external_ids": {
     "nec_huboids": [
+      "100122673",
+      "100146243",
       "100158547"
     ]
   },
@@ -18,6 +20,30 @@
     },
     {
       "text": "(전) 경상북도 행정부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)경주시장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)경상북도 행정부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)외교부 뉴욕부총영사",
       "from": null,
       "to": null,
       "source_urls": [

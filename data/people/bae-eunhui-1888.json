@@ -2,6 +2,8 @@
   "id": "bae-eunhui-1888",
   "name": "배은희",
   "birth_year": 1888,
+  "name_hanja": "裵恩希",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UCU58776"
   },
@@ -50,7 +52,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

@@ -1,0 +1,69 @@
+{
+  "id": "19-003",
+  "assembly": 19,
+  "name": "교육에서희망을찾는국회의원모임",
+  "field": "교육·과학기술",
+  "purpose": "국회차원에서 한국의 교육개혁에 관한 연구를 통해 법제도적 개혁정책을 수립하고 관련 입법을 추진하며 이를 통해 교육발전에 기여하고자 함.",
+  "members": [
+    {
+      "name": "유기홍",
+      "party_name": "더불어민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "representative"
+    },
+    {
+      "name": "부좌현",
+      "party_name": "국민의당",
+      "person_id": "bu-jwahyeon-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김용익",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongik-1952",
+      "role": "member"
+    },
+    {
+      "name": "류지영",
+      "party_name": "새누리당",
+      "person_id": "ryu-jiyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "문재인",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jaein-1953",
+      "role": "member"
+    },
+    {
+      "name": "박혜자",
+      "party_name": "더불어민주당",
+      "person_id": "bak-hyeja-1956",
+      "role": "member"
+    },
+    {
+      "name": "우원식",
+      "party_name": "더불어민주당",
+      "person_id": "u-wonsik-1957",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "더불어민주당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "무소속",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 9명 : 더불어민주당 6, 국민의당 1, 무소속 1, 새누리당 1"
+}

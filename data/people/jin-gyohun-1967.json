@@ -4,6 +4,7 @@
   "birth_year": 1967,
   "external_ids": {
     "nec_huboids": [
+      "100150999",
       "100162985"
     ]
   },
@@ -23,11 +24,27 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(현) 더불어민주당 민생경제·국민안전특별위원회 위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "연세대학교 행정대학원 경찰.사법행정전공(행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "경기대학교 정치전문대학원 정치법학과 박사과정 재학중",
       "from": null,
       "to": null,
       "source_urls": [

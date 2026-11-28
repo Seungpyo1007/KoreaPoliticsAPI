@@ -1,0 +1,52 @@
+{
+  "person_id": "jin-seongho-1962",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-04-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "미래전략 및 과학기술특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "세계박람회지원특별위원회",
+      "from": "2010-02-17",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "대법관(이상훈)임명동의에 관한 인사청문특별위원회",
+      "from": "2011-02-08",
+      "to": "2011-02-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-11-16",
+      "to": "2011-11-17"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

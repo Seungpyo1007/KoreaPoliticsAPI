@@ -1,0 +1,57 @@
+{
+  "person_id": "gim-jeongho-1960",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "대만 신생에너지, 반도체 등 주요 경제분야 시찰 및 정책협의, 한-대만 이해 증진과 협력 방안 모색",
+      "schedule": "2023.4.18.~4.22.",
+      "from": "2023-04-18",
+      "to": "2023-04-22",
+      "destination": "대만",
+      "funded_by": "대만 정부",
+      "report": false,
+      "with": [
+        "김성환",
+        "양향자"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "덴마크·영국 해상풍력 관련 고위급 관계자 면담 및 산업 인프라 시찰",
+      "schedule": "2025. 8. 6.~ 8.13.",
+      "from": "2025-08-06",
+      "to": "2025-08-13",
+      "destination": "영국, 덴마크",
+      "funded_by": "주한덴마크대사관, 오션에너지패스웨이",
+      "report": false,
+      "with": [
+        "김원이",
+        "박지혜",
+        "박상웅",
+        "서일준"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "해상풍력 산업의 친환경산업단지 시찰",
+      "schedule": "2026.1.14.~1.16.(의원별 상이)",
+      "from": "2026-01-14",
+      "to": "2026-01-16",
+      "destination": "중국",
+      "funded_by": "기후위기탈탄소경제포럼, 자비",
+      "report": false,
+      "with": [
+        "김남희",
+        "박지혜",
+        "이용선",
+        "임미애",
+        "서왕진"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

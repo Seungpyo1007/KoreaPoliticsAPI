@@ -1,0 +1,82 @@
+{
+  "person_id": "i-tanhui-1978",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "환경노동위원회",
+      "from": "2020-06-15",
+      "to": "2020-06-22"
+    },
+    {
+      "assembly": 21,
+      "committee": "교육위원회",
+      "from": "2020-06-22",
+      "to": "2021-09-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2021-09-06",
+      "to": "2021-09-13"
+    },
+    {
+      "assembly": 21,
+      "committee": "교육위원회",
+      "from": "2021-09-13",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "정치개혁 특별위원회",
+      "from": "2021-12-01",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-07"
+    },
+    {
+      "assembly": 21,
+      "committee": "여성가족위원회",
+      "from": "2022-07-22",
+      "to": "2022-07-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "정치개혁특별위원회",
+      "from": "2022-08-02",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(오석준) 임명동의에 관한 인사청문특별위원회",
+      "from": "2022-08-17",
+      "to": "2022-11-24"
+    },
+    {
+      "assembly": 21,
+      "committee": "헌법재판소장(이종석)임명동의에관한인사청문특별위원회",
+      "from": "2023-10-25",
+      "to": "2023-11-30"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(신숙희·엄상필)임명동의에관한인사청문특별위원회",
+      "from": "2024-02-19",
+      "to": "2024-02-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "행정안전위원회",
+      "from": "2024-05-07",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,34 @@
+{
+  "person_id": "jeong-huichae-1927",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "문교공보위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1981-04-14",
+      "to": "1981-09-22"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1981-09-22",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

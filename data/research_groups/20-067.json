@@ -1,0 +1,75 @@
+{
+  "id": "20-067",
+  "assembly": 20,
+  "name": "한중차세대리더포럼",
+  "field": "통일·외교·안보",
+  "purpose": "1) 한중간 차세대 청년지도자, 정치인, 경제인, 유학생 간의 정기적 세미나와 현장방문을 통해서 한중 양국간의 교류 및 협력에 선도적 역할을 한다.\n2) FTA 체결 이후 긴밀해진 한중간의 정치, 경제, 사회, 문화 및 한중간의 각종 현안문제에 대한 문제점들을 논의하고 이를 법제화하여 한중간의 미래 발전을 위해서 노력한다.\n3) 한중 차세대 청년 리더들이 함께 한반도 통일 문제를 토론하며 다가올 한반도 통일시대 대비 및 한중 양국간의 미래발전 전략을 수립한다.",
+  "members": [
+    {
+      "name": "하태경",
+      "party_name": "미래통합당",
+      "person_id": "ha-taegyeong-1968",
+      "role": "representative"
+    },
+    {
+      "name": "이언주",
+      "party_name": "미래통합당",
+      "person_id": "i-eonju-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김용태",
+      "party_name": "미래통합당",
+      "person_id": "gim-yongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "김현아",
+      "party_name": "미래통합당",
+      "person_id": "gim-hyeona-1969",
+      "role": "member"
+    },
+    {
+      "name": "박홍근",
+      "party_name": "더불어민주당",
+      "person_id": "bak-honggeun-1969",
+      "role": "member"
+    },
+    {
+      "name": "신보라",
+      "party_name": "미래통합당",
+      "person_id": "sin-bora-1983",
+      "role": "member"
+    },
+    {
+      "name": "오신환",
+      "party_name": "미래통합당",
+      "person_id": "o-sinhwan-1971",
+      "role": "member"
+    },
+    {
+      "name": "윤영석",
+      "party_name": "미래통합당",
+      "person_id": "yun-yeongseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "정양석",
+      "party_name": "미래통합당",
+      "person_id": "jeong-yangseok-1958",
+      "role": "member"
+    },
+    {
+      "name": "최인호",
+      "party_name": "더불어민주당",
+      "person_id": "choe-inho-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 미래통합당 8, 더불어민주당 2"
+}

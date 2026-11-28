@@ -2,6 +2,9 @@
   "id": "bak-gichun-1956",
   "name": "박기춘",
   "birth_year": 1956,
+  "name_hanja": "朴起春",
+  "name_en": "PARK Ki Choon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "3ZP1685J"
   },
@@ -82,7 +85,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

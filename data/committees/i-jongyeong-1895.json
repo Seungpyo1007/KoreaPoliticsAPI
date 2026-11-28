@@ -1,0 +1,22 @@
+{
+  "person_id": "i-jongyeong-1895",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국회운영위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

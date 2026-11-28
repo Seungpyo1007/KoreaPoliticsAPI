@@ -1,0 +1,37 @@
+{
+  "person_id": "gang-minguk-1971",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "정당외교 활동",
+      "schedule": "2023.7.10~7.16",
+      "from": "2023-07-10",
+      "to": "2023-07-16",
+      "destination": "미국",
+      "funded_by": "국민의힘",
+      "report": false,
+      "with": [
+        "구자근",
+        "김기현",
+        "김석기",
+        "유상범",
+        "이철규"
+      ]
+    },
+    {
+      "assembly": 22,
+      "purpose": "미합중국 도널드 트럼프 대통령 취임식 참석 등",
+      "schedule": "2025.1.16.~1.23.",
+      "from": "2025-01-16",
+      "to": "2025-01-23",
+      "destination": "미국",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

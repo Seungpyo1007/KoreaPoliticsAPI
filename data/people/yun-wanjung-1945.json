@@ -1,0 +1,43 @@
+{
+  "id": "yun-wanjung-1945",
+  "name": "윤완중",
+  "birth_year": 1945,
+  "external_ids": {
+    "nec_huboids": [
+      "10042727"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)파평윤씨전국대종회부회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)공주고등학교야구부후원회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "건국대학교경제학과4년졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

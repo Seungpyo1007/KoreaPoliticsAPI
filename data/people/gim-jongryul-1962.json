@@ -2,6 +2,9 @@
   "id": "gim-jongryul-1962",
   "name": "김종률",
   "birth_year": 1962,
+  "name_hanja": "金鍾律",
+  "name_en": "Kim Jong Yull",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "AFM9947E"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

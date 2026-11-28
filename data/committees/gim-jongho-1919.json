@@ -1,0 +1,82 @@
+{
+  "person_id": "gim-jongho-1919",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1963-12-24",
+      "to": "1965-03-13"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-03-13",
+      "to": "1965-05-08"
+    },
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1965-05-08",
+      "to": "1965-10-01"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-09-13",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "문교공보위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1967-10-05",
+      "to": "1969-08-20"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1967-10-18",
+      "to": "1967-12-28"
+    },
+    {
+      "assembly": 7,
+      "committee": "국회운영위원회",
+      "from": "1968-09-09",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교행정실태파악을위한특별국정감사특별위원회",
+      "from": "1969-01-14",
+      "to": "1969-02-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1969-08-20",
+      "to": "1969-08-27"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-08-27",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-028",
+  "assembly": 21,
+  "name": "국회 해양수산포럼",
+  "field": "경제·산업",
+  "purpose": "국가의 식량안보와 해양력 강화는 자국의 경제성장 및 영향력 확대에 필수적인 요소이나, 우리나라는 내륙산업 중심의 정책으로 뒷전이 된 상황임.이에 국내 해양수산업의 경쟁력 확대를 위해 필요한 정책발굴 및 연구를 통하여 우리나라가 다시 해양수산 강국으로 재도약하는 데 이바지",
+  "members": [
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "representative"
+    },
+    {
+      "name": "윤재갑",
+      "party_name": "더불어민주당",
+      "person_id": "yun-jaegap-1955",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권영세",
+      "party_name": "국민의힘",
+      "person_id": "gwon-yeongse-1959",
+      "role": "member"
+    },
+    {
+      "name": "김민석",
+      "party_name": "더불어민주당",
+      "person_id": "gim-minseok-1964",
+      "role": "member"
+    },
+    {
+      "name": "박정",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jeong-1962",
+      "role": "member"
+    },
+    {
+      "name": "서영교",
+      "party_name": "더불어민주당",
+      "person_id": "seo-yeonggyo-1964",
+      "role": "member"
+    },
+    {
+      "name": "엄태영",
+      "party_name": "국민의힘",
+      "person_id": "eom-taeyeong-1958",
+      "role": "member"
+    },
+    {
+      "name": "윤주경",
+      "party_name": "국민의힘",
+      "person_id": "yun-jugyeong-1959",
+      "role": "member"
+    },
+    {
+      "name": "이원택",
+      "party_name": "더불어민주당",
+      "person_id": "i-wontaek-1970",
+      "role": "member"
+    },
+    {
+      "name": "허종식",
+      "party_name": "더불어민주당",
+      "person_id": "heo-jongsik-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 국민의힘 3"
+}

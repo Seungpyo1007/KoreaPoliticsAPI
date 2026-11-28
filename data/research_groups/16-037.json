@@ -1,0 +1,147 @@
+{
+  "id": "16-037",
+  "assembly": 16,
+  "name": "국회한민족통일연구회",
+  "field": "통일/외교/안보",
+  "purpose": "한민족의 바람직한 통일정책 방향과 정부의 통일정책의 문제점을 점검하고 나아가 통일을 대비한 체계적이고 철저한 대비책 연구와 그 대안 제시.",
+  "members": [
+    {
+      "name": "임인배",
+      "party_name": "한나라당",
+      "person_id": "im-inbae-1954",
+      "role": "representative"
+    },
+    {
+      "name": "박상희",
+      "party_name": "새천년민주당",
+      "person_id": "bak-sanghui-1951",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강재섭",
+      "party_name": "한나라당",
+      "person_id": "gang-jaeseop-1948",
+      "role": "member"
+    },
+    {
+      "name": "강창희",
+      "party_name": "한나라당",
+      "person_id": "gang-changhui-1946",
+      "role": "member"
+    },
+    {
+      "name": "권태망",
+      "party_name": "무소속",
+      "person_id": "gwon-taemang-1953",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "한나라당",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "한나라당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "박창달",
+      "party_name": "한나라당",
+      "person_id": "bak-changdal-1946",
+      "role": "member"
+    },
+    {
+      "name": "박혁규",
+      "party_name": "한나라당",
+      "person_id": "bak-hyeokgyu-1954",
+      "role": "member"
+    },
+    {
+      "name": "서청원",
+      "party_name": "한나라당",
+      "person_id": "seo-cheongwon-1943",
+      "role": "member"
+    },
+    {
+      "name": "손희정",
+      "party_name": "한나라당",
+      "person_id": "son-huijeong-1938",
+      "role": "member"
+    },
+    {
+      "name": "심규철",
+      "party_name": "한나라당",
+      "person_id": "sim-gyucheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "한나라당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "엄호성",
+      "party_name": "한나라당",
+      "person_id": "eom-hoseong-1955",
+      "role": "member"
+    },
+    {
+      "name": "원희룡",
+      "party_name": "한나라당",
+      "person_id": "won-huiryong-1964",
+      "role": "member"
+    },
+    {
+      "name": "윤경식",
+      "party_name": "한나라당",
+      "person_id": "yun-gyeongsik-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤두환",
+      "party_name": "한나라당",
+      "person_id": "yun-duhwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "한나라당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이원형",
+      "party_name": "한나라당",
+      "person_id": "i-wonhyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이인기",
+      "party_name": "한나라당",
+      "person_id": "i-ingi-1953",
+      "role": "member"
+    },
+    {
+      "name": "이재선",
+      "party_name": "한나라당",
+      "person_id": "i-jaeseon-1956",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "한나라당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 22명 : 한나라당 20, 무소속 1, 새천년민주당 1"
+}

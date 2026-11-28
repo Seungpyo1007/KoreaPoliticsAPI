@@ -1,0 +1,131 @@
+{
+  "person_id": "gim-gijae-1946",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1996-07-08",
+      "to": "1997-10-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화체육공보위원회",
+      "from": "1996-07-08",
+      "to": "1996-09-11"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1996-09-10",
+      "to": "1996-12-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-09-11",
+      "to": "1996-11-19"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외무위원회",
+      "from": "1996-11-19",
+      "to": "1996-11-21"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-11-21",
+      "to": "1997-07-22"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1997-07-22",
+      "to": "1997-07-23"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1997-07-23",
+      "to": "1997-09-22"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1997-09-22",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "환경노동위원회",
+      "from": "1997-09-22",
+      "to": "1998-03-24"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-03-18",
+      "to": "1998-04-06"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1998-03-18",
+      "to": "1998-03-24"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1998-03-24",
+      "to": "1998-04-03"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2000-06-16",
+      "to": "2000-07-24"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2000-07-24",
+      "to": "2000-07-24"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정경제위원회",
+      "from": "2000-07-24",
+      "to": "2001-04-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2001-04-12",
+      "to": "2001-07-11"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2001-07-11",
+      "to": "2001-07-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2001-07-12",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국방위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료에서 시작일이 끝난 날보다 늦은 행은 뺌"
+}

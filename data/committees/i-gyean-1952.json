@@ -1,0 +1,82 @@
+{
+  "person_id": "i-gyean-1952",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-07-05",
+      "to": "2005-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2004-07-05",
+      "to": "2004-07-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2004-07-29",
+      "to": "2004-08-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2004-08-04",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "규제개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2005-03-30",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "투명사회협약실천특별위원회",
+      "from": "2005-06-08",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2005-07-28",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국민연금제도개선특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2007-04-16",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

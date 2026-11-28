@@ -2,6 +2,9 @@
   "id": "gim-sanggu-1936",
   "name": "김상구",
   "birth_year": 1936,
+  "name_hanja": "金相球",
+  "name_en": "Kim, Sang-koo",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "SE03014B"
   },
@@ -58,7 +61,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

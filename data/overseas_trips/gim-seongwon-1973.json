@@ -1,0 +1,23 @@
+{
+  "person_id": "gim-seongwon-1973",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "컨퍼런스 및 나가사키 위령식 참석",
+      "schedule": "2022.8.8.~8.10.",
+      "from": "2022-08-08",
+      "to": "2022-08-10",
+      "destination": "일본",
+      "funded_by": "COALITION3+3",
+      "report": false,
+      "with": [
+        "정희용"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

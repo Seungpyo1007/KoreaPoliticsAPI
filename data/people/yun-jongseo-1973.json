@@ -1,0 +1,43 @@
+{
+  "id": "yun-jongseo-1973",
+  "name": "윤종서",
+  "birth_year": 1973,
+  "external_ids": {
+    "nec_huboids": [
+      "100123915"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)지방분권 개헌 부산시민회 국민위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)민주평화통일 자문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "동아대학교 경영대학원 재학",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

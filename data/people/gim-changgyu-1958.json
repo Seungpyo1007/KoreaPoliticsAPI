@@ -1,0 +1,43 @@
+{
+  "id": "gim-changgyu-1958",
+  "name": "김창규",
+  "birth_year": 1958,
+  "external_ids": {
+    "nec_huboids": [
+      "100139038"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전) 주아제르바이잔 대사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 주키르기스스탄 대사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 대학원 석사과정 법학과 수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

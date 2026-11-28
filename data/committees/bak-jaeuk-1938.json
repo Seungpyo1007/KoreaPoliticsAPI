@@ -1,0 +1,101 @@
+{
+  "person_id": "bak-jaeuk-1938",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "1981-04-13",
+      "to": null
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1981-04-14",
+      "to": "1982-05-06"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "제24회서울올림픽대회지원특별위원회",
+      "from": "1981-12-17",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "외무위원회",
+      "from": "1983-05-10",
+      "to": "1983-05-19"
+    },
+    {
+      "assembly": 11,
+      "committee": "건설위원회",
+      "from": "1983-05-19",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1984-10-02",
+      "to": "1984-12-01"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-06-16",
+      "to": "2000-06-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2000-06-19",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "재해대책특별위원회",
+      "from": "2001-02-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "일본역사교과서왜곡시정을위한특별위원회",
+      "from": "2001-05-22",
+      "to": "2001-08-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-07-11",
+      "to": "2003-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "남북관계발전지원특별위원회",
+      "from": "2002-11-14",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료에서 시작일이 끝난 날보다 늦은 행은 뺌"
+}

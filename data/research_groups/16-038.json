@@ -1,0 +1,87 @@
+{
+  "id": "16-038",
+  "assembly": 16,
+  "name": "국회한일미래포럼",
+  "field": "정치/행정",
+  "purpose": "한일 양국의 정치,사회,경제,문화에 대한 비교연구를 통해 21세기의 미래상을 제시하고, 국가발전을 위한 정책개발 및 제도를 만들어 나가는 것을 목적으로 함.",
+  "members": [
+    {
+      "name": "강성구",
+      "party_name": "한나라당",
+      "person_id": "gang-seonggu-1940",
+      "role": "representative"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "열린우리당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강창성",
+      "party_name": "한나라당",
+      "person_id": "gang-changseong-1927",
+      "role": "member"
+    },
+    {
+      "name": "김덕규",
+      "party_name": "열린우리당",
+      "person_id": "gim-deokgyu-1941",
+      "role": "member"
+    },
+    {
+      "name": "김운용",
+      "party_name": "새천년민주당",
+      "person_id": "gim-unyong-1931",
+      "role": "member"
+    },
+    {
+      "name": "박병윤",
+      "party_name": "새천년민주당",
+      "person_id": "bak-byeongyun-1941",
+      "role": "member"
+    },
+    {
+      "name": "이낙연",
+      "party_name": "새천년민주당",
+      "person_id": "i-nakyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "이한동",
+      "party_name": "무소속",
+      "person_id": "i-handong-1934",
+      "role": "member"
+    },
+    {
+      "name": "이해찬",
+      "party_name": "열린우리당",
+      "person_id": "i-haechan-1952",
+      "role": "member"
+    },
+    {
+      "name": "정대철",
+      "party_name": "열린우리당",
+      "person_id": "jeong-daecheol-1944",
+      "role": "member"
+    },
+    {
+      "name": "최재승",
+      "party_name": "새천년민주당",
+      "person_id": "choe-jaeseung-1946",
+      "role": "member"
+    },
+    {
+      "name": "하순봉",
+      "party_name": "한나라당",
+      "person_id": "ha-sunbong-1941",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새천년민주당 4, 열린우리당 4, 한나라당 3, 무소속 1"
+}

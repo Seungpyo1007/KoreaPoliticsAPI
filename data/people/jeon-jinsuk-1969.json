@@ -2,6 +2,11 @@
   "id": "jeon-jinsuk-1969",
   "name": "전진숙",
   "birth_year": 1969,
+  "links": {
+    "facebook": "https://web.facebook.com/jeonjinsook",
+    "youtube": "https://www.youtube.com/@전진숙TV",
+    "blog": "https://blog.naver.com/gwangjusook"
+  },
   "external_ids": {
     "assembly_mona_cd": "QUR40502",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

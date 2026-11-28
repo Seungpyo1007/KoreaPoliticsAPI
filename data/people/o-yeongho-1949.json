@@ -1,0 +1,43 @@
+{
+  "id": "o-yeongho-1949",
+  "name": "오영호",
+  "birth_year": 1949,
+  "external_ids": {
+    "nec_huboids": [
+      "100109763"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)의령농지개량조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)의령축산업협동조합장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "창녕옥야중학교 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51110",
+  "candidate": {
+    "name": "육동한",
+    "party_id": "deobureo-minjudang",
+    "person_id": "yuk-donghan-1959",
+    "nec_huboid": "100161433"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51110-01",
+      "title": "산업과 민생이 완성되는 첨단경제산업 도시",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51110-02",
+      "title": "과학기술 중심의 최고의 교육도시 완성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51110-03",
+      "title": "교통과 공간 혁신을 통한 직주락 도시 완성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51110-04",
+      "title": "시민이 행복한 고품격 돌봄공동체 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51110-05",
+      "title": "문화, 관광, 체육 인프라 구축을 통한 글로벌 도시 완성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5201/001_100161433_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 춘천시 당선인 육동한 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gim-yongil-1937",
+  "name": "김용일",
+  "birth_year": 1937,
+  "external_ids": {
+    "nec_huboids": [
+      "10042470"
+    ]
+  },
+  "career": [
+    {
+      "text": "서울특별시의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한나라당영등포구갑지구당 상임고문",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한양대학교 토목공학과 2년 중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

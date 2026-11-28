@@ -1,0 +1,52 @@
+{
+  "person_id": "i-haesik-1963",
+  "posts": [
+    {
+      "assembly": 22,
+      "organization": "(사)기본사회",
+      "position": "이사",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-09-20"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)조소앙선생기념사업회",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-12-03"
+    },
+    {
+      "assembly": 22,
+      "organization": "대한민국자율방범중앙회",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2024-12-27"
+    },
+    {
+      "assembly": 22,
+      "organization": "국정기획위원회",
+      "position": "위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-07-24"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)세계한인총연합회",
+      "position": "자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2025-12-12"
+    },
+    {
+      "assembly": 22,
+      "organization": "(사)국민경제과학만화운동본부 발간위원회",
+      "position": "기획자문위원",
+      "decision": "국회법 제29조제1항 각 호의 직에 해당",
+      "published_on": "2026-03-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OHAC6C000892WC13765"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

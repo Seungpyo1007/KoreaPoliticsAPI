@@ -1,0 +1,81 @@
+{
+  "id": "17-001",
+  "assembly": 17,
+  "name": "21세기동북아연구회",
+  "field": "외교",
+  "purpose": "동북아지역이 갖는 역사·정치·경제·문화적 의미와 중요성 및 역내 국제관계 등을 연구하고 입법활동으로 정책대안을 제시함을 목적으로 함.",
+  "members": [
+    {
+      "name": "윤원호",
+      "party_name": "통합민주당",
+      "person_id": "yun-wonho-1943",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권선택",
+      "party_name": "자유선진당",
+      "person_id": "gwon-seontaek-1955",
+      "role": "member"
+    },
+    {
+      "name": "김명주",
+      "party_name": "무소속",
+      "person_id": "gim-myeongju-1967",
+      "role": "member"
+    },
+    {
+      "name": "김희정",
+      "party_name": "한나라당",
+      "person_id": "gim-huijeong-1971",
+      "role": "member"
+    },
+    {
+      "name": "엄호성",
+      "party_name": "친박연대",
+      "person_id": "eom-hoseong-1955",
+      "role": "member"
+    },
+    {
+      "name": "유기준",
+      "party_name": "무소속",
+      "person_id": "yu-gijun-1959",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "한나라당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "임종인",
+      "party_name": "무소속",
+      "person_id": "im-jongin-1956",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "한나라당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "정종복",
+      "party_name": "한나라당",
+      "person_id": "jeong-jongbok-1950",
+      "role": "member"
+    },
+    {
+      "name": "정화원",
+      "party_name": "한나라당",
+      "person_id": "jeong-hwawon-1948",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 한나라당 5, 무소속 3, 자유선진당 1, 친박연대 1, 통합민주당 1"
+}

@@ -2,6 +2,9 @@
   "id": "o-jese-1949",
   "name": "오제세",
   "birth_year": 1949,
+  "name_hanja": "吳濟世",
+  "name_en": "OH JAESAE",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "SVH30067"
   },
@@ -92,7 +95,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

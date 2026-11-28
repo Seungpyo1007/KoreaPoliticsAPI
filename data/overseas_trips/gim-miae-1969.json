@@ -1,0 +1,23 @@
+{
+  "person_id": "gim-miae-1969",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "아시아-태평양 지역 보건안보 협력 강화",
+      "schedule": "2025.12.15.~12.20.",
+      "from": "2025-12-15",
+      "to": "2025-12-20",
+      "destination": "호주",
+      "funded_by": "국회국제보건의료포럼",
+      "report": false,
+      "with": [
+        "이수진"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-026",
+  "assembly": 21,
+  "name": "국회 지구촌보건복지포럼",
+  "field": "사회·문화",
+  "purpose": "국회 지구촌보건복지포럼은 지구라는 좁은 공간에서 동 시대를 살아가는 지구촌 가족으로서 서로의 아픔을 치유하며 함께 공존하고자 하는 것이며, 우리 아이들에게 기아와 질병이 없는 고통 없는 세상을 물려주고자 지원방안 연구를 통해 아시아와 아프리카의 열악한 환경의 사람들을 직접 찾아가고, 만나서 공존공영의 길을 모색하고자 함",
+  "members": [
+    {
+      "name": "전혜숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-hyesuk-1955",
+      "role": "representative"
+    },
+    {
+      "name": "김병기",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggi-1961",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박병석",
+      "party_name": "더불어민주당",
+      "person_id": "bak-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "더불어민주당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "이만희",
+      "party_name": "국민의힘",
+      "person_id": "i-manhui-1963",
+      "role": "member"
+    },
+    {
+      "name": "전용기",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-yonggi-1991",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "진성준",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seongjun-1967",
+      "role": "member"
+    },
+    {
+      "name": "최인호",
+      "party_name": "더불어민주당",
+      "person_id": "choe-inho-1966",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 국민의힘 1"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "21-055",
+  "assembly": 21,
+  "name": "저출생·인구절벽대응 국회포럼",
+  "field": "사회·문화",
+  "purpose": "본 연구단체는 저출생·인구절벽에 효과적으로 대응하기 위해 지역사회 존립가능성을 제고하는 등 새로운 접근의 인구정책을 모색하고, 삶의 질을 개선하고, 국가적 돌봄 체계를 구축하며, 성평등 확립에 역량을 집중하는 것은 물론 청년층과 고령층의 다양한 수요를 반영한 맞춤형 정책 마련을 목적으로 한다.",
+  "members": [
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "representative"
+    },
+    {
+      "name": "박광온",
+      "party_name": "더불어민주당",
+      "person_id": "bak-gwangon-1957",
+      "role": "representative"
+    },
+    {
+      "name": "양금희",
+      "party_name": "국민의힘",
+      "person_id": "yang-geumhui-1961",
+      "role": "representative"
+    },
+    {
+      "name": "최연숙",
+      "party_name": "국민의힘",
+      "person_id": "choe-yeonsuk-1960",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권인숙",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-insuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "김상희",
+      "party_name": "더불어민주당",
+      "person_id": "gim-sanghui-1954",
+      "role": "member"
+    },
+    {
+      "name": "맹성규",
+      "party_name": "더불어민주당",
+      "person_id": "maeng-seonggyu-1962",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "국민의힘",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "설훈",
+      "party_name": "더불어민주당",
+      "person_id": "seol-hun-1953",
+      "role": "member"
+    },
+    {
+      "name": "윤재갑",
+      "party_name": "더불어민주당",
+      "person_id": "yun-jaegap-1955",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "인재근",
+      "party_name": "더불어민주당",
+      "person_id": "in-jaegeun-1953",
+      "role": "member"
+    },
+    {
+      "name": "홍성국",
+      "party_name": "더불어민주당",
+      "person_id": "hong-seongguk-1963",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 더불어민주당 10, 국민의힘 3"
+}

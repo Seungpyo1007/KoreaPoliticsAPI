@@ -1,0 +1,130 @@
+{
+  "person_id": "gim-hanpyo-1954",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2012-07-09",
+      "to": "2013-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "지식경제위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "국무총리실 산하 민간인 불법사찰 및 증거인멸 사건의 진상규명을 위한 국정조사특별위원회",
+      "from": "2012-07-26",
+      "to": "2013-12-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "남북관계 발전 특별위원회",
+      "from": "2012-08-01",
+      "to": "2012-12-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "산업통상자원위원회",
+      "from": "2013-03-22",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "허베이스피리트호 유류피해대책 특별위원회",
+      "from": "2013-04-08",
+      "to": "2013-11-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2013-06-03",
+      "to": "2013-07-11"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2013-09-10",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "산업통상자원위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국민안전혁신 특별위원회",
+      "from": "2014-11-07",
+      "to": "2015-07-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2015-06-18",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2015-08-10",
+      "to": "2015-08-12"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2016-06-13",
+      "to": "2017-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2017-05-30",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육위원회",
+      "from": "2018-07-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2019-07-08"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-12-24",
+      "to": "2020-05-15"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

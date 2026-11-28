@@ -1,0 +1,10 @@
+{
+  "id": "20",
+  "type": "president",
+  "name": "제20대 대통령",
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history20.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -27,6 +27,10 @@ const STATUS_PATH = "data/_verify/status.json";
 const KINDS: Kind[] = [
   "person",
   "photo",
+  "committee",
+  "outside_post",
+  "overseas_trip",
+  "research_group",
   "party",
   "ruling_periods",
   "office",

@@ -4,6 +4,8 @@
   "birth_year": 1965,
   "external_ids": {
     "nec_huboids": [
+      "100125956",
+      "100146241",
       "100163092"
     ]
   },
@@ -23,11 +25,43 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)대통령직속 국가균형발전위원회 전문위원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)문재인 대통령후보 서울시민캠프 상임대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)8,9대 서울시의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "고려대학교 정책대학원 졸업(행정학 석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "고려대학교 정책대학원 졸업(행정학석사)",
       "from": null,
       "to": null,
       "source_urls": [

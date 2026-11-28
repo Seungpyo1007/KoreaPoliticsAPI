@@ -1,0 +1,75 @@
+{
+  "id": "20-003",
+  "assembly": 20,
+  "name": "경제재도약포럼",
+  "field": "재정·경제",
+  "purpose": "당면한 경제난 및 경제위기의 해소, 안정적이고 지속가능한 높은 성장률의 실현, 평생직장이 보장되는 나라 만들기, 누구나 출세하고 잘 살 기회의 나라 만들기, 우리나라 선진국 진입을 실현시킬 경제정책을 발굴하여 대한민국 경제가 재도약할 수 있도록 이바지함.",
+  "members": [
+    {
+      "name": "유성엽",
+      "party_name": "대안신당",
+      "person_id": "yu-seongyeop-1960",
+      "role": "representative"
+    },
+    {
+      "name": "정운천",
+      "party_name": "미래한국당",
+      "person_id": "jeong-uncheon-1954",
+      "role": "representative"
+    },
+    {
+      "name": "권은희",
+      "party_name": "바른미래당",
+      "person_id": "gwon-eunhui-1974",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김광수",
+      "party_name": "민주평화당",
+      "person_id": "gim-gwangsu-1958",
+      "role": "member"
+    },
+    {
+      "name": "김종회",
+      "party_name": "대안신당",
+      "person_id": "gim-jonghoe-1965",
+      "role": "member"
+    },
+    {
+      "name": "이용주",
+      "party_name": "무소속",
+      "person_id": "i-yongju-1968",
+      "role": "member"
+    },
+    {
+      "name": "정종섭",
+      "party_name": "미래통합당",
+      "person_id": "jeong-jongseop-1957",
+      "role": "member"
+    },
+    {
+      "name": "조경태",
+      "party_name": "미래통합당",
+      "person_id": "jo-gyeongtae-1968",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "민주평화당",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    },
+    {
+      "name": "황주홍",
+      "party_name": "민주평화당",
+      "person_id": "hwang-juhong-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 민주평화당 3, 대안신당 2, 미래통합당 2, 무소속 1, 미래한국당 1, 바른미래당 1"
+}

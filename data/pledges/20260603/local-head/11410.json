@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11410",
+  "candidate": {
+    "name": "박운기",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-ungi-1967",
+    "nec_huboid": "100154445"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11410-01",
+      "title": "서북권 중심도시 서대문",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11410-02",
+      "title": "청년과 더불어 성장하는 서대문",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11410-03",
+      "title": "기후위기에 대응하는 서대문",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11410-04",
+      "title": "아이와 어르신이 함께 웃는 서대문",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11410-05",
+      "title": "무너진 지방자치·얼룩진 청렴, 정상화되는 서대문",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1113/001_100154445_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 서대문구 당선인 박운기 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

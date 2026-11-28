@@ -1,0 +1,33 @@
+{
+  "person_id": "han-byeongdo-1967",
+  "trips": [
+    {
+      "assembly": 21,
+      "purpose": "고위급 인사회동을 통한 양국간 주요현안관련 해결방안 논의",
+      "schedule": "2021. 4.11~ 4.13",
+      "from": "2021-04-11",
+      "to": "2021-04-13",
+      "destination": "이란",
+      "funded_by": "외교부(국가기관)",
+      "report": true
+    },
+    {
+      "assembly": 22,
+      "purpose": "대통령 특사 파견",
+      "schedule": "2025. 7.15.~ 7.18.",
+      "from": "2025-07-15",
+      "to": "2025-07-18",
+      "destination": "프랑스",
+      "funded_by": "외교부",
+      "report": true,
+      "with": [
+        "천준호"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

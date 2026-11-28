@@ -1,0 +1,82 @@
+{
+  "person_id": "i-jeonghui-1969",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "대법관(양창수) 임명동의에 관한 인사청문특별위원회",
+      "from": "2008-08-25",
+      "to": "2008-09-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2008-08-26",
+      "to": "2009-05-20"
+    },
+    {
+      "assembly": 18,
+      "committee": "일자리창출 및 중소기업경쟁력특별위원회",
+      "from": "2008-09-30",
+      "to": "2008-11-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2009-05-20",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국무총리(정운찬)임명동의에 관한 인사청문특별위원회",
+      "from": "2009-09-11",
+      "to": "2009-09-28"
+    },
+    {
+      "assembly": 18,
+      "committee": "천안함 침몰사건 진상조사특별위원회",
+      "from": "2010-05-24",
+      "to": "2010-06-27"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2010-06-08",
+      "to": "2010-09-08"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "대법관(이상훈)임명동의에 관한 인사청문특별위원회",
+      "from": "2011-02-15",
+      "to": "2011-02-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "저축은행비리 의혹 진상규명을 위한 국정조사특별위원회",
+      "from": "2011-06-23",
+      "to": "2011-08-12"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

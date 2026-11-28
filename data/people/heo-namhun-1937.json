@@ -2,6 +2,9 @@
   "id": "heo-namhun-1937",
   "name": "허남훈",
   "birth_year": 1937,
+  "name_hanja": "許南薰",
+  "name_en": "Huh, Nam-hoon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "UX77102W"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

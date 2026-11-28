@@ -1,0 +1,43 @@
+{
+  "id": "yu-byeongho-1940",
+  "name": "유병호",
+  "birth_year": 1940,
+  "external_ids": {
+    "nec_huboids": [
+      "10042578"
+    ]
+  },
+  "career": [
+    {
+      "text": "인천시 2대후반-3대전반기문교사회위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "강화고교 4,6대 총동문회 회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "성균관대학교 법률학과 4년 졸업",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,238 @@
+{
+  "person_id": "song-wonyeong-1928",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1967-10-05",
+      "to": "1967-11-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-11-30",
+      "to": "1968-05-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1967-12-15",
+      "to": "1967-12-28"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-05-03",
+      "to": "1968-05-06"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-05-06",
+      "to": "1968-07-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-07-03",
+      "to": "1968-07-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-07-04",
+      "to": "1968-08-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-08-09",
+      "to": "1968-08-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-08-22",
+      "to": "1969-07-22"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1969-07-22",
+      "to": "1969-08-14"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1969-08-14",
+      "to": "1969-08-16"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1969-08-16",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1969-11-25",
+      "to": "1970-07-10"
+    },
+    {
+      "assembly": 7,
+      "committee": "농림위원회",
+      "from": "1970-07-10",
+      "to": "1970-07-20"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1970-07-20",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1970-11-23",
+      "to": "1970-12-19"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-07-28",
+      "to": "1971-10-22"
+    },
+    {
+      "assembly": 8,
+      "committee": "외무위원회",
+      "from": "1971-07-28",
+      "to": "1971-10-28"
+    },
+    {
+      "assembly": 8,
+      "committee": "예산결산특별위원회",
+      "from": "1971-10-22",
+      "to": "1971-12-02"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제과학위원회",
+      "from": "1971-10-28",
+      "to": "1971-10-30"
+    },
+    {
+      "assembly": 8,
+      "committee": "외무위원회",
+      "from": "1971-10-30",
+      "to": "1972-03-13"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-11-27",
+      "to": "1971-11-27"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-12-02",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1972-02-17",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1972-03-13",
+      "to": "1972-04-03"
+    },
+    {
+      "assembly": 8,
+      "committee": "외무위원회",
+      "from": "1972-04-03",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1973-10-04",
+      "to": "1973-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "문교공보위원회",
+      "from": "1976-03-15",
+      "to": "1976-09-22"
+    },
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1976-09-22",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "1979-03-19",
+      "to": "1979-03-20"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회운영위원회",
+      "from": "1979-03-20",
+      "to": "1979-07-04"
+    },
+    {
+      "assembly": 10,
+      "committee": "법제사법위원회",
+      "from": "1979-03-20",
+      "to": "1979-03-21"
+    },
+    {
+      "assembly": 10,
+      "committee": "경제과학위원회",
+      "from": "1979-03-21",
+      "to": "1980-08-27"
+    },
+    {
+      "assembly": 12,
+      "committee": "교통체신위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1985-11-14",
+      "to": "1985-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "문교공보위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-10-05",
+      "to": "1987-10-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "i-geungyu-1959",
+  "name": "이근규",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100104147"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)고려대학교 총학생회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)바르게살기운동 중앙협의회 사무총장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "고려대학교 정책대학원 석사과정 수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

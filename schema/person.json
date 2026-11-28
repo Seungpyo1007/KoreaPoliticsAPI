@@ -20,6 +20,19 @@
     "birth_year": {
       "oneOf": [{ "type": "integer", "minimum": 1850, "maximum": 2100 }, { "type": "null" }]
     },
+    "name_hanja": { "$ref": "common.json#/$defs/text" },
+    "name_en": { "$ref": "common.json#/$defs/text" },
+    "gender": { "enum": ["male", "female"] },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "twitter": { "$ref": "common.json#/$defs/url" },
+        "facebook": { "$ref": "common.json#/$defs/url" },
+        "youtube": { "$ref": "common.json#/$defs/url" },
+        "blog": { "$ref": "common.json#/$defs/url" }
+      }
+    },
     "external_ids": {
       "type": "object",
       "additionalProperties": false,

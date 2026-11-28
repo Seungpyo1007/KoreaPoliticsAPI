@@ -2,6 +2,13 @@
   "id": "an-hoyeong-1965",
   "name": "안호영",
   "birth_year": 1965,
+  "name_hanja": "安浩永",
+  "name_en": "AN HOYOUNG",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/ahnho065",
+    "youtube": "https://www.youtube.com/@국회의원안호영"
+  },
   "external_ids": {
     "assembly_mona_cd": "XEF29171",
     "nec_huboids": [
@@ -78,7 +85,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

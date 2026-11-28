@@ -2,9 +2,17 @@
   "id": "i-jongbae-1957",
   "name": "이종배",
   "birth_year": 1957,
+  "name_hanja": "李鍾培",
+  "name_en": "LEE JONGBAE",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/victoryleejb",
+    "blog": "https://blog.naver.com/victoryljb"
+  },
   "external_ids": {
     "assembly_mona_cd": "HSW1214Q",
     "nec_huboids": [
+      "100025450",
       "100117911",
       "100152801"
     ]
@@ -50,6 +58,22 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전) 충청북도 행정부지사",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전) 행정안전부제2차관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
@@ -65,7 +89,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

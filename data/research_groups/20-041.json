@@ -1,0 +1,63 @@
+{
+  "id": "20-041",
+  "assembly": 20,
+  "name": "미래안보포럼",
+  "field": "통일·외교·안보",
+  "purpose": "국방안보분야 정책 및 제도 개선",
+  "members": [
+    {
+      "name": "경대수",
+      "party_name": "미래통합당",
+      "person_id": "gyeong-daesu-1958",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김병관",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeonggwan-1973",
+      "role": "member"
+    },
+    {
+      "name": "김종대",
+      "party_name": "정의당",
+      "person_id": "gim-jongdae-1966",
+      "role": "member"
+    },
+    {
+      "name": "유의동",
+      "party_name": "미래통합당",
+      "person_id": "yu-uidong-1971",
+      "role": "member"
+    },
+    {
+      "name": "장정숙",
+      "party_name": "바른미래당",
+      "person_id": "jang-jeongsuk-1952",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "민주평화당",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    },
+    {
+      "name": "지상욱",
+      "party_name": "미래통합당",
+      "person_id": "ji-sanguk-1965",
+      "role": "member"
+    },
+    {
+      "name": "최도자",
+      "party_name": "바른미래당",
+      "person_id": "choe-doja-1955",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 8명 : 미래통합당 3, 바른미래당 2, 더불어민주당 1, 민주평화당 1, 정의당 1"
+}

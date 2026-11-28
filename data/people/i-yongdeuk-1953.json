@@ -2,6 +2,9 @@
   "id": "i-yongdeuk-1953",
   "name": "이용득",
   "birth_year": 1953,
+  "name_hanja": "李龍得",
+  "name_en": "LEE YONGDEUK",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "ABT2266H"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

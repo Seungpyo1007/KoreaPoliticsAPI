@@ -1,0 +1,105 @@
+{
+  "id": "16-051",
+  "assembly": 16,
+  "name": "한·중포럼",
+  "field": "통일/외교/안보",
+  "purpose": "21세기 우리나라의 생존은 중국과의 협력에 달려있다는 인식을 가지고 한·중양국간의 경제적 차원의 상호협력증대 방안, 동북아 신질서의 주역이 될 수 있도록하기 위함.",
+  "members": [
+    {
+      "name": "이상득",
+      "party_name": "한나라당",
+      "person_id": "i-sangdeuk-1935",
+      "role": "representative"
+    },
+    {
+      "name": "신계륜",
+      "party_name": "열린우리당",
+      "person_id": "sin-gyeryun-1954",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권태망",
+      "party_name": "무소속",
+      "person_id": "gwon-taemang-1953",
+      "role": "member"
+    },
+    {
+      "name": "김락기",
+      "party_name": "한나라당",
+      "person_id": "gim-rakgi-1941",
+      "role": "member"
+    },
+    {
+      "name": "김무성",
+      "party_name": "한나라당",
+      "person_id": "gim-museong-1951",
+      "role": "member"
+    },
+    {
+      "name": "김홍일",
+      "party_name": "새천년민주당",
+      "person_id": "gim-hongil-1948",
+      "role": "member"
+    },
+    {
+      "name": "박종희",
+      "party_name": "한나라당",
+      "person_id": "bak-jonghui-1960",
+      "role": "member"
+    },
+    {
+      "name": "윤여준",
+      "party_name": "한나라당",
+      "person_id": "yun-yeojun-1939",
+      "role": "member"
+    },
+    {
+      "name": "이윤성",
+      "party_name": "한나라당",
+      "person_id": "i-yunseong-1944",
+      "role": "member"
+    },
+    {
+      "name": "이윤수",
+      "party_name": "새천년민주당",
+      "person_id": "i-yunsu-1938",
+      "role": "member"
+    },
+    {
+      "name": "이협",
+      "party_name": "새천년민주당",
+      "person_id": "i-hyeop-1941",
+      "role": "member"
+    },
+    {
+      "name": "정균환",
+      "party_name": "새천년민주당",
+      "person_id": "jeong-gyunhwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "한화갑",
+      "party_name": "새천년민주당",
+      "person_id": "han-hwagap-1939",
+      "role": "member"
+    },
+    {
+      "name": "허태열",
+      "party_name": "한나라당",
+      "person_id": "heo-taeyeol-1945",
+      "role": "member"
+    },
+    {
+      "name": "홍준표",
+      "party_name": "한나라당",
+      "person_id": "hong-junpyo-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 한나라당 8, 새천년민주당 5, 무소속 1, 열린우리당 1"
+}

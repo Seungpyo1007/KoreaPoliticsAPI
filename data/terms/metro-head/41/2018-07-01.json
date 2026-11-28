@@ -1,0 +1,19 @@
+{
+  "office": "metro-head/41",
+  "person_id": "i-jaemyeong-1964",
+  "party_id": "deobureo-minjudang",
+  "starts_on": "2018-07-01",
+  "ends_on": "2021-10-25",
+  "how": "elected",
+  "election_id": "20180613",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.khan.co.kr/article/202110221837001",
+    "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02797846629215544",
+    "https://www.hankookilbo.com/News/Read/A2021102510470003452"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "대통령 선거 출마로 사퇴"
+}

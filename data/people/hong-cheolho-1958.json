@@ -2,6 +2,9 @@
   "id": "hong-cheolho-1958",
   "name": "홍철호",
   "birth_year": 1958,
+  "name_hanja": "洪哲鎬",
+  "name_en": "HONG CHULHO",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "R365233W",
     "nec_huboids": [
@@ -38,7 +41,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

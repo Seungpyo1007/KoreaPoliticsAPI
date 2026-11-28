@@ -1,0 +1,46 @@
+{
+  "person_id": "eun-sumi-1963",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "환경노동위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2013-05-31",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "환경노동위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "윤리특별위원회",
+      "from": "2014-07-01",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "국민안전혁신 특별위원회",
+      "from": "2014-11-07",
+      "to": "2015-07-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "국무총리(황교안) 임명동의에 관한 인사청문특별위원회",
+      "from": "2015-05-28",
+      "to": "2015-06-18"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

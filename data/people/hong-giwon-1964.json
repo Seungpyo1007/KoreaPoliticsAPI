@@ -2,6 +2,14 @@
   "id": "hong-giwon-1964",
   "name": "홍기원",
   "birth_year": 1964,
+  "name_hanja": "洪起元",
+  "name_en": "HONG KEEWON",
+  "gender": "male",
+  "links": {
+    "facebook": "https://web.facebook.com/hongkw.win",
+    "youtube": "https://www.youtube.com/c/평택홍기원",
+    "blog": "https://blog.naver.com/flyhong21"
+  },
   "external_ids": {
     "assembly_mona_cd": "5MD4184K",
     "nec_huboids": [
@@ -61,7 +69,9 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

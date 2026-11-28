@@ -1,0 +1,20 @@
+{
+  "person_id": "jo-eunhui-1961",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "한국과 몽골 양국의 경제 발전 및 민간차원의 국제교류 플랫폼 구축을 위한  ‘제4차 한-몽골 미래전략 포럼’ 참석",
+      "schedule": "2025. 8.19.~ 8.21.",
+      "from": "2025-08-19",
+      "to": "2025-08-21",
+      "destination": "몽골",
+      "funded_by": "자비",
+      "report": false
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

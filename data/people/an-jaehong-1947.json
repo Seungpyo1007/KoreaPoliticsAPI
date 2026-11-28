@@ -2,6 +2,9 @@
   "id": "an-jaehong-1947",
   "name": "안재홍",
   "birth_year": 1947,
+  "name_hanja": "安在烘",
+  "name_en": "Ahn, Jae-hong",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "Z9T8211D"
   },
@@ -98,7 +101,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

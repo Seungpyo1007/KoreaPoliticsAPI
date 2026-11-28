@@ -1,0 +1,81 @@
+{
+  "id": "22-003",
+  "assembly": 22,
+  "name": "「국회한반도평화포럼」",
+  "field": "정치·행정",
+  "purpose": "한반도평화와 남북 화해·협력을 위한 김대중, 노무현, 문재인 대통령의 6·15, 10·4, 4·27, 9·19 남북공동선언의 의의를 계승·발전시켜 나가고, 미래 지향적인 남북관계와 한반도 평화 체제 구축을 위한 방안 마련을 통해 정부의 대북 정책을 선도하며, 주변국들과 국회 차원의 협력을 강화해 한반도평화와 남북관계 진전의 새로운 계기를 마련하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "박지원",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "representative"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "더불어민주당",
+      "person_id": "yun-geonyeong-1969",
+      "role": "representative"
+    },
+    {
+      "name": "김준형",
+      "party_name": "조국혁신당",
+      "person_id": "gim-junhyeong-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "박선원",
+      "party_name": "더불어민주당",
+      "person_id": "bak-seonwon-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "민홍철",
+      "party_name": "더불어민주당",
+      "person_id": "min-hongcheol-1961",
+      "role": "member"
+    },
+    {
+      "name": "이개호",
+      "party_name": "더불어민주당",
+      "person_id": "i-gaeho-1959",
+      "role": "member"
+    },
+    {
+      "name": "이기헌",
+      "party_name": "더불어민주당",
+      "person_id": "i-giheon-1968",
+      "role": "member"
+    },
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "member"
+    },
+    {
+      "name": "전종덕",
+      "party_name": "진보당",
+      "person_id": "jeon-jongdeok-1971",
+      "role": "member"
+    },
+    {
+      "name": "주철현",
+      "party_name": "더불어민주당",
+      "person_id": "ju-cheolhyeon-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 조국혁신당 1, 진보당 1"
+}

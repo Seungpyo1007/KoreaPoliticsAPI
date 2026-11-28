@@ -131,9 +131,198 @@
       "proportional_seats": null
     }
   ],
+  "regional_seats": [
+    {
+      "party_name": "혁 신 동 지 회 총 연 맹",
+      "regions": {},
+      "proportional": 0,
+      "total": 0
+    },
+    {
+      "party_name": "한 국 사 회 당",
+      "regions": {
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "통 일 당",
+      "regions": {
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "자 유 당",
+      "regions": {
+        "강원": 1,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 2
+    },
+    {
+      "party_name": "사 회 대 중 당",
+      "regions": {
+        "강원": 1,
+        "전북": 1,
+        "경북": 1,
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 4
+    },
+    {
+      "party_name": "민 주 당",
+      "regions": {
+        "서울": 15,
+        "경기": 14,
+        "강원": 12,
+        "충북": 9,
+        "충남": 18,
+        "전북": 18,
+        "전남": 29,
+        "경북": 28,
+        "경남": 31,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 175
+    },
+    {
+      "party_name": "무 소 속",
+      "regions": {
+        "서울": 1,
+        "경기": 11,
+        "강원": 6,
+        "충북": 3,
+        "충남": 4,
+        "전북": 5,
+        "전남": 2,
+        "경북": 9,
+        "경남": 7,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 49
+    },
+    {
+      "party_name": "기 타 단 체",
+      "regions": {
+        "충북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 16,
+        "경기": 25,
+        "강원": 20,
+        "충북": 13,
+        "충남": 22,
+        "전북": 24,
+        "전남": 32,
+        "경북": 38,
+        "경남": 40,
+        "제주": 3
+      },
+      "proportional": 0,
+      "total": 233
+    },
+    {
+      "party_name": "혁 신 동 지 회 총 연 맹",
+      "regions": {
+        "경남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "한 국 사 회 당",
+      "regions": {
+        "경북": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "자 유 당",
+      "regions": {
+        "경기": 1,
+        "충북": 1,
+        "충남": 1,
+        "전남": 1
+      },
+      "proportional": 0,
+      "total": 4
+    },
+    {
+      "party_name": "사 회 대 중 당",
+      "regions": {
+        "충남": 1
+      },
+      "proportional": 0,
+      "total": 1
+    },
+    {
+      "party_name": "민 주 당",
+      "regions": {
+        "서울": 4,
+        "경기": 3,
+        "강원": 3,
+        "충북": 3,
+        "충남": 2,
+        "전북": 4,
+        "전남": 4,
+        "경북": 3,
+        "경남": 4,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 31
+    },
+    {
+      "party_name": "무 소 속",
+      "regions": {
+        "서울": 2,
+        "경기": 2,
+        "강원": 1,
+        "충남": 2,
+        "전북": 2,
+        "전남": 3,
+        "경북": 4,
+        "경남": 3,
+        "제주": 1
+      },
+      "proportional": 0,
+      "total": 20
+    },
+    {
+      "party_name": "계",
+      "regions": {
+        "서울": 6,
+        "경기": 6,
+        "강원": 4,
+        "충북": 4,
+        "충남": 6,
+        "전북": 6,
+        "전남": 8,
+        "경북": 8,
+        "경남": 8,
+        "제주": 2
+      },
+      "proportional": 0,
+      "total": 58
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OLFZV7001148O518934",
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O7FHUO000928X018370",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O0MH4O001149BH11948"
   ],
   "verified": false,
   "checked_at": "2026-10-22",

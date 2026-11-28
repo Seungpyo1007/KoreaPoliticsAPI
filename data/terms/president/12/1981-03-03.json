@@ -1,0 +1,16 @@
+{
+  "office": "president/12",
+  "person_id": "jeon-duhwan-1931",
+  "party_id": "minju-jeonguidang",
+  "starts_on": "1981-03-03",
+  "ends_on": "1988-02-24",
+  "how": "elected",
+  "election_id": null,
+  "source_urls": [
+    "https://www.pa.go.kr/online_contents/president/history12.jsp",
+    "https://www.pa.go.kr/online_contents/inauguration/president12.jsp"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "대통령선거인단에서 선출"
+}

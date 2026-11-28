@@ -2,6 +2,9 @@
   "id": "ju-seongyeong-1958",
   "name": "주성영",
   "birth_year": 1958,
+  "name_hanja": "朱盛英",
+  "name_en": "JOO SUNG YOUNG",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "EWR39555"
   },
@@ -43,7 +46,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

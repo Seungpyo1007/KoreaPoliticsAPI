@@ -1,0 +1,64 @@
+{
+  "person_id": "je-jonggil-1955",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김영란)임명동의에관한인사청문특별위원회",
+      "from": "2004-07-30",
+      "to": "2004-08-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "중국의고구려사왜곡대책특별위원회",
+      "from": "2004-12-14",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2005-03-30",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2006-06-20",
+      "to": "2006-06-26"
+    },
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2007-09-11",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "서해안유류오염사고대책특별위원회",
+      "from": "2008-02-11",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

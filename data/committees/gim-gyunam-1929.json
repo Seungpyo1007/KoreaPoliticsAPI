@@ -1,0 +1,28 @@
+{
+  "person_id": "gim-gyunam-1929",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1967-10-05",
+      "to": "1968-11-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1968-11-09",
+      "to": "1968-11-13"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1968-11-13",
+      "to": "1969-05-15"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

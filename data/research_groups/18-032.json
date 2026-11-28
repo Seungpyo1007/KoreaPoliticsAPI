@@ -1,0 +1,99 @@
+{
+  "id": "18-032",
+  "assembly": 18,
+  "name": "민생정치연구회",
+  "field": "복지·노동·인권",
+  "purpose": "민생정치 구현을 위한 실업 및 복지 대책수립과 서민경제의 안정을 도모하고, 고령화 사회에 대비한 복지정책의 검토 및 대안 마련",
+  "members": [
+    {
+      "name": "신상진",
+      "party_name": "새누리당",
+      "person_id": "sin-sangjin-1956",
+      "role": "representative"
+    },
+    {
+      "name": "이화수",
+      "party_name": "새누리당",
+      "person_id": "i-hwasu-1953",
+      "role": "representative"
+    },
+    {
+      "name": "강성천",
+      "party_name": "새누리당",
+      "person_id": "gang-seongcheon-1940",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이한성",
+      "party_name": "새누리당",
+      "person_id": "i-hanseong-1957",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권경석",
+      "party_name": "새누리당",
+      "person_id": "gwon-gyeongseok-1946",
+      "role": "member"
+    },
+    {
+      "name": "김성태",
+      "party_name": "새누리당",
+      "person_id": "gim-seongtae-1958",
+      "role": "member"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "민주통합당",
+      "person_id": "gim-chunjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "변웅전",
+      "party_name": "자유선진당",
+      "person_id": "byeon-ungjeon-1940",
+      "role": "member"
+    },
+    {
+      "name": "신영수",
+      "party_name": "새누리당",
+      "person_id": "sin-yeongsu-1951",
+      "role": "member"
+    },
+    {
+      "name": "안상수",
+      "party_name": "새누리당",
+      "person_id": "an-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "이경재",
+      "party_name": "새누리당",
+      "person_id": "i-gyeongjae-1941",
+      "role": "member"
+    },
+    {
+      "name": "이군현",
+      "party_name": "새누리당",
+      "person_id": "i-gunhyeon-1952",
+      "role": "member"
+    },
+    {
+      "name": "정하균",
+      "party_name": "새누리당",
+      "person_id": "jeong-hagyun-1958",
+      "role": "member"
+    },
+    {
+      "name": "차명진",
+      "party_name": "새누리당",
+      "person_id": "cha-myeongjin-1959",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 14명 : 새누리당 12, 민주통합당 1, 자유선진당 1"
+}

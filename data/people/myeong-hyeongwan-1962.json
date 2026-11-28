@@ -4,6 +4,8 @@
   "birth_year": 1962,
   "external_ids": {
     "nec_huboids": [
+      "100129352",
+      "100149937",
       "100161349"
     ]
   },
@@ -18,6 +20,30 @@
     },
     {
       "text": "(현)해남군수",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)전라남도의회 제10대 전반기 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)제10대 전남도의회 전반기 의장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(현)주식회사 동부전자 대표이사",
       "from": null,
       "to": null,
       "source_urls": [

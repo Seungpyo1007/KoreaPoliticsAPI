@@ -1,0 +1,81 @@
+{
+  "id": "19-007",
+  "assembly": 19,
+  "name": "국회경제사회정책포럼",
+  "field": "복지·노동·인권",
+  "purpose": "19대 국회가 취해야 할 경제 및 사회경제(경제, 교육, 보육, 복지, 보건의료, 여성, 장애인, 노인 등)에 대한 연구와 학습을 통하여 지속가능한 국가비전 제시를 위한 전략 모색",
+  "members": [
+    {
+      "name": "김용익",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yongik-1952",
+      "role": "representative"
+    },
+    {
+      "name": "박원석",
+      "party_name": "정의당",
+      "person_id": "bak-wonseok-1970",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "은수미",
+      "party_name": "더불어민주당",
+      "person_id": "eun-sumi-1963",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "member"
+    },
+    {
+      "name": "김기준",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gijun-1957",
+      "role": "member"
+    },
+    {
+      "name": "김성주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongju-1964",
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "배재정",
+      "party_name": "더불어민주당",
+      "person_id": "bae-jaejeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "전해철",
+      "party_name": "더불어민주당",
+      "person_id": "jeon-haecheol-1962",
+      "role": "member"
+    },
+    {
+      "name": "정진후",
+      "party_name": "정의당",
+      "person_id": "jeong-jinhu-1957",
+      "role": "member"
+    },
+    {
+      "name": "최민희",
+      "party_name": "더불어민주당",
+      "person_id": "choe-minhui-1960",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 정의당 2"
+}

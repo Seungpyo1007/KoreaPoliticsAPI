@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/27720",
+  "candidate": {
+    "name": "김진열",
+    "party_id": "gungminui-him",
+    "person_id": "gim-jinyeol-1959",
+    "nec_huboid": "100162112"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-27720-01",
+      "title": "공항과 군부대로 완성되는 기회의 땅 군위",
+      "page": 1
+    },
+    {
+      "id": "l9-local-27720-02",
+      "title": "누구나 살고싶은 정주도시 군위",
+      "page": 2
+    },
+    {
+      "id": "l9-local-27720-03",
+      "title": "지속가능한 농촌공동체 군위",
+      "page": 3
+    },
+    {
+      "id": "l9-local-27720-04",
+      "title": "전 국민이 찾아오는 매력도시 군위",
+      "page": 4
+    },
+    {
+      "id": "l9-local-27720-05",
+      "title": "교육과 돌봄이 든든한 행복도시 군위",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2709/001_100162112_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 대구광역시 군위군 당선인 김진열 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

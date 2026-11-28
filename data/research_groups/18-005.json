@@ -1,0 +1,87 @@
+{
+  "id": "18-005",
+  "assembly": 18,
+  "name": "국회국민건강복지포럼",
+  "field": "복지·노동·인권",
+  "purpose": "국민의 안정된 삶과 복지실현이 국가 최대의 과제가 되고 있는 상황에서  국민의 건강 증진과 삶의 질 향상을 위한 보건·의료·복지·가족정책 전반에 관한 연구활동을 하고자 함.",
+  "members": [
+    {
+      "name": "김상희",
+      "party_name": "민주통합당",
+      "person_id": "gim-sanghui-1954",
+      "role": "representative"
+    },
+    {
+      "name": "전현희",
+      "party_name": "민주통합당",
+      "person_id": "jeon-hyeonhui-1964",
+      "role": "representative"
+    },
+    {
+      "name": "손범규",
+      "party_name": "새누리당",
+      "person_id": "son-beomgyu-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강명순",
+      "party_name": "새누리당",
+      "person_id": "gang-myeongsun-1952",
+      "role": "member"
+    },
+    {
+      "name": "고승덕",
+      "party_name": "새누리당",
+      "person_id": "go-seungdeok-1957",
+      "role": "member"
+    },
+    {
+      "name": "김충조",
+      "party_name": "무소속",
+      "person_id": "gim-chungjo-1942",
+      "role": "member"
+    },
+    {
+      "name": "안규백",
+      "party_name": "민주통합당",
+      "person_id": "an-gyubaek-1961",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "민주통합당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "이미경",
+      "party_name": "민주통합당",
+      "person_id": "i-migyeong-1950",
+      "role": "member"
+    },
+    {
+      "name": "이춘석",
+      "party_name": "민주통합당",
+      "person_id": "i-chunseok-1963",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "민주통합당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    },
+    {
+      "name": "최영희",
+      "party_name": "민주통합당",
+      "person_id": "choe-yeonghui-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 민주통합당 8, 새누리당 3, 무소속 1"
+}

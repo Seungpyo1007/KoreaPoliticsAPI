@@ -1,0 +1,75 @@
+{
+  "id": "21-058",
+  "assembly": 21,
+  "name": "책 읽는 의원 모임",
+  "field": "사회·문화",
+  "purpose": "책의 가치와 독서의 중요성에 대해 공감하고, 상호 이해와 존중의 문화 확산에 기여하며, 다양한 독서 문화 연구 활동을 통해 우리 사회의 화두를 함께 고민하고 이를 입법 및 의정활동에 반영하는 것을 목적으로 함",
+  "members": [
+    {
+      "name": "도종환",
+      "party_name": "더불어민주당",
+      "person_id": "do-jonghwan-1955",
+      "role": "representative"
+    },
+    {
+      "name": "고민정",
+      "party_name": "더불어민주당",
+      "person_id": "go-minjeong-1979",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "이재정",
+      "party_name": "더불어민주당",
+      "person_id": "i-jaejeong-1974",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "백혜련",
+      "party_name": "더불어민주당",
+      "person_id": "baek-hyeryeon-1967",
+      "role": "member"
+    },
+    {
+      "name": "신동근",
+      "party_name": "더불어민주당",
+      "person_id": "sin-donggeun-1961",
+      "role": "member"
+    },
+    {
+      "name": "오영환",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeonghwan-1988",
+      "role": "member"
+    },
+    {
+      "name": "윤관석",
+      "party_name": "무소속",
+      "person_id": "yun-gwanseok-1960",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    },
+    {
+      "name": "홍영표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-yeongpyo-1957",
+      "role": "member"
+    },
+    {
+      "name": "홍익표",
+      "party_name": "더불어민주당",
+      "person_id": "hong-ikpyo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 9, 무소속 1"
+}

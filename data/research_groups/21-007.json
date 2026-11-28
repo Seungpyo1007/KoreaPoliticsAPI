@@ -1,0 +1,81 @@
+{
+  "id": "21-007",
+  "assembly": 21,
+  "name": "국회 2040청년다방",
+  "field": "정치·행정",
+  "purpose": "2040의 눈으로 정치, 문화, 경제 등 한국사회 전반의 문제를 짚어보고, 향후 2040년 우리의 미래를 어떻게 그려나갈 것인지, 어떻게 현재를 바꿔야하는지 미래전환에 대비한 법과 제도의 개선을 공동의 노력으로 찾아나가 선제적으로 공부하고 치열하게 연구하고자 함",
+  "members": [
+    {
+      "name": "류호정",
+      "party_name": "정의당",
+      "person_id": "ryu-hojeong-1992",
+      "role": "representative"
+    },
+    {
+      "name": "유정주",
+      "party_name": "더불어민주당",
+      "person_id": "yu-jeongju-1975",
+      "role": "representative"
+    },
+    {
+      "name": "장경태",
+      "party_name": "더불어민주당",
+      "person_id": "jang-gyeongtae-1983",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강훈식",
+      "party_name": "더불어민주당",
+      "person_id": "gang-hunsik-1973",
+      "role": "member"
+    },
+    {
+      "name": "박주민",
+      "party_name": "더불어민주당",
+      "person_id": "bak-jumin-1973",
+      "role": "member"
+    },
+    {
+      "name": "신현영",
+      "party_name": "더불어민주당",
+      "person_id": "sin-hyeonyeong-1980",
+      "role": "member"
+    },
+    {
+      "name": "장철민",
+      "party_name": "더불어민주당",
+      "person_id": "jang-cheolmin-1983",
+      "role": "member"
+    },
+    {
+      "name": "장혜영",
+      "party_name": "정의당",
+      "person_id": "jang-hyeyeong-1987",
+      "role": "member"
+    },
+    {
+      "name": "최혜영",
+      "party_name": "더불어민주당",
+      "person_id": "choe-hyeyeong-1979",
+      "role": "member"
+    },
+    {
+      "name": "한준호",
+      "party_name": "더불어민주당",
+      "person_id": "han-junho-1974",
+      "role": "member"
+    },
+    {
+      "name": "홍정민",
+      "party_name": "더불어민주당",
+      "person_id": "hong-jeongmin-1978",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 더불어민주당 9, 정의당 2"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "21-057",
+  "assembly": 21,
+  "name": "중소기업과 골목상권을 현장에서 살피는 정책 전문가 포럼",
+  "field": "경제·산업",
+  "purpose": "팬데믹 이후 위기에 놓인 중소기업과 골목상권의 부활을 모색하기 위해 실제 현장의 의견을 청취 후 의제를 논의하여 국회에서 다룰 수 있는 정책으로의 발전방향을 모색",
+  "members": [
+    {
+      "name": "최승재",
+      "party_name": "국민의힘",
+      "person_id": "choe-seungjae-1967",
+      "role": "representative"
+    },
+    {
+      "name": "조정훈",
+      "party_name": "시대전환",
+      "person_id": "jo-jeonghun-1972",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김웅",
+      "party_name": "국민의힘",
+      "person_id": "gim-ung-1970",
+      "role": "member"
+    },
+    {
+      "name": "김형동",
+      "party_name": "국민의힘",
+      "person_id": "gim-hyeongdong-1975",
+      "role": "member"
+    },
+    {
+      "name": "노용호",
+      "party_name": "국민의힘",
+      "person_id": "no-yongho-1971",
+      "role": "member"
+    },
+    {
+      "name": "이인선",
+      "party_name": "국민의힘",
+      "person_id": "i-inseon-1959",
+      "role": "member"
+    },
+    {
+      "name": "이종성",
+      "party_name": "국민의힘",
+      "person_id": "i-jongseong-1970",
+      "role": "member"
+    },
+    {
+      "name": "최영희",
+      "party_name": "국민의힘",
+      "person_id": "choe-yeonghui-1951",
+      "role": "member"
+    },
+    {
+      "name": "최재형",
+      "party_name": "국민의힘",
+      "person_id": "choe-jaehyeong-1956",
+      "role": "member"
+    },
+    {
+      "name": "최춘식",
+      "party_name": "국민의힘",
+      "person_id": "choe-chunsik-1956",
+      "role": "member"
+    },
+    {
+      "name": "허은아",
+      "party_name": "국민의힘",
+      "person_id": "heo-euna-1972",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 11명 : 국민의힘 10, 시대전환 1"
+}

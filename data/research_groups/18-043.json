@@ -1,0 +1,87 @@
+{
+  "id": "18-043",
+  "assembly": 18,
+  "name": "선진주거포럼",
+  "field": "복지·노동·인권",
+  "purpose": "모든 국민이 불안정한 주거문제로 인해 고통받지 않도록 주거복지의 사회안전망을 확충하고, 획일적 주거문화 개선을 위한 올바른 발전방향 확립을 목표로 제반 정책과 제도의 개혁, 각종 법안에 대한 연구를 통하여 정책 대안을 수립 및 제시하고자 함",
+  "members": [
+    {
+      "name": "김성태",
+      "party_name": "새누리당",
+      "person_id": "gim-seongtae-1958",
+      "role": "representative"
+    },
+    {
+      "name": "박은수",
+      "party_name": "민주통합당",
+      "person_id": "bak-eunsu-1956",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강성천",
+      "party_name": "새누리당",
+      "person_id": "gang-seongcheon-1940",
+      "role": "member"
+    },
+    {
+      "name": "송훈석",
+      "party_name": "민주통합당",
+      "person_id": "song-hunseok-1950",
+      "role": "member"
+    },
+    {
+      "name": "안효대",
+      "party_name": "새누리당",
+      "person_id": "an-hyodae-1955",
+      "role": "member"
+    },
+    {
+      "name": "윤석용",
+      "party_name": "새누리당",
+      "person_id": "yun-seokyong-1951",
+      "role": "member"
+    },
+    {
+      "name": "이은재",
+      "party_name": "새누리당",
+      "person_id": "i-eunjae-1952",
+      "role": "member"
+    },
+    {
+      "name": "이화수",
+      "party_name": "새누리당",
+      "person_id": "i-hwasu-1953",
+      "role": "member"
+    },
+    {
+      "name": "임동규",
+      "party_name": "새누리당",
+      "person_id": "im-donggyu-1944",
+      "role": "member"
+    },
+    {
+      "name": "정하균",
+      "party_name": "새누리당",
+      "person_id": "jeong-hagyun-1958",
+      "role": "member"
+    },
+    {
+      "name": "조전혁",
+      "party_name": "새누리당",
+      "person_id": "jo-jeonhyeok-1960",
+      "role": "member"
+    },
+    {
+      "name": "최종원",
+      "party_name": "민주통합당",
+      "person_id": "choe-jongwon-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 9, 민주통합당 3"
+}

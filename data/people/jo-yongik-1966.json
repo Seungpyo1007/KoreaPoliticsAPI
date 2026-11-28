@@ -4,6 +4,7 @@
   "birth_year": 1966,
   "external_ids": {
     "nec_huboids": [
+      "100139832",
       "100161476"
     ]
   },
@@ -18,6 +19,22 @@
     },
     {
       "text": "(전) 청와대 대통령비서실 정무수석실 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)청와대 대통령비서실 정무수석실 행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)이재명 대통령후보 선대위 더밝은미래위원회 공동위원장",
       "from": null,
       "to": null,
       "source_urls": [

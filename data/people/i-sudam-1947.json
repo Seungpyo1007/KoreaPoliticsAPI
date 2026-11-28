@@ -2,6 +2,9 @@
   "id": "i-sudam-1947",
   "name": "이수담",
   "birth_year": 1947,
+  "name_hanja": "李壽담",
+  "name_en": "Lee Soo-dam",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "22236619"
   },
@@ -98,7 +101,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-11-01"

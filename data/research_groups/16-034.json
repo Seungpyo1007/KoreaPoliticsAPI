@@ -1,0 +1,105 @@
+{
+  "id": "16-034",
+  "assembly": 16,
+  "name": "국회통일시대평등사회정책 연구회",
+  "field": "사회/복지",
+  "purpose": "우리 사회에 퍼져있는 불평등한 사회구조의 문제점을 연구 분석하여 제도개선을 위한 정책을 개발하고 입법을 추진하며, 향후 통일과정에서 발생할 남북간의 문화적 차이 및 통일이후 발생할 문제점을 파악, 분석하여 사전에 제도적 보완책을 마련하고자 함.",
+  "members": [
+    {
+      "name": "김경천",
+      "party_name": "새천년민주당",
+      "person_id": "gim-gyeongcheon-1941",
+      "role": "representative"
+    },
+    {
+      "name": "이양희",
+      "party_name": "한나라당",
+      "person_id": "i-yanghui-1945",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강봉균",
+      "party_name": "열린우리당",
+      "person_id": "gang-bonggyun-1943",
+      "role": "member"
+    },
+    {
+      "name": "권철현",
+      "party_name": "한나라당",
+      "person_id": "gwon-cheolhyeon-1947",
+      "role": "member"
+    },
+    {
+      "name": "김상현",
+      "party_name": "새천년민주당",
+      "person_id": "gim-sanghyeon-1935",
+      "role": "member"
+    },
+    {
+      "name": "김정숙",
+      "party_name": "한나라당",
+      "person_id": "gim-jeongsuk-1946",
+      "role": "member"
+    },
+    {
+      "name": "김홍일",
+      "party_name": "새천년민주당",
+      "person_id": "gim-hongil-1948",
+      "role": "member"
+    },
+    {
+      "name": "남궁석",
+      "party_name": "열린우리당",
+      "person_id": "namgung-seok-1938",
+      "role": "member"
+    },
+    {
+      "name": "이상수",
+      "party_name": "열린우리당",
+      "person_id": "i-sangsu-1946",
+      "role": "member"
+    },
+    {
+      "name": "이훈평",
+      "party_name": "새천년민주당",
+      "person_id": "i-hunpyeong-1943",
+      "role": "member"
+    },
+    {
+      "name": "장성원",
+      "party_name": "새천년민주당",
+      "person_id": "jang-seongwon-1939",
+      "role": "member"
+    },
+    {
+      "name": "전용학",
+      "party_name": "한나라당",
+      "person_id": "jeon-yonghak-1952",
+      "role": "member"
+    },
+    {
+      "name": "정균환",
+      "party_name": "새천년민주당",
+      "person_id": "jeong-gyunhwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "최명헌",
+      "party_name": "새천년민주당",
+      "person_id": "choe-myeongheon-1929",
+      "role": "member"
+    },
+    {
+      "name": "최영희",
+      "party_name": "새천년민주당",
+      "person_id": "choe-yeonghui-1939",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 새천년민주당 8, 한나라당 4, 열린우리당 3"
+}

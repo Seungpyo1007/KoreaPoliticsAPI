@@ -1,0 +1,28 @@
+{
+  "person_id": "mun-miok-1968",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2016-06-13",
+      "to": "2017-06-20"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2016-06-13",
+      "to": "2017-06-20"
+    },
+    {
+      "assembly": 20,
+      "committee": "미래일자리 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

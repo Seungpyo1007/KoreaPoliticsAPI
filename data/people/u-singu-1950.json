@@ -2,6 +2,9 @@
   "id": "u-singu-1950",
   "name": "우신구",
   "birth_year": 1950,
+  "name_hanja": "禹信九",
+  "name_en": "WOO SHINKU",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "F0I5053J",
     "nec_huboids": [
@@ -38,7 +41,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000908/openapi.do"
+    "https://www.data.go.kr/data/15000908/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

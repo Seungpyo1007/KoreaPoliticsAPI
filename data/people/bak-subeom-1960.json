@@ -1,0 +1,43 @@
+{
+  "id": "bak-subeom-1960",
+  "name": "박수범",
+  "birth_year": 1960,
+  "external_ids": {
+    "nec_huboids": [
+      "100103973"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)박근혜 대통령후보 중앙당 조직특보",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)대전광역시의회 운영위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "한남대학교 행정복지대학원 졸업(정치학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

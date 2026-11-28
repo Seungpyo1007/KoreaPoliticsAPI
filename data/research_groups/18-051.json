@@ -1,0 +1,87 @@
+{
+  "id": "18-051",
+  "assembly": 18,
+  "name": "장애아이 We Can",
+  "field": "복지·노동·인권",
+  "purpose": "장애아이들이 인간으로서의 존엄과 가치를 존중받고 행복을 추구할 수 있는 사회를 구현하기 위해 장애아이들이 사회에서 겪는 각종 차별실태를 파악하고 이들이 사회에서 고른 기회와 정당한 경쟁의 대열에 설 수 있도록 법·제도적 측면에서 그 대안을 모색함으로써 정책적으로 장애아이들의 인권을 찾고 차별을 해소하기 위함.",
+  "members": [
+    {
+      "name": "정양석",
+      "party_name": "새누리당",
+      "person_id": "jeong-yangseok-1958",
+      "role": "representative"
+    },
+    {
+      "name": "백원우",
+      "party_name": "민주통합당",
+      "person_id": "baek-wonu-1966",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강용석",
+      "party_name": "무소속",
+      "person_id": "gang-yongseok-1969",
+      "role": "member"
+    },
+    {
+      "name": "권택기",
+      "party_name": "새누리당",
+      "person_id": "gwon-taekgi-1965",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "무소속",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "무소속",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "신지호",
+      "party_name": "새누리당",
+      "person_id": "sin-jiho-1963",
+      "role": "member"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "새누리당",
+      "person_id": "an-hongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "이범래",
+      "party_name": "새누리당",
+      "person_id": "i-beomrae-1959",
+      "role": "member"
+    },
+    {
+      "name": "정몽준",
+      "party_name": "새누리당",
+      "person_id": "jeong-mongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "정태근",
+      "party_name": "무소속",
+      "person_id": "jeong-taegeun-1964",
+      "role": "member"
+    },
+    {
+      "name": "홍정욱",
+      "party_name": "새누리당",
+      "person_id": "hong-jeonguk-1970",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 새누리당 7, 무소속 4, 민주통합당 1"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "21-063",
+  "assembly": 21,
+  "name": "한중차세대리더포럼",
+  "field": "정치·행정",
+  "purpose": "1) 한중 양국 간 차세대 지도자 등과 정기적인 교류·현장방문 등을 통해서 정치·경제·환경·안보·사회문화 등 다방면에 걸쳐 한중 그리고 동북아 현안에 관한 논의와 연구 등을 통해 해결방안 마련 및 법제화 추진\n\n2) 한중 양국의 한반도 통일시대 대비와 양국 간 미래지향적 관계 구축을 위한 협력방안 모색",
+  "members": [
+    {
+      "name": "하태경",
+      "party_name": "국민의힘",
+      "person_id": "ha-taegyeong-1968",
+      "role": "representative"
+    },
+    {
+      "name": "강민국",
+      "party_name": "국민의힘",
+      "person_id": "gang-minguk-1971",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "강대식",
+      "party_name": "국민의힘",
+      "person_id": "gang-daesik-1959",
+      "role": "member"
+    },
+    {
+      "name": "김영배",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yeongbae-1967",
+      "role": "member"
+    },
+    {
+      "name": "김윤덕",
+      "party_name": "더불어민주당",
+      "person_id": "gim-yundeok-1966",
+      "role": "member"
+    },
+    {
+      "name": "안병길",
+      "party_name": "국민의힘",
+      "person_id": "an-byeonggil-1962",
+      "role": "member"
+    },
+    {
+      "name": "전봉민",
+      "party_name": "국민의힘",
+      "person_id": "jeon-bongmin-1972",
+      "role": "member"
+    },
+    {
+      "name": "정청래",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-cheongrae-1965",
+      "role": "member"
+    },
+    {
+      "name": "최인호",
+      "party_name": "더불어민주당",
+      "person_id": "choe-inho-1966",
+      "role": "member"
+    },
+    {
+      "name": "하영제",
+      "party_name": "국민의힘",
+      "person_id": "ha-yeongje-1954",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 국민의힘 6, 더불어민주당 4"
+}

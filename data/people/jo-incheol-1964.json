@@ -2,6 +2,11 @@
   "id": "jo-incheol-1964",
   "name": "조인철",
   "birth_year": 1964,
+  "links": {
+    "facebook": "https://web.facebook.com/incheul.cho.5",
+    "youtube": "https://www.youtube.com/@inchul.cho__",
+    "blog": "https://blog.naver.com/iccho19"
+  },
   "external_ids": {
     "assembly_mona_cd": "ZKB18611",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

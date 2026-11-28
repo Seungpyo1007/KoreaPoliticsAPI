@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47930",
+  "candidate": {
+    "name": "황이주",
+    "party_id": null,
+    "person_id": "hwang-iju-1967",
+    "nec_huboid": "100159499"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47930-01",
+      "title": "울진 행복 에너지 연금 지급",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47930-02",
+      "title": "고준위방폐장 유치",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47930-03",
+      "title": "시설관리공단 설립",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47930-04",
+      "title": "에너지개발공사 설립",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47930-05",
+      "title": "기회발전특구 지정",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4724/001_100159499_20260516_3.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 울진군 당선인 황이주 (무소속). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

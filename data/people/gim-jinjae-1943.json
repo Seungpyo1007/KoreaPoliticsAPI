@@ -2,6 +2,9 @@
   "id": "gim-jinjae-1943",
   "name": "김진재",
   "birth_year": 1943,
+  "name_hanja": "金鎭載",
+  "name_en": "Kim, Jin-jae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "IQX29457"
   },
@@ -122,7 +125,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,93 @@
+{
+  "id": "17-012",
+  "assembly": 17,
+  "name": "국회디지털경제연구회",
+  "field": "과학기술",
+  "purpose": "디지털경제에 대한 정확한 이해와 연구활동으로 제도적 기반구축에 기여하고 디지털국가에 필요한 정책과제를 모색함.",
+  "members": [
+    {
+      "name": "이종구",
+      "party_name": "한나라당",
+      "person_id": "i-jonggu-1950",
+      "role": "representative"
+    },
+    {
+      "name": "이강두",
+      "party_name": "한나라당",
+      "person_id": "i-gangdu-1937",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김영덕",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongdeok-1953",
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "한나라당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "김정권",
+      "party_name": "한나라당",
+      "person_id": "gim-jeonggwon-1960",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "한나라당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "안경률",
+      "party_name": "한나라당",
+      "person_id": "an-gyeongryul-1948",
+      "role": "member"
+    },
+    {
+      "name": "이주영",
+      "party_name": "한나라당",
+      "person_id": "i-juyeong-1951",
+      "role": "member"
+    },
+    {
+      "name": "임태희",
+      "party_name": "한나라당",
+      "person_id": "im-taehui-1956",
+      "role": "member"
+    },
+    {
+      "name": "정세균",
+      "party_name": "통합민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "채일병",
+      "party_name": "통합민주당",
+      "person_id": "chae-ilbyeong-1947",
+      "role": "member"
+    },
+    {
+      "name": "최구식",
+      "party_name": "무소속",
+      "person_id": "choe-gusik-1960",
+      "role": "member"
+    },
+    {
+      "name": "허태열",
+      "party_name": "한나라당",
+      "person_id": "heo-taeyeol-1945",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 13명 : 한나라당 10, 통합민주당 2, 무소속 1"
+}

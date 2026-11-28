@@ -2,6 +2,9 @@
   "id": "choe-ganguk-1968",
   "name": "최강욱",
   "birth_year": 1968,
+  "name_hanja": "崔康旭",
+  "name_en": "CHOE KANGWOOK",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "ICH23251"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

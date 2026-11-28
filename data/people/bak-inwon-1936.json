@@ -1,0 +1,43 @@
+{
+  "id": "bak-inwon-1936",
+  "name": "박인원",
+  "birth_year": 1936,
+  "external_ids": {
+    "nec_huboids": [
+      "10042447"
+    ]
+  },
+  "career": [
+    {
+      "text": "제룡산업주식회사 사장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "호서남초등학교총동창회장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "단국대학교법학과2년 중퇴",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

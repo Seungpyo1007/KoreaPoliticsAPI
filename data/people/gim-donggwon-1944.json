@@ -2,6 +2,9 @@
   "id": "gim-donggwon-1944",
   "name": "김동권",
   "birth_year": 1944,
+  "name_hanja": "金東權",
+  "name_en": "Kim, Dong-kwon",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WY71904W"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

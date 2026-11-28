@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/31200",
+  "candidate": {
+    "name": "이동권",
+    "party_id": "deobureo-minjudang",
+    "person_id": "i-donggwon-1957",
+    "nec_huboid": "100154368"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-31200-01",
+      "title": "생활비 절감 혁신 (아이·가정·청년 지원)",
+      "page": 1
+    },
+    {
+      "id": "l9-local-31200-02",
+      "title": "교통·도시 혁신",
+      "page": 2
+    },
+    {
+      "id": "l9-local-31200-03",
+      "title": "일자리·산업 혁신",
+      "page": 3
+    },
+    {
+      "id": "l9-local-31200-04",
+      "title": "힐링·문화도시 혁신",
+      "page": 4
+    },
+    {
+      "id": "l9-local-31200-05",
+      "title": "사람중심·노동존중 혁신",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3104/001_100154368_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 울산광역시 북구 당선인 이동권 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

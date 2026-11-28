@@ -1,0 +1,28 @@
+{
+  "person_id": "bak-daehae-1943",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "환경노동위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "행정안전위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "연금제도개선특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

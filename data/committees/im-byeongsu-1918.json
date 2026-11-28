@@ -1,0 +1,28 @@
+{
+  "person_id": "im-byeongsu-1918",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "내무위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1966-10-14",
+      "to": "1967-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

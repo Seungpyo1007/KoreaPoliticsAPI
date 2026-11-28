@@ -1,0 +1,75 @@
+{
+  "id": "19-038",
+  "assembly": 19,
+  "name": "국회환경포럼",
+  "field": "환경·에너지",
+  "purpose": "날로 심각해지는 환경문제 해결 및 그린라운드에 대비하기 위한 법적·제도적 대책을 연구하고 제도화함을 그 목적으로 함.",
+  "members": [
+    {
+      "name": "이윤석",
+      "party_name": "무소속",
+      "person_id": "i-yunseok-1960",
+      "role": "representative"
+    },
+    {
+      "name": "강창일",
+      "party_name": "더불어민주당",
+      "person_id": "gang-changil-1952",
+      "role": "member"
+    },
+    {
+      "name": "김동철",
+      "party_name": "국민의당",
+      "person_id": "gim-dongcheol-1955",
+      "role": "member"
+    },
+    {
+      "name": "나경원",
+      "party_name": "새누리당",
+      "person_id": "na-gyeongwon-1963",
+      "role": "member"
+    },
+    {
+      "name": "박기춘",
+      "party_name": "무소속",
+      "person_id": "bak-gichun-1956",
+      "role": "member"
+    },
+    {
+      "name": "박주선",
+      "party_name": "국민의당",
+      "person_id": "bak-juseon-1949",
+      "role": "member"
+    },
+    {
+      "name": "이석현",
+      "party_name": "더불어민주당",
+      "person_id": "i-seokhyeon-1951",
+      "role": "member"
+    },
+    {
+      "name": "이학영",
+      "party_name": "더불어민주당",
+      "person_id": "i-hakyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "추미애",
+      "party_name": "더불어민주당",
+      "person_id": "chu-miae-1958",
+      "role": "member"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 5, 국민의당 2, 무소속 2, 새누리당 1"
+}

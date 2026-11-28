@@ -1,0 +1,18 @@
+{
+  "office": "local-head/30200",
+  "person_id": "i-byeongryeong-1947",
+  "party_id": "jayu-minju-yeonhap",
+  "starts_on": "2002-07-01",
+  "ends_on": "2003-12-17",
+  "how": "elected",
+  "election_id": "20020613",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://ko.wikipedia.org/wiki/유성구청장",
+    "https://ko.wikipedia.org/wiki/이병령"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회의원 선거 출마로 사퇴. 끝나는 날 출처가 하나뿐임"
+}

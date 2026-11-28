@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51780",
+  "candidate": {
+    "name": "김동일",
+    "party_id": "gungminui-him",
+    "person_id": "gim-dongil-1963",
+    "nec_huboid": "100158762"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51780-01",
+      "title": "농어촌기본소득 및 접경지역 민생지원 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51780-02",
+      "title": "경제기반 구축을 위한 실행 계획",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51780-03",
+      "title": "농가소득 안정 기반 마련",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51780-04",
+      "title": "생애주기 1억 지원 프로젝트 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51780-05",
+      "title": "철원군 숙원사업 적극 추진",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5218/001_100158762_20260515_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 철원군 당선인 김동일 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "16-050",
+  "assembly": 16,
+  "name": "지방자치포럼21",
+  "field": "정치/행정",
+  "purpose": "21세기 지방화시대를 맞이하여 국회차원의 주도적인 역할을 하면서 지방자치제도와 관련된 법제·개정을 함으로써 나아가 국가발전의 원동력이 될 수 있도록 함.",
+  "members": [
+    {
+      "name": "원유철",
+      "party_name": "한나라당",
+      "person_id": "won-yucheol-1962",
+      "role": "representative"
+    },
+    {
+      "name": "권태망",
+      "party_name": "무소속",
+      "person_id": "gwon-taemang-1953",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "권오을",
+      "party_name": "한나라당",
+      "person_id": "gwon-oeul-1957",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "한나라당",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "도종이",
+      "party_name": "한나라당",
+      "person_id": "do-jongi-1941",
+      "role": "member"
+    },
+    {
+      "name": "민봉기",
+      "party_name": "무소속",
+      "person_id": "min-bonggi-1936",
+      "role": "member"
+    },
+    {
+      "name": "손희정",
+      "party_name": "한나라당",
+      "person_id": "son-huijeong-1938",
+      "role": "member"
+    },
+    {
+      "name": "유재규",
+      "party_name": "새천년민주당",
+      "person_id": "yu-jaegyu-1933",
+      "role": "member"
+    },
+    {
+      "name": "윤두환",
+      "party_name": "한나라당",
+      "person_id": "yun-duhwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "이희규",
+      "party_name": "새천년민주당",
+      "person_id": "i-huigyu-1955",
+      "role": "member"
+    },
+    {
+      "name": "전갑길",
+      "party_name": "새천년민주당",
+      "person_id": "jeon-gapgil-1957",
+      "role": "member"
+    },
+    {
+      "name": "정장선",
+      "party_name": "열린우리당",
+      "person_id": "jeong-jangseon-1958",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 한나라당 6, 새천년민주당 3, 무소속 2, 열린우리당 1"
+}

@@ -4,6 +4,7 @@
   "birth_year": 1973,
   "external_ids": {
     "nec_huboids": [
+      "100145023",
       "100162480"
     ]
   },
@@ -15,11 +16,27 @@
       "source_urls": [
         "https://www.data.go.kr/data/15000864/openapi.do"
       ]
+    },
+    {
+      "text": "(전)강원도의회의원",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
     }
   ],
   "education": [
     {
       "text": "한양대학교 행정·자치대학원 지방자치학과 졸업(지방자치학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "한양대학교 행정·자치대학원 지방자치학과졸업(지방자치학석사)",
       "from": null,
       "to": null,
       "source_urls": [

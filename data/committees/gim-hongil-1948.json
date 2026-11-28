@@ -1,0 +1,64 @@
+{
+  "person_id": "gim-hongil-1948",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "건설교통위원회",
+      "from": "1980-04-20",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "건설교통위원회",
+      "from": "1996-07-08",
+      "to": "1996-09-10"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-09-10",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1998-03-18",
+      "to": "1998-04-20"
+    },
+    {
+      "assembly": 15,
+      "committee": "건설교통위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2006-06-20",
+      "to": "2006-09-28"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

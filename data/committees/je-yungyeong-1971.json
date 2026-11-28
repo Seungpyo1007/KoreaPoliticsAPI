@@ -1,0 +1,82 @@
+{
+  "person_id": "je-yungyeong-1971",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "민생경제 특별위원회",
+      "from": "2016-07-15",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "국무총리(이낙연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-05-16",
+      "to": "2017-05-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2017-05-29",
+      "to": "2018-05-17"
+    },
+    {
+      "assembly": 20,
+      "committee": "여성가족위원회",
+      "from": "2018-07-16",
+      "to": "2019-11-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법재판소 재판관 선출에 관한 인사청문특별위원회",
+      "from": "2018-09-06",
+      "to": "2018-10-17"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-06-19",
+      "to": "2019-07-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2019-08-21"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-08-05",
+      "to": "2019-08-06"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2019-10-22",
+      "to": "2020-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

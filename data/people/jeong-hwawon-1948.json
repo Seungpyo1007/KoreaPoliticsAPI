@@ -2,6 +2,9 @@
   "id": "jeong-hwawon-1948",
   "name": "정화원",
   "birth_year": 1948,
+  "name_hanja": "鄭和元",
+  "name_en": "Jung, Hwa-won",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "P924524G"
   },
@@ -26,7 +29,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

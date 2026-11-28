@@ -2,6 +2,11 @@
   "id": "gim-donga-1987",
   "name": "김동아",
   "birth_year": 1987,
+  "links": {
+    "facebook": "https://web.facebook.com/dongahkim1945",
+    "youtube": "https://www.youtube.com/@Dongah_Kim_1945",
+    "blog": "https://blog.naver.com/dongah_kim_1945"
+  },
   "external_ids": {
     "assembly_mona_cd": "MIS62075",
     "nec_huboids": [
@@ -37,7 +42,8 @@
     }
   ],
   "source_urls": [
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OET0D9001078G318850"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

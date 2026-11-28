@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/28",
+  "candidate": {
+    "name": "박찬대",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-chandae-1967",
+    "nec_huboid": "100163128"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-28-01",
+      "title": "신산업 집중육성, 2030년 평균연봉 5500만원 전국 TOP5",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-28-02",
+      "title": "제문부 프로젝트로 원도심 대도약",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-28-03",
+      "title": "수도권⋅인천 어디든 1시간!",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-28-04",
+      "title": "기후⋅안전⋅의료⋅돌봄의 든든한 울타리",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-28-05",
+      "title": "인천에서 일하고 먹고 사는, 모두를 위한 도시",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2800/001_100163128_20260515_3.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 인천광역시 당선인 박찬대 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

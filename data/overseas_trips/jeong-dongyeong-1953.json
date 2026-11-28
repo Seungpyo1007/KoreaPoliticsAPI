@@ -1,0 +1,23 @@
+{
+  "person_id": "jeong-dongyeong-1953",
+  "trips": [
+    {
+      "assembly": 22,
+      "purpose": "평화 오디세이 2025 참석을 위한 중국 방문",
+      "schedule": "2025.6.29.~7.2.(의원별 상이)",
+      "from": "2025-06-29",
+      "to": "2025-07-02",
+      "destination": "중국",
+      "funded_by": "한반도평화만들기",
+      "report": true,
+      "with": [
+        "이철규"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O87UNV000897E818234"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

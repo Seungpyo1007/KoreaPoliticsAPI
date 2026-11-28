@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11260",
+  "candidate": {
+    "name": "류경기",
+    "party_id": "deobureo-minjudang",
+    "person_id": "ryu-gyeonggi-1961",
+    "nec_huboid": "100163845"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11260-01",
+      "title": "희망찬 미래, 교육도시 중랑",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11260-02",
+      "title": "성장동력을 키우는 경제 및 도시개발",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11260-03",
+      "title": "서울 동북권 교통거점도시 중랑",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11260-04",
+      "title": "더불어 따뜻한 복지중랑",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11260-05",
+      "title": "모두가 함께 즐기는 문화중랑",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1107/001_100163845_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 중랑구 당선인 류경기 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,105 @@
+{
+  "id": "17-045",
+  "assembly": 17,
+  "name": "반부패국회의원포럼",
+  "field": "정치/행정",
+  "purpose": "반부패활동을 선도하여 정치∙행정은 물론 민간부문까지의 투명성을 확보하고 상호신뢰에 기초한 공정한 사회를 확립하고자 함.",
+  "members": [
+    {
+      "name": "정세균",
+      "party_name": "통합민주당",
+      "person_id": "jeong-segyun-1950",
+      "role": "representative"
+    },
+    {
+      "name": "전재희",
+      "party_name": "한나라당",
+      "person_id": "jeon-jaehui-1949",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김부겸",
+      "party_name": "통합민주당",
+      "person_id": "gim-bugyeom-1958",
+      "role": "member"
+    },
+    {
+      "name": "김영춘",
+      "party_name": "창조한국당",
+      "person_id": "gim-yeongchun-1962",
+      "role": "member"
+    },
+    {
+      "name": "김춘진",
+      "party_name": "통합민주당",
+      "person_id": "gim-chunjin-1953",
+      "role": "member"
+    },
+    {
+      "name": "안택수",
+      "party_name": "한나라당",
+      "person_id": "an-taeksu-1943",
+      "role": "member"
+    },
+    {
+      "name": "양승조",
+      "party_name": "통합민주당",
+      "person_id": "yang-seungjo-1959",
+      "role": "member"
+    },
+    {
+      "name": "이강두",
+      "party_name": "한나라당",
+      "person_id": "i-gangdu-1937",
+      "role": "member"
+    },
+    {
+      "name": "이광철",
+      "party_name": "통합민주당",
+      "person_id": "i-gwangcheol-1956",
+      "role": "member"
+    },
+    {
+      "name": "이은영",
+      "party_name": "통합민주당",
+      "person_id": "i-eunyeong-1952",
+      "role": "member"
+    },
+    {
+      "name": "임종석",
+      "party_name": "통합민주당",
+      "person_id": "im-jongseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "조배숙",
+      "party_name": "통합민주당",
+      "person_id": "jo-baesuk-1956",
+      "role": "member"
+    },
+    {
+      "name": "최규성",
+      "party_name": "통합민주당",
+      "person_id": "choe-gyuseong-1950",
+      "role": "member"
+    },
+    {
+      "name": "최용규",
+      "party_name": "통합민주당",
+      "person_id": "choe-yonggyu-1956",
+      "role": "member"
+    },
+    {
+      "name": "한병도",
+      "party_name": "통합민주당",
+      "person_id": "han-byeongdo-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 15명 : 통합민주당 11, 한나라당 3, 창조한국당 1"
+}

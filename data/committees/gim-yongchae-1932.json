@@ -1,0 +1,118 @@
+{
+  "person_id": "gim-yongchae-1932",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 9,
+      "committee": "경제과학위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1974-10-16",
+      "to": "1974-12-01"
+    },
+    {
+      "assembly": 9,
+      "committee": "경제과학위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1976-10-16",
+      "to": "1976-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-06-24",
+      "to": "1977-07-06"
+    },
+    {
+      "assembly": 12,
+      "committee": "국방위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1985-05-15",
+      "to": "1987-02-28"
+    },
+    {
+      "assembly": 12,
+      "committee": "국방위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1987-08-10",
+      "to": "1987-08-11"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1987-08-11",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1987-08-14",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1990-06-19",
+      "to": "1991-01-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1991-01-19",
+      "to": "1991-04-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "건설위원회",
+      "from": "1991-04-17",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동위원회",
+      "from": "1992-07-07",
+      "to": "1992-09-08"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

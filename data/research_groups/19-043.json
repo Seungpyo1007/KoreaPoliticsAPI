@@ -1,0 +1,75 @@
+{
+  "id": "19-043",
+  "assembly": 19,
+  "name": "동북아연구회",
+  "field": "통일·외교·안보",
+  "purpose": "남북한 관계에 대한 이해와 협력 필요성에 대한 인식 제고를 바탕으로 남북관계의 발전방안 및 동북아시아의 경제, 사회, 문화, 안보 등의 전반적인 연구를 진행함을 목적으로 함.",
+  "members": [
+    {
+      "name": "백군기",
+      "party_name": "더불어민주당",
+      "person_id": "baek-gungi-1950",
+      "role": "representative"
+    },
+    {
+      "name": "박수현",
+      "party_name": "더불어민주당",
+      "person_id": "bak-suhyeon-1964",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "문재인",
+      "party_name": "더불어민주당",
+      "person_id": "mun-jaein-1953",
+      "role": "member"
+    },
+    {
+      "name": "배재정",
+      "party_name": "더불어민주당",
+      "person_id": "bae-jaejeong-1968",
+      "role": "member"
+    },
+    {
+      "name": "신계륜",
+      "party_name": "더불어민주당",
+      "person_id": "sin-gyeryun-1954",
+      "role": "member"
+    },
+    {
+      "name": "심재철",
+      "party_name": "새누리당",
+      "person_id": "sim-jaecheol-1958",
+      "role": "member"
+    },
+    {
+      "name": "이강후",
+      "party_name": "새누리당",
+      "person_id": "i-ganghu-1953",
+      "role": "member"
+    },
+    {
+      "name": "최동익",
+      "party_name": "더불어민주당",
+      "person_id": "choe-dongik-1962",
+      "role": "member"
+    },
+    {
+      "name": "한기호",
+      "party_name": "새누리당",
+      "person_id": "han-giho-1952",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 7, 새누리당 3"
+}

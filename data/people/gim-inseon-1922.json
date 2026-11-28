@@ -2,6 +2,8 @@
   "id": "gim-inseon-1922",
   "name": "김인선",
   "birth_year": 1922,
+  "name_hanja": "金仁善",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "ZXE29186"
   },
@@ -26,7 +28,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

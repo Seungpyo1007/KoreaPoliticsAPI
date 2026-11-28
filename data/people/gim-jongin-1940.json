@@ -2,6 +2,9 @@
   "id": "gim-jongin-1940",
   "name": "김종인",
   "birth_year": 1940,
+  "name_hanja": "金鍾仁",
+  "name_en": "KIM CHONGIN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "E5N8503B"
   },
@@ -123,7 +126,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

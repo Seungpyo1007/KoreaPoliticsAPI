@@ -1,0 +1,87 @@
+{
+  "id": "21-051",
+  "assembly": 21,
+  "name": "올바른 역사 교육을 위한 국회의원 모임",
+  "field": "사회·문화",
+  "purpose": "제대로 된 역사 인식을 통한 주변국과의 관계 정립 및 미래 통일시대를 대비한 역사 바로 알리기",
+  "members": [
+    {
+      "name": "유기홍",
+      "party_name": "더불어민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "representative"
+    },
+    {
+      "name": "이수진",
+      "party_name": "더불어민주당",
+      "person_id": null,
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김교흥",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyoheung-1960",
+      "role": "member"
+    },
+    {
+      "name": "김성주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-seongju-1964",
+      "role": "member"
+    },
+    {
+      "name": "김태년",
+      "party_name": "더불어민주당",
+      "person_id": "gim-taenyeon-1965",
+      "role": "member"
+    },
+    {
+      "name": "송갑석",
+      "party_name": "더불어민주당",
+      "person_id": "song-gapseok-1966",
+      "role": "member"
+    },
+    {
+      "name": "우상호",
+      "party_name": "더불어민주당",
+      "person_id": "u-sangho-1962",
+      "role": "member"
+    },
+    {
+      "name": "윤건영",
+      "party_name": "더불어민주당",
+      "person_id": "yun-geonyeong-1969",
+      "role": "member"
+    },
+    {
+      "name": "윤미향",
+      "party_name": "무소속",
+      "person_id": "yun-mihyang-1965",
+      "role": "member"
+    },
+    {
+      "name": "이성만",
+      "party_name": "무소속",
+      "person_id": "i-seongman-1961",
+      "role": "member"
+    },
+    {
+      "name": "이용선",
+      "party_name": "더불어민주당",
+      "person_id": "i-yongseon-1958",
+      "role": "member"
+    },
+    {
+      "name": "한정애",
+      "party_name": "더불어민주당",
+      "person_id": "han-jeongae-1965",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 12명 : 더불어민주당 10, 무소속 2"
+}

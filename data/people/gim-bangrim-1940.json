@@ -2,6 +2,9 @@
   "id": "gim-bangrim-1940",
   "name": "김방림",
   "birth_year": 1940,
+  "name_hanja": "金芳林",
+  "name_en": "Kim Bang-rim",
+  "gender": "female",
   "external_ids": {
     "assembly_mona_cd": "HCT6121U"
   },
@@ -34,7 +37,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

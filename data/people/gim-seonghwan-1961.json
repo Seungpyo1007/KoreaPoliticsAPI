@@ -1,0 +1,43 @@
+{
+  "id": "gim-seonghwan-1961",
+  "name": "김성환",
+  "birth_year": 1961,
+  "external_ids": {
+    "nec_huboids": [
+      "100119965"
+    ]
+  },
+  "career": [
+    {
+      "text": "(전)국무총리실 국정과제관리관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)청와대 경제수석실 선임행정관",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "영국 쉐필드대학원 졸업(정치학 박사, 2000. 1. 1. ~ 2008. 4. 9.)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hong-taeyong-1965",
+  "name": "홍태용",
+  "birth_year": 1965,
+  "external_ids": {
+    "nec_huboids": [
+      "100141307"
+    ]
+  },
+  "career": [
+    {
+      "text": "(현)국민의힘 경남도당 수석부위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "(전)김해한솔재활요양병원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "인제대학교 의학과 박사과정 수료",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

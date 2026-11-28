@@ -2,6 +2,9 @@
   "id": "bak-yongjin-1971",
   "name": "박용진",
   "birth_year": 1971,
+  "name_hanja": "朴用鎭",
+  "name_en": "PARK YONGJIN",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "PEP6922S"
   },
@@ -51,7 +54,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

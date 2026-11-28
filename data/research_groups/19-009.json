@@ -1,0 +1,75 @@
+{
+  "id": "19-009",
+  "assembly": 19,
+  "name": "국회고도제한완화연구회",
+  "field": "환경·에너지",
+  "purpose": "전국의 공항주변과 자연경관 및 최고고도지구에 일률적으로 적용되고 있는 고도제한을 항공기의 안전과 자연경관을 해치지 않는 범위 내에서 합리적으로 완화하기 위한 방안을 연구함으로써 국민의 재산권 보호와 삶의 질 향상에 기여함을 목적으로 함.",
+  "members": [
+    {
+      "name": "원혜영",
+      "party_name": "더불어민주당",
+      "person_id": "won-hyeyeong-1951",
+      "role": "representative"
+    },
+    {
+      "name": "오영식",
+      "party_name": "더불어민주당",
+      "person_id": "o-yeongsik-1967",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김경협",
+      "party_name": "더불어민주당",
+      "person_id": "gim-gyeonghyeop-1962",
+      "role": "member"
+    },
+    {
+      "name": "변재일",
+      "party_name": "더불어민주당",
+      "person_id": "byeon-jaeil-1948",
+      "role": "member"
+    },
+    {
+      "name": "신기남",
+      "party_name": "민주당",
+      "person_id": "sin-ginam-1952",
+      "role": "member"
+    },
+    {
+      "name": "유대운",
+      "party_name": "더불어민주당",
+      "person_id": "yu-daeun-1950",
+      "role": "member"
+    },
+    {
+      "name": "유인태",
+      "party_name": "더불어민주당",
+      "person_id": "yu-intae-1948",
+      "role": "member"
+    },
+    {
+      "name": "이원욱",
+      "party_name": "더불어민주당",
+      "person_id": "i-wonuk-1963",
+      "role": "member"
+    },
+    {
+      "name": "정우택",
+      "party_name": "새누리당",
+      "person_id": "jeong-utaek-1953",
+      "role": "member"
+    },
+    {
+      "name": "진영",
+      "party_name": "더불어민주당",
+      "person_id": "jin-yeong-1950",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 민주당 1, 새누리당 1"
+}

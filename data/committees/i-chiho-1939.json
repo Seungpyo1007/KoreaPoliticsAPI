@@ -1,0 +1,106 @@
+{
+  "person_id": "i-chiho-1939",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1982-01-21",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-10-12",
+      "to": "1982-10-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1983-11-12",
+      "to": "1983-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1985-05-15",
+      "to": "1986-10-04"
+    },
+    {
+      "assembly": 12,
+      "committee": "법제사법위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1986-07-29",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 12,
+      "committee": "법제사법위원회",
+      "from": "1987-05-15",
+      "to": "1987-06-12"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1987-06-12",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "민주발전을위한법률개폐특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1988-10-13",
+      "to": "1989-01-25"
+    },
+    {
+      "assembly": 13,
+      "committee": "건설위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1991-07-22",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

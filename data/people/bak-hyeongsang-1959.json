@@ -1,0 +1,43 @@
+{
+  "id": "bak-hyeongsang-1959",
+  "name": "박형상",
+  "birth_year": 1959,
+  "external_ids": {
+    "nec_huboids": [
+      "100011052"
+    ]
+  },
+  "career": [
+    {
+      "text": "민주사회를 위한 변호사모임 언론분과위원장",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    },
+    {
+      "text": "광고소비자 시민연대대표",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "text": "중앙대학교 신문방송대학원 신문방송학과 졸업(문학석사)",
+      "from": null,
+      "to": null,
+      "source_urls": [
+        "https://www.data.go.kr/data/15000864/openapi.do"
+      ]
+    }
+  ],
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

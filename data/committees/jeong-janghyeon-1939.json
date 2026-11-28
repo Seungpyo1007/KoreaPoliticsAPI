@@ -1,0 +1,58 @@
+{
+  "person_id": "jeong-janghyeon-1939",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-08-13",
+      "to": "1992-09-13"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1992-10-02",
+      "to": "1993-02-12"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-10-07",
+      "to": "1992-10-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-10-30",
+      "to": "1992-10-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "교통체신위원회",
+      "from": "1993-02-12",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동환경위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경노동위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

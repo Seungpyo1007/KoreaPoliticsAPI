@@ -1,0 +1,28 @@
+{
+  "person_id": "mun-hui-1936",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2005-10-31",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

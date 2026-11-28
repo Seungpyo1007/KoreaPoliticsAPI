@@ -1,0 +1,207 @@
+{
+  "id": "17-031",
+  "assembly": 17,
+  "name": "국회한민족통일연구회",
+  "field": "통일",
+  "purpose": "정부의 통일정책을 분석하고 통일에 대비한 정치·경제·사회·문화 등에 관한 제반문제를 연구하여 한민족의 바람직한 통일정책 방향을 제시하기 위함.",
+  "members": [
+    {
+      "name": "임인배",
+      "party_name": "한나라당",
+      "person_id": "im-inbae-1954",
+      "role": "representative"
+    },
+    {
+      "name": "이근식",
+      "party_name": "무소속",
+      "person_id": "i-geunsik-1946",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "고흥길",
+      "party_name": "한나라당",
+      "person_id": "go-heunggil-1944",
+      "role": "member"
+    },
+    {
+      "name": "권경석",
+      "party_name": "한나라당",
+      "person_id": "gwon-gyeongseok-1946",
+      "role": "member"
+    },
+    {
+      "name": "김성조",
+      "party_name": "한나라당",
+      "person_id": "gim-seongjo-1958",
+      "role": "member"
+    },
+    {
+      "name": "김영덕",
+      "party_name": "한나라당",
+      "person_id": "gim-yeongdeok-1953",
+      "role": "member"
+    },
+    {
+      "name": "김재경",
+      "party_name": "한나라당",
+      "person_id": "gim-jaegyeong-1961",
+      "role": "member"
+    },
+    {
+      "name": "김재원",
+      "party_name": "한나라당",
+      "person_id": "gim-jaewon-1964",
+      "role": "member"
+    },
+    {
+      "name": "김충환",
+      "party_name": "한나라당",
+      "person_id": "gim-chunghwan-1954",
+      "role": "member"
+    },
+    {
+      "name": "김태환",
+      "party_name": "무소속",
+      "person_id": "gim-taehwan-1943",
+      "role": "member"
+    },
+    {
+      "name": "김학송",
+      "party_name": "한나라당",
+      "person_id": "gim-haksong-1952",
+      "role": "member"
+    },
+    {
+      "name": "박순자",
+      "party_name": "한나라당",
+      "person_id": "bak-sunja-1958",
+      "role": "member"
+    },
+    {
+      "name": "박찬숙",
+      "party_name": "한나라당",
+      "person_id": "bak-chansuk-1945",
+      "role": "member"
+    },
+    {
+      "name": "서병수",
+      "party_name": "한나라당",
+      "person_id": "seo-byeongsu-1952",
+      "role": "member"
+    },
+    {
+      "name": "손봉숙",
+      "party_name": "통합민주당",
+      "person_id": "son-bongsuk-1944",
+      "role": "member"
+    },
+    {
+      "name": "신국환",
+      "party_name": "통합민주당",
+      "person_id": "sin-gukhwan-1939",
+      "role": "member"
+    },
+    {
+      "name": "안명옥",
+      "party_name": "한나라당",
+      "person_id": "an-myeongok-1954",
+      "role": "member"
+    },
+    {
+      "name": "안홍준",
+      "party_name": "한나라당",
+      "person_id": "an-hongjun-1951",
+      "role": "member"
+    },
+    {
+      "name": "윤두환",
+      "party_name": "한나라당",
+      "person_id": "yun-duhwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "이계진",
+      "party_name": "한나라당",
+      "person_id": "i-gyejin-1946",
+      "role": "member"
+    },
+    {
+      "name": "이명규",
+      "party_name": "한나라당",
+      "person_id": "i-myeonggyu-1956",
+      "role": "member"
+    },
+    {
+      "name": "이병석",
+      "party_name": "한나라당",
+      "person_id": "i-byeongseok-1952",
+      "role": "member"
+    },
+    {
+      "name": "이재웅",
+      "party_name": "한나라당",
+      "person_id": "i-jaeung-1953",
+      "role": "member"
+    },
+    {
+      "name": "이진구",
+      "party_name": "한나라당",
+      "person_id": "i-jingu-1940",
+      "role": "member"
+    },
+    {
+      "name": "정갑윤",
+      "party_name": "한나라당",
+      "person_id": "jeong-gapyun-1950",
+      "role": "member"
+    },
+    {
+      "name": "정종복",
+      "party_name": "한나라당",
+      "person_id": "jeong-jongbok-1950",
+      "role": "member"
+    },
+    {
+      "name": "정희수",
+      "party_name": "한나라당",
+      "person_id": "jeong-huisu-1953",
+      "role": "member"
+    },
+    {
+      "name": "주성영",
+      "party_name": "한나라당",
+      "person_id": "ju-seongyeong-1958",
+      "role": "member"
+    },
+    {
+      "name": "주호영",
+      "party_name": "한나라당",
+      "person_id": "ju-hoyeong-1960",
+      "role": "member"
+    },
+    {
+      "name": "최경환",
+      "party_name": "한나라당",
+      "person_id": "choe-gyeonghwan-1955",
+      "role": "member"
+    },
+    {
+      "name": "한선교",
+      "party_name": "무소속",
+      "person_id": "han-seongyo-1959",
+      "role": "member"
+    },
+    {
+      "name": "홍문표",
+      "party_name": "한나라당",
+      "person_id": "hong-munpyo-1947",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 32명 : 한나라당 27, 무소속 3, 통합민주당 2"
+}

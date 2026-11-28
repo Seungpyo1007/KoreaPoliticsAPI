@@ -2,6 +2,9 @@
   "id": "choe-jongwon-1950",
   "name": "최종원",
   "birth_year": 1950,
+  "name_hanja": "崔鍾元",
+  "name_en": "Choi Jong Won",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "SCA7983X",
     "nec_huboids": [
@@ -38,7 +41,8 @@
   ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
-    "https://www.data.go.kr/data/15000864/openapi.do"
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -2,6 +2,9 @@
   "id": "gwon-otae-1927",
   "name": "권오태",
   "birth_year": 1927,
+  "name_hanja": "權五台",
+  "name_en": "Kwon, Oh-tae",
+  "gender": "male",
   "external_ids": {
     "assembly_mona_cd": "WL55319G"
   },
@@ -59,7 +62,8 @@
     }
   ],
   "source_urls": [
-    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439",
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OBL7NF0011935G18076"
   ],
   "verified": false,
   "checked_at": "2026-10-22"

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47190",
+  "candidate": {
+    "name": "김장호",
+    "party_id": "gungminui-him",
+    "person_id": "gim-jangho-1969",
+    "nec_huboid": "100161869"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47190-01",
+      "title": "구미산단 새 지평 프로젝트",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47190-02",
+      "title": "우리 동네 새 단장 프로젝트",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47190-03",
+      "title": "낙동강 새 물결 프로젝트",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47190-04",
+      "title": "농업혁신 새 아침 프로젝트",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47190-05",
+      "title": "소상공인 새 바람 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4707/001_100161869_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 구미시 당선인 김장호 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

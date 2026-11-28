@@ -1,0 +1,75 @@
+{
+  "id": "21-050",
+  "assembly": 21,
+  "name": "여성·아동 인권 포럼",
+  "field": "사회·문화",
+  "purpose": "본 연구단체는 여성·아동 인권의 실태를 살피고, 여성·아동 대상 성범죄 근절 방안, 피해자 구제 방안 및 디지털 시대에 요구되는 인권교육 체계 구축을 위한 입법·정책적 대안 마련을 목적으로 함",
+  "members": [
+    {
+      "name": "권인숙",
+      "party_name": "더불어민주당",
+      "person_id": "gwon-insuk-1964",
+      "role": "representative"
+    },
+    {
+      "name": "장혜영",
+      "party_name": "정의당",
+      "person_id": "jang-hyeyeong-1987",
+      "role": "chief_researcher"
+    },
+    {
+      "name": "김병주",
+      "party_name": "더불어민주당",
+      "person_id": "gim-byeongju-1962",
+      "role": "member"
+    },
+    {
+      "name": "남인순",
+      "party_name": "더불어민주당",
+      "person_id": "nam-insun-1958",
+      "role": "member"
+    },
+    {
+      "name": "송옥주",
+      "party_name": "더불어민주당",
+      "person_id": "song-okju-1965",
+      "role": "member"
+    },
+    {
+      "name": "유정주",
+      "party_name": "더불어민주당",
+      "person_id": "yu-jeongju-1975",
+      "role": "member"
+    },
+    {
+      "name": "윤미향",
+      "party_name": "무소속",
+      "person_id": "yun-mihyang-1965",
+      "role": "member"
+    },
+    {
+      "name": "이탄희",
+      "party_name": "더불어민주당",
+      "person_id": "i-tanhui-1978",
+      "role": "member"
+    },
+    {
+      "name": "정춘숙",
+      "party_name": "더불어민주당",
+      "person_id": "jeong-chunsuk-1964",
+      "role": "member"
+    },
+    {
+      "name": "진선미",
+      "party_name": "더불어민주당",
+      "person_id": "jin-seonmi-1967",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 더불어민주당 8, 무소속 1, 정의당 1"
+}

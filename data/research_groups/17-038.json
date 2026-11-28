@@ -1,0 +1,75 @@
+{
+  "id": "17-038",
+  "assembly": 17,
+  "name": "노동기본권실현국회의원연구모임",
+  "field": "노동/인권",
+  "purpose": "노동기본권의 올바른 실현과 노동자의 권리보호 및 잘못된 제도와 관행을 개선하기 위한 연구활동과 입법활동을 통하여 노동기본권 신장에 기여하기 위함.",
+  "members": [
+    {
+      "name": "권영길",
+      "party_name": "민주노동당",
+      "person_id": "gwon-yeonggil-1941",
+      "role": "member"
+    },
+    {
+      "name": "김영대",
+      "party_name": "통합민주당",
+      "person_id": "gim-yeongdae-1960",
+      "role": "member"
+    },
+    {
+      "name": "박계동",
+      "party_name": "한나라당",
+      "person_id": "bak-gyedong-1952",
+      "role": "member"
+    },
+    {
+      "name": "배일도",
+      "party_name": "한나라당",
+      "person_id": "bae-ildo-1950",
+      "role": "member"
+    },
+    {
+      "name": "유기홍",
+      "party_name": "통합민주당",
+      "person_id": "yu-gihong-1958",
+      "role": "member"
+    },
+    {
+      "name": "이영순",
+      "party_name": "민주노동당",
+      "person_id": "i-yeongsun-1962",
+      "role": "member"
+    },
+    {
+      "name": "이재오",
+      "party_name": "한나라당",
+      "person_id": "i-jaeo-1945",
+      "role": "member"
+    },
+    {
+      "name": "천영세",
+      "party_name": "민주노동당",
+      "person_id": "cheon-yeongse-1943",
+      "role": "member"
+    },
+    {
+      "name": "최순영",
+      "party_name": "민주노동당",
+      "person_id": "choe-sunyeong-1953",
+      "role": "member"
+    },
+    {
+      "name": "현애자",
+      "party_name": "민주노동당",
+      "person_id": "hyeon-aeja-1962",
+      "role": "member"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/O78HKE0010099W15881"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료 구성인원: 10명 : 민주노동당 5, 한나라당 3, 통합민주당 2"
+}
