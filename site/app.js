@@ -70,7 +70,20 @@ function segment(root, onPick) {
     place(b);
     onPick(b);
   });
-  const sync = () => place($('button[aria-selected="true"]', root));
+  const edges = () => {
+    root.classList.toggle("more-l", root.scrollLeft > 2);
+    root.classList.toggle("more-r", root.scrollLeft + root.clientWidth < root.scrollWidth - 2);
+  };
+  root.addEventListener("scroll", edges, { passive: true });
+  const sync = () => {
+    const b = $('button[aria-selected="true"]', root);
+    place(b);
+    if (b && root.scrollWidth > root.clientWidth) {
+      const l = b.offsetLeft, r = l + b.offsetWidth;
+      if (l < root.scrollLeft || r > root.scrollLeft + root.clientWidth) root.scrollLeft = l - 24;
+    }
+    edges();
+  };
   addEventListener("resize", sync);
   if (document.fonts) document.fonts.ready.then(sync);
   return sync;
@@ -138,6 +151,8 @@ function drawSeats(list) {
     const pts = list.map((a, i) => [x(i), y(a.seats)]);
     const label = (n) => (n === 1 ? "제헌" : wide ? `${n}대` : `${n}`);
     const marks = new Set([0, list.length - 1, ...list.map((_a, i) => i).filter((i) => list[i].seats === max || list[i].seats === min)]);
+    const lastX = { top: -1e9, bottom: -1e9 };
+    const gap = 30;
     let s = "";
     for (let v = lo; v <= hi; v += 50) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>`;
     s += `<path class="line" d="M${pts.map((p) => p.map((n) => n.toFixed(1)).join(",")).join("L")}"/>`;
@@ -147,7 +162,14 @@ function drawSeats(list) {
       const on = String(a.number) === picked ? " on" : "";
       s += `<circle class="dot${on}" cx="${px}" cy="${py}" r="5" style="animation-delay:${delay}s" data-n="${a.number}"><title>${a.number === 1 ? "제헌" : a.number + "대"} 국회 ${a.seats}석</title></circle>`;
       s += `<circle class="hit" cx="${px}" cy="${py}" r="14" data-n="${a.number}"/>`;
-      if (wide || marks.has(i)) s += `<text class="val" x="${px}" y="${py - 13}" text-anchor="middle" style="animation-delay:${delay}s">${a.seats}</text>`;
+      const prev = list[i - 1]?.seats, next = list[i + 1]?.seats;
+      const low = prev !== undefined && next !== undefined && a.seats <= prev && a.seats <= next && (a.seats < prev || a.seats < next);
+      const side = low ? "bottom" : "top";
+      const want = wide || marks.has(i);
+      if (want && px - lastX[side] >= gap) {
+        lastX[side] = px;
+        s += `<text class="val" x="${px}" y="${low ? py + 22 : py - 13}" text-anchor="middle" style="animation-delay:${delay}s">${a.seats}</text>`;
+      }
       if (wide || i % 3 === 0 || i === list.length - 1) s += `<text x="${px}" y="${H - 8}" text-anchor="middle">${label(a.number)}</text>`;
     });
     svg.innerHTML = s;
