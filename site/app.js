@@ -29,15 +29,63 @@ function replay(el, cls) {
   el.classList.add(cls);
 }
 
+// Frame-driven tween. The clock starts at the first frame (a frame's timestamp can be
+// older than performance.now()), progress is clamped to 0..1, and a timer writes the end
+// state in case frames stop coming (background tab).
+function tween(dur, step) {
+  let t0 = null, done = false;
+  const end = () => { if (!done) { done = true; step(1); } };
+  requestAnimationFrame(function tick(t) {
+    if (done) return;
+    if (t0 === null) t0 = t;
+    const p = Math.max(0, Math.min(1, (t - t0) / dur));
+    if (p >= 1) return end();
+    if (step(p) === false) { done = true; return; }
+    requestAnimationFrame(tick);
+  });
+  setTimeout(end, dur + 400);
+}
+
 function countUp(node, target, dur = 1300) {
   if (reduce) { node.textContent = fmt(target); return; }
-  const t0 = performance.now();
-  (function tick(t) {
-    const p = Math.min(1, (t - t0) / dur);
-    node.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3))));
-    if (p < 1) requestAnimationFrame(tick);
-  })(t0);
+  node.textContent = "0";
+  tween(dur, (p) => { node.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3)))); });
 }
+
+const wait = (ms) => new Promise((res) => setTimeout(res, reduce ? 0 : ms));
+
+// Swap an element's content: fade the old content out, put the new in, and ease the
+// height from the old size to the new one so the page below glides instead of jumping.
+async function swap(el, fill) {
+  if (reduce || !el.animate) { fill(); return; }
+  const from = el.getBoundingClientRect().height;
+  const out = el.firstElementChild
+    ? el.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-4px)" }], { duration: 150, easing: "ease-in", fill: "forwards" })
+    : null;
+  // a timer, not out.finished: that promise can stall (background tabs, throttled frames)
+  // and the new content must land regardless
+  if (out) await new Promise((res) => setTimeout(res, 150));
+  fill();
+  out?.cancel();
+  const to = el.getBoundingClientRect().height;
+  if (Math.abs(to - from) > 2) {
+    el.animate([{ height: `${from}px`, overflow: "hidden" }, { height: `${to}px`, overflow: "hidden" }], { duration: 440, easing: "cubic-bezier(.2,.7,.2,1)" });
+  }
+}
+
+// Type text into a node, a few characters per frame, with a caret while it runs.
+function typeIn(node, text, dur, alive) {
+  if (reduce) { node.textContent = text; return; }
+  node.textContent = "";
+  node.classList.add("caret");
+  tween(dur, (p) => {
+    if (!alive() || p >= 1) { node.textContent = text; node.classList.remove("caret"); return p >= 1 ? undefined : false; }
+    node.textContent = text.slice(0, Math.ceil(text.length * p));
+  });
+}
+
+// Skeleton bar.
+const sk = (w, h = 12, extra = "") => `<i class="sk" style="width:${w}%;height:${h}px;${extra}"></i>`;
 
 // The app's PartyLabel: the party's own colour behind its name, text picked by contrast;
 // no colour → grey outline. The name is always there, so colour never carries meaning alone.
@@ -190,9 +238,9 @@ function drawSeats(list) {
   svg.addEventListener("click", (e) => {
     const c = e.target.closest("[data-n]");
     if (!c) return;
-    picked = c.dataset.n;
+    picked = picked === c.dataset.n ? null : c.dataset.n;
     $$(".dot", svg).forEach((d) => d.classList.toggle("on", d.dataset.n === picked));
-    viewer.open("assemblies", picked, true);
+    if (picked) viewer.open("assemblies", picked, true);
   });
 }
 
@@ -201,7 +249,15 @@ function drawSeats(list) {
   const q = $("#q"), list = $("#results"), card = $("#card"), quick = $("#quick");
   const HOW = { elected: "당선", "by-election": "재보궐 당선", succession: "승계", appointed: "임명", acting: "권한대행" };
   const QUICK = ["go-geon-1938", "i-jaemyeong-1964", "bak-jeonghui-1917", "o-sehun-1961", "gim-hyeokgyu-1939", "heo-jeong-1896"];
-  let index = [], view = "tl", current = null;
+  let index = [], view = "tl", current = null, seq = 0;
+  const EMPTY = `<div class="p-empty"><p class="hand">사람을 고르면 여기에 기록이 펼쳐져요</p><p class="small">이름이나 한자로 찾거나 위의 이름을 눌러 보세요. 같은 이름을 한 번 더 누르면 접힙니다.</p></div>`;
+  const SKELETON = () => `
+    <div class="p-head sk-row"><div class="portrait sk-block"></div><div>${sk(55, 30)}${sk(38, 14, "margin-top:12px")}</div></div>
+    <div class="stat3 sk-row" style="animation-delay:.06s">${[50, 70, 45].map((w) => `<div>${sk(w, 32)}${sk(35, 10, "margin-top:10px")}</div>`).join("")}</div>
+    <div class="sk-row sk-seg" style="animation-delay:.1s"></div>
+    <div id="p-body"><ol class="tl sk-tl">${[62, 48, 70, 54].map((w, i) => `
+      <li class="sk-row" style="animation-delay:${0.12 + i * 0.07}s"><span class="yr">${sk(80, 20)}</span><span class="node"></span><div class="what">${sk(w, 14)}${sk(w - 18, 10, "margin-top:10px")}</div></li>`).join("")}</ol></div>`;
+  const press = (id) => $$("button", quick).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
 
   function search(text) {
     const t = text.trim();
@@ -248,17 +304,29 @@ function drawSeats(list) {
     replay($(view === "tl" ? ".tl" : ".spans", body), "go");
   }
 
+  async function close() {
+    const my = ++seq;
+    current = null;
+    press(null);
+    await swap(card, () => { if (my === seq) card.innerHTML = EMPTY; });
+  }
+
   async function show(id) {
-    $$("button", quick).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
+    const my = ++seq;
+    press(id);
+    const t0 = performance.now();
+    await swap(card, () => { card.innerHTML = SKELETON(); });
     let res;
     try { res = await getJSON(`site-data/person/${id}.json`); } catch { res = { ok: false }; }
-    if (!res.ok) { card.innerHTML = '<p class="empty">이 사람의 기록을 불러오지 못했습니다.</p>'; return; }
+    await wait(Math.max(0, 520 - (performance.now() - t0)));
+    if (my !== seq) return;
+    if (!res.ok) { await swap(card, () => { card.innerHTML = '<p class="empty">이 사람의 기록을 불러오지 못했습니다.</p>'; }); return; }
     current = res.body;
     const { person: p, terms, committees, outside_posts, overseas_trips } = current;
     const last = terms[terms.length - 1];
     const first = terms[0];
     const extra = committees || outside_posts || overseas_trips;
-    card.innerHTML = `
+    const html = `
       <div class="p-head">
         <div class="portrait" aria-hidden="true">${esc(p.name.slice(0, 1))}</div>
         <div>
@@ -271,9 +339,9 @@ function drawSeats(list) {
         </div>
       </div>
       <div class="stat3">
-        <div><b>${terms.length}<small>건</small></b><span>임기</span></div>
+        <div><b><span data-cu="${terms.length}">${terms.length}</span><small>건</small></b><span>임기</span></div>
         <div><b>${first ? first.starts_on.slice(0, 4) : "—"}</b><span>첫 임기</span></div>
-        <div><b>${extra ? committees : "—"}${extra ? "<small>건</small>" : ""}</b><span>위원회 경력</span></div>
+        <div><b>${extra ? `<span data-cu="${committees}">${committees}</span><small>건</small>` : "—"}</b><span>위원회 경력</span></div>
       </div>
       <div class="seg" id="pview" role="tablist" aria-label="보기 방식">
         <span class="seg-pill" aria-hidden="true"></span>
@@ -282,14 +350,27 @@ function drawSeats(list) {
         <button type="button" role="tab" data-v="json">레코드로 보기</button>
       </div>
       <div id="p-body"></div>`;
-    const sync = segment($("#pview", card), (b) => {
-      if (b.dataset.v === "json") { viewer.open("people", p.id, true); return; }
-      view = b.dataset.v;
+    await swap(card, () => {
+      card.innerHTML = html;
+      const pv = $("#pview", card);
+      const sync = segment(pv, (b) => {
+        if (b.dataset.v === "json") {
+          viewer.open("people", p.id, true);
+          // the record opens below; the pill glides back to the view still on screen
+          setTimeout(() => {
+            $$("button", pv).forEach((x) => x.setAttribute("aria-selected", String(x.dataset.v === view)));
+            sync();
+          }, 380);
+          return;
+        }
+        view = b.dataset.v;
+        drawBody();
+      });
+      sync();
       drawBody();
     });
-    sync();
     replay(card, "swap");
-    drawBody();
+    $$("[data-cu]", card).forEach((n) => countUp(n, +n.dataset.cu, 700));
   }
 
   list.addEventListener("click", (e) => {
@@ -303,9 +384,14 @@ function drawSeats(list) {
   document.addEventListener("click", (e) => { if (!e.target.closest(".finder")) list.innerHTML = ""; });
   q.addEventListener("keydown", (e) => { if (e.key === "Escape") list.innerHTML = ""; });
   q.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("button[data-id]", list)?.click(); } });
-  quick.addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (b) show(b.dataset.id); });
+  quick.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-id]");
+    if (!b) return;
+    if (b.getAttribute("aria-pressed") === "true") close(); else show(b.dataset.id);
+  });
 
   (async () => {
+    card.innerHTML = SKELETON();
     try {
       const { body } = await getJSON("site-data/people.json");
       index = body.results;
@@ -333,11 +419,15 @@ const viewer = (() => {
   ];
   const seg = $("#types"), rid = $("#rid"), prefix = $("#path-prefix"), ex = $("#ex");
   const sheet = $("#sheet"), bodyEl = $("#sheet-body"), status = $("#sheet-status"), curl = $("#curl");
-  let type = "terms", mode = "table", last = null;
+  let type = "terms", mode = "table", last = null, seq = 0;
+  const IDLE = `<div class="res-empty"><p class="hand">예시를 고르거나 id를 넣고 열어 보세요</p></div>`;
+  const SKELETON = () => mode === "json"
+    ? `<div class="json sk-json">${[30, 52, 44, 60, 38, 66, 48, 26].map((w, i) => `<div class="sk-row" style="animation-delay:${i * 0.05}s">${sk(w, 11)}</div>`).join("")}</div>`
+    : `<ul class="kv sk-kv">${[40, 55, 30, 45, 35, 62, 28, 50].map((w, i) => `<li class="sk-row" style="animation-delay:${i * 0.05}s"><span>${sk(70, 10)}</span><span class="v">${sk(w, 13)}</span></li>`).join("")}</ul>`;
 
   seg.insertAdjacentHTML("beforeend", TYPES.map(([t, label]) => `<button type="button" role="tab" data-t="${t}" aria-selected="${t === type}">${label}</button>`).join(""));
   const syncTypes = segment(seg, (b) => pick(b.dataset.t));
-  const syncView = segment($("#view"), (b) => { mode = b.dataset.view; render(); });
+  const syncView = segment($("#view"), (b) => { mode = b.dataset.view; render(false); });
 
   function pick(t, id) {
     type = t;
@@ -369,24 +459,71 @@ const viewer = (() => {
     const k = Object.keys(v);
     return k.length ? "{\n" + k.map((key) => `${pad}  <span class="k">"${esc(key)}"</span>: ${json(v[key], ind + 1)}`).join(",\n") + "\n" + pad + "}" : "{}";
   }
-  function render() {
+  let gen = 0;
+  // generate: rows (or JSON lines) stream in one after another, short values typed out.
+  async function render(generate) {
     if (!last) return;
-    if (!last.ok) { bodyEl.innerHTML = `<p class="empty empty-res">이 주소에는 레코드가 없습니다. id를 확인하거나 위 예시를 눌러 보세요.</p>`; return; }
+    const my = ++gen, alive = () => my === gen;
+    if (!last.ok) {
+      await swap(bodyEl, () => { bodyEl.innerHTML = `<p class="empty empty-res">이 주소에는 레코드가 없습니다. id를 확인하거나 위 예시를 눌러 보세요.</p>`; });
+      return;
+    }
     const b = last.body;
-    bodyEl.innerHTML = mode === "json"
-      ? `<pre class="json">${json(b)}</pre>`
-      : `<ul class="kv">${Object.entries(b).map(([k, v], i) => `<li style="animation-delay:${i * 0.035}s"><span>${esc(k)}</span><span class="v">${value(v)}</span></li>`).join("")}</ul>`;
-    replay(sheet, "swap");
+    const stream = generate && !reduce;
+    if (mode === "json") {
+      const lines = json(b).split("\n");
+      await swap(bodyEl, () => { bodyEl.innerHTML = `<pre class="json">${stream ? "" : lines.join("\n")}</pre>`; });
+      if (!stream) { replay(sheet, "swap"); return; }
+      const pre = $("pre", bodyEl), per = Math.max(1, Math.ceil(lines.length / 36));
+      for (let k = per; alive(); k += per) {
+        const done = k >= lines.length;
+        pre.innerHTML = lines.slice(0, k).join("\n") + (done ? "" : '<span class="caret"></span>');
+        if (done) break;
+        await new Promise(requestAnimationFrame);
+      }
+      return;
+    }
+    const rows = Object.entries(b);
+    await swap(bodyEl, () => {
+      bodyEl.innerHTML = `<ul class="kv">${rows.map(([k, v], i) => `<li class="${stream ? "gen-wait" : ""}" style="animation-delay:${i * 0.035}s"><span>${esc(k)}</span><span class="v">${value(v)}</span></li>`).join("")}</ul>`;
+    });
+    if (!stream) { replay(sheet, "swap"); return; }
+    for (const li of $$(".kv li", bodyEl)) {
+      if (!alive()) return;
+      li.classList.replace("gen-wait", "gen-on");
+      const v = $(".v", li);
+      if (!v.firstElementChild && v.textContent.length && v.textContent.length <= 120) typeIn(v, v.textContent, Math.min(320, 60 + v.textContent.length * 9), alive);
+      await wait(55);
+    }
+  }
+
+  function idle() {
+    ++seq; ++gen;
+    last = null;
+    $$("button", ex).forEach((b) => b.setAttribute("aria-pressed", "false"));
+    rid.value = "";
+    curl.textContent = `curl -s ${location.origin}/v1/${type}/`;
+    sheet.dataset.state = "idle";
+    status.innerHTML = '<i class="res-dot" aria-hidden="true"></i><b>응답</b><span>요청 전</span>';
+    swap(bodyEl, () => { bodyEl.innerHTML = IDLE; });
   }
 
   async function send() {
+    const my = ++seq;
+    ++gen;
     const id = rid.value.trim().replace(/^\/|\/$/g, "");
     const path = `/v1/${type}${id ? "/" + id : ""}`;
     curl.textContent = `curl -s ${location.origin}${path}`;
     $$("button", ex).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
     sheet.dataset.state = "loading";
-    status.innerHTML = '<i class="res-dot" aria-hidden="true"></i><b>…</b><span>불러오는 중</span>';
-    try { last = await getJSON(fileOf(path)); } catch { last = { ok: false, status: 0 }; }
+    status.innerHTML = '<i class="res-dot" aria-hidden="true"></i><b>GET</b><span class="dots">응답 받는 중</span>';
+    const t0 = performance.now();
+    swap(bodyEl, () => { bodyEl.innerHTML = SKELETON(); });
+    let res;
+    try { res = await getJSON(fileOf(path)); } catch { res = { ok: false, status: 0 }; }
+    await wait(Math.max(0, 560 - (performance.now() - t0)));
+    if (my !== seq) return;
+    last = res;
     sheet.dataset.state = last.ok ? "ok" : "err";
     status.innerHTML = last.ok
       ? `<i class="res-dot" aria-hidden="true"></i><b>200 OK</b><span>${last.ms} ms · ${fmt(last.bytes)} B</span>`
@@ -394,11 +531,17 @@ const viewer = (() => {
     if (last.ok && Array.isArray(last.body?.results) && last.body.results.length > 3) {
       last = { ...last, body: { count: last.body.count, results: [...last.body.results.slice(0, 3), `… ${fmt(last.body.results.length - 3)}개 더`] } };
     }
-    render();
+    render(true);
   }
 
   $("#ask").addEventListener("submit", (e) => { e.preventDefault(); send(); });
-  ex.addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (b) { rid.value = b.dataset.id; send(); } });
+  ex.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-id]");
+    if (!b) return;
+    if (b.getAttribute("aria-pressed") === "true") { idle(); return; }
+    rid.value = b.dataset.id;
+    send();
+  });
   $("#copy").addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     try { await navigator.clipboard.writeText(curl.textContent); btn.textContent = "복사함"; }

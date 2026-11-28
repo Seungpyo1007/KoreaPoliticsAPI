@@ -344,6 +344,28 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .info li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
 }
 
+/* loading: skeleton bars that draw in row by row, then the real content streams over them */
+.sk { display: block; max-width: 100%; border-radius: 6px; background: var(--n200); }
+.portrait.sk-block { background: var(--n200); }
+.portrait.sk-block::after { content: none; }
+.sk-seg { height: 44px; border-radius: 22px; background: var(--n100); margin: 20px 0 8px; }
+.sk-tl .node { border-color: var(--n300); }
+.sk-kv li > span:first-child { padding-top: 0; }
+.sk-json { display: grid; gap: 12px; }
+.caret::after { content: ""; display: inline-block; width: .5em; height: 1.05em; margin-left: 1px; vertical-align: -.18em; background: var(--ink); opacity: .7; }
+.gen-wait { opacity: 0; }
+.p-empty, .res-empty { padding: 36px 0 28px; display: grid; gap: 8px; }
+.res-empty { border-top: 1px solid var(--n200); }
+.p-empty .hand, .res-empty .hand { font-size: 26px; }
+.person > .p-empty { grid-column: 1 / -1; }
+.sheet[data-state="idle"] .res-dot { background: transparent; border: 2px solid var(--n400); }
+.chart .dot { transition: fill .3s var(--ease), stroke-width .3s; }
+.chart .dot.on { stroke-width: 3; }
+
+/* press feedback on every tappable capsule */
+.quick button, .ex button, .ghost, .cta, .pill, .glass, .ghost-lg, .seg button, .results li button { transition: background .2s, color .2s, border-color .2s, transform .18s var(--ease); }
+.quick button:active, .ex button:active, .ghost:active, .pill:active, .ghost-lg:active, .seg button:active { transform: scale(.94); }
+
 /* motion. Content is visible at rest; JS adds .in when a section scrolls into view and
    .go / .swap when a view is (re)drawn, and the keyframes play over what is already there. */
 @media (prefers-reduced-motion: no-preference) {
@@ -369,10 +391,28 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .spans.go li { animation: up .45s var(--ease) both; }
   .spans.go .lane i { animation: wipe .9s var(--ease) both; }
   .chart.go .line { animation: draw-line 1.8s var(--ease) both; }
-  .chart.go .dot, .chart.go .val { animation: pop .4s var(--ease) both; transform-box: fill-box; transform-origin: center; }
+  .chart.go .dot, .chart.go .val { animation: pop .4s var(--ease) backwards; transform-box: fill-box; transform-origin: center; }
+  .chart .dot.on { animation: pick .4s var(--ease); transform-box: fill-box; transform-origin: center; }
+  .sk { background: linear-gradient(90deg, var(--n200) 0%, var(--n100) 45%, var(--n200) 90%); background-size: 260% 100%; animation: shimmer 1.3s linear infinite; }
+  .portrait.sk-block { background: linear-gradient(90deg, var(--n200) 0%, var(--n100) 45%, var(--n200) 90%); background-size: 260% 100%; animation: shimmer 1.3s linear infinite; }
+  .sk-row { animation: grow-in .45s var(--ease) both; }
+  .caret::after { animation: blink 1s steps(1) infinite; }
+  .gen-on { animation: up .35s var(--ease) both; animation-delay: 0s !important; }
+  .res-status .dots::after { content: ""; animation: dots 1.2s steps(4) infinite; }
+  .sheet[data-state="loading"] .res-dot { animation: pulse 1s var(--ease) infinite; }
+  .quick button[aria-pressed="true"], .ex button[aria-pressed="true"] { animation: chip .38s var(--ease); }
+  .p-empty > *, .res-empty > * { animation: up .5s var(--ease) both; }
+  .p-empty > :nth-child(2) { animation-delay: .08s; }
   .sheet.swap #sheet-body > * { animation: up .45s var(--ease) both; }
   .sheet.swap .kv li { animation: up .4s var(--ease) both; }
 }
+@keyframes shimmer { from { background-position: 100% 0; } to { background-position: -160% 0; } }
+@keyframes grow-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+@keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.6); opacity: .5; } }
+@keyframes chip { 0% { transform: scale(.92); } 60% { transform: scale(1.05); } 100% { transform: scale(1); } }
+@keyframes pick { 0% { transform: scale(1); } 50% { transform: scale(1.6); } 100% { transform: scale(1); } }
 @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @keyframes draw { from { stroke-dashoffset: 320; } to { stroke-dashoffset: 0; } }
 @keyframes wipe { from { transform: scaleX(0); } to { transform: scaleX(1); } }
