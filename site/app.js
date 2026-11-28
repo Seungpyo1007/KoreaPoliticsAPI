@@ -84,10 +84,19 @@ const seenHooks = new Map();
 function onSeen(el) { const f = seenHooks.get(el); if (f) f(); }
 $$(".sec").forEach((s) => seen.observe(s));
 
-// ---------- floating capsule: hidden over the header, slides up after ----------
-(function fab() {
-  const f = $("#fab"), top = $(".top");
-  new IntersectionObserver(([e]) => f.classList.toggle("away", e.isIntersecting)).observe(top);
+// ---------- top bar and floating capsule ----------
+(function chrome() {
+  const f = $("#fab"), hero = $(".hero"), nav = $("#nav");
+  new IntersectionObserver(([e]) => f.classList.toggle("away", e.isIntersecting)).observe(hero);
+  const onScroll = () => nav.classList.toggle("stuck", scrollY > 8);
+  addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  // highlight the nav link of the section in view
+  const links = new Map($$(".links a").map((a) => [a.getAttribute("href").slice(1), a]));
+  const spy = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) links.forEach((a, id) => a.classList.toggle("on", id === e.target.id));
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  links.forEach((_a, id) => { const el = document.getElementById(id); if (el) spy.observe(el); });
 })();
 
 // ---------- totals ----------
@@ -114,40 +123,54 @@ $$(".sec").forEach((s) => seen.observe(s));
 })();
 
 // ---------- seats per assembly: the history screen's line chart ----------
+// Drawn at the figure's real width so text keeps its size; redrawn (without motion) on resize.
 function drawSeats(list) {
   const fig = $("#seats"), svg = $("svg", fig);
-  const W = 720, H = 220, L = 24, R = 24, T = 34, B = 34;
-  const max = Math.max(...list.map((a) => a.seats)), min = Math.min(...list.map((a) => a.seats));
-  const lo = Math.floor((min - 20) / 50) * 50, hi = Math.ceil((max + 10) / 50) * 50;
-  const x = (i) => L + (i * (W - L - R)) / (list.length - 1);
-  const y = (v) => T + ((hi - v) * (H - T - B)) / (hi - lo);
-  const pts = list.map((a, i) => [x(i), y(a.seats)]);
-  const label = (n) => (n === 1 ? "제헌" : `${n}대`);
-  const marks = new Set([0, list.length - 1, ...list.map((_a, i) => i).filter((i) => list[i].seats === max || list[i].seats === min)]);
-  let s = "";
-  for (let v = lo; v <= hi; v += 50) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>`;
-  s += `<path class="line" d="M${pts.map((p) => p.map((n) => n.toFixed(1)).join(",")).join("L")}"/>`;
-  list.forEach((a, i) => {
-    const [px, py] = pts[i];
-    const delay = reduce ? 0 : 0.25 + (i / list.length) * 1.5;
-    s += `<circle class="dot" cx="${px}" cy="${py}" r="5" style="animation-delay:${delay}s" data-n="${a.number}"><title>${label(a.number)} 국회 ${a.seats}석</title></circle>`;
-    s += `<circle class="hit" cx="${px}" cy="${py}" r="14" data-n="${a.number}"/>`;
-    if (marks.has(i)) s += `<text class="val" x="${px}" y="${py - 12}" text-anchor="middle" style="animation-delay:${delay}s">${a.seats}</text>`;
-    if (i % 3 === 0 || i === list.length - 1) s += `<text x="${px}" y="${H - 8}" text-anchor="middle">${label(a.number)}</text>`;
-  });
-  svg.innerHTML = s;
-  const line = $(".line", svg);
-  const len = line.getTotalLength();
-  line.style.strokeDasharray = len;
-  line.style.setProperty("--len", len);
+  let picked = null;
+  function draw() {
+    const W = Math.max(300, Math.round(fig.clientWidth || 720)), wide = W >= 760;
+    const H = wide ? 300 : 220, L = 20, R = 20, T = 34, B = 34;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const max = Math.max(...list.map((a) => a.seats)), min = Math.min(...list.map((a) => a.seats));
+    const lo = Math.floor((min - 20) / 50) * 50, hi = Math.ceil((max + 10) / 50) * 50;
+    const x = (i) => L + (i * (W - L - R)) / (list.length - 1);
+    const y = (v) => T + ((hi - v) * (H - T - B)) / (hi - lo);
+    const pts = list.map((a, i) => [x(i), y(a.seats)]);
+    const label = (n) => (n === 1 ? "제헌" : wide ? `${n}대` : `${n}`);
+    const marks = new Set([0, list.length - 1, ...list.map((_a, i) => i).filter((i) => list[i].seats === max || list[i].seats === min)]);
+    let s = "";
+    for (let v = lo; v <= hi; v += 50) s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/>`;
+    s += `<path class="line" d="M${pts.map((p) => p.map((n) => n.toFixed(1)).join(",")).join("L")}"/>`;
+    list.forEach((a, i) => {
+      const [px, py] = pts[i];
+      const delay = reduce ? 0 : 0.25 + (i / list.length) * 1.5;
+      const on = String(a.number) === picked ? " on" : "";
+      s += `<circle class="dot${on}" cx="${px}" cy="${py}" r="5" style="animation-delay:${delay}s" data-n="${a.number}"><title>${a.number === 1 ? "제헌" : a.number + "대"} 국회 ${a.seats}석</title></circle>`;
+      s += `<circle class="hit" cx="${px}" cy="${py}" r="14" data-n="${a.number}"/>`;
+      if (wide || marks.has(i)) s += `<text class="val" x="${px}" y="${py - 13}" text-anchor="middle" style="animation-delay:${delay}s">${a.seats}</text>`;
+      if (wide || i % 3 === 0 || i === list.length - 1) s += `<text x="${px}" y="${H - 8}" text-anchor="middle">${label(a.number)}</text>`;
+    });
+    svg.innerHTML = s;
+    const line = $(".line", svg);
+    const len = line.getTotalLength();
+    line.style.strokeDasharray = len;
+    line.style.setProperty("--len", len);
+  }
+  draw();
   const sec = fig.closest(".sec");
   const go = () => replay(fig, "go");
   if (sec.classList.contains("in")) go(); else seenHooks.set(sec, go);
+  let lastW = fig.clientWidth, t;
+  addEventListener("resize", () => {
+    clearTimeout(t);
+    t = setTimeout(() => { if (fig.clientWidth !== lastW) { lastW = fig.clientWidth; fig.classList.remove("go"); draw(); } }, 150);
+  });
   svg.addEventListener("click", (e) => {
     const c = e.target.closest("[data-n]");
     if (!c) return;
-    $$(".dot", svg).forEach((d) => d.classList.toggle("on", d.dataset.n === c.dataset.n));
-    viewer.open("assemblies", c.dataset.n, true);
+    picked = c.dataset.n;
+    $$(".dot", svg).forEach((d) => d.classList.toggle("on", d.dataset.n === picked));
+    viewer.open("assemblies", picked, true);
   });
 }
 
@@ -255,6 +278,8 @@ function drawSeats(list) {
     show(b.dataset.id);
   });
   q.addEventListener("input", () => search(q.value));
+  document.addEventListener("click", (e) => { if (!e.target.closest(".finder")) list.innerHTML = ""; });
+  q.addEventListener("keydown", (e) => { if (e.key === "Escape") list.innerHTML = ""; });
   q.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("button[data-id]", list)?.click(); } });
   quick.addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (b) show(b.dataset.id); });
 
