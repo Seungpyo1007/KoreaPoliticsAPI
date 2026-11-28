@@ -52,7 +52,15 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
   const out = new Map<string, Json>();
   const live = (k: Kind) => (groups.get(k) ?? []).filter((e) => e.data.withdrawn !== true);
   const offices = new Map(live("office").map((e) => [`${e.data.type}/${e.data.id}`, e.data]));
-  const parties = new Map(live("party").map((e) => [e.data.id, e.data.name]));
+  const parties = new Map(live("party").map((e) => [e.data.id, e.data]));
+  // The colour a party used on a date: the latest entry whose `from` is not after it.
+  const colorOn = (party: Json | undefined, day: string): string | null => {
+    const cs = (party?.colors ?? []) as Json[];
+    const ok = cs.filter((c) => !c.from || c.from <= day)
+      .sort((x, y) => (x.from ?? "").localeCompare(y.from ?? ""));
+    return ok.length ? ok[ok.length - 1].hex : null;
+  };
+  const byType: Record<string, number> = {};
   const terms = new Map<string, Json[]>();
   for (const e of live("term")) {
     const t = e.data;
@@ -63,10 +71,13 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
       starts_on: t.starts_on,
       ends_on: t.ends_on,
       how: t.how,
-      party: t.party_id ? parties.get(t.party_id) ?? null : t.party_name ?? null,
+      party: t.party_id ? parties.get(t.party_id)?.name ?? null : t.party_name ?? null,
+      party_color: t.party_id ? colorOn(parties.get(t.party_id), t.starts_on) : null,
       path: e.parts.join("/"),
     };
     terms.set(t.person_id, [...(terms.get(t.person_id) ?? []), row]);
+    const type = String(t.office).split("/")[0];
+    byType[type] = (byType[type] ?? 0) + 1;
   }
   const counts = (k: Kind, field: string) =>
     new Map(live(k).map((e) => [e.data.person_id, (e.data[field] ?? []).length]));
@@ -98,6 +109,14 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
   index.sort((a, b) => a[1].localeCompare(b[1], "ko") || (a[2] ?? 0) - (b[2] ?? 0));
   out.set("site-data/people.json", { count: index.length, results: index });
   out.set("site-data/status.json", status);
+  out.set("site-data/summary.json", {
+    people: index.length,
+    terms: Object.values(byType).reduce((x, y) => x + y, 0),
+    terms_by_type: byType,
+    assemblies: live("assembly")
+      .map((e) => ({ number: e.data.number, starts_on: e.data.starts_on, seats: e.data.seats }))
+      .sort((x, y) => x.number - y.number),
+  });
   return out;
 }
 

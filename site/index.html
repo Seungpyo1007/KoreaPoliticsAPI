@@ -12,157 +12,147 @@
 </head>
 <body>
 <div class="page">
-  <header class="bar">
-    <a class="mark" href="#top">KoreaPoliticsAPI</a>
-    <nav aria-label="주요 링크">
-      <a href="#lookup">인물 찾기</a>
-      <a href="#playground">API 써 보기</a>
-      <a href="#coverage">들어 있는 것</a>
-      <a href="#sources">출처 기준</a>
-      <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI">GitHub</a>
-    </nav>
+
+  <header class="top">
+    <div class="top-row">
+      <p class="micro" data-in="0">공개 데이터셋 · CC BY 4.0</p>
+      <div class="glass-row" data-in="0">
+        <a class="glass" href="https://github.com/Seungpyo1007/KoreaPoliticsAPI" aria-label="GitHub 저장소">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.4-4-2-6-2.5M15 21v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6a4.7 4.7 0 0 0-1.3-3.2 4.3 4.3 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.6 2.6 5.6 2.9 5.6 2.9a4.3 4.3 0 0 0-.1 3.2A4.7 4.7 0 0 0 4.2 9.3c0 4.6 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3V21"/></svg>
+        </a>
+        <a class="glass" href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest" aria-label="최신 릴리스 받기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        </a>
+      </div>
+    </div>
+    <h1 data-in="1">한국 정치 기록</h1>
+    <div class="hand-sub" data-in="2">
+      <span>누가, 어느 자리에, 언제까지 있었는지</span>
+      <svg class="scribble" viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 C 60 2, 120 11, 180 6 S 260 3, 298 7"/></svg>
+    </div>
+    <p class="intro" data-in="3">제헌 국회부터 지금까지 한국 정치인과 그들이 맡은 자리를 출처 주소와 함께 모았습니다. 자료마다 다른 생년, 이름만 같은 정당, 서로 겹치는 임기를 하나씩 대조해서 고쳤습니다. 누구나 받아서 쓸 수 있고, 같은 데이터를 주소 하나로 바로 불러오는 읽기 전용 API도 있습니다.</p>
   </header>
 
-  <section class="hero" id="top">
-    <div>
-      <h1><span class="line">누가,</span><span class="line">어느 자리에,</span><span class="line">언제부터 언제까지.</span></h1>
-      <p>제헌 국회부터 지금까지 한국 정치 기록을 출처 주소와 함께 모은 공개 데이터셋입니다. 자료마다 다른 생년, 이름만 같은 정당, 서로 겹치는 임기를 하나씩 대조해서 고쳤고, 레코드 하나를 JSON 파일 하나로 둡니다.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#playground">API 써 보기</a>
-        <a class="btn btn-ghost" id="release-link" href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest">릴리스 받기</a>
-      </div>
-      <div class="note" aria-hidden="true">
-        <span>가입도, 키도 없어요</span>
-        <svg width="92" height="40" viewBox="0 0 92 40"><path d="M4 30 C 26 36, 60 30, 84 8"/><path d="M70 8 L85 7 L82 21"/></svg>
+  <section class="sec" aria-labelledby="k-total">
+    <div class="rule"></div>
+    <p class="micro" id="k-total">출처가 붙은 임기</p>
+    <div class="hero-figure">
+      <p class="figure-hero"><span data-total="terms">8,705</span><span class="unit">건</span></p>
+      <div class="figure-side">
+        <p class="figure-small"><span data-total="people">4,495</span><span class="unit-s">명</span></p>
+        <p class="micro">정치인</p>
       </div>
     </div>
-    <div class="term" aria-label="API 요청 예시">
-      <div class="term-head"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="term-title">GET</span></div>
-      <div class="term-body" id="term" aria-live="off"></div>
+    <ul class="kind-rows" id="kinds">
+      <li><span>국회의원</span><span class="kbar"><i style="width:69.8%"></i></span><b>6,077</b></li>
+      <li><span>단체장</span><span class="kbar"><i style="width:27.3%"></i></span><b>2,378</b></li>
+      <li><span>국회의장단</span><span class="kbar"><i style="width:1.6%"></i></span><b>138</b></li>
+      <li><span>대통령·국무총리</span><span class="kbar"><i style="width:1.3%"></i></span><b>112</b></li>
+    </ul>
+    <div class="note-line">
+      <p class="small">값마다 출처 주소가 하나 이상 붙고, 출처에 없는 값은 비워 둡니다.</p>
+      <p class="hand">추측해서 채운 값은 없어요</p>
     </div>
   </section>
 
-  <section aria-labelledby="k-size">
-    <p class="kicker" id="k-size"><span>기록 규모</span><span id="size-note">/v1/index.json</span></p>
-    <div class="stats">
-      <div class="stat"><b><span data-count="people">4,495</span><small>명</small></b><span>정치인</span></div>
-      <div class="stat"><b><span data-count="terms">8,705</span><small>건</small></b><span>임기</span></div>
-      <div class="stat"><b><span data-count="offices">4,685</span><small>곳</small></b><span>자리 (선거구, 단체장, 대통령 등)</span></div>
-      <div class="stat"><b><span data-count="parties">163</span><small>개</small></b><span>정당</span></div>
+  <section class="sec" id="person" aria-labelledby="k-person">
+    <div class="rule"></div>
+    <p class="micro" id="k-person">인물 기록</p>
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="이름이나 한자로 찾기" aria-label="이름이나 한자로 찾기" aria-controls="results">
     </div>
+    <ul class="results" id="results" role="listbox" aria-label="찾은 사람"></ul>
+    <div class="quick" id="quick" aria-label="자주 찾는 사람"></div>
+
+    <article class="person" id="card" aria-live="polite">
+      <p class="empty">불러오는 중</p>
+    </article>
   </section>
 
-  <section id="lookup" aria-labelledby="h-lookup">
-    <p class="kicker"><span>인물 찾기</span><span>/v1/people · /v1/terms</span></p>
-    <h2 id="h-lookup">이름으로 찾으면 맡았던 자리가 시간 순서로 나옵니다</h2>
-    <p class="lead">사진은 싣지 않습니다. 정당은 이름만 적고 색으로 구분하지 않습니다.</p>
-    <div class="lookup">
-      <div class="search">
-        <label for="q">이름이나 한자</label>
-        <input id="q" type="search" autocomplete="off" placeholder="예: 고건, 金大中" aria-controls="results">
-        <ul class="results" id="results" role="listbox" aria-label="찾은 사람"></ul>
-        <div class="chips" id="pick"></div>
+  <section class="sec" aria-labelledby="k-seats">
+    <div class="rule"></div>
+    <div class="sec-head"><p class="micro" id="k-seats">대수별 의원정수</p><p class="micro muted">제헌 ~ 22대</p></div>
+    <figure class="chart" id="seats">
+      <svg viewBox="0 0 720 220" role="img" aria-label="대수별 국회 의원정수 꺾은선"></svg>
+      <figcaption class="small">국회 열린국회정보의 대수별 의원정수. 점을 누르면 그 국회 레코드가 아래에 열립니다.</figcaption>
+    </figure>
+  </section>
+
+  <section class="sec" id="open" aria-labelledby="k-open">
+    <div class="rule"></div>
+    <p class="micro" id="k-open">레코드 열람</p>
+    <h2>주소 하나에 레코드 하나</h2>
+    <p class="small lead">이 페이지의 모든 숫자와 기록은 아래와 같은 요청으로 불러온 것입니다. 가입이나 키 없이 브라우저나 <code>curl</code>로 바로 받을 수 있습니다.</p>
+    <div class="seg" id="types" role="tablist" aria-label="데이터 종류"><span class="seg-pill" aria-hidden="true"></span></div>
+    <form class="ask" id="ask">
+      <label class="micro" for="rid">id</label>
+      <div class="ask-row">
+        <span class="path" id="path-prefix">/v1/terms/</span>
+        <input id="rid" autocomplete="off" spellcheck="false">
       </div>
-      <div class="card" id="card" aria-live="polite"><p class="empty">불러오는 중</p></div>
-    </div>
-  </section>
-
-  <section id="playground" aria-labelledby="h-play">
-    <p class="kicker"><span>API 써 보기</span><span>읽기 전용 · CORS 허용</span></p>
-    <h2 id="h-play">이 페이지가 하는 것과 같은 요청을 직접 보내 보세요</h2>
-    <p class="lead">정적 JSON 파일이라 서버도, 호출 제한도 없습니다. id를 비우면 그 타입 전체 목록을 받습니다.</p>
-    <div class="play">
-      <form class="req" id="req">
-        <span class="verb">GET /v1/</span>
-        <select id="type" aria-label="데이터 종류"></select>
-        <input id="rid" aria-label="레코드 id" placeholder="id">
-        <button class="btn btn-primary" type="submit">보내기</button>
-      </form>
-      <div class="chips" id="examples"></div>
-      <div class="resp">
-        <div class="resp-head"><span id="resp-status">요청 전</span><span><button type="button" id="copy">curl 복사</button></span></div>
-        <pre id="resp"><code>보내기를 누르면 응답이 여기에 나옵니다.</code></pre>
+      <div class="ex" id="ex"></div>
+      <button class="cta" type="submit">열어 보기</button>
+    </form>
+    <div class="sheet" id="sheet" aria-live="polite">
+      <div class="sheet-head">
+        <p class="micro" id="sheet-status">응답</p>
+        <div class="seg seg-sm" id="view" role="tablist" aria-label="보기 방식">
+          <span class="seg-pill" aria-hidden="true"></span>
+          <button type="button" role="tab" aria-selected="true" data-view="table">항목</button>
+          <button type="button" role="tab" aria-selected="false" data-view="json">JSON</button>
+        </div>
+      </div>
+      <div id="sheet-body"></div>
+      <div class="copy-row">
+        <code id="curl"></code>
+        <button type="button" class="ghost" id="copy">복사</button>
       </div>
     </div>
   </section>
 
-  <section id="coverage" aria-labelledby="h-coverage">
-    <p class="kicker"><span>들어 있는 것</span><span>2026년 11월 29일 릴리스 기준</span></p>
-    <h2 id="h-coverage">임기는 자리와 사람을 잇는 한 줄입니다</h2>
-    <p class="lead">법안, 표결, 출석, 선거구별 개표는 넣지 않습니다. 국회와 선관위 API에서 바로 받는 편이 정확합니다.</p>
-    <ul class="rows reveal-rows">
-      <li><span class="name">국회의원 임기</span><span class="span">제헌 국회부터 22대까지, 보궐선거와 비례대표 승계 포함</span><span class="n">6,077<small>건</small></span></li>
-      <li><span class="name">국회의장·부의장</span><span class="span">제헌 국회부터, 임시의장 포함</span><span class="n">138<small>건</small></span></li>
-      <li><span class="name">시·도지사, 구청장·시장·군수</span><span class="span">1995년 제1회 지방선거부터. 재보선, 중간에 물러난 경우, 없어진 자치단체 포함</span><span class="n">2,378<small>건</small></span></li>
-      <li><span class="name">대통령</span><span class="span">1948년 제1대부터, 권한대행 13건 포함</span><span class="n">34<small>건</small></span></li>
-      <li><span class="name">국무총리</span><span class="span">1948년부터, 서리와 권한대행 포함</span><span class="n">78<small>건</small></span></li>
-      <li><span class="name">국회의원 위원회 경력</span><span class="span">제헌 국회부터 대별 상임·특별위원회</span><span class="n">2,834<small>명</small></span></li>
-      <li><span class="name">겸직·국외활동·연구단체</span><span class="span">겸직 결정 20~22대, 국외활동 신고 21·22대, 연구단체 16~22대</span><span class="n">933<small>건</small></span></li>
-      <li><span class="name">공약 제목</span><span class="span">20~22대 국회의원, 제9회 지방선거 단체장, 20·21대 대통령 당선인 선거공보</span><span class="n">987<small>건</small></span></li>
-      <li><span class="name">대수별 국회</span><span class="span">개원일, 의원정수, 정당별 득표율·의석, 정당별 시·도 의석</span><span class="n">22<small>개</small></span></li>
-      <li><span class="name">연표·용어</span><span class="span">헌법 개정, 탄핵소추, 국회 해산과 용어 풀이</span><span class="n">35<small>건</small></span></li>
-      <li><span class="name">사진 메타데이터</span><span class="span">원본 주소, 라이선스, 저작자만. 사진 파일은 없음</span><span class="n">3,487<small>건</small></span></li>
+  <section class="sec" aria-labelledby="k-check">
+    <div class="rule"></div>
+    <div class="sec-head"><p class="micro" id="k-check">출처를 채운 비율</p><p class="micro muted">data/_verify/status.json</p></div>
+    <ul class="bars" id="status"></ul>
+    <div class="note-line">
+      <p class="small">국회·선관위·정부 같은 공식 출처는 하나로 충분하고, 언론과 위키백과는 서로 다른 곳 두 개가 있어야 채운 것으로 칩니다.</p>
+      <p class="hand">하나뿐이면 노란 표시로 남겨요</p>
+    </div>
+    <ul class="tiers">
+      <li><span class="tier">T1</span><span>국회, 선관위, 정부와 지자체, 정당 공식 사이트</span></li>
+      <li><span class="tier">T2</span><span>언론 보도, 위키백과, 헌정회 회원 프로필</span></li>
+      <li><span class="tier">T3</span><span>블로그 같은 곳. 참고만 하고 근거로 쓰지 않음</span></li>
+      <li><span class="tier off">X</span><span>나무위키와 커뮤니티 게시판. 넣으면 검사에서 걸림</span></li>
     </ul>
   </section>
 
-  <section id="sources" class="split">
-    <div class="reveal">
-      <p class="kicker"><span>출처 기준</span><span>scripts/tiers.json</span></p>
-      <h2>출처에 없는 값은 비워 둡니다</h2>
-      <ul class="tiers">
-        <li><b>T1</b><p>국회, 선관위, 정부와 지자체, 정당 공식 사이트. 하나만 있어도 됩니다.</p></li>
-        <li><b>T2</b><p>언론 보도, 위키백과, 헌정회 회원 프로필. 서로 다른 곳 두 개가 있어야 하고, 하나뿐이면 yellow로 남습니다.</p></li>
-        <li><b>T3</b><p>블로그 같은 곳. 참고만 하고 근거로 쓰지 않습니다.</p></li>
-        <li class="no"><b>X</b><p>나무위키와 커뮤니티 게시판. 주소를 넣으면 CI가 막습니다.</p></li>
-      </ul>
-    </div>
-    <div class="reveal">
-      <p class="kicker"><span>검증 상태</span><span>data/_verify/status.json</span></p>
-      <h2>타입별 green과 yellow</h2>
-      <ul class="status grow" id="status"></ul>
-      <div class="legend"><span class="lg">green: 기준을 채운 출처</span><span class="ly">yellow: T2 출처가 하나뿐</span></div>
+  <section class="sec" aria-labelledby="k-get">
+    <div class="rule"></div>
+    <p class="micro" id="k-get">받는 법</p>
+    <ul class="info">
+      <li><span class="micro">릴리스</span><span>날짜 태그마다 타입별 JSON과 sha256이 적힌 <code>manifest.json</code></span></li>
+      <li><span class="micro">API</span><span><code>/v1/&lt;종류&gt;/&lt;id&gt;</code>. 모든 응답에 CORS 허용</span></li>
+      <li><span class="micro">저장소</span><span><code>develop</code> 브랜치의 <code>data/</code>. 레코드 하나가 파일 하나</span></li>
+      <li><span class="micro">넣지 않는 것</span><span>법안, 표결, 출석, 개표. 국회·선관위 API에서 바로 받는 편이 정확함</span></li>
+    </ul>
+    <div class="dashed">
+      코드는 MIT, 데이터는 CC BY 4.0입니다. 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요. 사진은 싣지 않고 주소만 적어 두며, 선거공보 공약은 제목만 넣습니다.
     </div>
   </section>
 
-  <section id="get" aria-labelledby="h-get" class="reveal">
-    <p class="kicker"><span>받는 법</span><span>CC BY 4.0</span></p>
-    <h2 id="h-get">릴리스 파일, 저장소, 정적 API</h2>
-    <div class="get">
-      <div>
-        <h3>릴리스</h3>
-        <p>날짜 태그마다 타입별 JSON 배열과 파일별 sha256이 담긴 manifest.json을 올립니다.</p>
-        <code>people.json  terms.json  offices.json …</code>
-        <code>manifest.json  schema_version: 1</code>
-      </div>
-      <div>
-        <h3>저장소</h3>
-        <p>릴리스 전 최신 상태는 develop 브랜치의 data/ 폴더에 있습니다.</p>
-        <code>git clone https://github.com/Seungpyo1007/KoreaPoliticsAPI</code>
-        <code>deno task validate</code>
-      </div>
-      <div>
-        <h3>정적 API</h3>
-        <p>main 브랜치를 그대로 빌드한 읽기 전용 JSON입니다.</p>
-        <code>/v1/index.json</code>
-        <code>/v1/&lt;type&gt;/index.json</code>
-        <code>/v1/&lt;type&gt;/&lt;id&gt;/index.json</code>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div>
-      <p>코드(schema/, scripts/, site/)는 MIT, 데이터(data/)는 CC BY 4.0입니다. 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요.</p>
-      <p>원 출처는 국회 열린국회정보, 중앙선거관리위원회, 공공데이터포털, 정부·지자체 누리집, 위키백과 등이고 레코드마다 주소가 있습니다. 사진은 주소만 적어 둔 것이라 저작권과 초상권은 원 권리자에게 있습니다. 선거공보 공약은 제목만 넣었습니다.</p>
-      <p>글꼴: 고운바탕, 나눔펜 (SIL Open Font License)</p>
-    </div>
-    <div>
-      <p>틀린 값은 <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/issues">GitHub 이슈</a>로 알려 주세요.</p>
-      <p>권리 침해나 개인정보 문제는 이메일로 보내 주세요. 확인한 뒤 다음 릴리스에서 뺍니다.</p>
-      <p class="mail">rush94434@gmail.com</p>
-    </div>
+  <footer class="foot">
+    <div class="rule"></div>
+    <p>원 출처: 국회 열린국회정보, 중앙선거관리위원회, 공공데이터포털, 정부·지자체 누리집, 위키백과 등. 레코드마다 주소가 있습니다.</p>
+    <p>틀린 값은 <a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/issues">GitHub 이슈</a>로, 권리 침해나 개인정보 문제는 <span class="mail">rush94434@gmail.com</span> 으로 알려 주세요.</p>
+    <p class="muted">글꼴: 고운바탕, 나눔펜 (SIL Open Font License)</p>
   </footer>
 </div>
+
+<a class="fab" id="fab" href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+  최신 릴리스 받기
+</a>
 <script src="app.js"></script>
 </body>
 </html>
