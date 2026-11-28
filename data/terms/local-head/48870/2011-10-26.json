@@ -1,0 +1,18 @@
+{
+  "office": "local-head/48870",
+  "person_id": "choe-wansik-1955",
+  "party_id": "hannaradang-1997",
+  "starts_on": "2011-10-26",
+  "ends_on": "2013-02-28",
+  "how": "by-election",
+  "election_id": "20111026",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://ko.wikipedia.org/wiki/최완식",
+    "https://ko.wikipedia.org/wiki/2013년_대한민국_재보궐선거"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "재보궐선거 당선. 공직선거법 제14조 제3항 단서에 따라 선거일을 시작일로 둠. 당선무효 확정. 끝나는 날 출처가 하나뿐임"
+}

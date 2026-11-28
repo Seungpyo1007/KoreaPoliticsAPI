@@ -1,0 +1,18 @@
+{
+  "office": "local-head/47150",
+  "person_id": "gim-chungseop-1954",
+  "party_id": "gungminui-him",
+  "starts_on": "2022-07-01",
+  "ends_on": "2024-11-28",
+  "how": "elected",
+  "election_id": "20220601",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://kbmaeil.com/article/202412030412772",
+    "https://www.asiae.co.kr/en/article/2024112810385135046"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "선거법 위반 징역형 확정으로 직 상실"
+}

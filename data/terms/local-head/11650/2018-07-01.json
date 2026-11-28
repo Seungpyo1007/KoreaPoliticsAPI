@@ -1,0 +1,18 @@
+{
+  "office": "local-head/11650",
+  "person_id": "jo-eunhui-1961",
+  "party_id": "jayu-hangukdang",
+  "starts_on": "2018-07-01",
+  "ends_on": "2021-11-09",
+  "how": "elected",
+  "election_id": "20180613",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.munhwa.com/article/11267588",
+    "https://www.inews24.com/view/1420491"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회의원 보궐선거 출마로 사퇴. 끝나는 날 출처가 하나뿐임"
+}
