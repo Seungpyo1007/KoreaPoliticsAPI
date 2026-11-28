@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/12740",
+  "candidate": {
+    "name": "공영민",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gong-yeongmin-1954",
+    "nec_huboid": "100164457"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-12740-01",
+      "title": "산업은 키우고! 접근은 더 빠르게! ‘성장하는 고흥’",
+      "page": 1
+    },
+    {
+      "id": "l9-local-12740-02",
+      "title": "농어업은 강하게! 소득은 두텁게! ‘풍요로운 고흥’",
+      "page": 2
+    },
+    {
+      "id": "l9-local-12740-03",
+      "title": "체류는 늘리고! 관광은 품격있게! ‘다시 찾는 고흥’",
+      "page": 3
+    },
+    {
+      "id": "l9-local-12740-04",
+      "title": "돌봄은 촘촘하게! 미래는 든든하게! ‘행복한 고흥’",
+      "page": 4
+    },
+    {
+      "id": "l9-local-12740-05",
+      "title": "생활은 편하게! 안전은 빈틈없이! ‘살기 좋은 고흥’",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4612/001_100164457_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전남광주통합특별시 고흥군 당선인 공영민 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

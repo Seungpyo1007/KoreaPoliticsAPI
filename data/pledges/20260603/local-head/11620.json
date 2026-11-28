@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/11620",
+  "candidate": {
+    "name": "박준희",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-junhui-1963",
+    "nec_huboid": "100161558"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-11620-01",
+      "title": "관악S밸리 3.0 성공적 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-11620-02",
+      "title": "공영주차장 확충 및 공유 활성화",
+      "page": 2
+    },
+    {
+      "id": "l9-local-11620-03",
+      "title": "1인 가구 행복 도시",
+      "page": 3
+    },
+    {
+      "id": "l9-local-11620-04",
+      "title": "관악 365 통합돌봄",
+      "page": 4
+    },
+    {
+      "id": "l9-local-11620-05",
+      "title": "관악산 하늘숲길 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/1121/001_100161558_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 서울특별시 관악구 당선인 박준희 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

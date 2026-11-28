@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47290",
+  "candidate": {
+    "name": "조현일",
+    "party_id": "gungminui-him",
+    "person_id": "jo-hyeonil-1965",
+    "nec_huboid": "100160682"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47290-01",
+      "title": "경산 5산업단지 조성 위한 경산-울산간 고속도로 연계 및 로봇클러스터 구축",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47290-02",
+      "title": "아이행복재단 설립 및 24시 안심보육시스템 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47290-03",
+      "title": "부모 부담 ZERO ‘공공 키즈카페’ 단계적 건립",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47290-04",
+      "title": "대형아울렛 연계 체류형 관광 및 가든 시티 완성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47290-05",
+      "title": "장애인 생애주기별 “경산 안심 케어” 추진",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4713/001_100160682_20260527_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 경산시 당선인 조현일 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

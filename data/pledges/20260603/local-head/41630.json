@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41630",
+  "candidate": {
+    "name": "정덕영",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeong-deokyeong-1969",
+    "nec_huboid": "100154479"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41630-01",
+      "title": "경기북부 교통중심도시 양주 건설",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41630-02",
+      "title": "AI 첨단산업 기반의 자족도시 양주 건설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41630-03",
+      "title": "명품 교육도시 양주 건설",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41630-04",
+      "title": "경기북부 문화·관광 중심도시 양주 건설",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41630-05",
+      "title": "의료·복지 확대로 더 살기 좋은 도시 양주 건설",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4116/001_100154479_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 양주시 당선인 정덕영 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

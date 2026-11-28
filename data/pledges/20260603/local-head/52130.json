@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52130",
+  "candidate": {
+    "name": "김재준",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-jaejun-1971",
+    "nec_huboid": "100153863"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52130-01",
+      "title": "신재생에너지 수도 완성 : 새만금 RE100 첨단산업도시 구축",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52130-02",
+      "title": "현대차 미래산업 9조 투자 연계 산업벨트 구축",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52130-03",
+      "title": "조선산업 부활 프로젝트",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52130-04",
+      "title": "시민 체감 민생회복 프로젝트",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52130-05",
+      "title": "시민주권 혁신행정·균형발전 프로젝트",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5303/001_100153863_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 군산시 당선인 김재준 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48120",
+  "candidate": {
+    "name": "강기윤",
+    "party_id": "gungminui-him",
+    "person_id": "gang-giyun-1960",
+    "nec_huboid": "100154126"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48120-01",
+      "title": "신재생에너지와 산업 재구조화로 ‘10만 일자리’ 확보",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48120-02",
+      "title": "마창대교 통행료 무료화",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48120-03",
+      "title": "마산·진해청사 운영 및 창원의 균형발전 실현",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48120-04",
+      "title": "초·중·고 학생 시내버스 무료화 (단계적으로 전체 확대)",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48120-05",
+      "title": "‘창원형 꿈드림 초·중·고 입학준비금’지급",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4822/001_100154126_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 창원시 당선인 강기윤 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

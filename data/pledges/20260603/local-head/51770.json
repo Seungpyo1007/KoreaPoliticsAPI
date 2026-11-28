@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51770",
+  "candidate": {
+    "name": "최승준",
+    "party_id": "deobureo-minjudang",
+    "person_id": "choe-seungjun-1956",
+    "nec_huboid": "100162887"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51770-01",
+      "title": "군민 기본 소득 지속 지급",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51770-02",
+      "title": "정선의 혈맥을 여는 교통 혁신",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51770-03",
+      "title": "가리왕산 올림픽문화유산을 활용한 산림형 국가공원 지정",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51770-04",
+      "title": "강원랜드 글로벌 카지노 리조트 육성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51770-05",
+      "title": "태아부터 어르신까지, 평생 책임 복지",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5207/001_100162887_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 정선군 당선인 최승준 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

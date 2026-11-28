@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/43730",
+  "candidate": {
+    "name": "황규철",
+    "party_id": "deobureo-minjudang",
+    "person_id": "hwang-gyucheol-1966",
+    "nec_huboid": "100158951"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-43730-01",
+      "title": "전국 제일 교육복지 천국 옥천",
+      "page": 1
+    },
+    {
+      "id": "l9-local-43730-02",
+      "title": "균형있게 발전하는 지속 가능한 옥천",
+      "page": 2
+    },
+    {
+      "id": "l9-local-43730-03",
+      "title": "활기차고 역동적인 농업·경제도시 옥천",
+      "page": 3
+    },
+    {
+      "id": "l9-local-43730-04",
+      "title": "자연이 머물고 쉬어가는 생태·문화도시 옥천",
+      "page": 4
+    },
+    {
+      "id": "l9-local-43730-05",
+      "title": "군민이 만족하는 믿음 행정 옥천",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4309/001_100158951_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청북도 옥천군 당선인 황규철 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

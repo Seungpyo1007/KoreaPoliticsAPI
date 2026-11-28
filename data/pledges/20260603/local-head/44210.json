@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/44210",
+  "candidate": {
+    "name": "이완섭",
+    "party_id": "gungminui-him",
+    "person_id": "i-wanseop-1957",
+    "nec_huboid": "100162794"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-44210-01",
+      "title": "산업위기 선제대응 및 고용안정 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-44210-02",
+      "title": "서산공항 개항 및 서산 첫 철도망 연결을 위한 기반조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-44210-03",
+      "title": "국제규격 수영장 건립 기반 마련",
+      "page": 3
+    },
+    {
+      "id": "l9-local-44210-04",
+      "title": "불편없는 무장애 도시 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-44210-05",
+      "title": "가족친화형 사계절 대형 상상놀이공원 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4405/001_100162794_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 충청남도 서산시 당선인 이완섭 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52110",
+  "candidate": {
+    "name": "조지훈",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jo-jihun-1968",
+    "nec_huboid": "100154441"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52110-01",
+      "title": "재정·인구 문제 극복과 해결",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52110-02",
+      "title": "피지컬AI 특별도시 전주",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52110-03",
+      "title": "아시아 5대 문화산업 도시 전주",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52110-04",
+      "title": "시민 돌봄 책임 도시 전주",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52110-05",
+      "title": "전주, 신속한 개발",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5301/001_100154441_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 전주시 당선인 조지훈 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

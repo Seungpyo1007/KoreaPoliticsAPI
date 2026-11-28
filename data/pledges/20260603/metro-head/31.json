@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/31",
+  "candidate": {
+    "name": "김상욱",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-sanguk-1980",
+    "nec_huboid": "100162996"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-31-01",
+      "title": "시민의 이동권을 지키겠습니다.",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-31-02",
+      "title": "노동이 존중받는 산업AX전환을 이루어내겠습니다.",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-31-03",
+      "title": "동북아 에너지 물류 허브 울산을 만들겠습니다.",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-31-04",
+      "title": "시민의 기본 삶을 지키겠습니다.",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-31-05",
+      "title": "도시개발의 균형을 맞추겠습니다.",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3100/001_100162996_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 울산광역시 당선인 김상욱 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

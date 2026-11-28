@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26710",
+  "candidate": {
+    "name": "우성빈",
+    "party_id": "deobureo-minjudang",
+    "person_id": "u-seongbin-1972",
+    "nec_huboid": "100159468"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26710-01",
+      "title": "정관선 초스피드 착공 및 기장일광선 유치",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26710-02",
+      "title": "장안읍 글로벌 AI 데이터센터 유치",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26710-03",
+      "title": "동남권 거점병원 유치",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26710-04",
+      "title": "청년이 떠나지 않는 기장",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26710-05",
+      "title": "머물고 싶은 관광기장 구현",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2610/001_100159468_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 기장군 당선인 우성빈 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

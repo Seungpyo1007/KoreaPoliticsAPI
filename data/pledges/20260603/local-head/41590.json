@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41590",
+  "candidate": {
+    "name": "정명근",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeong-myeonggeun-1964",
+    "nec_huboid": "100160956"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41590-01",
+      "title": "【AI】AI 공무원 코리봇(KORIBOT) 임용",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41590-02",
+      "title": "【협치】화성동행기구 신설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41590-03",
+      "title": "【민생】지역화폐 1조원 지속 발행",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41590-04",
+      "title": "광역·시내·급행버스 확대 및 공항버스 노선 확충",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41590-05",
+      "title": "【교통】화성순환철도 구축 준비 (타당성 연구용역 시행)",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4153/001_100160956_20260515_3.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 화성시 당선인 정명근 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

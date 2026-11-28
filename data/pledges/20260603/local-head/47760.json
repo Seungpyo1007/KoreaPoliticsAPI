@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47760",
+  "candidate": {
+    "name": "오도창",
+    "party_id": "gungminui-him",
+    "person_id": "o-dochang-1960",
+    "nec_huboid": "100161607"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47760-01",
+      "title": "영양형 기본소득 ‘전군민 평생연금’ 지급",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47760-02",
+      "title": "영양 ‘햇빛연금 소득마을’ 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47760-03",
+      "title": "도심형 명품 임대주거단지 조성(舊현대연립)",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47760-04",
+      "title": "프리미엄 복합문화공간 ‘영양컨벤션센터’ 건립",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47760-05",
+      "title": "국립 영양자작누리 치유의 숲 조성",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4721/001_100161607_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 영양군 당선인 오도창 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

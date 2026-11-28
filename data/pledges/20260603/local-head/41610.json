@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/41610",
+  "candidate": {
+    "name": "박관열",
+    "party_id": "deobureo-minjudang",
+    "person_id": "bak-gwanyeol-1957",
+    "nec_huboid": "100153835"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-41610-01",
+      "title": "주택 3만 호 AI 스마트도시 대전환",
+      "page": 1
+    },
+    {
+      "id": "l9-local-41610-02",
+      "title": "태전-분당간 직동 제2터널 신설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-41610-03",
+      "title": "GTX-D정차 ＆ 오포-판교 직통철도망 구축",
+      "page": 3
+    },
+    {
+      "id": "l9-local-41610-04",
+      "title": "광주형 올빼미 버스 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-41610-05",
+      "title": "달빛어린이병원 및 공공 심야 약국 확대 운영",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4140/001_100153835_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경기도 광주시 당선인 박관열 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47210",
+  "candidate": {
+    "name": "황병직",
+    "party_id": "gungminui-him",
+    "person_id": "hwang-byeongjik-1964",
+    "nec_huboid": "100153885"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47210-01",
+      "title": "공설시장 철거 후 주상복합아파트 건설",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47210-02",
+      "title": "시청 주차난 해결 ← 시청 주변 산지 활용",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47210-03",
+      "title": "기회발전특구 및 규제자유특구 지정을 통한 기업 유치",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47210-04",
+      "title": "소백산 국립공원 케이블카 설치",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47210-05",
+      "title": "일하는 분위기 조성 확립 통한 시청 민원처리 획기적 개선",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4708/001_100153885_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 영주시 당선인 황병직 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

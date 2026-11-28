@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48870",
+  "candidate": {
+    "name": "진병영",
+    "party_id": "gungminui-him",
+    "person_id": "jin-byeongyeong-1965",
+    "nec_huboid": "100163073"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48870-01",
+      "title": "연간 방문객 1,000만명 달성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48870-02",
+      "title": "청년 일자리 2,000개 창출",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48870-03",
+      "title": "함양읍 축산 악취고통 해소",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48870-04",
+      "title": "스포츠 메카 함양 육성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48870-05",
+      "title": "산악관광 통합 브랜드 개발",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4817/001_100163073_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 함양군 당선인 진병영 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

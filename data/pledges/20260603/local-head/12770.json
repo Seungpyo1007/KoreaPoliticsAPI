@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/12770",
+  "candidate": {
+    "name": "사순문",
+    "party_id": "joguk-hyeoksindang",
+    "person_id": "sa-sunmun-1957",
+    "nec_huboid": "100159482"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-12770-01",
+      "title": "통합특별시 출범을 기회로, 장흥의 새로운 성장시대를 열겠습니다.",
+      "page": 1
+    },
+    {
+      "id": "l9-local-12770-02",
+      "title": "군민의 지갑을 두툼하게 하겠습니다.",
+      "page": 2
+    },
+    {
+      "id": "l9-local-12770-03",
+      "title": "청년이 떠나지 않는 장흥 만들겠습니다.",
+      "page": 3
+    },
+    {
+      "id": "l9-local-12770-04",
+      "title": "어르신이 편안한 장흥 만들겠습니다.",
+      "page": 4
+    },
+    {
+      "id": "l9-local-12770-05",
+      "title": "누구도 차별 받지 않는 장흥 만들겠습니다.",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4615/001_100159482_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전남광주통합특별시 장흥군 당선인 사순문 (조국혁신당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

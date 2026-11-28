@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/48250",
+  "candidate": {
+    "name": "정영두",
+    "party_id": "deobureo-minjudang",
+    "person_id": "jeong-yeongdu-1963",
+    "nec_huboid": "100154419"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-48250-01",
+      "title": "전 시민 대상 ‘민생지원금’ 지급",
+      "page": 1
+    },
+    {
+      "id": "l9-local-48250-02",
+      "title": "KTX 및 광역철도 교차 '김해역' 전격 신설",
+      "page": 2
+    },
+    {
+      "id": "l9-local-48250-03",
+      "title": "장유터미널 조기 개통",
+      "page": 3
+    },
+    {
+      "id": "l9-local-48250-04",
+      "title": "동부경남 김해공공의료원 유치 및 개원",
+      "page": 4
+    },
+    {
+      "id": "l9-local-48250-05",
+      "title": "시 직영 유기동물 보호소 및 반려동식물복지센터 건립",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4808/001_100154419_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상남도 김해시 당선인 정영두 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

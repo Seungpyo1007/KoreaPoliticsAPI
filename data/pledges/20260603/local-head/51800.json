@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/51800",
+  "candidate": {
+    "name": "김왕규",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-wanggyu-1963",
+    "nec_huboid": "100160581"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-51800-01",
+      "title": "인구소멸 위기 선제 대응 — 인구를 살리는 양구",
+      "page": 1
+    },
+    {
+      "id": "l9-local-51800-02",
+      "title": "농업 미래전략 및 지역경제 활성화 — 전군민소득 10% 상승",
+      "page": 2
+    },
+    {
+      "id": "l9-local-51800-03",
+      "title": "자연친화적 관광문화도시 실현 — 체류형 관광 양구",
+      "page": 3
+    },
+    {
+      "id": "l9-local-51800-04",
+      "title": "군민의 삶을 보듬는 복지정책 — 전 군민 체감 복지",
+      "page": 4
+    },
+    {
+      "id": "l9-local-51800-05",
+      "title": "기반시설 확충으로 국토정중앙 양구의 미래시대 대비",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5217/001_100160581_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 강원특별자치도 양구군 당선인 김왕규 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

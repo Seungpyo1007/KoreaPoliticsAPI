@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/47230",
+  "candidate": {
+    "name": "김병삼",
+    "party_id": "gungminui-him",
+    "person_id": "gim-byeongsam-1968",
+    "nec_huboid": "100154245"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-47230-01",
+      "title": "영천 K-POP 돔 건설",
+      "page": 1
+    },
+    {
+      "id": "l9-local-47230-02",
+      "title": "탄약창 부지 K-방산 산업단지 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-47230-03",
+      "title": "영천하이테크파크지구 확대 추진",
+      "page": 3
+    },
+    {
+      "id": "l9-local-47230-04",
+      "title": "경부고속도로 축, 영천 미래모빌리티 산업단지 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-47230-05",
+      "title": "영천, 아이 1억 책임도시",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4709/001_100154245_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 경상북도 영천시 당선인 김병삼 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

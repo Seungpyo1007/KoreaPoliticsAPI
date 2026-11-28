@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/26470",
+  "candidate": {
+    "name": "주석수",
+    "party_id": "gungminui-him",
+    "person_id": "ju-seoksu-1962",
+    "nec_huboid": "100161507"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-26470-01",
+      "title": "연제종합운동장 건립 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-26470-02",
+      "title": "종합운동장인근 레이카운티아파트 대로변 지하보도 설치",
+      "page": 2
+    },
+    {
+      "id": "l9-local-26470-03",
+      "title": "배산 숲속 영어캠프 및 유아숲터 조성",
+      "page": 3
+    },
+    {
+      "id": "l9-local-26470-04",
+      "title": "연제문화체육복합센터 건립 지속 추진",
+      "page": 4
+    },
+    {
+      "id": "l9-local-26470-05",
+      "title": "거제권역 공공도서관 건립",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2614/001_100161507_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 부산광역시 연제구 당선인 주석수 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층 순서가 어긋나거나 제목 범위가 분명하지 않아 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

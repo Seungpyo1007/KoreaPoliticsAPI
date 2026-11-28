@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52750",
+  "candidate": {
+    "name": "한득수",
+    "party_id": "deobureo-minjudang",
+    "person_id": "han-deuksu-1963",
+    "nec_huboid": "100160282"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52750-01",
+      "title": "임실형 농촌기본소득 프로젝트 추진",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52750-02",
+      "title": "365일 농가소득 안정실현, 월급받는 농민시대",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52750-03",
+      "title": "임실형 어르신 일자리 통합 플랫폼",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52750-04",
+      "title": "KTX 임실 정차 및 임실역사 리모델링",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52750-05",
+      "title": "전국 이·통장 연수원 건립",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5314/001_100160282_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 임실군 당선인 한득수 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

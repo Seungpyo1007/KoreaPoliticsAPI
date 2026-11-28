@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/52770",
+  "candidate": {
+    "name": "최영일",
+    "party_id": "deobureo-minjudang",
+    "person_id": "choe-yeongil-1971",
+    "nec_huboid": "100163638"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-52770-01",
+      "title": "순창군 햇빛소득마을 조성",
+      "page": 1
+    },
+    {
+      "id": "l9-local-52770-02",
+      "title": "순창 강천산 K-웰니스 힐링 관광지 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-52770-03",
+      "title": "발효·장류기반 ‘미식관광 일번지 순창’ 프로젝트",
+      "page": 3
+    },
+    {
+      "id": "l9-local-52770-04",
+      "title": "순창 미생물 농생명산업지구 조성사업",
+      "page": 4
+    },
+    {
+      "id": "l9-local-52770-05",
+      "title": "교통약자 이동권 보장을 위한 맞춤형 지원",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/5315/001_100163638_20260516_2.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전북특별자치도 순창군 당선인 최영일 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 글자층이 없어 쪽 이미지를 보고 옮겼다. 이행 여부는 판정하지 않았다."
+}

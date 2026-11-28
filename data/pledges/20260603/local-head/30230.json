@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/30230",
+  "candidate": {
+    "name": "김찬술",
+    "party_id": "deobureo-minjudang",
+    "person_id": "gim-chansul-1965",
+    "nec_huboid": "100154870"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-30230-01",
+      "title": "노후 대전산단의 스마트 그린 산단 전환",
+      "page": 1
+    },
+    {
+      "id": "l9-local-30230-02",
+      "title": "대청호-계족산 생태관광문화도시 조성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-30230-03",
+      "title": "재건축·재개발 적극 지원을 통한 주거 안심 도시 대덕",
+      "page": 3
+    },
+    {
+      "id": "l9-local-30230-04",
+      "title": "누구도 소외되지 않는 무장애 미래도시 & 탄소중립 대덕 조성",
+      "page": 4
+    },
+    {
+      "id": "l9-local-30230-05",
+      "title": "막힘없는 도로, 촘촘한 대중교통 '교통 선진 도시 대덕",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3005/001_100154870_20260515_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 대전광역시 대덕구 당선인 김찬술 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

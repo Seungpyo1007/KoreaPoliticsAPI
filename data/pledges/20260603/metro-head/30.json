@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "metro-head/30",
+  "candidate": {
+    "name": "허태정",
+    "party_id": "deobureo-minjudang",
+    "person_id": "heo-taejeong-1965",
+    "nec_huboid": "100153736"
+  },
+  "pledges": [
+    {
+      "id": "l9-metro-30-01",
+      "title": "민생경제 회복",
+      "page": 1
+    },
+    {
+      "id": "l9-metro-30-02",
+      "title": "청년특별시 대전",
+      "page": 2
+    },
+    {
+      "id": "l9-metro-30-03",
+      "title": "기후위기 대응을 위한 탄소중립 도시",
+      "page": 3
+    },
+    {
+      "id": "l9-metro-30-04",
+      "title": "대한민국 대표 AI 선도도시",
+      "page": 4
+    },
+    {
+      "id": "l9-metro-30-05",
+      "title": "촘촘한 복지도시",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/3000/001_100153736_20260514_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 시·도지사선거 대전광역시 당선인 허태정 (더불어민주당). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

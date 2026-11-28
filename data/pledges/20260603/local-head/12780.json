@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/12780",
+  "candidate": {
+    "name": "강진원",
+    "party_id": null,
+    "person_id": "gang-jinwon-1959",
+    "nec_huboid": "100162004"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-12780-01",
+      "title": "강진군 기본소득사회 실현",
+      "page": 1
+    },
+    {
+      "id": "l9-local-12780-02",
+      "title": "전남광주특별시, 중남부권 「관광・AI 산업 거점 강진」 육성",
+      "page": 2
+    },
+    {
+      "id": "l9-local-12780-03",
+      "title": "대규모 SOC 확충, 광주-강진 경제공동체 실현",
+      "page": 3
+    },
+    {
+      "id": "l9-local-12780-04",
+      "title": "1차~4차 산업혁명 융복합 발전 기틀 마련해 강진 대도약!",
+      "page": 4
+    },
+    {
+      "id": "l9-local-12780-05",
+      "title": "「더 많이, 더 특별하게! 」 농림축수산업 투자 대폭 확대",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/4616/001_100162004_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 전남광주통합특별시 강진군 당선인 강진원 (무소속). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}

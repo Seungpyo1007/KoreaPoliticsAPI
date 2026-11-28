@@ -1,0 +1,43 @@
+{
+  "election_id": "20260603",
+  "office": "local-head/28710",
+  "candidate": {
+    "name": "박용철",
+    "party_id": "gungminui-him",
+    "person_id": "bak-yongcheol-1964",
+    "nec_huboid": "100162891"
+  },
+  "pledges": [
+    {
+      "id": "l9-local-28710-01",
+      "title": "미래 세대를 위한 강화 비전 2050",
+      "page": 1
+    },
+    {
+      "id": "l9-local-28710-02",
+      "title": "강화의 근본, 소상공인·농축수산업 성장 지원",
+      "page": 2
+    },
+    {
+      "id": "l9-local-28710-03",
+      "title": "살고 싶은 강화 ! 살수 있는 강화 !",
+      "page": 3
+    },
+    {
+      "id": "l9-local-28710-04",
+      "title": "군민과 함께 내일이 더 행복한 강화",
+      "page": 4
+    },
+    {
+      "id": "l9-local-28710-05",
+      "title": "사방이 막힘없는 교통 일번지 강화",
+      "page": 5
+    }
+  ],
+  "source_urls": [
+    "https://policy.nec.go.kr/policy_pdf/20260603/PDF/P5_PRMS_PUB/2809/001_100162891_20260516_1.pdf"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-26",
+  "note": "제9회 전국동시지방선거 구·시·군의 장 선거 인천광역시 강화군 당선인 박용철 (국민의힘). 선관위에 낸 5대공약 PDF의 공약순위 1–5 제목. 제목 아래 목표·이행방법·재원조달방안은 넣지 않았다. 이행 여부는 판정하지 않았다."
+}
