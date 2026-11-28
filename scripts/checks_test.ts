@@ -39,6 +39,12 @@ Deno.test("photos and documents are rejected anywhere", () => {
   assertEquals(checkFiles(["data/photos/x.json", "data/_verify/status.json"]), []);
 });
 
+Deno.test("only the app icon itself is let through", () => {
+  assertEquals(checkFiles(["site/logo.png"]), []);
+  const bad = checkFiles(["site/photo.png", "docs/assets/logo.png", "data/site/logo.png"]);
+  assertEquals(bad.length, 3);
+});
+
 Deno.test("path must agree with the record", () => {
   const rec: Rec = {
     path: "data/terms/assembly/nec-1/2024-05-30.json",

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/logo.png" width="120" alt="DEMOCRACY 로고">
+  <img src="site/logo.png" width="120" alt="DEMOCRACY 로고">
 </p>
 
 <h1 align="center">KoreaPoliticsAPI</h1>
