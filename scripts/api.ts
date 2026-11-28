@@ -46,8 +46,90 @@ export function build(groups: Map<Kind, Entry[]>): Map<string, Json> {
   return out;
 }
 
+// The homepage's own lookups under /_site/: a slim name index for the search box, one bundle
+// per person with their terms already named, and the verification counts. Not part of v1.
+export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string, Json> {
+  const out = new Map<string, Json>();
+  const live = (k: Kind) => (groups.get(k) ?? []).filter((e) => e.data.withdrawn !== true);
+  const offices = new Map(live("office").map((e) => [`${e.data.type}/${e.data.id}`, e.data]));
+  const parties = new Map(live("party").map((e) => [e.data.id, e.data.name]));
+  const terms = new Map<string, Json[]>();
+  for (const e of live("term")) {
+    const t = e.data;
+    const o = offices.get(t.office) ?? {};
+    const row = {
+      office: t.office,
+      title: officeTitle(o),
+      starts_on: t.starts_on,
+      ends_on: t.ends_on,
+      how: t.how,
+      party: t.party_id ? parties.get(t.party_id) ?? null : t.party_name ?? null,
+      path: e.parts.join("/"),
+    };
+    terms.set(t.person_id, [...(terms.get(t.person_id) ?? []), row]);
+  }
+  const counts = (k: Kind, field: string) =>
+    new Map(live(k).map((e) => [e.data.person_id, (e.data[field] ?? []).length]));
+  const extra = {
+    committees: counts("committee", "memberships"),
+    outside_posts: counts("outside_post", "posts"),
+    overseas_trips: counts("overseas_trip", "trips"),
+  };
+  const index: Json[] = [];
+  for (const e of live("person")) {
+    const p = e.data;
+    const ts = (terms.get(p.id) ?? []).sort((a, b) => a.starts_on.localeCompare(b.starts_on));
+    index.push([p.id, p.name, p.birth_year, p.name_hanja ?? null, ts.length]);
+    out.set(`_site/person/${p.id}.json`, {
+      person: {
+        id: p.id,
+        name: p.name,
+        name_hanja: p.name_hanja ?? null,
+        name_en: p.name_en ?? null,
+        birth_year: p.birth_year,
+        links: p.links ?? {},
+      },
+      terms: ts,
+      committees: extra.committees.get(p.id) ?? 0,
+      outside_posts: extra.outside_posts.get(p.id) ?? 0,
+      overseas_trips: extra.overseas_trips.get(p.id) ?? 0,
+    });
+  }
+  index.sort((a, b) => a[1].localeCompare(b[1], "ko") || (a[2] ?? 0) - (b[2] ?? 0));
+  out.set("_site/people.json", { count: index.length, results: index });
+  out.set("_site/status.json", status);
+  return out;
+}
+
+// How a term's seat reads on screen: 서울 종로구 국회의원, 종로구청장, 서울특별시장, 제16대 대통령.
+export function officeTitle(o: Json): string {
+  const name: string = o.name ?? "";
+  switch (o.type) {
+    case "assembly":
+      return `${name} 국회의원`;
+    case "local-head": {
+      const tail = name.endsWith("구") ? "청장" : name.endsWith("군") ? "수" : "장";
+      return `${o.sido ? o.sido + " " : ""}${name}${tail}`;
+    }
+    case "metro-head":
+      return name.endsWith("도") ? `${name}지사` : `${name}장`;
+    default:
+      return name;
+  }
+}
+
+async function copyDir(from: string, to: string) {
+  await Deno.mkdir(to, { recursive: true });
+  for await (const e of Deno.readDir(from)) {
+    if (e.isDirectory) await copyDir(`${from}/${e.name}`, `${to}/${e.name}`);
+    else await Deno.copyFile(`${from}/${e.name}`, `${to}/${e.name}`);
+  }
+}
+
 if (import.meta.main) {
-  const files = build(await readData());
+  const groups = await readData();
+  const status = JSON.parse(await Deno.readTextFile("data/_verify/status.json"));
+  const files = new Map([...build(groups), ...site(groups, status)]);
   await Deno.remove(OUT, { recursive: true }).catch(() => {});
   let bytes = 0;
   for (const [path, body] of files) {
@@ -56,5 +138,6 @@ if (import.meta.main) {
     await Deno.writeFile(`${OUT}/${path}`, text);
     bytes += text.length;
   }
+  await copyDir("site", OUT);
   console.log(`${OUT}: ${files.size} files, ${(bytes / 1e6).toFixed(1)} MB`);
 }

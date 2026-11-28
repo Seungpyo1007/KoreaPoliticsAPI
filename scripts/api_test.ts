@@ -1,7 +1,7 @@
 import { assertEquals, assertThrows } from "@std/assert";
 import type { Kind } from "./checks.ts";
-import type { Entry } from "./bundle.ts";
-import { build } from "./api.ts";
+import { type Entry, NAMES } from "./bundle.ts";
+import { build, officeTitle, site } from "./api.ts";
 
 const groups = new Map<Kind, Entry[]>([
   ["person", [
@@ -40,10 +40,72 @@ Deno.test("api index counts every type, empty ones too", () => {
   assertEquals(index.schema_version, 1);
   assertEquals(index.collections.people, { count: 1, url: "/v1/people/index.json" });
   assertEquals(index.collections.tips, { count: 0, url: "/v1/tips/index.json" });
-  assertEquals(Object.keys(index.collections).length, 10);
+  assertEquals(Object.keys(index.collections).length, Object.keys(NAMES).length);
 });
 
 Deno.test("api rejects ids that are not URL-safe", () => {
   const bad = new Map<Kind, Entry[]>([["tip", [{ parts: ["a b"], data: {} }]]]);
   assertThrows(() => build(bad));
+});
+
+Deno.test("office titles read the way the seat is called", () => {
+  assertEquals(
+    officeTitle({ type: "local-head", name: "종로구", sido: "서울특별시" }),
+    "서울특별시 종로구청장",
+  );
+  assertEquals(
+    officeTitle({ type: "local-head", name: "가평군", sido: "경기도" }),
+    "경기도 가평군수",
+  );
+  assertEquals(
+    officeTitle({ type: "local-head", name: "포천시", sido: "경기도" }),
+    "경기도 포천시장",
+  );
+  assertEquals(officeTitle({ type: "metro-head", name: "경상남도" }), "경상남도지사");
+  assertEquals(officeTitle({ type: "metro-head", name: "서울특별시" }), "서울특별시장");
+  assertEquals(officeTitle({ type: "president", name: "제16대 대통령" }), "제16대 대통령");
+});
+
+Deno.test("site bundles a person's terms in date order with names filled in", () => {
+  const g = new Map<Kind, Entry[]>([
+    ["person", [{ parts: ["a-1970"], data: { id: "a-1970", name: "가", birth_year: 1970 } }]],
+    ["office", [{
+      parts: ["metro-head", "11"],
+      data: { id: "11", type: "metro-head", name: "서울특별시" },
+    }]],
+    ["party", [{ parts: ["p"], data: { id: "p", name: "어느당" } }]],
+    ["term", [
+      {
+        parts: ["metro-head", "11", "2010-07-01"],
+        data: {
+          office: "metro-head/11",
+          person_id: "a-1970",
+          party_id: null,
+          party_name: "무소속",
+          starts_on: "2010-07-01",
+          ends_on: null,
+          how: "elected",
+        },
+      },
+      {
+        parts: ["metro-head", "11", "2006-07-01"],
+        data: {
+          office: "metro-head/11",
+          person_id: "a-1970",
+          party_id: "p",
+          starts_on: "2006-07-01",
+          ends_on: "2010-06-30",
+          how: "elected",
+        },
+      },
+    ]],
+  ]);
+  const out = site(g);
+  const p = out.get("_site/person/a-1970.json");
+  assertEquals(p.terms.map((t: { starts_on: string; party: string }) => [t.starts_on, t.party]), [[
+    "2006-07-01",
+    "어느당",
+  ], ["2010-07-01", "무소속"]]);
+  assertEquals(p.terms[0].title, "서울특별시장");
+  assertEquals(out.get("_site/people.json").results, [["a-1970", "가", 1970, null, 2]]);
 });

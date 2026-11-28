@@ -82,7 +82,7 @@ scripts/     검증기
 
 ## 정적 API
 
-`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있음. 릴리스 덤프와 같은 레코드이고 철회(`withdrawn`)된 레코드는 빠짐. `data/_verify` 같은 내부 파일은 안 나감.
+`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있습니다. 첫 화면은 이 API로 인물을 찾고 요청을 직접 보내 보는 소개 페이지입니다. 릴리스 덤프와 같은 레코드이고, 철회(`withdrawn`)된 레코드와 `data/_verify` 같은 내부 파일은 나가지 않습니다.
 
 | 경로 | 내용 |
 |---|---|
@@ -90,23 +90,25 @@ scripts/     검증기
 | `/v1/<type>/index.json` | 타입 전체 목록 `{ "count": N, "results": [...] }` |
 | `/v1/<type>/<id>/index.json` | 레코드 하나 |
 
-`<type>`은 `people`, `photos`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`, `events`. `ruling_periods`는 목록만 있음.
+`<type>`은 `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`, `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`, `events`입니다. `ruling_periods`는 목록만 있습니다.
 
-`<id>`는 `data/<type>/` 아래 파일 경로에서 `.json`을 뗀 것. 그래서 자리·임기·공약은 id에 `/`가 들어감.
+`<id>`는 `data/<type>/` 아래 파일 경로에서 `.json`을 뗀 것이라 자리·임기·공약은 id에 `/`가 들어갑니다.
 
 - 사람 `/v1/people/gwak-sangeon-1971`
 - 사진 `/v1/photos/gwak-sangeon-1971` (사람 id와 같음)
-- 자리 `/v1/offices/assembly/nec-0bd970c0`. 임기의 `office` 값을 그대로 붙이면 됨
+- 자리 `/v1/offices/assembly/nec-0bd970c0`. 임기의 `office` 값을 그대로 붙이면 됩니다
 - 임기 `/v1/terms/assembly/nec-0bd970c0/2024-05-30`
 - 공약 `/v1/pledges/20240410/assembly/nec-0bd970c0`
 
-끝의 `index.json`은 생략해도 됨. 모든 응답에 `Access-Control-Allow-Origin: *`가 붙어서 브라우저에서 바로 불러도 됨. 정해진 시점의 데이터를 고정해서 써야 하면 릴리스 덤프를 받는 게 맞음.
+끝의 `index.json`은 생략해도 됩니다. 모든 응답에 `Access-Control-Allow-Origin: *`가 붙어 있어서 브라우저에서 바로 불러도 됩니다. 정해진 시점의 데이터를 고정해서 써야 하면 릴리스 덤프를 받는 편이 맞습니다.
 
-로컬에서는 `deno task api`로 `dist/api/`에 만들어 봄.
+`/_site/`에 있는 파일은 소개 페이지가 쓰는 이름 목록과 인물별 묶음입니다. API의 일부가 아니라서 형식이 예고 없이 바뀔 수 있습니다.
+
+로컬에서는 `deno task api`로 `dist/api/`에 만들어 볼 수 있습니다. 소개 페이지 소스는 `site/`에 있습니다.
 
 ## 라이선스
 
-코드(`schema/`, `scripts/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
+코드(`schema/`, `scripts/`, `site/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요. 사진은 주소만
 적어 둔 것이라 사진의 저작권과 초상권은 원 권리자에게 그대로 있습니다. 선거공보 공약은 본문을 실어도
 되는지 아직 확인하지 못해서 제목만 넣었습니다.
