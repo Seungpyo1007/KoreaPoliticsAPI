@@ -1,0 +1,22 @@
+{
+  "id": "48130",
+  "type": "local-head",
+  "name": "울산시",
+  "sido": "경상남도",
+  "period": {
+    "starts_on": null,
+    "ends_on": "1997-07-15",
+    "source_urls": [
+      "https://www.code.go.kr/stdcode/regCodeL.do"
+    ],
+    "checked_at": "2026-11-28"
+  },
+  "successor": null,
+  "source_urls": [
+    "https://www.code.go.kr/stdcode/regCodeL.do",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "법정동코드 48130. 1997-07-15 울산광역시(metro-head/31)가 되면서 경상남도 울산시는 없어짐. 이어받은 자리가 시·도라 successor는 비움"
+}

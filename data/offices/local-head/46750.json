@@ -1,0 +1,22 @@
+{
+  "id": "46750",
+  "type": "local-head",
+  "name": "여천군",
+  "sido": "전라남도",
+  "period": {
+    "starts_on": null,
+    "ends_on": "1998-04-01",
+    "source_urls": [
+      "https://www.code.go.kr/stdcode/regCodeL.do"
+    ],
+    "checked_at": "2026-11-28"
+  },
+  "successor": "12130",
+  "source_urls": [
+    "https://www.code.go.kr/stdcode/regCodeL.do",
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "법정동코드 46750. 1998-04-01 여수시, 여천시와 합쳐 여수시가 되면서 없어짐. 여수시는 지금 전남광주통합특별시 여수시(12130)"
+}
