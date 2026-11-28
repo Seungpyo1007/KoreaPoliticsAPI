@@ -1,0 +1,28 @@
+{
+  "person_id": "gim-jongsin-1904",
+  "memberships": [
+    {
+      "assembly": 3,
+      "committee": "재정경제위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "재정경제위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "재정경제위원회",
+      "from": "1956-02-25",
+      "to": null
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,40 @@
+{
+  "person_id": "go-yeongin-1963",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-07-22",
+      "to": "2023-01-31"
+    },
+    {
+      "assembly": 21,
+      "committee": "연금개혁특별위원회",
+      "from": "2022-11-23",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2023-05-10",
+      "to": "2023-10-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

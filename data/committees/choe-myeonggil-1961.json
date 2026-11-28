@@ -1,0 +1,40 @@
+{
+  "person_id": "choe-myeonggil-1961",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "평창동계올림픽 및 국제경기대회지원 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-12-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2017-05-29",
+      "to": "2017-09-28"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2017-05-30",
+      "to": "2017-12-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2017-07-26",
+      "to": "2017-12-05"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

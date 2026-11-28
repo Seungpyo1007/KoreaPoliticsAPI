@@ -1,0 +1,52 @@
+{
+  "person_id": "gim-junyeon-1895",
+  "memberships": [
+    {
+      "assembly": 1,
+      "committee": "반민족행위특별조사위원회",
+      "from": "1948-09-29",
+      "to": null
+    },
+    {
+      "assembly": 3,
+      "committee": "법제사법위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "법제사법위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "법제사법위원회",
+      "from": "1956-02-25",
+      "to": null
+    },
+    {
+      "assembly": 3,
+      "committee": "법제사법위원회",
+      "from": "1957-09-06",
+      "to": null
+    },
+    {
+      "assembly": 6,
+      "committee": "국방위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "국방위원회",
+      "from": "1965-12-22",
+      "to": "1967-02-23"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

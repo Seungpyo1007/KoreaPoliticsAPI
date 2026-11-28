@@ -1,0 +1,52 @@
+{
+  "person_id": "gim-jinae-1953",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2009-11-12",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(양건)임명동의에 관한 인사청문특별위원회",
+      "from": "2011-02-22",
+      "to": "2011-03-10"
+    },
+    {
+      "assembly": 18,
+      "committee": "민생대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-08-17"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2020-06-15",
+      "to": "2021-01-20"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2020-06-15",
+      "to": "2020-11-30"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2020-11-30",
+      "to": "2021-03-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

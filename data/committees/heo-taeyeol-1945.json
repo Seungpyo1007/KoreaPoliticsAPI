@@ -1,0 +1,118 @@
+{
+  "person_id": "heo-taeyeol-1945",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2001-01-04",
+      "to": "2001-05-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2001-10-09",
+      "to": "2001-12-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2002-01-18",
+      "to": "2002-02-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2002-11-07",
+      "to": "2003-04-14"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2003-06-05",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "재정제도개혁특별위원회",
+      "from": "2003-08-25",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "남북관계발전특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-12"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2007-04-12",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국제경기대회(세계육상선수권대회, 아시아경기대회, 포뮬러원국제자동차경주대회)지원특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-09-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2009-05-28",
+      "to": "2010-09-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "공항·발전소·액화천연가스인수기지주변대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

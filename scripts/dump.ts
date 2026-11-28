@@ -11,6 +11,7 @@ const SCHEMA_VERSION = 1;
 const NAMES: Record<Kind, string> = {
   person: "people",
   photo: "photos",
+  committee: "committees",
   party: "parties",
   ruling_periods: "ruling_periods",
   office: "offices",

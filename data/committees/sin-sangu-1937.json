@@ -1,0 +1,166 @@
+{
+  "person_id": "sin-sangu-1937",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1976-10-16",
+      "to": "1976-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-06-24",
+      "to": "1977-07-06"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "재무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "건설위원회",
+      "from": "1990-06-19",
+      "to": "1991-01-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "문화공보위원회",
+      "from": "1991-01-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화공보위원회",
+      "from": "1992-07-07",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1993-03-06",
+      "to": "1993-04-24"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1993-04-24",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "정보위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-07-08",
+      "to": "1996-08-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "정보위원회",
+      "from": "1996-07-08",
+      "to": "1996-08-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1996-08-27",
+      "to": "1997-10-30"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외무위원회",
+      "from": "1997-10-30",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-12"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1998-05-12",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "과학기술정보통신위원회",
+      "from": "1998-08-17",
+      "to": "1998-08-25"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1998-08-25",
+      "to": "1998-10-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1998-10-15",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

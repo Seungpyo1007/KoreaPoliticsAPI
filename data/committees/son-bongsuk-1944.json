@@ -1,0 +1,70 @@
+{
+  "person_id": "son-bongsuk-1944",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-07-05",
+      "to": "2005-07-27"
+    },
+    {
+      "assembly": 17,
+      "committee": "장애인특별위원회",
+      "from": "2005-03-30",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2005-07-28",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년평창동계올림픽유치특별위원회",
+      "from": "2006-04-12",
+      "to": "2007-07-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2006-06-20",
+      "to": "2007-06-07"
+    },
+    {
+      "assembly": 17,
+      "committee": "방송통신특별위원회",
+      "from": "2007-02-08",
+      "to": "2008-03-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국무총리후보자(한승수)에관한인사청문특별위원회",
+      "from": "2008-02-11",
+      "to": "2008-02-13"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,70 @@
+{
+  "person_id": "sim-jaeyeop-1946",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "규제개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "신행정수도의건설을위한특별조치법위헌결정후속대책및지역균형발전특별위원회",
+      "from": "2004-12-21",
+      "to": "2005-05-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-03-03"
+    },
+    {
+      "assembly": 17,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년평창동계올림픽유치특별위원회",
+      "from": "2006-04-12",
+      "to": "2007-07-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "과학기술정보통신위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "민족화해와번영을위한남북평화통일특별위원회",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "방송통신특별위원회",
+      "from": "2007-02-08",
+      "to": "2008-03-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

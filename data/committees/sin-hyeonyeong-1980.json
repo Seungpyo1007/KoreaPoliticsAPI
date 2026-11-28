@@ -1,0 +1,88 @@
+{
+  "person_id": "sin-hyeonyeong-1980",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2020-06-15",
+      "to": "2020-09-24"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-06-15",
+      "to": "2020-09-24"
+    },
+    {
+      "assembly": 21,
+      "committee": "행정안전위원회",
+      "from": "2020-09-24",
+      "to": "2020-09-25"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-09-25",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2021-03-16",
+      "to": "2021-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2021-04-26",
+      "to": "2021-04-27"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2021-07-02",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-11-03",
+      "to": "2023-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "용산이태원참사진상규명과재발방지를위한국정조사특별위원회",
+      "from": "2022-11-23",
+      "to": "2022-12-20"
+    },
+    {
+      "assembly": 21,
+      "committee": "용산이태원참사진상규명을위한국정조사특별위원회",
+      "from": "2022-11-23",
+      "to": "2023-01-17"
+    },
+    {
+      "assembly": 21,
+      "committee": "여성가족위원회",
+      "from": "2023-06-16",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(신숙희·엄상필)임명동의에관한인사청문특별위원회",
+      "from": "2024-02-19",
+      "to": "2024-02-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

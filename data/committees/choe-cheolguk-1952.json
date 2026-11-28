@@ -1,0 +1,118 @@
+{
+  "person_id": "choe-cheolguk-1952",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2004-07-05",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-01-31",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-06-20",
+      "to": "2006-08-24"
+    },
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-08-31",
+      "to": "2006-11-14"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2006-11-29",
+      "to": "2007-02-01"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-08-29",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "민생안정대책특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-08-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "일자리창출 및 중소기업경쟁력특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2009-05-28",
+      "to": "2010-09-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2009-07-09",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2010-06-08",
+      "to": "2010-12-09"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2010-08-31",
+      "to": "2010-12-09"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

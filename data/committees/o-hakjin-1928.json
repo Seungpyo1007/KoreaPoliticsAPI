@@ -1,0 +1,64 @@
+{
+  "person_id": "o-hakjin-1928",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1966-01-20",
+      "to": "1966-10-18"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1967-10-05",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1970-11-23",
+      "to": "1970-12-19"
+    },
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1973-03-01",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

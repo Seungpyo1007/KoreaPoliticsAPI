@@ -1,0 +1,59 @@
+{
+  "person_id": "gim-gyeongin-1923",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-07-28",
+      "to": "1971-10-22"
+    },
+    {
+      "assembly": 8,
+      "committee": "예산결산특별위원회",
+      "from": "1971-10-22",
+      "to": "1971-12-02"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-10-27",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "문교공보위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "문교공보위원회",
+      "from": "1976-03-15",
+      "to": "1977-09-20"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1977-09-20",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-09-28",
+      "to": "1977-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료에서 시작일이 끝난 날보다 늦은 행은 뺌"
+}

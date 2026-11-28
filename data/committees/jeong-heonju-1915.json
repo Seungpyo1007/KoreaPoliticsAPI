@@ -1,0 +1,106 @@
+{
+  "person_id": "jeong-heonju-1915",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "법제사법위원회",
+      "from": "1950-07-28",
+      "to": "1951-03-08"
+    },
+    {
+      "assembly": 2,
+      "committee": "재정경제위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "재정경제위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "법제사법위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "국방위원회",
+      "from": "1953-12-19",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 2,
+      "committee": "내무위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 4,
+      "committee": "내무위원회",
+      "from": "1958-06-17",
+      "to": null
+    },
+    {
+      "assembly": 4,
+      "committee": "내무위원회",
+      "from": "1959-10-14",
+      "to": null
+    },
+    {
+      "assembly": 8,
+      "committee": "경제과학위원회",
+      "from": "1971-07-28",
+      "to": "1971-12-22"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-07-28",
+      "to": "1971-08-13"
+    },
+    {
+      "assembly": 8,
+      "committee": "재무위원회",
+      "from": "1971-10-22",
+      "to": "1971-10-23"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제과학위원회",
+      "from": "1971-10-27",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-01-20",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "경제과학위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "경제과학위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

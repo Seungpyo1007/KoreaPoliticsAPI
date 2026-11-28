@@ -1,0 +1,76 @@
+{
+  "person_id": "yun-geonyeong-1952",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-07-05",
+      "to": "2004-08-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2004-07-05",
+      "to": "2004-12-23"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-08-31",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "보건복지위원회",
+      "from": "2004-12-23",
+      "to": "2005-04-04"
+    },
+    {
+      "assembly": 17,
+      "committee": "기후변화협약대책특별위원회",
+      "from": "2005-03-30",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2005-04-04",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국민연금제도개선특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2007-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "한·미자유무역협정(FTA)체결대책특별위",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국무총리(한덕수)임명동의에관한인사청문특별위원회",
+      "from": "2007-03-20",
+      "to": "2007-04-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,70 @@
+{
+  "person_id": "seong-muyong-1943",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "동력자원위원회",
+      "from": "1992-07-07",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-03-22",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "우루과이라운드대책을위한특별위원회",
+      "from": "1993-12-24",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1994-06-28",
+      "to": "1994-11-08"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1994-11-08",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통상산업위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,22 @@
+{
+  "person_id": "gim-yeongdae-1960",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "산업자원위원회",
+      "from": "2007-10-18",
+      "to": "2008-02-01"
+    },
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2008-02-01",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,46 @@
+{
+  "person_id": "i-yeonseok-1945",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1995-03-03",
+      "to": "1995-03-15"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-03-15",
+      "to": "1995-05-04"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1995-05-04",
+      "to": "1995-05-08"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-05-08",
+      "to": "1995-11-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설교통위원회",
+      "from": "1995-11-03",
+      "to": "1995-11-08"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-11-08",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

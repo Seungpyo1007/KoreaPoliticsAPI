@@ -1,0 +1,40 @@
+{
+  "person_id": "jo-gwangseop-1901",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1950-07-28",
+      "to": "1951-03-08"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

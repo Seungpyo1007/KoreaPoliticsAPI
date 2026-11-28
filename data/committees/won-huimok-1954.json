@@ -1,0 +1,46 @@
+{
+  "person_id": "won-huimok-1954",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "보건복지가족위원회",
+      "from": "2008-08-26",
+      "to": "2010-03-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "규제개혁특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2009-06-08",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "보건복지위원회",
+      "from": "2010-03-19",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2010-04-26",
+      "to": "2010-06-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "보건복지위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

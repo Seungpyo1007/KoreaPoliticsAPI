@@ -1,0 +1,22 @@
+{
+  "person_id": "jang-jeongeun-1967",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "보건복지위원회",
+      "from": "2015-08-13",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "여성가족위원회",
+      "from": "2015-08-19",
+      "to": "2016-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

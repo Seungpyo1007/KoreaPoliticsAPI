@@ -1,0 +1,64 @@
+{
+  "person_id": "sin-yonguk-1901",
+  "memberships": [
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1950-07-28",
+      "to": "1951-03-08"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1951-03-09",
+      "to": "1951-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1952-01-24",
+      "to": "1952-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1953-01-29",
+      "to": "1953-12-19"
+    },
+    {
+      "assembly": 2,
+      "committee": "교통체신위원회",
+      "from": "1953-12-29",
+      "to": "1954-05-30"
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1956-02-25",
+      "to": null
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1957-09-06",
+      "to": null
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

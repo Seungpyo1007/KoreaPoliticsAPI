@@ -1,0 +1,64 @@
+{
+  "person_id": "o-sejeong-1953",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2016-06-13",
+      "to": "2017-07-25"
+    },
+    {
+      "assembly": 20,
+      "committee": "윤리특별위원회",
+      "from": "2016-07-01",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "미래일자리 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "가습기살균제 사고 진상규명과 피해구제 및 재발방지 대책마련을 위한 국정조사특별위원회",
+      "from": "2016-08-12",
+      "to": "2016-08-24"
+    },
+    {
+      "assembly": 20,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2017-07-26",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "재난안전 대책 특별위원회",
+      "from": "2017-12-06",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-05-16",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육위원회",
+      "from": "2018-07-18",
+      "to": "2018-10-01"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

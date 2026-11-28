@@ -1,0 +1,46 @@
+{
+  "person_id": "gim-donggeun-1930",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "교육체육청소년위원회",
+      "from": "1992-07-07",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1993-03-06",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1995-03-03",
+      "to": "1995-03-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

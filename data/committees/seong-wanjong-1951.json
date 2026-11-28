@@ -1,0 +1,70 @@
+{
+  "person_id": "seong-wanjong-1951",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "국회운영위원회",
+      "from": "2012-07-09",
+      "to": "2013-06-03"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2012-07-09",
+      "to": "2013-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "태안유류피해대책 특별위원회",
+      "from": "2012-08-01",
+      "to": "2012-12-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "헌법재판소 재판관(강일원·김이수·안창호) 선출에 관한 인사청문특별위원회",
+      "from": "2012-09-04",
+      "to": "2012-09-05"
+    },
+    {
+      "assembly": 19,
+      "committee": "허베이스피리트호 유류피해대책 특별위원회",
+      "from": "2013-04-08",
+      "to": "2013-11-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "정치개혁 특별위원회",
+      "from": "2013-12-12",
+      "to": "2014-01-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "정치개혁 특별위원회",
+      "from": "2014-02-04",
+      "to": "2014-02-28"
+    },
+    {
+      "assembly": 19,
+      "committee": "대법관(조희대) 임명동의에 관한 인사청문특별위원회",
+      "from": "2014-02-05",
+      "to": "2014-02-10"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2014-06-24",
+      "to": "2014-06-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

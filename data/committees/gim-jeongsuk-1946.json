@@ -1,0 +1,136 @@
+{
+  "person_id": "gim-jeongsuk-1946",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1996-02-23",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1998-01-14",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "정무위원회",
+      "from": "1998-03-18",
+      "to": "1998-04-03"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1998-04-03",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "여성특별위원회",
+      "from": "1998-04-20",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1998-08-17",
+      "to": "1999-01-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "여성특별위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1999-01-14",
+      "to": "1999-08-12"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-08-12",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-06-16",
+      "to": "2000-08-18"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성특별위원회",
+      "from": "2000-06-16",
+      "to": "2002-03-07"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2000-06-16",
+      "to": "2001-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-06-23",
+      "to": "2001-11-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "행정자치위원회",
+      "from": "2000-08-18",
+      "to": "2000-08-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-08-19",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-11-14",
+      "to": "2002-04-17"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2002-04-08",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-04-19",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "감사원장(윤성식)임명동의에관한인사청문특별위원회",
+      "from": "2003-09-15",
+      "to": "2003-09-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

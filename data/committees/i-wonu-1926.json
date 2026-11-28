@@ -1,0 +1,40 @@
+{
+  "person_id": "i-wonu-1926",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1967-10-05",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교행정실태파악을위한특별국정감사특별위원회",
+      "from": "1969-01-14",
+      "to": "1969-02-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-11-25",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1969-11-26",
+      "to": "1970-09-26"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1970-11-23",
+      "to": "1970-12-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

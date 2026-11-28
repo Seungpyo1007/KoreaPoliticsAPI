@@ -1,0 +1,82 @@
+{
+  "person_id": "na-changju-1934",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-06-20",
+      "to": "1988-11-01"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-07-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-07",
+      "to": "1988-09-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-07",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1988-10-04",
+      "to": "1988-12-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "농림수산위원회",
+      "from": "1988-11-01",
+      "to": "1989-01-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1989-01-06",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1990-06-19",
+      "to": "1991-12-13"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1990-07-03",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1991-12-13",
+      "to": "1991-12-16"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1991-12-16",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

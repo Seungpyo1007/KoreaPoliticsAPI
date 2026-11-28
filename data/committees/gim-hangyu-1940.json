@@ -1,0 +1,94 @@
+{
+  "person_id": "gim-hangyu-1940",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-06-20",
+      "to": "1988-12-01"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1988-12-01",
+      "to": "1988-12-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-12-03",
+      "to": "1989-08-11"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1989-08-11",
+      "to": "1989-08-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1989-08-17",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1990-07-03",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "대전국제무역산업박람회지원특별위원회",
+      "from": "1990-11-20",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경보전대책특별위원회",
+      "from": "1992-10-07",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1994-06-30",
+      "to": "1995-02-25"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

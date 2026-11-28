@@ -1,0 +1,58 @@
+{
+  "person_id": "jeong-inbong-1953",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2000-06-16",
+      "to": "2000-07-22"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2000-06-16",
+      "to": "2000-11-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2000-07-22",
+      "to": "2000-07-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2000-07-27",
+      "to": "2001-08-22"
+    },
+    {
+      "assembly": 16,
+      "committee": "한빛은행대출관련의혹사건등의진상조사를위한국정조사특별위원회",
+      "from": "2000-11-08",
+      "to": "2001-01-20"
+    },
+    {
+      "assembly": 16,
+      "committee": "재해대책특별위원회",
+      "from": "2001-02-19",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-06-25",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "농림해양수산위원회",
+      "from": "2001-08-22",
+      "to": "2002-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

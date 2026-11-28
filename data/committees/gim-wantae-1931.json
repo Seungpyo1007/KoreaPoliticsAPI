@@ -1,0 +1,88 @@
+{
+  "person_id": "gim-wantae-1931",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1981-10-08",
+      "to": "1981-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-11-23",
+      "to": "1982-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1987-08-14",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-06-20",
+      "to": "1989-01-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-07-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-07",
+      "to": "1990-01-13"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1989-01-06",
+      "to": "1989-12-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1989-12-18",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1989-12-19",
+      "to": "1990-01-13"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

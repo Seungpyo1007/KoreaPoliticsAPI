@@ -1,0 +1,52 @@
+{
+  "person_id": "gim-jangsuk-1934",
+  "memberships": [
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "보건사회위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "경제과학위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "경제과학위원회",
+      "from": "1990-06-19",
+      "to": "1990-10-20"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1990-10-20",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-11-04",
+      "to": "1991-12-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

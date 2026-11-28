@@ -1,0 +1,16 @@
+{
+  "person_id": "hong-ingil-1943",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "통신과학기술위원회",
+      "from": "1996-07-08",
+      "to": "1997-12-26"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

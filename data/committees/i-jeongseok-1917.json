@@ -1,0 +1,112 @@
+{
+  "person_id": "i-jeongseok-1917",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "내무위원회",
+      "from": "1960-10-02",
+      "to": "1961-03-08"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1967-10-05",
+      "to": "1968-04-25"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-04-25",
+      "to": "1968-05-24"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1968-05-24",
+      "to": "1968-11-09"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1968-11-09",
+      "to": "1968-11-12"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1968-11-12",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1969-11-25",
+      "to": "1970-05-21"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1969-11-26",
+      "to": "1970-06-01"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1970-05-21",
+      "to": "1970-06-26"
+    },
+    {
+      "assembly": 7,
+      "committee": "교통체신위원회",
+      "from": "1970-06-26",
+      "to": "1971-01-21"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1970-07-09",
+      "to": "1970-09-26"
+    },
+    {
+      "assembly": 7,
+      "committee": "내무위원회",
+      "from": "1971-01-21",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 8,
+      "committee": "교통체신위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "예산결산특별위원회",
+      "from": "1971-10-22",
+      "to": "1971-12-02"
+    },
+    {
+      "assembly": 8,
+      "committee": "법제사법위원회",
+      "from": "1971-12-23",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 10,
+      "committee": "내무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

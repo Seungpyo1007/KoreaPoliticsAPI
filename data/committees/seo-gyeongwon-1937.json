@@ -1,0 +1,28 @@
+{
+  "person_id": "seo-gyeongwon-1937",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "농림수산위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1990-07-03",
+      "to": "1990-08-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

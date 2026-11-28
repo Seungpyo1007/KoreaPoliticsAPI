@@ -1,0 +1,58 @@
+{
+  "person_id": "gang-seunggu-1903",
+  "memberships": [
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1954-06-23",
+      "to": "1955-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1955-03-02",
+      "to": "1956-02-19"
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1956-02-25",
+      "to": null
+    },
+    {
+      "assembly": 3,
+      "committee": "교통체신위원회",
+      "from": "1957-09-06",
+      "to": null
+    },
+    {
+      "assembly": 5,
+      "committee": "상공위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "내무위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "예산결산특별위원회",
+      "from": "1964-10-05",
+      "to": "1965-11-24"
+    },
+    {
+      "assembly": 6,
+      "committee": "내무위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

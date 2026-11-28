@@ -1,0 +1,58 @@
+{
+  "person_id": "choe-munsun-1956",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "공기업관련대책특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-08-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(김황식)임명동의에관한인사청문특별위원회",
+      "from": "2008-08-21",
+      "to": "2008-08-22"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "미래전략 및 과학기술특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "천안함 침몰사건 진상조사특별위원회",
+      "from": "2010-05-12",
+      "to": "2010-06-27"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2010-06-08",
+      "to": "2011-03-08"
+    },
+    {
+      "assembly": 18,
+      "committee": "국제경기대회개최 및 유치지원특별위원회",
+      "from": "2010-06-22",
+      "to": "2010-12-20"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2011-03-08",
+      "to": "2011-03-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,82 @@
+{
+  "person_id": "bak-chanju-1947",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1996-07-08",
+      "to": "1997-10-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "윤리특별위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1997-09-05",
+      "to": "1997-11-18"
+    },
+    {
+      "assembly": 15,
+      "committee": "통신과학기술위원회",
+      "from": "1997-10-14",
+      "to": "1997-10-20"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1997-10-20",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1997-11-04",
+      "to": "1997-11-05"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-03-20",
+      "to": "1998-03-25"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "윤리특별위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-08-20",
+      "to": "1998-09-02"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1999-04-14",
+      "to": "1999-04-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1999-04-22",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,76 @@
+{
+  "person_id": "choe-jaegu-1929",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "건설위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "경제의안정과성장에관한긴급명령심사특별위원회",
+      "from": "1972-08-11",
+      "to": "1972-09-09"
+    },
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1975-09-23",
+      "to": "1975-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "재무위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "경제과학위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1986-07-29",
+      "to": "1987-08-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

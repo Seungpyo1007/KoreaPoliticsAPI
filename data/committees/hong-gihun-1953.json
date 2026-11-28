@@ -1,0 +1,124 @@
+{
+  "person_id": "hong-gihun-1953",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "동력자원위원회",
+      "from": "1988-06-20",
+      "to": "1989-03-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1988-11-15",
+      "to": "1988-12-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1989-03-06",
+      "to": "1989-03-08"
+    },
+    {
+      "assembly": 13,
+      "committee": "동력자원위원회",
+      "from": "1989-03-08",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1989-10-10",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "동력자원위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1990-07-03",
+      "to": "1991-11-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "세계잼버리지원특별위원회",
+      "from": "1990-07-09",
+      "to": "1991-11-20"
+    },
+    {
+      "assembly": 13,
+      "committee": "농림수산위원회",
+      "from": "1991-11-06",
+      "to": "1991-11-28"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1991-11-28",
+      "to": "1992-04-13"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1992-04-13",
+      "to": "1992-04-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1992-04-18",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육체육청소년위원회",
+      "from": "1992-10-02",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1993-03-06",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1994-06-28",
+      "to": "1996-01-26"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1996-01-26",
+      "to": "1996-01-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "교육위원회",
+      "from": "1996-01-27",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

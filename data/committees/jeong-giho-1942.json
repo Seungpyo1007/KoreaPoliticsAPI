@@ -1,0 +1,52 @@
+{
+  "person_id": "jeong-giho-1942",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-10-07",
+      "to": "1992-10-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1992-10-08",
+      "to": "1992-11-18"
+    },
+    {
+      "assembly": 14,
+      "committee": "대전세계박람회지원특별위원회",
+      "from": "1992-10-26",
+      "to": null
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

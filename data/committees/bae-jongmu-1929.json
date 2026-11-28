@@ -1,0 +1,82 @@
+{
+  "person_id": "bae-jongmu-1929",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "윤리특별위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1997-09-24",
+      "to": "1997-11-18"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-03-20",
+      "to": "1998-03-25"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1998-08-17",
+      "to": "1998-11-21"
+    },
+    {
+      "assembly": 15,
+      "committee": "윤리특별위원회",
+      "from": "1998-08-17",
+      "to": "1998-12-08"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1998-08-20",
+      "to": "1998-09-02"
+    },
+    {
+      "assembly": 15,
+      "committee": "환경노동위원회",
+      "from": "1998-11-21",
+      "to": "1998-11-23"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "1998-11-23",
+      "to": "2000-05-01"
+    },
+    {
+      "assembly": 15,
+      "committee": "농어민및도시영세민대책특별위원회",
+      "from": "1998-11-23",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "2000-05-01",
+      "to": "2000-05-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "농림해양수산위원회",
+      "from": "2000-05-15",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

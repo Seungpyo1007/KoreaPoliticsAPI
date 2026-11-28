@@ -1,0 +1,82 @@
+{
+  "person_id": "jo-jaehwan-1949",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "정무위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2000-06-23",
+      "to": "2000-07-03"
+    },
+    {
+      "assembly": 16,
+      "committee": "한빛은행대출관련의혹사건등의진상조사를위한국정조사특별위원회",
+      "from": "2001-01-04",
+      "to": "2001-01-20"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2002-07-11",
+      "to": "2003-09-25"
+    },
+    {
+      "assembly": 16,
+      "committee": "정무위원회",
+      "from": "2002-07-11",
+      "to": "2002-08-01"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2002-08-01",
+      "to": "2002-08-02"
+    },
+    {
+      "assembly": 16,
+      "committee": "정무위원회",
+      "from": "2002-08-02",
+      "to": "2004-01-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년평창동계올림픽유치특별위원회",
+      "from": "2002-11-14",
+      "to": "2003-07-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2003-06-05",
+      "to": "2003-10-14"
+    },
+    {
+      "assembly": 16,
+      "committee": "감사원장(전윤철)임명동의에관한인사청문특별위원회",
+      "from": "2003-10-21",
+      "to": "2003-11-07"
+    },
+    {
+      "assembly": 16,
+      "committee": "법제사법위원회",
+      "from": "2004-01-28",
+      "to": "2004-03-16"
+    },
+    {
+      "assembly": 16,
+      "committee": "정무위원회",
+      "from": "2004-03-16",
+      "to": "2004-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

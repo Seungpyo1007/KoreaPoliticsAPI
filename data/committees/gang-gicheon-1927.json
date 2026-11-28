@@ -1,0 +1,34 @@
+{
+  "person_id": "gang-gicheon-1927",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "보건사회위원회",
+      "from": "1973-03-16",
+      "to": "1974-01-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1974-05-06",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-09-28",
+      "to": "1977-12-02"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,22 @@
+{
+  "person_id": "gim-seung-1953",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2008-08-26",
+      "to": "2008-12-24"
+    },
+    {
+      "assembly": 18,
+      "committee": "일자리창출 및 중소기업경쟁력특별위원회",
+      "from": "2008-09-30",
+      "to": "2008-12-24"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

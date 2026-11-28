@@ -1,0 +1,64 @@
+{
+  "person_id": "i-jaejeong-1944",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2000-06-16",
+      "to": "2001-08-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "윤리특별위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "미래전략특별위원회",
+      "from": "2001-04-03",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2001-08-29",
+      "to": "2001-08-30"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2001-08-30",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2001-11-20",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "교육위원회",
+      "from": "2002-07-11",
+      "to": "2003-10-27"
+    },
+    {
+      "assembly": 16,
+      "committee": "윤리특별위원회",
+      "from": "2002-07-11",
+      "to": "2003-09-30"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2003-06-05",
+      "to": "2003-10-14"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

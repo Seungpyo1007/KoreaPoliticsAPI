@@ -1,0 +1,82 @@
+{
+  "person_id": "choe-inho-1966",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "국토교통위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2016-06-13",
+      "to": "2016-09-07"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 특별위원회",
+      "from": "2017-01-03",
+      "to": "2017-12-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "산업통상자원중소벤처기업위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-08-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-15",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2020-06-15",
+      "to": "2020-11-04"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회 2030 부산세계박람회 유치지원 특별위원회",
+      "from": "2022-01-12",
+      "to": "2023-12-31"
+    },
+    {
+      "assembly": 21,
+      "committee": "민생경제안정특별위원회",
+      "from": "2022-07-21",
+      "to": "2022-10-31"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

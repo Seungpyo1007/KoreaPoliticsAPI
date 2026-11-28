@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Seungpyo1007/KoreaPoliticsAPI/schema/committee.json",
+  "type": "object",
+  "required": ["person_id", "memberships", "source_urls", "checked_at"],
+  "additionalProperties": false,
+  "properties": {
+    "person_id": { "$ref": "person.json#/properties/id" },
+    "memberships": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["assembly", "committee", "from", "to"],
+        "additionalProperties": false,
+        "properties": {
+          "assembly": { "type": "integer", "minimum": 1 },
+          "committee": { "$ref": "common.json#/$defs/text" },
+          "from": { "$ref": "common.json#/$defs/date" },
+          "to": { "oneOf": [{ "$ref": "common.json#/$defs/date" }, { "type": "null" }] }
+        }
+      }
+    },
+    "source_urls": { "$ref": "common.json#/$defs/source_urls" },
+    "verified": { "$ref": "common.json#/$defs/verified" },
+    "checked_at": { "$ref": "common.json#/$defs/checked_at" },
+    "note": { "$ref": "common.json#/$defs/note" },
+    "withdrawn": { "$ref": "common.json#/$defs/withdrawn" },
+    "withdrawn_reason": { "$ref": "common.json#/$defs/withdrawn_reason" }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "person_id": "jeong-beomgu-1954",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2000-06-16",
+      "to": "2001-09-28"
+    },
+    {
+      "assembly": 16,
+      "committee": "건설교통위원회",
+      "from": "2001-09-28",
+      "to": "2001-10-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2001-10-05",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2002-04-06",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2002-04-11",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "예산결산특별위원회",
+      "from": "2002-04-17",
+      "to": "2002-04-19"
+    },
+    {
+      "assembly": 16,
+      "committee": "문화관광위원회",
+      "from": "2002-07-11",
+      "to": "2003-11-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "여성위원회",
+      "from": "2002-07-11",
+      "to": "2003-11-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "국회운영위원회",
+      "from": "2002-11-04",
+      "to": "2003-11-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "2010년평창동계올림픽유치특별위원회",
+      "from": "2002-11-14",
+      "to": "2003-07-31"
+    },
+    {
+      "assembly": 16,
+      "committee": "대법관(김용담)임명동의에관한인사청문특별위원회",
+      "from": "2003-08-26",
+      "to": "2003-09-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "정치개혁특별위원회",
+      "from": "2003-09-25",
+      "to": "2003-11-12"
+    },
+    {
+      "assembly": 16,
+      "committee": "정무위원회",
+      "from": "2003-11-12",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2009-11-09",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2010-06-08",
+      "to": "2011-05-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "여성가족위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2010-08-31",
+      "to": "2011-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국무총리(김황식) 임명동의에 관한 인사청문특별위원회",
+      "from": "2010-09-17",
+      "to": "2010-10-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "민생대책특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-08-17"
+    },
+    {
+      "assembly": 18,
+      "committee": "행정안전위원회",
+      "from": "2011-05-16",
+      "to": "2011-06-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2011-06-01",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,94 @@
+{
+  "person_id": "bak-yongjin-1971",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "정무위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치발전 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2017-05-29",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2017-08-16",
+      "to": "2018-03-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육문화체육관광위원회",
+      "from": "2018-07-16",
+      "to": "2018-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "교육위원회",
+      "from": "2018-07-18",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "4차 산업혁명 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2019-08-21"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2020-06-15",
+      "to": "2021-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "정무위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "정무위원회",
+      "from": "2022-07-22",
+      "to": "2023-06-14"
+    },
+    {
+      "assembly": 21,
+      "committee": "법제사법위원회",
+      "from": "2023-06-14",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법원장(이균용)임명동의에관한인사청문특별위원회",
+      "from": "2023-08-31",
+      "to": "2023-10-06"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

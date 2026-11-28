@@ -1,0 +1,82 @@
+{
+  "person_id": "im-sugyeong-1968",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "행정안전위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-14"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통상통일위원회",
+      "from": "2013-03-14",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "외교통일위원회",
+      "from": "2013-03-22",
+      "to": "2013-10-02"
+    },
+    {
+      "assembly": 19,
+      "committee": "동북아역사왜곡대책 특별위원회",
+      "from": "2013-06-28",
+      "to": "2014-07-01"
+    },
+    {
+      "assembly": 19,
+      "committee": "미래창조과학방송통신위원회",
+      "from": "2013-10-02",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "창조경제활성화 특별위원회",
+      "from": "2014-02-14",
+      "to": "2014-11-05"
+    },
+    {
+      "assembly": 19,
+      "committee": "안전행정위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "여성가족위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "평창동계올림픽 및 국제경기대회지원 특별위원회",
+      "from": "2014-07-01",
+      "to": "2015-06-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "중동호흡기증후군 대책 특별위원회",
+      "from": "2015-06-10",
+      "to": "2015-07-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "중앙선거관리위원회 위원(김태현) 선출에 관한 인사청문특별위원회",
+      "from": "2015-10-01",
+      "to": "2015-11-12"
+    },
+    {
+      "assembly": 19,
+      "committee": "평창동계올림픽 및 국제경기대회지원 특별위원회",
+      "from": "2015-11-04",
+      "to": "2015-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

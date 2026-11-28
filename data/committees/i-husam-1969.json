@@ -1,0 +1,22 @@
+{
+  "person_id": "i-husam-1969",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "국토교통위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-08-21",
+      "to": "2020-04-21"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

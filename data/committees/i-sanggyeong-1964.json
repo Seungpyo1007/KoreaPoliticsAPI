@@ -1,0 +1,82 @@
+{
+  "person_id": "i-sanggyeong-1964",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국회개혁특별위원회",
+      "from": "2004-07-05",
+      "to": "2004-12-02"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "미래전략특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "저출산및고령화사회대책특별위원회",
+      "from": "2005-06-20",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "헌법재판소재판관(조대현)선출에관한인사청문특위",
+      "from": "2005-06-23",
+      "to": "2005-07-06"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2006-06-20",
+      "to": "2007-09-18"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2007-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법관(김능환,박일환,안대희,이홍훈,전수안)임명동의에관한인사청문특별위원회",
+      "from": "2006-06-22",
+      "to": "2006-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "민족화해와번영을위한남북평화통일특별위원회",
+      "from": "2006-07-20",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "헌법재판소재판관후보자를겸하는헌법재판소장(이강국)임명동의에관한인사청문특별위원회",
+      "from": "2007-01-04",
+      "to": "2007-01-15"
+    },
+    {
+      "assembly": 17,
+      "committee": "재정경제위원회",
+      "from": "2007-09-18",
+      "to": "2007-11-21"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2007-11-21",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

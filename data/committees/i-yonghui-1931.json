@@ -1,0 +1,148 @@
+{
+  "person_id": "i-yonghui-1931",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1974-10-16",
+      "to": "1974-12-01"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1975-09-23",
+      "to": "1975-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "국회운영위원회",
+      "from": "1977-03-03",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1978-09-26",
+      "to": "1978-11-14"
+    },
+    {
+      "assembly": 10,
+      "committee": "국회운영위원회",
+      "from": "1979-03-20",
+      "to": "1979-07-04"
+    },
+    {
+      "assembly": 10,
+      "committee": "농수산위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-05-15",
+      "to": "1985-06-19"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1985-06-19",
+      "to": "1985-06-20"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-06-20",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1986-07-29",
+      "to": "1987-04-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "외무위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "국방위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2006-06-20",
+      "to": "2006-12-26"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-12-26",
+      "to": "2006-12-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2006-12-28",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "법제사법위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-02"
+    },
+    {
+      "assembly": 18,
+      "committee": "대법원장(양승태) 임명동의에 관한 인사청문특별위원회",
+      "from": "2011-09-01",
+      "to": "2011-09-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "기획재정위원회",
+      "from": "2012-05-02",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,76 @@
+{
+  "person_id": "i-yeong-1969",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2020-06-29",
+      "to": "2020-07-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "여성가족위원회",
+      "from": "2020-06-29",
+      "to": "2020-07-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "정무위원회",
+      "from": "2020-07-06",
+      "to": "2020-11-16"
+    },
+    {
+      "assembly": 21,
+      "committee": "행정안전위원회",
+      "from": "2020-11-16",
+      "to": "2020-12-21"
+    },
+    {
+      "assembly": 21,
+      "committee": "기획재정위원회",
+      "from": "2020-12-21",
+      "to": "2021-01-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "행정안전위원회",
+      "from": "2021-01-06",
+      "to": "2022-05-09"
+    },
+    {
+      "assembly": 21,
+      "committee": "대법관(오경미) 임명동의에 관한 인사청문특별위원회",
+      "from": "2021-09-02",
+      "to": "2021-09-15"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2021-09-07",
+      "to": "2022-05-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "중앙선거관리위원회 위원(문상부) 선출에 관한 인사청문특별위원회",
+      "from": "2021-11-15",
+      "to": "2022-04-22"
+    },
+    {
+      "assembly": 21,
+      "committee": "국무총리후보자(한덕수)에 관한 인사청문특별위원회",
+      "from": "2022-04-11",
+      "to": "2022-04-15"
+    },
+    {
+      "assembly": 21,
+      "committee": "기획재정위원회",
+      "from": "2022-05-09",
+      "to": "2022-05-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

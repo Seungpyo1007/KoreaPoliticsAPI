@@ -1,0 +1,130 @@
+{
+  "person_id": "son-seil-1935",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "내무위원회",
+      "from": "1981-04-14",
+      "to": "1982-04-30"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1982-04-30",
+      "to": "1982-05-03"
+    },
+    {
+      "assembly": 11,
+      "committee": "내무위원회",
+      "from": "1982-05-03",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "문교공보위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 14,
+      "committee": "동력자원위원회",
+      "from": "1992-10-02",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-03-11",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "국제경쟁력강화및경제제도개혁에관한특별위원회",
+      "from": "1993-12-16",
+      "to": "1995-09-13"
+    },
+    {
+      "assembly": 14,
+      "committee": "여성특별위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "체신과학기술위원회",
+      "from": "1994-06-28",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1994-06-30",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통상산업위원회",
+      "from": "1995-03-03",
+      "to": "1995-09-11"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1995-09-11",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "통상산업위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "산업자원위원회",
+      "from": "1998-08-17",
+      "to": "1999-04-14"
+    },
+    {
+      "assembly": 15,
+      "committee": "국회운영위원회",
+      "from": "1999-04-14",
+      "to": "1999-08-02"
+    },
+    {
+      "assembly": 15,
+      "committee": "정보위원회",
+      "from": "1999-04-14",
+      "to": "1999-07-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1999-04-14",
+      "to": "1999-05-07"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1999-05-07",
+      "to": "1999-06-15"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1999-06-15",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

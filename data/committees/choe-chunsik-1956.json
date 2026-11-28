@@ -1,0 +1,46 @@
+{
+  "person_id": "choe-chunsik-1956",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "국방위원회",
+      "from": "2020-06-15",
+      "to": "2020-07-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2020-06-29",
+      "to": "2020-07-06"
+    },
+    {
+      "assembly": 21,
+      "committee": "행정안전위원회",
+      "from": "2020-07-06",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "중앙선거관리위원회위원(남래진)선출에관한인사청문특별위원회",
+      "from": "2022-07-12",
+      "to": "2022-08-02"
+    },
+    {
+      "assembly": 21,
+      "committee": "농림축산식품해양수산위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-08-17",
+      "to": "2023-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

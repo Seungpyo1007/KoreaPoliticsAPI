@@ -1,0 +1,88 @@
+{
+  "person_id": "jo-namjo-1938",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1983-04-14",
+      "to": "1983-08-31"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1983-08-31",
+      "to": null
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1983-09-15",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1986-05-13",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1986-07-29",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1987-05-15",
+      "to": "1987-06-12"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1987-05-15",
+      "to": "1987-06-12"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1987-06-12",
+      "to": "1988-01-26"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-08-10",
+      "to": "1987-08-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1987-10-05",
+      "to": "1987-10-30"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1988-01-26",
+      "to": "1988-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

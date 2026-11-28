@@ -1,0 +1,58 @@
+{
+  "person_id": "heo-cheon-1943",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "윤리특별위원회",
+      "from": "2006-09-11",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "서해안유류오염사고대책특별위원회",
+      "from": "2008-02-13",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "여성가족위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "장애인에 대한 성폭력 등 인권침해 방지대책특별위원회",
+      "from": "2012-03-26",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

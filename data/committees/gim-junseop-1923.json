@@ -1,0 +1,52 @@
+{
+  "person_id": "gim-junseop-1923",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "상공위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-07-28",
+      "to": null
+    },
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1971-11-30",
+      "to": "1972-02-16"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-01-20",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "국방위원회",
+      "from": "1972-02-16",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "상공위원회",
+      "from": "1972-02-29",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 10,
+      "committee": "재무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,160 @@
+{
+  "person_id": "jeong-sanggu-1925",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1967-10-05",
+      "to": "1968-04-25"
+    },
+    {
+      "assembly": 7,
+      "committee": "국회운영위원회",
+      "from": "1967-12-19",
+      "to": "1967-12-29"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1967-12-19",
+      "to": "1967-12-28"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-04-25",
+      "to": "1968-04-26"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1968-04-26",
+      "to": "1969-08-27"
+    },
+    {
+      "assembly": 7,
+      "committee": "괴벽보사건등진상조사특별위원회",
+      "from": "1968-09-16",
+      "to": "1968-12-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교행정실태파악을위한특별국정감사특별위원회",
+      "from": "1969-01-14",
+      "to": "1969-02-03"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-08-27",
+      "to": "1969-09-01"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1969-09-01",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1969-09-09",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "상공위원회",
+      "from": "1969-11-25",
+      "to": "1970-05-21"
+    },
+    {
+      "assembly": 7,
+      "committee": "농림위원회",
+      "from": "1970-05-21",
+      "to": "1970-05-28"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1970-05-21",
+      "to": "1970-05-21"
+    },
+    {
+      "assembly": 7,
+      "committee": "건설위원회",
+      "from": "1970-05-28",
+      "to": "1970-05-28"
+    },
+    {
+      "assembly": 7,
+      "committee": "문교공보위원회",
+      "from": "1970-05-28",
+      "to": "1971-06-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "예산결산특별위원회",
+      "from": "1970-07-10",
+      "to": "1970-09-26"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1987-05-15",
+      "to": "1987-08-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "외무위원회",
+      "from": "1987-08-10",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1996-07-08",
+      "to": "1996-07-31"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화체육공보위원회",
+      "from": "1996-07-31",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화관광위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

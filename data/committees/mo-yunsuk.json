@@ -1,0 +1,22 @@
+{
+  "person_id": "mo-yunsuk",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "보건사회위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "문교공보위원회",
+      "from": "1971-08-09",
+      "to": "1972-10-17"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

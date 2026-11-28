@@ -1,0 +1,64 @@
+{
+  "person_id": "hwang-hohyeon-1911",
+  "memberships": [
+    {
+      "assembly": 1,
+      "committee": "재정경제위원회",
+      "from": "1948-06-18",
+      "to": "1949-12-19"
+    },
+    {
+      "assembly": 1,
+      "committee": "재정경제위원회",
+      "from": "1949-12-21",
+      "to": "1950-05-30"
+    },
+    {
+      "assembly": 4,
+      "committee": "태풍재해대책특별위원회",
+      "from": "1959-10-13",
+      "to": null
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "내무위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "정치테러사건진상조사특별위원회",
+      "from": "1965-10-15",
+      "to": "1965-10-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "내무위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "국토통일연구원특별위원회",
+      "from": "1966-07-25",
+      "to": "1967-01-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "정당법및선거관계법중개정법률안심사특별위원회",
+      "from": "1966-09-26",
+      "to": "1966-12-01"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

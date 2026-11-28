@@ -1,0 +1,16 @@
+{
+  "person_id": "jang-jiryang-1924",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "국방위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

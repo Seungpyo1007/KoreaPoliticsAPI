@@ -1,0 +1,40 @@
+{
+  "person_id": "gwon-heonseong-1958",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-06-19",
+      "to": "1990-08-21"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1990-07-05",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-08-21",
+      "to": "1990-08-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-08-30",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

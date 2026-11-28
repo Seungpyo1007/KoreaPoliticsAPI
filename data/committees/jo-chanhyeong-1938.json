@@ -1,0 +1,100 @@
+{
+  "person_id": "jo-chanhyeong-1938",
+  "memberships": [
+    {
+      "assembly": 13,
+      "committee": "법제사법위원회",
+      "from": "1988-06-20",
+      "to": "1989-09-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "지역감정해소특별위원회",
+      "from": "1988-07-06",
+      "to": "1988-08-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "5.18광주민주화운동진상조사특별위원회",
+      "from": "1988-08-17",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "조선대생이철규변사사건조사특별위원회",
+      "from": "1989-05-23",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1989-09-18",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1990-07-03",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1991-01-24",
+      "to": "1991-09-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "제15대국회의원총선거에있어서공정성시비국정조사특별위원회",
+      "from": "1996-07-16",
+      "to": "1996-09-09"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1996-09-10",
+      "to": "1996-12-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "정치개혁입법특별위원회",
+      "from": "1997-08-23",
+      "to": "1997-10-31"
+    },
+    {
+      "assembly": 15,
+      "committee": "법제사법위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

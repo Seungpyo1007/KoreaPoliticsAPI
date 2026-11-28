@@ -1,0 +1,46 @@
+{
+  "person_id": "gang-buja-1941",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-03-11",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동환경위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "여성특별위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-08"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경노동위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

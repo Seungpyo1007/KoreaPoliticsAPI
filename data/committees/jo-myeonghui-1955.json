@@ -1,0 +1,64 @@
+{
+  "person_id": "jo-myeonghui-1955",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2020-06-29",
+      "to": "2020-11-16"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-11-16",
+      "to": "2021-08-25"
+    },
+    {
+      "assembly": 21,
+      "committee": "국방위원회",
+      "from": "2021-08-25",
+      "to": "2022-01-14"
+    },
+    {
+      "assembly": 21,
+      "committee": "감사원장(최재해) 임명동의에 관한 인사청문특별위원회",
+      "from": "2021-10-07",
+      "to": "2021-10-18"
+    },
+    {
+      "assembly": 21,
+      "committee": "교육위원회",
+      "from": "2022-01-14",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국토교통위원회",
+      "from": "2022-07-22",
+      "to": "2022-09-02"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2022-09-02",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "기후위기특별위원회",
+      "from": "2023-02-09",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2023-04-25",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

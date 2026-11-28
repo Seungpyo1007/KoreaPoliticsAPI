@@ -1,0 +1,16 @@
+{
+  "person_id": "i-sangcheol-1921",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "농수산위원회",
+      "from": "1973-03-16",
+      "to": "1973-06-18"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,100 @@
+{
+  "person_id": "choe-ingi-1944",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "건설교통위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "규제개혁특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2006-09-26"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치관계법특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-03-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-09-13",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "한미자유무역협정(FTA)체결대책특별위",
+      "from": "2007-10-05",
+      "to": "2007-12-31"
+    },
+    {
+      "assembly": 18,
+      "committee": "가축전염병예방법개정특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-08-14"
+    },
+    {
+      "assembly": 18,
+      "committee": "가축전염병예방법개정특별위원회",
+      "from": "2008-08-20",
+      "to": "2008-08-26"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2008-08-26",
+      "to": "2008-11-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "행정안전위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국가균형발전 및 행정중심복합도시대책특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2009-01-12",
+      "to": "2009-02-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2009-05-28",
+      "to": "2010-09-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "농림수산식품위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

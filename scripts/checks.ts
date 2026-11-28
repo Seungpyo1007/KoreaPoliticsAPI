@@ -6,6 +6,7 @@ export type Status = "green" | "yellow" | "red";
 export type Kind =
   | "person"
   | "photo"
+  | "committee"
   | "party"
   | "ruling_periods"
   | "office"
@@ -46,6 +47,7 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
     const kinds: Record<string, Kind> = {
       people: "person",
       photos: "photo",
+      committees: "committee",
       parties: "party",
       tips: "tip",
       assemblies: "assembly",
@@ -93,6 +95,7 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
       want.push(["id", d.id, parts[0]], ["date", d.date, parts[0].slice(0, 10)]);
       break;
     case "photo":
+    case "committee":
       want.push(["person_id", d.person_id, parts[0]]);
       break;
     case "office":
@@ -258,6 +261,7 @@ export function checkRefs(recs: Rec[]): Problem[] {
         );
         break;
       case "photo":
+      case "committee":
         need(r.path, "person_id", d.person_id, people);
         break;
       case "term":

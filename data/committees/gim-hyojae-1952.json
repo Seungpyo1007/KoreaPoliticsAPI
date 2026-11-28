@@ -1,0 +1,88 @@
+{
+  "person_id": "gim-hyojae-1952",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "국군부대의유엔레바논평화유지군(UNIFIL)파견연장동의안심사특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-07-18"
+    },
+    {
+      "assembly": 18,
+      "committee": "국방위원회",
+      "from": "2008-08-26",
+      "to": "2009-02-02"
+    },
+    {
+      "assembly": 18,
+      "committee": "기후변화대책특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "문화체육관광방송통신위원회",
+      "from": "2009-02-02",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정보위원회",
+      "from": "2009-03-31",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "기후변화대책특별위원회",
+      "from": "2009-09-21",
+      "to": "2009-12-31"
+    },
+    {
+      "assembly": 18,
+      "committee": "천안함 침몰사건 진상조사특별위원회",
+      "from": "2010-05-12",
+      "to": "2010-06-27"
+    },
+    {
+      "assembly": 18,
+      "committee": "외교통상통일위원회",
+      "from": "2010-06-08",
+      "to": "2011-04-28"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(정동기) 임명동의에 관한 인사청문특별위원회",
+      "from": "2011-01-07",
+      "to": "2011-02-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "남북관계발전특별위원회",
+      "from": "2011-03-02",
+      "to": "2011-08-04"
+    },
+    {
+      "assembly": 18,
+      "committee": "지식경제위원회",
+      "from": "2011-04-28",
+      "to": "2011-05-03"
+    },
+    {
+      "assembly": 18,
+      "committee": "외교통상통일위원회",
+      "from": "2011-05-03",
+      "to": "2011-06-10"
+    },
+    {
+      "assembly": 18,
+      "committee": "정무위원회",
+      "from": "2011-06-10",
+      "to": "2011-08-04"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

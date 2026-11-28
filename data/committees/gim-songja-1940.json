@@ -1,0 +1,28 @@
+{
+  "person_id": "gim-songja-1940",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "국방위원회",
+      "from": "2006-10-02",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2014년인천아시아경기대회유치특별위원회",
+      "from": "2006-12-22",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "여성가족위원회",
+      "from": "2007-06-07",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

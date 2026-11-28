@@ -1,0 +1,112 @@
+{
+  "person_id": "jeong-jinseop-1952",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2005-10-31",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2006-06-20",
+      "to": "2007-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "투자활성화및일자리창출을위한특별위",
+      "from": "2006-07-20",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치관계법특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-03-31"
+    },
+    {
+      "assembly": 18,
+      "committee": "미국산쇠고기수입위생조건개정관련한·미기술협의의과정등실태규명국정조사특별위원회",
+      "from": "2008-07-15",
+      "to": "2008-09-05"
+    },
+    {
+      "assembly": 18,
+      "committee": "환경노동위원회",
+      "from": "2008-08-26",
+      "to": "2009-02-02"
+    },
+    {
+      "assembly": 18,
+      "committee": "규제개혁특별위원회",
+      "from": "2008-09-30",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2009-02-02",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정보위원회",
+      "from": "2009-03-31",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "정치개혁특별위원회",
+      "from": "2009-05-28",
+      "to": "2010-06-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "일자리만들기특별위원회",
+      "from": "2010-03-16",
+      "to": "2010-06-16"
+    },
+    {
+      "assembly": 18,
+      "committee": "천안함 침몰사건 진상조사특별위원회",
+      "from": "2010-05-12",
+      "to": "2010-06-27"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2010-06-08",
+      "to": "2011-06-01"
+    },
+    {
+      "assembly": 18,
+      "committee": "감사원장(정동기) 임명동의에 관한 인사청문특별위원회",
+      "from": "2011-01-07",
+      "to": "2011-02-21"
+    },
+    {
+      "assembly": 18,
+      "committee": "환경노동위원회",
+      "from": "2011-06-01",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-06-15",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

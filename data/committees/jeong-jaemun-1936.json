@@ -1,0 +1,124 @@
+{
+  "person_id": "jeong-jaemun-1936",
+  "memberships": [
+    {
+      "assembly": 12,
+      "committee": "외무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1986-11-06",
+      "to": "1986-12-02"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1990-07-03",
+      "to": "1990-07-05"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-11-04",
+      "to": "1991-12-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "정보위원회",
+      "from": "1994-11-08",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "통일외무위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "정보위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-08"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외무위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "통일외교통상위원회",
+      "from": "1998-08-17",
+      "to": "1999-01-05"
+    },
+    {
+      "assembly": 15,
+      "committee": "국방위원회",
+      "from": "1999-01-05",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국방위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

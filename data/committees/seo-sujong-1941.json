@@ -1,0 +1,22 @@
+{
+  "person_id": "seo-sujong-1941",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1992-07-07",
+      "to": "1994-05-15"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1993-11-01",
+      "to": "1993-12-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

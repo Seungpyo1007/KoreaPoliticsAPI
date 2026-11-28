@@ -1,0 +1,22 @@
+{
+  "person_id": "jo-myeonghwan-1917",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "농림위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 5,
+      "committee": "창령난동사건진상조사위원회(민의원)",
+      "from": "1960-11-01",
+      "to": null
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

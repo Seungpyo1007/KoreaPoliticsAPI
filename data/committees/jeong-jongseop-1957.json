@@ -1,0 +1,76 @@
+{
+  "person_id": "jeong-jongseop-1957",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "국토교통위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "지방재정·분권 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 특별위원회",
+      "from": "2017-01-03",
+      "to": "2017-12-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(박정화·조재연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-06-28",
+      "to": "2017-07-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법개정 및 정치개혁 특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "국방위원회",
+      "from": "2018-07-16",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2018-07-16",
+      "to": "2019-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "헌법재판소장(유남석) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-09-07",
+      "to": "2018-09-20"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-08-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-07-05",
+      "to": "2019-08-05"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-08-21",
+      "to": "2019-10-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

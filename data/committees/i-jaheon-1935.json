@@ -1,0 +1,142 @@
+{
+  "person_id": "i-jaheon-1935",
+  "memberships": [
+    {
+      "assembly": 10,
+      "committee": "재무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "제24회서울올림픽대회지원특별위원회",
+      "from": "1982-05-27",
+      "to": "1983-04-23"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1983-11-12",
+      "to": "1983-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1984-10-02",
+      "to": "1984-12-01"
+    },
+    {
+      "assembly": 12,
+      "committee": "건설위원회",
+      "from": "1985-05-15",
+      "to": "1986-10-04"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1986-10-04",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "경제과학위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "헌법개정특별위원회",
+      "from": "1987-08-14",
+      "to": "1987-09-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "경제과학위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-06",
+      "to": "1989-07-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1989-07-26",
+      "to": "1989-08-26"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1989-08-30",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1991-12-09",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설교통위원회",
+      "from": "1995-03-03",
+      "to": "1995-11-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1995-03-03",
+      "to": "1995-03-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경노동위원회",
+      "from": "1995-11-03",
+      "to": "1995-11-08"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설교통위원회",
+      "from": "1995-11-08",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

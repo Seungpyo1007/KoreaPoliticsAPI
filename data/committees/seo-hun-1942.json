@@ -1,0 +1,70 @@
+{
+  "person_id": "seo-hun-1942",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-08-19",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1993-11-01",
+      "to": "1993-12-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공자원위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1995-03-03",
+      "to": "1995-03-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건복지위원회",
+      "from": "1995-03-03",
+      "to": "1995-09-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "통상산업위원회",
+      "from": "1995-09-14",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "건설교통위원회",
+      "from": "1996-07-08",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1996-09-10",
+      "to": "1996-12-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "환경노동위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "한국조폐공사파업유도진상조사를위한국정조사특별위원회",
+      "from": "1999-07-30",
+      "to": "1999-09-03"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,64 @@
+{
+  "person_id": "han-taeyeon-1916",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "한일간조약과제협정비준동의안심사특별위원회",
+      "from": "1965-08-02",
+      "to": "1965-08-11"
+    },
+    {
+      "assembly": 6,
+      "committee": "국회운영위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "법제사법위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "박한상의원및최영철기자테러사건진상조사특별위원회",
+      "from": "1966-06-23",
+      "to": "1966-12-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "정당법및선거관계법중개정법률안심사특별위원회",
+      "from": "1966-09-26",
+      "to": "1966-12-01"
+    },
+    {
+      "assembly": 9,
+      "committee": "법제사법위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "법제사법위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "법제사법위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

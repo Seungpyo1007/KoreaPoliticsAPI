@@ -1,0 +1,88 @@
+{
+  "person_id": "bak-byeongseon-1925",
+  "memberships": [
+    {
+      "assembly": 7,
+      "committee": "보건사회위원회",
+      "from": "1967-10-05",
+      "to": "1968-06-24"
+    },
+    {
+      "assembly": 7,
+      "committee": "국회운영위원회",
+      "from": "1968-02-29",
+      "to": "1968-02-29"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-06-24",
+      "to": "1968-07-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "보건사회위원회",
+      "from": "1968-07-04",
+      "to": "1968-12-11"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-12-11",
+      "to": "1968-12-23"
+    },
+    {
+      "assembly": 7,
+      "committee": "보건사회위원회",
+      "from": "1968-12-23",
+      "to": "1968-12-26"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1968-12-26",
+      "to": "1968-12-30"
+    },
+    {
+      "assembly": 7,
+      "committee": "보건사회위원회",
+      "from": "1968-12-30",
+      "to": "1969-04-01"
+    },
+    {
+      "assembly": 7,
+      "committee": "법제사법위원회",
+      "from": "1969-04-01",
+      "to": "1969-10-04"
+    },
+    {
+      "assembly": 7,
+      "committee": "국회운영위원회",
+      "from": "1969-06-16",
+      "to": "1969-06-17"
+    },
+    {
+      "assembly": 7,
+      "committee": "재정경제위원회",
+      "from": "1969-11-25",
+      "to": "1970-12-24"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "보건사회위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

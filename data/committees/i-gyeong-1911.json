@@ -1,0 +1,22 @@
+{
+  "person_id": "i-gyeong-1911",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "충주비료공장건설상황조사특별위원회(민의원)",
+      "from": "1960-09-09",
+      "to": "1961-02-10"
+    },
+    {
+      "assembly": 5,
+      "committee": "상공위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

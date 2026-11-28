@@ -1,0 +1,28 @@
+{
+  "person_id": "sim-bongseop-1930",
+  "memberships": [
+    {
+      "assembly": 8,
+      "committee": "교통체신위원회",
+      "from": "1971-07-28",
+      "to": "1972-10-17"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-01-22",
+      "to": "1972-02-29"
+    },
+    {
+      "assembly": 8,
+      "committee": "국회운영위원회",
+      "from": "1972-07-06",
+      "to": "1972-07-10"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

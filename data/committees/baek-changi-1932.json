@@ -1,0 +1,70 @@
+{
+  "person_id": "baek-changi-1932",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "제24회서울올림픽대회지원특별위원회",
+      "from": "1981-12-17",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-10-12",
+      "to": "1982-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "국회운영위원회",
+      "from": "1983-04-11",
+      "to": "1984-07-07"
+    },
+    {
+      "assembly": 11,
+      "committee": "보건사회위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "민주발전을위한법률개폐특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-11-17"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1989-10-10",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "대전국제무역산업박람회지원특별위원회",
+      "from": "1990-11-20",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

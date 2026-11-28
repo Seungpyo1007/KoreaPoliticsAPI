@@ -1,0 +1,22 @@
+{
+  "person_id": "gang-seongyu-1925",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "농림위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "재정경제위원회",
+      "from": "1965-12-22",
+      "to": "1967-05-13"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,118 @@
+{
+  "person_id": "jeong-daecheol-1944",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "국방위원회",
+      "from": "1977-06-21",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "건설위원회",
+      "from": "1977-09-20",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 10,
+      "committee": "외무위원회",
+      "from": "1979-03-20",
+      "to": "1980-10-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-03"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1990-07-03",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1991-04-27",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "외무통일위원회",
+      "from": "1992-10-02",
+      "to": "1993-01-26"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1993-01-26",
+      "to": "1994-04-18"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1994-04-18",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1994-06-28",
+      "to": "1994-12-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1994-12-14",
+      "to": "1994-12-15"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1994-12-15",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국방위원회",
+      "from": "2000-06-16",
+      "to": "2002-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "통일외교통상위원회",
+      "from": "2002-07-11",
+      "to": "2004-05-29"
+    },
+    {
+      "assembly": 16,
+      "committee": "국무총리(장상)임명동의에관한인사청문특별위원회",
+      "from": "2002-07-16",
+      "to": "2002-07-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

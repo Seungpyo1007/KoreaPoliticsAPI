@@ -1,0 +1,46 @@
+{
+  "person_id": "i-gyegyeong-1950",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "여성위원회",
+      "from": "2004-07-05",
+      "to": "2005-06-09"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "미래전략특별위원회",
+      "from": "2004-09-03",
+      "to": "2005-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-04-04",
+      "to": "2005-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

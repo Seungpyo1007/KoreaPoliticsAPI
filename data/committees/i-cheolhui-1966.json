@@ -1,0 +1,76 @@
+{
+  "person_id": "i-cheolhui-1966",
+  "memberships": [
+    {
+      "assembly": 20,
+      "committee": "국방위원회",
+      "from": "2016-06-13",
+      "to": "2018-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치발전 특별위원회",
+      "from": "2016-07-13",
+      "to": "2017-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "국무총리(이낙연) 임명동의에 관한 인사청문특별위원회",
+      "from": "2017-05-16",
+      "to": "2017-05-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "사법개혁특별위원회",
+      "from": "2018-01-11",
+      "to": "2018-06-30"
+    },
+    {
+      "assembly": 20,
+      "committee": "과학기술정보방송통신위원회",
+      "from": "2018-07-16",
+      "to": "2019-07-04"
+    },
+    {
+      "assembly": 20,
+      "committee": "국회운영위원회",
+      "from": "2018-07-16",
+      "to": "2019-06-28"
+    },
+    {
+      "assembly": 20,
+      "committee": "대법관(김선수·노정희·이동원) 임명동의에 관한 인사청문특별위원회",
+      "from": "2018-07-17",
+      "to": "2018-07-26"
+    },
+    {
+      "assembly": 20,
+      "committee": "정치개혁 특별위원회",
+      "from": "2018-10-18",
+      "to": "2019-08-31"
+    },
+    {
+      "assembly": 20,
+      "committee": "윤리특별위원회",
+      "from": "2019-01-22",
+      "to": "2019-02-18"
+    },
+    {
+      "assembly": 20,
+      "committee": "법제사법위원회",
+      "from": "2019-07-04",
+      "to": "2020-05-29"
+    },
+    {
+      "assembly": 20,
+      "committee": "예산결산특별위원회",
+      "from": "2019-08-21",
+      "to": "2019-10-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

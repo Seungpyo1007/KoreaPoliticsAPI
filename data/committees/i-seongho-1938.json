@@ -1,0 +1,143 @@
+{
+  "person_id": "i-seongho-1938",
+  "memberships": [
+    {
+      "assembly": 12,
+      "committee": "상공위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "상공위원회",
+      "from": "1987-05-15",
+      "to": "1987-06-12"
+    },
+    {
+      "assembly": 12,
+      "committee": "농수산위원회",
+      "from": "1987-06-12",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "제5공화국에있어서의정치권력형비리조사특별위원회",
+      "from": "1988-07-06",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "세계잼버리지원특별위원회",
+      "from": "1989-03-02",
+      "to": "1991-11-20"
+    },
+    {
+      "assembly": 13,
+      "committee": "상공위원회",
+      "from": "1990-06-19",
+      "to": "1991-04-22"
+    },
+    {
+      "assembly": 13,
+      "committee": "대전국제무역산업박람회지원특별위원회",
+      "from": "1990-11-20",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "노동위원회",
+      "from": "1991-04-22",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "국회운영위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-07-08",
+      "to": "1996-08-27"
+    },
+    {
+      "assembly": 15,
+      "committee": "환경노동위원회",
+      "from": "1996-08-27",
+      "to": "1996-09-10"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-09-10",
+      "to": "1996-09-11"
+    },
+    {
+      "assembly": 15,
+      "committee": "문화체육공보위원회",
+      "from": "1996-09-11",
+      "to": "1997-03-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "교육위원회",
+      "from": "1997-03-29",
+      "to": "1998-04-28"
+    },
+    {
+      "assembly": 15,
+      "committee": "정무위원회",
+      "from": "1998-04-28",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "정보위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1999-04-10",
+      "to": "1999-04-27"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "국회 자료에서 시작일이 끝난 날보다 늦은 행은 뺌"
+}

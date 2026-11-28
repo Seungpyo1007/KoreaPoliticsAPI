@@ -1,0 +1,76 @@
+{
+  "person_id": "jeong-suseong-1946",
+  "memberships": [
+    {
+      "assembly": 18,
+      "committee": "행정안전위원회",
+      "from": "2009-05-20",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "독도영토수호대책특별위원회",
+      "from": "2009-07-09",
+      "to": "2009-08-25"
+    },
+    {
+      "assembly": 18,
+      "committee": "세계박람회지원특별위원회",
+      "from": "2010-02-17",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "독도영토수호대책특별위원회",
+      "from": "2010-05-24",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "행정안전위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "예산결산특별위원회",
+      "from": "2011-06-01",
+      "to": "2012-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "지식경제위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "산업통상자원위원회",
+      "from": "2013-03-22",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2013-08-06",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "산업통상자원위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "윤리특별위원회",
+      "from": "2015-06-18",
+      "to": "2016-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

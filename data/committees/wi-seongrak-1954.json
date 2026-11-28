@@ -1,0 +1,22 @@
+{
+  "person_id": "wi-seongrak-1954",
+  "memberships": [
+    {
+      "assembly": 22,
+      "committee": "외교통일위원회",
+      "from": "2024-06-10",
+      "to": "2025-06-04"
+    },
+    {
+      "assembly": 22,
+      "committee": "정보위원회",
+      "from": "2024-06-10",
+      "to": "2025-06-04"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

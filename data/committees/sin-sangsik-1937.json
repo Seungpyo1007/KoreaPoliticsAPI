@@ -1,0 +1,142 @@
+{
+  "person_id": "sin-sangsik-1937",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "경제과학위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "재무위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "교통체신위원회",
+      "from": "1985-05-15",
+      "to": "1985-09-26"
+    },
+    {
+      "assembly": 12,
+      "committee": "예산결산특별위원회",
+      "from": "1985-08-26",
+      "to": "1985-08-31"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-09-26",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "재무위원회",
+      "from": "1988-06-20",
+      "to": "1988-11-01"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1988-11-01",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "세계잼버리지원특별위원회",
+      "from": "1989-03-02",
+      "to": "1991-11-20"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1989-10-10",
+      "to": "1989-12-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "외무통일위원회",
+      "from": "1990-01-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "국방위원회",
+      "from": "1990-06-19",
+      "to": "1991-01-19"
+    },
+    {
+      "assembly": 14,
+      "committee": "상공위원회",
+      "from": "1992-07-07",
+      "to": "1993-02-12"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-08-13",
+      "to": "1992-09-13"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-10-07",
+      "to": "1992-10-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "동력자원위원회",
+      "from": "1993-02-12",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "경제과학위원회",
+      "from": "1993-03-22",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1993-05-10",
+      "to": "1993-12-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1994-02-28",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "정보위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정경제위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "행정위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

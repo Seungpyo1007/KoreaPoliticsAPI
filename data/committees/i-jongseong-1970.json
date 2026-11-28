@@ -1,0 +1,64 @@
+{
+  "person_id": "i-jongseong-1970",
+  "memberships": [
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2020-06-15",
+      "to": "2022-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-01-28",
+      "to": "2022-03-14"
+    },
+    {
+      "assembly": 21,
+      "committee": "윤리특별위원회",
+      "from": "2022-05-06",
+      "to": "2022-06-30"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-07-22",
+      "to": "2022-08-23"
+    },
+    {
+      "assembly": 21,
+      "committee": "보건복지위원회",
+      "from": "2022-07-22",
+      "to": "2024-05-29"
+    },
+    {
+      "assembly": 21,
+      "committee": "예산결산특별위원회",
+      "from": "2022-07-22",
+      "to": "2022-07-26"
+    },
+    {
+      "assembly": 21,
+      "committee": "국회운영위원회",
+      "from": "2022-09-07",
+      "to": "2023-04-25"
+    },
+    {
+      "assembly": 21,
+      "committee": "윤리특별위원회",
+      "from": "2022-12-28",
+      "to": "2023-04-25"
+    },
+    {
+      "assembly": 21,
+      "committee": "인구위기특별위원회",
+      "from": "2023-02-09",
+      "to": "2024-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

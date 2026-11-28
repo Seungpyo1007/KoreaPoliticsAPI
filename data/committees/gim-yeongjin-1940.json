@@ -1,0 +1,106 @@
+{
+  "person_id": "gim-yeongjin-1940",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "교통체신위원회",
+      "from": "1992-07-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-08-13",
+      "to": "1992-09-13"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1992-10-07",
+      "to": "1992-10-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1993-05-10",
+      "to": "1993-12-31"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1994-02-28",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설교통위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "지방자치발전특별위원회",
+      "from": "1995-07-11",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "내무위원회",
+      "from": "1996-07-08",
+      "to": "1998-03-17"
+    },
+    {
+      "assembly": 15,
+      "committee": "예산결산특별위원회",
+      "from": "1996-09-10",
+      "to": "1996-12-13"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1998-03-18",
+      "to": "1998-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정자치위원회",
+      "from": "1998-08-17",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "농어민및도시영세민대책특별위원회",
+      "from": "1998-11-23",
+      "to": "2000-05-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "정치개혁입법특별위원회",
+      "from": "1999-08-10",
+      "to": "1999-11-30"
+    },
+    {
+      "assembly": 15,
+      "committee": "정치개혁입법특별위원회",
+      "from": "1999-12-20",
+      "to": "1999-12-24"
+    },
+    {
+      "assembly": 15,
+      "committee": "정치개혁입법특별위원회",
+      "from": "1999-12-28",
+      "to": "1999-12-29"
+    },
+    {
+      "assembly": 15,
+      "committee": "정치개혁입법특별위원회",
+      "from": "1999-12-30",
+      "to": "2000-01-15"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

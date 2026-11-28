@@ -1,0 +1,22 @@
+{
+  "person_id": "jo-cheolgu-1937",
+  "memberships": [
+    {
+      "assembly": 15,
+      "committee": "보건복지위원회",
+      "from": "1996-07-08",
+      "to": "1996-10-28"
+    },
+    {
+      "assembly": 15,
+      "committee": "행정위원회",
+      "from": "1996-10-28",
+      "to": "1996-12-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,82 @@
+{
+  "person_id": "gim-jeonggwon-1960",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "문화관광위원회",
+      "from": "2005-06-09",
+      "to": "2005-07-21"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2005-07-21",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법원장(이용훈)임명동의에관한인사청문특별위원회",
+      "from": "2005-09-01",
+      "to": "2005-09-14"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "방송통신특별위원회",
+      "from": "2007-02-08",
+      "to": "2008-03-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-09-07",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "중앙선거관리위원회위원(유승삼,제갈융우)선출에관한인사청문특별위원회",
+      "from": "2008-02-19",
+      "to": "2008-02-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회법및국회상임위원회위원정수에관한규칙개정특별위원회",
+      "from": "2008-07-14",
+      "to": "2008-08-19"
+    },
+    {
+      "assembly": 18,
+      "committee": "국토해양위원회",
+      "from": "2008-08-26",
+      "to": "2010-05-29"
+    },
+    {
+      "assembly": 18,
+      "committee": "국회운영위원회",
+      "from": "2008-08-26",
+      "to": "2009-06-08"
+    },
+    {
+      "assembly": 18,
+      "committee": "행정안전위원회",
+      "from": "2010-06-08",
+      "to": "2012-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

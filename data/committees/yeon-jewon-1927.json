@@ -1,0 +1,52 @@
+{
+  "person_id": "yeon-jewon-1927",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "교통체신위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1982-10-12",
+      "to": "1982-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "교통체신위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1988-06-20",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "통일정책특별위원회",
+      "from": "1988-07-06",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1990-06-19",
+      "to": "1991-01-19"
+    },
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1991-01-19",
+      "to": "1992-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

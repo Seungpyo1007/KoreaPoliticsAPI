@@ -1,0 +1,28 @@
+{
+  "person_id": "i-seongga-1922",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "교통체신위원회",
+      "from": "1973-03-16",
+      "to": "1975-12-01"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1973-10-04",
+      "to": "1973-12-02"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1974-10-16",
+      "to": "1974-12-01"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

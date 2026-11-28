@@ -1,0 +1,124 @@
+{
+  "person_id": "gim-dongyeong-1936",
+  "memberships": [
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1973-03-16",
+      "to": "1976-03-14"
+    },
+    {
+      "assembly": 9,
+      "committee": "상공위원회",
+      "from": "1976-03-15",
+      "to": "1979-03-11"
+    },
+    {
+      "assembly": 9,
+      "committee": "예산결산특별위원회",
+      "from": "1977-09-28",
+      "to": "1977-12-02"
+    },
+    {
+      "assembly": 10,
+      "committee": "상공위원회",
+      "from": "1979-03-20",
+      "to": "1980-08-27"
+    },
+    {
+      "assembly": 10,
+      "committee": "예산결산특별위원회",
+      "from": "1979-11-26",
+      "to": "1979-12-01"
+    },
+    {
+      "assembly": 12,
+      "committee": "국방위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "국회운영위원회",
+      "from": "1985-05-15",
+      "to": "1986-10-31"
+    },
+    {
+      "assembly": 12,
+      "committee": "국방위원회",
+      "from": "1987-05-15",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-06-20",
+      "to": "1988-12-10"
+    },
+    {
+      "assembly": 13,
+      "committee": "내무위원회",
+      "from": "1988-12-10",
+      "to": "1988-12-12"
+    },
+    {
+      "assembly": 13,
+      "committee": "농림수산위원회",
+      "from": "1988-12-12",
+      "to": "1988-12-13"
+    },
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1988-12-12",
+      "to": "1988-12-12"
+    },
+    {
+      "assembly": 13,
+      "committee": "행정위원회",
+      "from": "1988-12-13",
+      "to": "1988-12-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1988-12-14",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1990-02-21",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "국회운영위원회",
+      "from": "1990-06-19",
+      "to": "1990-10-24"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교공보위원회",
+      "from": "1990-06-19",
+      "to": "1990-07-02"
+    },
+    {
+      "assembly": 13,
+      "committee": "문교체육위원회",
+      "from": "1990-07-03",
+      "to": "1991-05-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "교육체육청소년위원회",
+      "from": "1991-05-31",
+      "to": "1991-08-19"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

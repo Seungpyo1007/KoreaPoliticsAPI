@@ -1,0 +1,112 @@
+{
+  "person_id": "i-wonhyeong-1933",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "법제사법위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 11,
+      "committee": "예산결산특별위원회",
+      "from": "1983-11-12",
+      "to": "1983-12-02"
+    },
+    {
+      "assembly": 11,
+      "committee": "국방위원회",
+      "from": "1984-07-07",
+      "to": null
+    },
+    {
+      "assembly": 14,
+      "committee": "국회운영위원회",
+      "from": "1992-10-02",
+      "to": "1994-06-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1992-10-02",
+      "to": "1994-04-18"
+    },
+    {
+      "assembly": 14,
+      "committee": "윤리특별위원회",
+      "from": "1992-10-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "환경보전대책특별위원회",
+      "from": "1992-10-07",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1993-05-10",
+      "to": "1993-11-04"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1993-11-11",
+      "to": "1993-12-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1994-02-28",
+      "to": "1994-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "정치관계법심의특별위원회",
+      "from": "1994-03-03",
+      "to": "1994-06-30"
+    },
+    {
+      "assembly": 14,
+      "committee": "국방위원회",
+      "from": "1994-04-18",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "건설위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "윤리특별위원회",
+      "from": "1994-06-28",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    },
+    {
+      "assembly": 14,
+      "committee": "삼풍백화점붕괴사건조사특별위원회",
+      "from": "1995-07-08",
+      "to": "1995-08-11"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

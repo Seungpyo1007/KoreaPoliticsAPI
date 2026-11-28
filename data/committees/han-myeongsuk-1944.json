@@ -1,0 +1,88 @@
+{
+  "person_id": "han-myeongsuk-1944",
+  "memberships": [
+    {
+      "assembly": 16,
+      "committee": "여성특별위원회",
+      "from": "2000-06-16",
+      "to": "2001-02-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "환경노동위원회",
+      "from": "2000-06-16",
+      "to": "2001-02-05"
+    },
+    {
+      "assembly": 16,
+      "committee": "인사청문특별위원회(헌재소장및재판관)",
+      "from": "2000-08-25",
+      "to": "2000-09-08"
+    },
+    {
+      "assembly": 16,
+      "committee": "남북관계발전지원특별위원회",
+      "from": "2000-12-21",
+      "to": "2001-02-05"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "중국의고구려사왜곡대책특별위원회",
+      "from": "2004-12-14",
+      "to": "2005-04-20"
+    },
+    {
+      "assembly": 17,
+      "committee": "대법원장(이용훈)임명동의에관한인사청문특별위원회",
+      "from": "2005-09-01",
+      "to": "2005-09-14"
+    },
+    {
+      "assembly": 17,
+      "committee": "환경노동위원회",
+      "from": "2006-06-20",
+      "to": "2007-09-18"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2007-09-18",
+      "to": "2008-05-06"
+    },
+    {
+      "assembly": 17,
+      "committee": "법제사법위원회",
+      "from": "2008-05-06",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "환경노동위원회",
+      "from": "2012-07-09",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "지속가능발전 특별위원회",
+      "from": "2014-02-14",
+      "to": "2014-12-31"
+    },
+    {
+      "assembly": 19,
+      "committee": "정무위원회",
+      "from": "2014-06-24",
+      "to": "2015-08-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

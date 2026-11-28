@@ -1,0 +1,28 @@
+{
+  "person_id": "ju-doyun-1922",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "충주비료공장건설상황조사특별위원회(민의원)",
+      "from": "1960-09-06",
+      "to": "1961-02-10"
+    },
+    {
+      "assembly": 5,
+      "committee": "법제사법위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 5,
+      "committee": "창령난동사건진상조사위원회(민의원)",
+      "from": "1960-11-01",
+      "to": "1960-11-15"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

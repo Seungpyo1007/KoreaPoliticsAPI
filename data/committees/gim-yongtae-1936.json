@@ -1,0 +1,172 @@
+{
+  "person_id": "gim-yongtae-1936",
+  "memberships": [
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1981-04-14",
+      "to": "1983-04-13"
+    },
+    {
+      "assembly": 11,
+      "committee": "상공위원회",
+      "from": "1983-04-14",
+      "to": "1985-04-10"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1985-05-15",
+      "to": "1987-05-14"
+    },
+    {
+      "assembly": 12,
+      "committee": "내무위원회",
+      "from": "1987-05-15",
+      "to": "1987-06-12"
+    },
+    {
+      "assembly": 12,
+      "committee": "건설위원회",
+      "from": "1987-06-12",
+      "to": "1988-05-29"
+    },
+    {
+      "assembly": 12,
+      "committee": "재무위원회",
+      "from": "1988-05-15",
+      "to": null
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1988-06-20",
+      "to": "1989-01-06"
+    },
+    {
+      "assembly": 13,
+      "committee": "지역감정해소특별위원회",
+      "from": "1988-07-06",
+      "to": "1989-08-30"
+    },
+    {
+      "assembly": 13,
+      "committee": "경제과학위원회",
+      "from": "1989-01-06",
+      "to": "1989-09-16"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1989-09-16",
+      "to": "1990-06-18"
+    },
+    {
+      "assembly": 13,
+      "committee": "교통체신위원회",
+      "from": "1990-06-19",
+      "to": "1992-05-29"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1990-07-03",
+      "to": "1990-07-14"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-04-30",
+      "to": "1991-05-07"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-07-16",
+      "to": "1991-07-23"
+    },
+    {
+      "assembly": 13,
+      "committee": "예산결산특별위원회",
+      "from": "1991-11-04",
+      "to": "1991-12-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "국회운영위원회",
+      "from": "1992-07-07",
+      "to": "1993-03-05"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1992-07-07",
+      "to": "1992-08-03"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화공보위원회",
+      "from": "1992-08-03",
+      "to": "1992-10-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "노동위원회",
+      "from": "1992-10-02",
+      "to": "1993-01-20"
+    },
+    {
+      "assembly": 14,
+      "committee": "윤리특별위원회",
+      "from": "1992-10-07",
+      "to": "1993-04-22"
+    },
+    {
+      "assembly": 14,
+      "committee": "보건사회위원회",
+      "from": "1993-01-20",
+      "to": "1993-02-12"
+    },
+    {
+      "assembly": 14,
+      "committee": "법제사법위원회",
+      "from": "1993-02-12",
+      "to": "1993-05-07"
+    },
+    {
+      "assembly": 14,
+      "committee": "문화체육공보위원회",
+      "from": "1993-05-07",
+      "to": "1994-06-27"
+    },
+    {
+      "assembly": 14,
+      "committee": "체신과학기술위원회",
+      "from": "1994-06-28",
+      "to": "1995-03-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-07-02",
+      "to": "1994-07-14"
+    },
+    {
+      "assembly": 14,
+      "committee": "예산결산특별위원회",
+      "from": "1994-09-06",
+      "to": "1994-12-02"
+    },
+    {
+      "assembly": 14,
+      "committee": "통신과학기술위원회",
+      "from": "1995-03-03",
+      "to": "1996-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

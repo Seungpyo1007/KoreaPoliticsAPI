@@ -1,0 +1,70 @@
+{
+  "person_id": "yang-hyeongil-1951",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2004-07-05",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "투명사회협약실천특별위원회",
+      "from": "2005-06-08",
+      "to": "2005-12-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2005-06-23",
+      "to": "2006-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "지방행정체제개편특별위원회",
+      "from": "2005-11-07",
+      "to": "2006-02-28"
+    },
+    {
+      "assembly": 17,
+      "committee": "행정자치위원회",
+      "from": "2006-06-20",
+      "to": "2007-04-16"
+    },
+    {
+      "assembly": 17,
+      "committee": "통일외교통상위원회",
+      "from": "2007-04-16",
+      "to": "2007-06-13"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2007-06-13",
+      "to": "2007-09-14"
+    },
+    {
+      "assembly": 17,
+      "committee": "정치관계법특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-03-31"
+    },
+    {
+      "assembly": 17,
+      "committee": "교육위원회",
+      "from": "2007-09-14",
+      "to": "2008-05-02"
+    },
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2008-05-02",
+      "to": "2008-05-29"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

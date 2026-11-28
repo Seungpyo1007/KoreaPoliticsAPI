@@ -1,0 +1,40 @@
+{
+  "person_id": "chae-ilbyeong-1947",
+  "memberships": [
+    {
+      "assembly": 17,
+      "committee": "정무위원회",
+      "from": "2006-12-01",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "2011년대구세계육상선수권대회유치특별위원회",
+      "from": "2006-12-22",
+      "to": "2007-06-30"
+    },
+    {
+      "assembly": 17,
+      "committee": "예산결산특별위원회",
+      "from": "2007-07-03",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "국회운영위원회",
+      "from": "2007-08-29",
+      "to": "2008-05-29"
+    },
+    {
+      "assembly": 17,
+      "committee": "감사원장(전윤철) 임명동의에 관한 인사청문특별위원회",
+      "from": "2007-10-22",
+      "to": "2007-11-07"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

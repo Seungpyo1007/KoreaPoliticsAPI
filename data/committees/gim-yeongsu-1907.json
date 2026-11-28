@@ -1,0 +1,16 @@
+{
+  "person_id": "gim-yeongsu-1907",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "교통체신위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

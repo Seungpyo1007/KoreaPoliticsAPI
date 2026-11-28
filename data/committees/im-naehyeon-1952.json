@@ -1,0 +1,58 @@
+{
+  "person_id": "im-naehyeon-1952",
+  "memberships": [
+    {
+      "assembly": 19,
+      "committee": "국토해양위원회",
+      "from": "2012-07-09",
+      "to": "2013-03-21"
+    },
+    {
+      "assembly": 19,
+      "committee": "국토교통위원회",
+      "from": "2013-03-22",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "예산결산특별위원회",
+      "from": "2013-08-06",
+      "to": "2014-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "지방자치발전 특별위원회",
+      "from": "2014-02-14",
+      "to": "2014-07-01"
+    },
+    {
+      "assembly": 19,
+      "committee": "법제사법위원회",
+      "from": "2014-06-24",
+      "to": "2016-05-29"
+    },
+    {
+      "assembly": 19,
+      "committee": "동북아역사왜곡대책 특별위원회",
+      "from": "2014-06-26",
+      "to": "2015-06-30"
+    },
+    {
+      "assembly": 19,
+      "committee": "대법관(이기택) 임명동의에 관한 인사청문특별위원회",
+      "from": "2015-08-19",
+      "to": "2015-09-08"
+    },
+    {
+      "assembly": 19,
+      "committee": "동북아역사왜곡대책 특별위원회",
+      "from": "2015-09-03",
+      "to": "2015-12-31"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

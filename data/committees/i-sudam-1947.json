@@ -1,0 +1,22 @@
+{
+  "person_id": "i-sudam-1947",
+  "memberships": [
+    {
+      "assembly": 14,
+      "committee": "내무위원회",
+      "from": "1995-10-31",
+      "to": "1996-03-22"
+    },
+    {
+      "assembly": 14,
+      "committee": "지방자치발전특별위원회",
+      "from": "1995-11-03",
+      "to": "1996-03-22"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

@@ -1,0 +1,46 @@
+{
+  "person_id": "i-sangdon-1912",
+  "memberships": [
+    {
+      "assembly": 5,
+      "committee": "상공위원회",
+      "from": "1960-10-02",
+      "to": "1961-05-16"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "국공유지등부정불하진상조사특별위원회",
+      "from": "1964-04-23",
+      "to": "1965-01-20"
+    },
+    {
+      "assembly": 6,
+      "committee": "건설위원회",
+      "from": "1965-10-13",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "상공위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    },
+    {
+      "assembly": 6,
+      "committee": "박한상의원및최영철기자테러사건진상조사특별위원회",
+      "from": "1966-06-23",
+      "to": "1966-12-20"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}

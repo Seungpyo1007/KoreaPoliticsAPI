@@ -1,0 +1,22 @@
+{
+  "person_id": "min-byeonggi-1901",
+  "memberships": [
+    {
+      "assembly": 6,
+      "committee": "외무위원회",
+      "from": "1963-12-24",
+      "to": "1965-12-21"
+    },
+    {
+      "assembly": 6,
+      "committee": "보건사회위원회",
+      "from": "1965-12-22",
+      "to": "1967-06-30"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OXJNQM001195IT17281"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28"
+}
