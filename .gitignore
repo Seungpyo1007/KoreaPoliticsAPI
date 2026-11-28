@@ -12,6 +12,9 @@ dist/
 *.hwp
 *.hwpx
 *.zip
+# except the DEMOCRACY app icon, used by the README and the homepage
+!docs/assets/logo.png
+!site/logo.png
 
 # API keys for local fetch scripts
 .env

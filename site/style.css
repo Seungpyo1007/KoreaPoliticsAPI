@@ -64,7 +64,9 @@ code { font: .9em var(--mono); }
 .nav { position: sticky; top: 0; z-index: 20; margin-inline: calc(-1 * max(20px, env(safe-area-inset-left, 0px))); padding-inline: max(20px, env(safe-area-inset-left, 0px)); background: color-mix(in srgb, var(--ground) 82%, transparent); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); border-bottom: 1px solid transparent; transition: border-color .3s; }
 .nav.stuck { border-bottom-color: var(--n200); }
 .nav-in { max-width: 1120px; margin: 0 auto; height: 68px; display: flex; align-items: center; gap: 28px; }
-.brand { font: 700 18px var(--serif); text-decoration: none; letter-spacing: -.01em; margin: 0; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 700 18px var(--serif); text-decoration: none; letter-spacing: -.01em; margin: 0; }
+.logo { flex: none; display: block; border-radius: 22%; }
+.foot .brand { align-self: start; }
 .links { position: relative; display: flex; gap: 4px; margin-right: auto; }
 .links a { position: relative; z-index: 1; padding: 8px 12px; border-radius: 18px; font-size: 14px; color: var(--n700); text-decoration: none; transition: color .25s; }
 .links a:hover, .links a.on { color: var(--ink); }
@@ -162,7 +164,7 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
 .stat3 div + div { padding-left: 14px; border-left: 1px solid var(--n200); }
 .stat3 b { display: block; font: 700 40px/1 var(--serif); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
 .stat3 b small { font-size: 16px; letter-spacing: 0; margin-left: 1px; }
-.stat3 span { font-size: 12px; color: var(--n600); }
+.stat3 div > span { font-size: 12px; color: var(--n600); }
 
 /* segmented control, as in the app */
 .seg { position: relative; display: flex; padding: 4px; border-radius: 22px; background: var(--n100); margin: 20px 0 8px; overflow-x: auto; scrollbar-width: none; }

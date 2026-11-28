@@ -1,4 +1,8 @@
-# KoreaPoliticsAPI
+<p align="center">
+  <img src="docs/assets/logo.png" width="120" alt="DEMOCRACY 로고">
+</p>
+
+<h1 align="center">KoreaPoliticsAPI</h1>
 
 [DEMOCRACY](https://github.com/Seungpyo1007/DEMOCRACY) 앱을 만들면서 직접 확인한 정치 데이터를 따로
 떼어 놓은 저장소입니다. 누가 언제 국회의원이었고 그때 어느 당이었는지는 국회나 선관위 API에 다 있을
