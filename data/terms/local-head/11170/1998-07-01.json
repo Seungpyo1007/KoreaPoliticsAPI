@@ -1,0 +1,17 @@
+{
+  "office": "local-head/11170",
+  "person_id": "seong-janghyeon-1955",
+  "party_id": "saejeongchi-gungminhoeui",
+  "starts_on": "1998-07-01",
+  "ends_on": "2000-04-25",
+  "how": "elected",
+  "election_id": "19980604",
+  "source_urls": [
+    "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19980604&electionCode=4&cityCode=11&x=0&y=0",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://ko.wikipedia.org/wiki/성장현"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "당선무효 확정(선거법 위반). 끝나는 날 출처가 하나뿐임"
+}

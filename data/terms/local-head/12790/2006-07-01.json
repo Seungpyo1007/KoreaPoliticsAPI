@@ -1,0 +1,18 @@
+{
+  "office": "local-head/12790",
+  "person_id": "bak-huihyeon-1944",
+  "party_id": "minjudang-2005",
+  "starts_on": "2006-07-01",
+  "ends_on": "2007-10-02",
+  "how": "elected",
+  "election_id": "20060531",
+  "source_urls": [
+    "https://www.data.go.kr/data/15000864/openapi.do",
+    "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%A7%81%EC%84%A0%EA%B1%B0%EB%B2%95/%EC%A0%9C14%EC%A1%B0",
+    "https://www.haenam.go.kr/index.9is?contentUid=18e3368f655bdbc60166adeda68020d5",
+    "https://ko.wikipedia.org/wiki/박희현_(1944년)"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-28",
+  "note": "사직"
+}
