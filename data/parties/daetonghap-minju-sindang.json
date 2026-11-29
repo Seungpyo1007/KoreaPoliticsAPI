@@ -10,11 +10,21 @@
     ],
     "checked_at": "2026-10-25"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#FF7F00",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%86%B5%ED%95%A9%EB%AF%BC%EC%A3%BC%EC%8B%A0%EB%8B%B9"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 정보 상자의 상징색. 첫 색"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666",
     "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%86%B5%ED%95%A9%EB%AF%BC%EC%A3%BC%EC%8B%A0%EB%8B%B9"
   ],
   "verified": false,
-  "checked_at": "2026-10-25"
+  "checked_at": "2026-11-30"
 }

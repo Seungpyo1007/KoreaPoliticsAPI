@@ -2,11 +2,21 @@
   "id": "gungminui-mirae",
   "name": "국민의미래",
   "predecessor": null,
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#E4002B",
+      "from": null,
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/People_Future_Party"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "영어 위키백과 정당 표에 쓰는 색. 당이 정해 발표한 색인지는 확인 못 함"
+    }
+  ],
   "source_urls": [
     "https://www.data.go.kr/data/15000864/openapi.do"
   ],
   "verified": false,
-  "checked_at": "2026-10-21",
+  "checked_at": "2026-11-30",
   "note": "선관위 당선인 정보에 나오는 선거: 20240410 비례대표"
 }

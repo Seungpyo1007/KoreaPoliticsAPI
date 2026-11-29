@@ -10,11 +10,21 @@
     ],
     "checked_at": "2026-10-25"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#EF426F",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 국민의힘 문서 정보 상자의 해피 핑크. 본문에 2020년 9월 24일 빨간색으로 바꿨다고 나와서 그 전 미래통합당 시절 색으로 봄"
+    }
+  ],
   "source_urls": [
     "https://www.data.go.kr/data/15000900/openapi.do"
   ],
   "verified": false,
-  "checked_at": "2026-10-25",
+  "checked_at": "2026-11-30",
   "note": "「해피 핑크」라는 이름만 보도됨. 코드 출처 못 찾음. 선관위 개표결과에 나오는 선거: 20200415"
 }

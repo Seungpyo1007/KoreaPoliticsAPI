@@ -12,13 +12,23 @@
     "checked_at": "2026-10-25",
     "note": "국가기록원은 1996-12-05로 적었으나 신한국당으로 이름을 바꾼 1995-12-06을 따름"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#003990",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%95%9C%EA%B5%AD%EB%8B%B9"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 신한국당 문서 정보 상자의 상징색. 민주자유당 문서가 신한국당 문서로 합쳐져 있고 색은 시기 구분 없이 하나만 적혀 있음. 영어 위키백과 정당 표의 Democratic Liberal Party 색도 같음"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666",
     "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036762",
     "https://ko.wikipedia.org/wiki/%EC%8B%A0%ED%95%9C%EA%B5%AD%EB%8B%B9"
   ],
   "verified": false,
-  "checked_at": "2026-10-25",
+  "checked_at": "2026-11-30",
   "note": "민주정의당, 통일민주당, 신민주공화당이 합당"
 }

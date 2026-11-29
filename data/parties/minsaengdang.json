@@ -2,11 +2,21 @@
   "id": "minsaengdang",
   "name": "민생당",
   "predecessor": null,
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#00A85F",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%ED%8F%89%ED%99%94%EB%8B%B9_(2020%EB%85%84)"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 정보 상자의 상징색. 민생 그린"
+    }
+  ],
   "source_urls": [
     "https://www.data.go.kr/data/15000900/openapi.do"
   ],
   "verified": false,
-  "checked_at": "2026-10-07",
+  "checked_at": "2026-11-30",
   "note": "선관위 개표결과에 나오는 선거: 20200415"
 }

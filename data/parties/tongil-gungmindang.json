@@ -2,11 +2,21 @@
   "id": "tongil-gungmindang",
   "name": "통일국민당",
   "predecessor": null,
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#22B14C",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%ED%86%B5%EC%9D%BC%EA%B5%AD%EB%AF%BC%EB%8B%B9_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 정보 상자의 상징색. 첫 색"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666"
   ],
   "verified": false,
-  "checked_at": "2026-10-25",
+  "checked_at": "2026-11-30",
   "note": "1992년 정주영이 창당"
 }

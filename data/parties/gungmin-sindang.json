@@ -2,11 +2,21 @@
   "id": "gungmin-sindang",
   "name": "국민신당",
   "predecessor": null,
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#336C77",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%AF%BC%EC%8B%A0%EB%8B%B9_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 정보 상자의 상징색. 첫 색"
+    }
+  ],
   "source_urls": [
     "http://info.nec.go.kr/electioninfo/electionInfo_report.xhtml?electionId=0000000000&requestURI=%2Felectioninfo%2F0000000000%2Fep%2Fepei01.jsp&topMenuId=EP&secondMenuId=EPEI01&menuId=EPEI01&statementId=EPEI01_%231&oldElectionType=0&electionType=4&electionName=19980604&electionCode=4&cityCode=-1&x=0&y=0"
   ],
   "verified": false,
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-11-30",
   "note": "선관위 당선인 명부에 나오는 선거: 19980604"
 }
