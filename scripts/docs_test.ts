@@ -10,6 +10,7 @@ import {
   renderDocs,
   renderMarkdown,
   slugify,
+  valueText,
 } from "./docs.ts";
 
 const src = await readSources();
@@ -22,6 +23,18 @@ Deno.test("every API type has a reference page and every field a description", (
     assertEquals(t.kind, kinds[name], name);
     for (const r of fieldRows(src.schemas, t.kind)) {
       if (!describe(src.reference, name, r.path)) missing.push(`${name}.${r.path}`);
+    }
+  }
+  assertEquals(missing, []);
+});
+
+Deno.test("every enum value has a meaning", () => {
+  const missing: string[] = [];
+  for (const [name, t] of Object.entries(src.reference.types as Record<string, { kind: string }>)) {
+    for (const r of fieldRows(src.schemas, t.kind)) {
+      for (const v of r.values) {
+        if (!valueText(src.reference, name, r.path, v)) missing.push(`${name}.${r.path}=${v}`);
+      }
     }
   }
   assertEquals(missing, []);

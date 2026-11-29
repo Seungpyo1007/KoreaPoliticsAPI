@@ -1,6 +1,6 @@
 [
   { "label": "시작하기", "items": ["intro", "quickstart"] },
-  { "label": "API", "items": ["api", "reference"] },
-  { "label": "데이터", "items": ["sources", "photos", "download"] },
-  { "label": "그 밖에", "items": ["license", "faq"] }
+  { "label": "API", "items": ["api", "reference", "codes", "openapi"] },
+  { "label": "데이터", "items": ["sources", "coverage", "photos", "download"] },
+  { "label": "그 밖에", "items": ["license", "faq", "changelog"] }
 ]

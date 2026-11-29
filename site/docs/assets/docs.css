@@ -227,8 +227,20 @@ button { font: inherit; color: inherit; }
   .footer { padding: 32px 16px; }
   .footer .cols { grid-template-columns: 1fr 1fr; }
 }
+/* keep short codes and counts on one line inside tables */
+.markdown td code { white-space: nowrap; }
+.markdown td.num { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+
+/* collapsible code lists */
+.markdown details.codes { border: 1px solid var(--border); border-radius: 8px; padding: 0 14px; margin: 0 0 10px; }
+.markdown details.codes summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
+.markdown details.codes summary .muted { color: var(--muted, #888); font-weight: 400; margin-left: 6px; }
+.markdown details.codes table { margin-bottom: 14px; }
+
 /* phones: one field per block instead of a four-column table */
 @media (max-width: 700px) {
+  .markdown table:not(.fields) td, .markdown table:not(.fields) th { min-width: 7em; }
+  .markdown table:not(.fields) td.num { min-width: 0; }
   .markdown table.fields { display: block; width: 100%; border: 0; }
   .fields thead { display: none; }
   .fields tbody, .fields tr { display: block; }
