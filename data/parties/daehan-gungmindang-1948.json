@@ -2,11 +2,21 @@
   "id": "daehan-gungmindang-1948",
   "name": "대한국민당",
   "predecessor": null,
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#0087BD",
+      "from": null,
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Korea_Nationalist_Party"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "영어 위키백과 정당 표에 쓰는 색. 당이 정해 발표한 색인지는 확인 못 함"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666"
   ],
   "verified": false,
-  "checked_at": "2026-10-25",
+  "checked_at": "2026-11-30",
   "note": "1948-11-13 창당. 2024년 선거의 대한국민당(daehan-gungmindang)과는 다른 정당"
 }

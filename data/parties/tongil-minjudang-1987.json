@@ -12,13 +12,24 @@
     "checked_at": "2026-10-25",
     "note": "국가기록원 기준. 위키백과는 창당일을 1987-04-21로 적음"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#E60026",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%ED%86%B5%EC%9D%BC%EB%AF%BC%EC%A3%BC%EB%8B%B9",
+        "https://en.wikipedia.org/wiki/Reunification_Democratic_Party"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 정보 상자의 상징색. 파랑 #211B7D와 빨강 #E60026 두 가지가 적혀 있고 영어판 표와 같은 빨강을 넣음. 영어 위키백과 정당 표 색도 같음"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666",
     "https://theme.archives.go.kr/next/organ/organBasicInfo.do?code=OG0036767",
     "https://ko.wikipedia.org/wiki/%ED%86%B5%EC%9D%BC%EB%AF%BC%EC%A3%BC%EB%8B%B9"
   ],
   "verified": false,
-  "checked_at": "2026-10-25",
+  "checked_at": "2026-11-30",
   "note": "2020년 선거의 통일민주당(tongil-minjudang)과는 다른 정당"
 }

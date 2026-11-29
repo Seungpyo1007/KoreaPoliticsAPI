@@ -10,11 +10,21 @@
     ],
     "checked_at": "2026-10-25"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#B30000",
+      "from": null,
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Creative_Korea_Party"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "영어 위키백과 정당 표에 쓰는 색. 당이 정해 발표한 색인지는 확인 못 함"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666",
     "https://ko.wikipedia.org/wiki/%EC%B0%BD%EC%A1%B0%ED%95%9C%EA%B5%AD%EB%8B%B9"
   ],
   "verified": false,
-  "checked_at": "2026-10-25"
+  "checked_at": "2026-11-30"
 }
