@@ -15,6 +15,10 @@
     {
       "source": "/v1/:path*",
       "destination": "/v1/:path*/index.json"
+    },
+    {
+      "source": "/docs/:path*",
+      "destination": "/docs/:path*/index.html"
     }
   ],
   "headers": [

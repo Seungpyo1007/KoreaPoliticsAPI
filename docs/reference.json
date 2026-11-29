@@ -1,0 +1,275 @@
+{
+  "common": {
+    "source_urls": "이 레코드 값을 확인한 출처 주소. 하나 이상",
+    "verified": "사람이 출처를 직접 열어 보고 확인했으면 true",
+    "checked_at": "마지막으로 출처와 대조한 날",
+    "note": "출처끼리 다른 점이나 판단 근거를 적은 메모",
+    "withdrawn": "삭제 요청 등으로 철회한 레코드. API에는 나가지 않음",
+    "withdrawn_reason": "철회한 이유"
+  },
+  "types": {
+    "people": {
+      "kind": "person",
+      "title": "사람",
+      "summary": "정치인 한 명이 레코드 하나입니다. 임기, 사진, 위원회 경력 같은 다른 타입은 전부 이 id로 사람을 가리킵니다.",
+      "example": "go-geon-1938",
+      "fields": {
+        "id": "이름 로마자와 출생연도로 만든 id. 출생연도를 모르면 연도 없이 씀",
+        "name": "한글 이름",
+        "birth_year": "출생연도. 출처에서 확인하지 못했으면 null",
+        "name_hanja": "한자 이름",
+        "name_en": "영문 이름. 국회 표기 그대로",
+        "gender": "성별",
+        "links": "현직 국회의원의 SNS 주소",
+        "links.twitter": "X(트위터)",
+        "links.facebook": "페이스북",
+        "links.youtube": "유튜브",
+        "links.blog": "블로그",
+        "external_ids": "다른 데이터에서 같은 사람을 찾을 때 쓰는 번호",
+        "external_ids.assembly_mona_cd": "국회 열린국회정보의 의원 코드",
+        "external_ids.nec_huboids": "선관위 후보자 번호. 선거마다 달라서 여러 개",
+        "external_ids.wikidata_qid": "위키데이터 항목 번호",
+        "career": "경력. 항목마다 출처가 따로 붙음",
+        "career[].text": "출처에 적힌 문구 그대로",
+        "career[].from": "시작한 날. 모르면 null",
+        "career[].to": "끝난 날. 모르면 null",
+        "career[].source_urls": "이 항목의 출처",
+        "education": "학력. 형식은 career와 같음",
+        "education[].text": "출처에 적힌 문구 그대로",
+        "education[].from": "시작한 날. 모르면 null",
+        "education[].to": "끝난 날. 모르면 null",
+        "education[].source_urls": "이 항목의 출처"
+      }
+    },
+    "terms": {
+      "kind": "term",
+      "title": "임기",
+      "summary": "누가 어느 자리에 언제부터 언제까지 있었는지입니다. 자리(office)와 시작일로 id가 정해집니다.",
+      "example": "metro-head/11/2026-07-01",
+      "fields": {
+        "office": "자리 id. `<자리 종류>/<코드>` 모양이라 그대로 offices 주소에 붙이면 됨",
+        "person_id": "사람 id",
+        "party_id": "당선된 선거일의 소속 정당 id. 하나로 정할 수 없으면 null",
+        "party_name": "21대 이전 국회 임기에서 국회 자료에 적힌 정당 표기",
+        "starts_on": "임기 시작일",
+        "ends_on": "임기가 끝난 날. 아직 임기 중이면 null",
+        "how": "임기를 얻은 방법. elected 당선, by-election 재보궐, succession 비례대표 승계, appointed 임명, acting 권한대행·서리",
+        "election_id": "당선된 선거의 선관위 선거 id(선거일 8자리). 선거 없이 시작했으면 null"
+      }
+    },
+    "offices": {
+      "kind": "office",
+      "title": "자리",
+      "summary": "국회의원 선거구, 시·도지사, 구청장·시장·군수, 대통령, 국무총리 같은 자리입니다. 임기는 자리에 매달립니다.",
+      "example": "local-head/11170",
+      "fields": {
+        "id": "자리 종류 안에서의 코드. 국회 선거구는 대수별로 따로, 단체장은 법정동코드",
+        "type": "자리 종류",
+        "name": "자리 이름",
+        "sido": "단체장 자리가 속한 시·도",
+        "seats": "비례대표처럼 여러 명이 같이 앉는 자리의 정원",
+        "period": "통합되거나 없어진 자치단체의 존속 기간",
+        "period.starts_on": "생긴 날. 모르면 null",
+        "period.ends_on": "없어진 날",
+        "period.source_urls": "기간의 출처",
+        "period.checked_at": "기간을 확인한 날",
+        "period.note": "메모",
+        "successor": "이 자리를 이어받은 자리 id"
+      }
+    },
+    "parties": {
+      "kind": "party",
+      "title": "정당",
+      "summary": "정당 하나가 레코드 하나입니다. 이름을 바꾸면 새 레코드를 만들고 predecessor로 앞 정당을 잇습니다.",
+      "example": "bareun-miraedang",
+      "fields": {
+        "id": "정당 id",
+        "name": "선관위·국회 표기 그대로의 정당 이름",
+        "predecessor": "이름을 바꾸기 전 정당 id. 없으면 null",
+        "period": "창당일부터 해산·합당·개명일까지",
+        "period.starts_on": "창당일",
+        "period.ends_on": "끝난 날. 지금도 있으면 null",
+        "period.source_urls": "기간의 출처",
+        "period.checked_at": "기간을 확인한 날",
+        "period.note": "메모",
+        "colors": "공식 상징색. 바뀐 적이 있으면 여러 개",
+        "colors[].hex": "색 값",
+        "colors[].from": "이 색을 쓰기 시작한 날",
+        "colors[].source_urls": "색의 출처",
+        "colors[].checked_at": "확인한 날",
+        "colors[].note": "메모"
+      }
+    },
+    "photos": {
+      "kind": "photo",
+      "title": "사진",
+      "summary": "사람 한 명의 사진 주소와 라이선스입니다. 사진 파일은 저장소에 없고 원본 주소만 적습니다.",
+      "example": "go-geon-1938",
+      "fields": {
+        "person_id": "사람 id. 사진 id도 이것과 같음",
+        "source_url": "원본 사진 주소",
+        "license": "라이선스. unconfirmed는 아직 확인하지 못한 것",
+        "attribution": "사진을 쓸 때 밝혀야 하는 저작자와 라이선스",
+        "decision": "이 출처의 사진을 쓰기로 한 근거"
+      }
+    },
+    "committees": {
+      "kind": "committee",
+      "title": "위원회 경력",
+      "summary": "국회의원 한 명의 상임위원회 경력입니다. 제헌 국회부터 있습니다.",
+      "example": "an-byeongyeop-1945",
+      "fields": {
+        "person_id": "사람 id",
+        "memberships": "위원회 경력 목록",
+        "memberships[].assembly": "국회 대수",
+        "memberships[].committee": "위원회 이름. 국회 자료 표기 그대로",
+        "memberships[].from": "시작일",
+        "memberships[].to": "끝난 날. 모르면 null"
+      }
+    },
+    "outside_posts": {
+      "kind": "outside_post",
+      "title": "겸직",
+      "summary": "국회의장이 공개한 국회의원 겸직 결정입니다. 20대부터 있습니다.",
+      "example": "an-gyubaek-1961",
+      "fields": {
+        "person_id": "사람 id",
+        "posts": "겸직 목록",
+        "posts[].assembly": "국회 대수",
+        "posts[].organization": "기관 이름",
+        "posts[].position": "직위",
+        "posts[].decision": "국회의장의 결정 내용",
+        "posts[].published_on": "공개일"
+      }
+    },
+    "overseas_trips": {
+      "kind": "overseas_trip",
+      "title": "국외활동",
+      "summary": "국회의원이 신고한 직무상 국외활동입니다. 21대부터 있습니다.",
+      "example": "an-hoyeong-1965",
+      "fields": {
+        "person_id": "사람 id",
+        "trips": "국외활동 목록",
+        "trips[].assembly": "국회 대수",
+        "trips[].purpose": "목적",
+        "trips[].schedule": "국회 자료에 적힌 일정 문구 그대로",
+        "trips[].from": "출발일",
+        "trips[].to": "귀국일",
+        "trips[].destination": "방문국",
+        "trips[].funded_by": "경비를 낸 곳",
+        "trips[].report": "결과보고서를 냈는지",
+        "trips[].with": "같이 간 의원 이름"
+      }
+    },
+    "research_groups": {
+      "kind": "research_group",
+      "title": "연구단체",
+      "summary": "국회의원 연구단체 하나가 레코드 하나입니다. 16대부터 있습니다.",
+      "example": "16-004",
+      "fields": {
+        "id": "`<대수>-<번호>`",
+        "assembly": "국회 대수",
+        "name": "연구단체 이름",
+        "field": "분야",
+        "purpose": "설립 목적",
+        "members": "회원 목록",
+        "members[].name": "이름",
+        "members[].party_name": "국회 자료의 정당 표기",
+        "members[].person_id": "사람 id. 찾지 못했으면 null",
+        "members[].role": "representative 대표의원, chief_researcher 책임연구위원, member 회원"
+      }
+    },
+    "pledges": {
+      "kind": "pledge",
+      "title": "공약",
+      "summary": "선거공보에 실린 당선인 공약의 제목과 쪽수입니다. 본문은 넣지 않습니다.",
+      "example": "20160413/assembly/busan-busanjingueul-20",
+      "fields": {
+        "election_id": "선관위 선거 id(선거일 8자리)",
+        "office": "자리 id",
+        "candidate": "당선인",
+        "candidate.name": "이름",
+        "candidate.party_id": "정당 id",
+        "candidate.person_id": "사람 id",
+        "candidate.nec_huboid": "선관위 후보자 번호",
+        "pledges": "공약 목록",
+        "pledges[].id": "공약 id",
+        "pledges[].title": "선거공보에 적힌 제목 그대로",
+        "pledges[].page": "선거공보 PDF 쪽수. 모르면 null"
+      }
+    },
+    "assemblies": {
+      "kind": "assembly",
+      "title": "국회",
+      "summary": "대수별 국회입니다. 개원일, 의원정수, 정당별 득표율과 의석이 있습니다.",
+      "example": "22",
+      "fields": {
+        "id": "대수",
+        "number": "대수",
+        "name": "이름",
+        "starts_on": "개원일",
+        "ends_on": "끝난 날. 지금 국회면 null",
+        "seats": "의원정수",
+        "elections": "이 국회를 뽑은 선거",
+        "elections[].kind": "민의원선거, 참의원선거처럼 선거가 나뉜 때의 구분. 아니면 null",
+        "elections[].date": "선거일",
+        "elections[].seats": "그 선거로 뽑은 의석",
+        "elections[].election_id": "선관위 선거 id",
+        "results": "정당별 결과. 맨 앞 줄은 합계",
+        "results[].chamber": "양원제 때 민의원·참의원 구분",
+        "results[].party_name": "정당 표기",
+        "results[].vote_share": "득표율. 자료가 없으면 null",
+        "results[].seats": "의석",
+        "results[].proportional_seats": "그중 비례대표 의석",
+        "regional_seats": "정당별 시·도 의석",
+        "regional_seats[].party_name": "정당 표기",
+        "regional_seats[].regions": "시·도 이름별 의석 수",
+        "regional_seats[].proportional": "비례대표 의석",
+        "regional_seats[].total": "합계",
+        "regional_seats[].note": "메모"
+      }
+    },
+    "ruling_periods": {
+      "kind": "ruling_periods",
+      "title": "여당 기간",
+      "summary": "1948년 이승만 취임부터 어느 정당이 여당이었는지 이어지는 기간 목록입니다. 레코드가 하나뿐이라 목록 주소만 있습니다.",
+      "example": null,
+      "fields": {
+        "periods": "기간 목록",
+        "periods[].starts_on": "시작일",
+        "periods[].ends_on": "끝난 날. 지금 기간이면 null",
+        "periods[].party_id": "여당 정당 id. 여당이 없던 기간(무소속 대통령, 권한대행 등)은 null",
+        "periods[].president": "대통령 이름",
+        "periods[].acting": "권한대행 기간이면 true",
+        "periods[].source_urls": "출처",
+        "periods[].verified": "확인 여부",
+        "periods[].note": "메모"
+      }
+    },
+    "events": {
+      "kind": "event",
+      "title": "연표",
+      "summary": "헌법 개정, 탄핵소추, 국회 해산 같은 사건입니다.",
+      "example": "1954-11-29_constitution-3",
+      "fields": {
+        "id": "`<날짜>_<이름>`",
+        "date": "날짜",
+        "kind": "constitution 헌법 개정, impeachment 탄핵소추, dissolution 국회 해산, term-cut 임기 단축",
+        "title": "출처 표기 그대로의 제목",
+        "assembly": "그날 있던 국회 대수. 국회가 없던 때면 null"
+      }
+    },
+    "tips": {
+      "kind": "tip",
+      "title": "용어 풀이",
+      "summary": "DEMOCRACY 앱 로딩 화면과 용어 설명에 쓰는 짧은 문장입니다. 법령처럼 T1 출처에 있는 내용만 옮깁니다.",
+      "example": "assembly-term",
+      "fields": {
+        "id": "id",
+        "kind": "term 용어 설명, loading 로딩 화면 한 줄",
+        "title": "제목",
+        "text": "화면에 그대로 나가는 문장"
+      }
+    }
+  }
+}

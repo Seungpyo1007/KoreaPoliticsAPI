@@ -93,7 +93,7 @@ scripts/     검증기
 
 ## Static API
 
-`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있습니다. 첫 화면은 이 API로 인물을 찾고 요청을 직접 보내 보는 소개 페이지입니다. 릴리스 덤프와 같은 레코드이고, 철회(`withdrawn`)된 레코드와 `data/_verify` 같은 내부 파일은 나가지 않습니다.
+`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있습니다. 첫 화면은 이 API로 인물을 찾고 요청을 직접 보내 보는 소개 페이지이고, 주소 규칙과 타입별 필드 설명은 [문서](https://koreapoliticsapi.vercel.app/docs/intro)에 있습니다. 릴리스 덤프와 같은 레코드이고, 철회(`withdrawn`)된 레코드와 `data/_verify` 같은 내부 파일은 나가지 않습니다.
 
 | 경로 | 내용 |
 |---|---|

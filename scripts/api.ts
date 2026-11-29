@@ -7,6 +7,7 @@
 
 import type { Json, Kind } from "./checks.ts";
 import { type Entry, LICENSE, NAMES, readData, records, SCHEMA_VERSION } from "./bundle.ts";
+import { writeDocs } from "./docs.ts";
 
 const OUT = "dist/api";
 const SEGMENT = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
@@ -169,5 +170,6 @@ if (import.meta.main) {
     bytes += text.length;
   }
   await copyDir("site", OUT);
-  console.log(`${OUT}: ${files.size} files, ${(bytes / 1e6).toFixed(1)} MB`);
+  const docs = await writeDocs(OUT, groups);
+  console.log(`${OUT}: ${files.size} files, ${(bytes / 1e6).toFixed(1)} MB, ${docs} docs files`);
 }
