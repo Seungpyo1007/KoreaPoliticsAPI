@@ -10,11 +10,22 @@
     ],
     "checked_at": "2026-10-25"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#00B4B4",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B8%EB%AF%B8%EB%9E%98%EB%8B%B9",
+        "https://news.v.daum.net/v/20180209175419831"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 정보 상자의 상징색. 바른미래 민트. 출처 기사에 상징색 확정 보도"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666",
     "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B8%EB%AF%B8%EB%9E%98%EB%8B%B9"
   ],
   "verified": false,
-  "checked_at": "2026-10-25"
+  "checked_at": "2026-11-30"
 }

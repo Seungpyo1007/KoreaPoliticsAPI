@@ -10,11 +10,21 @@
     ],
     "checked_at": "2026-10-25"
   },
-  "colors": [],
+  "colors": [
+    {
+      "hex": "#0082CD",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9"
+      ],
+      "checked_at": "2026-11-30",
+      "note": "한국어 위키백과 더불어민주당 문서 정보 상자의 바다 파랑. 다음 색 #004EA2가 2015년 12월부터라고 적혀 있어서 그 전 새정치민주연합 시절 색으로 봄"
+    }
+  ],
   "source_urls": [
     "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OD21030011944P19666",
     "https://ko.wikipedia.org/wiki/%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9"
   ],
   "verified": false,
-  "checked_at": "2026-10-25"
+  "checked_at": "2026-11-30"
 }
