@@ -109,3 +109,36 @@ Deno.test("site bundles a person's terms in date order with names filled in", ()
   assertEquals(p.terms[0].title, "서울특별시장");
   assertEquals(out.get("site-data/people.json").results, [["a-1970", "가", 1970, null, 2]]);
 });
+
+Deno.test("site shows a photo only when its licence allows it", () => {
+  const person = (id: string) => ({ parts: [id], data: { id, name: id, birth_year: 1970 } });
+  const photo = (person_id: string, license: string, extra = {}) => ({
+    parts: [person_id],
+    data: {
+      person_id,
+      license,
+      source_url: `https://upload.wikimedia.org/${person_id}.jpg`,
+      attribution: "누군가, CC BY 4.0",
+      source_urls: [`https://commons.wikimedia.org/wiki/File:${person_id}.jpg`],
+      ...extra,
+    },
+  });
+  const g = new Map<Kind, Entry[]>([
+    ["person", ["a", "b", "c", "d"].map(person)],
+    ["photo", [
+      photo("a", "cc-by"),
+      photo("b", "unconfirmed"),
+      photo("c", "public-domain", { withdrawn: true, withdrawn_reason: "요청" }),
+    ]],
+  ]);
+  const out = site(g);
+  assertEquals(out.get("site-data/person/a.json").photo, {
+    url: "https://upload.wikimedia.org/a.jpg",
+    license: "cc-by",
+    attribution: "누군가, CC BY 4.0",
+    source: "https://commons.wikimedia.org/wiki/File:a.jpg",
+  });
+  for (const id of ["b", "c", "d"]) {
+    assertEquals(out.get(`site-data/person/${id}.json`).photo, null);
+  }
+});
