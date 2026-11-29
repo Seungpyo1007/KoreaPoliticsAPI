@@ -1,0 +1,14 @@
+{
+  "person_id": "gim-taeu-1975",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%EA%B9%80%ED%83%9C%EC%9A%B0_%EC%84%9C%EC%9A%B8_%EA%B0%95%EC%84%9C%EA%B5%AC%EC%B2%AD%EC%9E%A5.jpg",
+  "license": "cc-by",
+  "attribution": "서울 강서구, CC BY 3.0",
+  "decision": "2026-11-30 운영자 결정. 사진 2차도 1차처럼 위키미디어 공용에서 라이선스가 확인된 사진만 저작자와 라이선스를 적고 씀",
+  "source_urls": [
+    "https://commons.wikimedia.org/wiki/File:%EA%B9%80%ED%83%9C%EC%9A%B0_%EC%84%9C%EC%9A%B8_%EA%B0%95%EC%84%9C%EA%B5%AC%EC%B2%AD%EC%9E%A5.jpg",
+    "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%83%9C%EC%9A%B0_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-30",
+  "note": "위키데이터 Q97339456 대표 이미지(P18). ko.wikipedia 「김태우 (정치인)」 문서와 출생연도, 직위로 같은 사람인지 확인함. 유튜브 영상 캡처"
+}
