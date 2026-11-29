@@ -368,13 +368,13 @@ function drawSeats(list) {
     if (my !== seq) return;
     if (!res.ok) { await swap(card, () => { card.innerHTML = '<p class="empty">이 사람의 기록을 불러오지 못했습니다.</p>'; }); return; }
     current = res.body;
-    const { person: p, terms, committees, outside_posts, overseas_trips } = current;
+    const { person: p, photo, terms, committees, outside_posts, overseas_trips } = current;
     const last = terms[terms.length - 1];
     const first = terms[0];
     const extra = committees || outside_posts || overseas_trips;
     const html = `
       <div class="p-head">
-        <div class="portrait" aria-hidden="true">${esc(p.name.slice(0, 1))}</div>
+        <div class="portrait" aria-hidden="true">${esc(p.name.slice(0, 1))}${photo ? `<img src="${esc(photo.url)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}</div>
         <div>
           <h3 class="p-name">${esc(p.name)}${p.name_hanja ? `<small>${esc(p.name_hanja)}</small>` : ""}</h3>
           <div class="tags">
@@ -382,6 +382,7 @@ function drawSeats(list) {
             ${last ? `<span class="role">${esc(last.title.split(" ").slice(-1)[0])}</span>` : ""}
             <span class="small">${p.birth_year ? p.birth_year + "년생" : "생년 미상"}${p.name_en ? " · " + esc(p.name_en) : ""}</span>
           </div>
+          ${photo ? `<p class="credit">사진 ${photo.source ? `<a href="${esc(photo.source)}" target="_blank" rel="noopener">${esc(photo.attribution)}</a>` : esc(photo.attribution)}</p>` : ""}
         </div>
       </div>
       <div class="stat3">
@@ -398,6 +399,13 @@ function drawSeats(list) {
       <div id="p-body"></div>`;
     await swap(card, () => {
       card.innerHTML = html;
+      // a photo that no longer loads leaves the initial underneath, and its credit goes too
+      const img = $(".portrait img", card);
+      const drop = () => { img.remove(); $(".credit", card)?.remove(); };
+      if (img) {
+        img.addEventListener("error", drop);
+        if (img.complete && img.naturalWidth === 0 && img.currentSrc) drop();
+      }
       const pv = $("#pview", card);
       const sync = segment(pv, (b) => {
         if (b.dataset.v === "json") {
