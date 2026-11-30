@@ -7,7 +7,8 @@
 
 import type { Json, Kind } from "./checks.ts";
 import { type Entry, LICENSE, NAMES, readData, records, SCHEMA_VERSION } from "./bundle.ts";
-import { writeDocs } from "./docs.ts";
+import { readSources, writeDocs } from "./docs.ts";
+import { openapi } from "./openapi.ts";
 
 const OUT = "dist/api";
 const SEGMENT = /^[A-Za-z0-9][A-Za-z0-9._-]*$/;
@@ -170,6 +171,11 @@ if (import.meta.main) {
     bytes += text.length;
   }
   await copyDir("site", OUT);
-  const docs = await writeDocs(OUT, groups);
+  const src = await readSources();
+  const docs = await writeDocs(OUT, groups, src);
+  await Deno.writeTextFile(
+    `${OUT}/openapi.json`,
+    JSON.stringify(openapi(src, groups), null, 2) + "\n",
+  );
   console.log(`${OUT}: ${files.size} files, ${(bytes / 1e6).toFixed(1)} MB, ${docs} docs files`);
 }

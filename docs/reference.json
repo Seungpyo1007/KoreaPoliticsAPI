@@ -39,6 +39,12 @@
         "education[].from": "시작한 날. 모르면 null",
         "education[].to": "끝난 날. 모르면 null",
         "education[].source_urls": "이 항목의 출처"
+      },
+      "values": {
+        "gender": {
+          "male": "남성",
+          "female": "여성"
+        }
       }
     },
     "terms": {
@@ -53,8 +59,17 @@
         "party_name": "21대 이전 국회 임기에서 국회 자료에 적힌 정당 표기",
         "starts_on": "임기 시작일",
         "ends_on": "임기가 끝난 날. 아직 임기 중이면 null",
-        "how": "임기를 얻은 방법. elected 당선, by-election 재보궐, succession 비례대표 승계, appointed 임명, acting 권한대행·서리",
+        "how": "임기를 얻은 방법. 값 뜻은 아래 표",
         "election_id": "당선된 선거의 선관위 선거 id(선거일 8자리). 선거 없이 시작했으면 null"
+      },
+      "values": {
+        "how": {
+          "elected": "선거로 당선. 국회의장·부의장은 국회 본회의 선출",
+          "by-election": "재보궐선거로 당선",
+          "succession": "비례대표 의원 자리가 비어 다음 순번이 이어받음",
+          "appointed": "임명. 국무총리처럼 임명으로 앉는 자리",
+          "acting": "권한대행이나 서리. 대통령 권한대행, 국무총리 서리·직무대행, 국회의장 직무대리"
+        }
       }
     },
     "offices": {
@@ -75,6 +90,17 @@
         "period.checked_at": "기간을 확인한 날",
         "period.note": "메모",
         "successor": "이 자리를 이어받은 자리 id"
+      },
+      "values": {
+        "type": {
+          "assembly": "국회의원 선거구. 전국구·비례대표 포함",
+          "speaker": "국회의장. 대수마다 하나",
+          "deputy-speaker": "국회부의장. 대수마다 하나에 여러 명이 임기로 들어감",
+          "metro-head": "시·도지사",
+          "local-head": "구청장·시장·군수",
+          "president": "대통령. 대수마다 하나",
+          "prime-minister": "국무총리. 자리 하나에 역대 총리가 임기로 들어감"
+        }
       }
     },
     "parties": {
@@ -108,9 +134,19 @@
       "fields": {
         "person_id": "사람 id. 사진 id도 이것과 같음",
         "source_url": "원본 사진 주소",
-        "license": "라이선스. unconfirmed는 아직 확인하지 못한 것",
+        "license": "사진 라이선스. 값 뜻은 아래 표",
         "attribution": "사진을 쓸 때 밝혀야 하는 저작자와 라이선스",
         "decision": "이 출처의 사진을 쓰기로 한 근거"
+      },
+      "values": {
+        "license": {
+          "unconfirmed": "아직 이용 조건을 확인하지 못함. 홈페이지에는 안 나옴",
+          "kogl-1": "공공누리 1유형. 출처만 밝히면 바꿔 써도 됨",
+          "permitted": "권리자가 이용을 허락함. 근거는 decision에 있음",
+          "cc-by": "CC BY",
+          "cc-by-sa": "CC BY-SA",
+          "public-domain": "퍼블릭 도메인. 근거(저작권 만료 연도 등)는 decision에 있음"
+        }
       }
     },
     "committees": {
@@ -176,7 +212,14 @@
         "members[].name": "이름",
         "members[].party_name": "국회 자료의 정당 표기",
         "members[].person_id": "사람 id. 찾지 못했으면 null",
-        "members[].role": "representative 대표의원, chief_researcher 책임연구위원, member 회원"
+        "members[].role": "단체 안에서 맡은 역할"
+      },
+      "values": {
+        "members[].role": {
+          "representative": "대표의원",
+          "chief_researcher": "책임연구위원",
+          "member": "회원"
+        }
       }
     },
     "pledges": {
@@ -254,9 +297,17 @@
       "fields": {
         "id": "`<날짜>_<이름>`",
         "date": "날짜",
-        "kind": "constitution 헌법 개정, impeachment 탄핵소추, dissolution 국회 해산, term-cut 임기 단축",
+        "kind": "사건 종류. 값 뜻은 아래 표",
         "title": "출처 표기 그대로의 제목",
         "assembly": "그날 있던 국회 대수. 국회가 없던 때면 null"
+      },
+      "values": {
+        "kind": {
+          "constitution": "헌법 개정",
+          "impeachment": "탄핵소추",
+          "dissolution": "국회 해산",
+          "term-cut": "국회 임기 단축"
+        }
       }
     },
     "tips": {
@@ -266,9 +317,15 @@
       "example": "assembly-term",
       "fields": {
         "id": "id",
-        "kind": "term 용어 설명, loading 로딩 화면 한 줄",
+        "kind": "쓰는 곳",
         "title": "제목",
         "text": "화면에 그대로 나가는 문장"
+      },
+      "values": {
+        "kind": {
+          "term": "용어 설명",
+          "loading": "앱 로딩 화면에 나오는 한 줄"
+        }
       }
     }
   }
