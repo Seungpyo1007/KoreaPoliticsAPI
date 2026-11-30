@@ -25,6 +25,7 @@
     if (next) document.documentElement.dataset.theme = next;
     else delete document.documentElement.dataset.theme;
     showTheme();
+    document.dispatchEvent(new Event("kpa-theme"));
   });
   showTheme();
 
