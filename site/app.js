@@ -47,7 +47,13 @@ function tween(dur, step) {
 }
 
 function countUp(node, target, dur = 1300) {
-  if (reduce) { node.textContent = fmt(target); return; }
+  node.textContent = fmt(target);
+  if (reduce) return;
+  // hold the final width, so the unit after the number stays put while the digits climb
+  node.style.display = "inline-block";
+  node.style.textAlign = "right";
+  node.style.minWidth = "";
+  node.style.minWidth = `${node.getBoundingClientRect().width}px`;
   node.textContent = "0";
   tween(dur, (p) => { node.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3)))); });
 }
@@ -67,6 +73,12 @@ async function swap(el, fill) {
   if (out) await new Promise((res) => setTimeout(res, 150));
   fill();
   out?.cancel();
+  ease(el, from);
+}
+
+// Ease an element from an old height to the one it has now.
+function ease(el, from) {
+  if (reduce || !el.animate) return;
   const to = el.getBoundingClientRect().height;
   if (Math.abs(to - from) > 2) {
     el.animate([{ height: `${from}px`, overflow: "hidden" }, { height: `${to}px`, overflow: "hidden" }], { duration: 440, easing: "cubic-bezier(.2,.7,.2,1)" });
@@ -346,7 +358,10 @@ function drawSeats(list) {
   function drawBody() {
     const body = $("#p-body", card);
     if (!body || !current) return;
+    // only a switch eases; the first draw is part of the card's own swap, which measures it
+    const from = body.firstElementChild ? body.getBoundingClientRect().height : null;
     body.innerHTML = current.terms.length ? (view === "tl" ? timeline(current.terms) : spans(current.terms)) : '<p class="empty">임기 기록이 없습니다.</p>';
+    if (from !== null) ease(body, from);
     replay($(view === "tl" ? ".tl" : ".spans", body), "go");
   }
 
@@ -573,6 +588,8 @@ const viewer = (() => {
   });
   $("#copy").addEventListener("click", async (e) => {
     const btn = e.currentTarget;
+    // keep the width, so the button does not shrink under the pointer while it says 복사함
+    btn.style.minWidth ||= `${btn.offsetWidth}px`;
     try { await navigator.clipboard.writeText(curl.textContent); btn.textContent = "복사함"; }
     catch { getSelection().selectAllChildren(curl); btn.textContent = "선택함"; }
     setTimeout(() => (btn.textContent = "curl 복사"), 1600);
