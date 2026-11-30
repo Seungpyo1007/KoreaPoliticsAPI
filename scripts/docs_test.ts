@@ -93,3 +93,38 @@ Deno.test("docs built from data are up to date (deno task docs)", async () => {
     );
   }
 });
+
+Deno.test("the design pages cover every script, task and type", async () => {
+  const scripts: string[] = [];
+  for await (const e of Deno.readDir("scripts")) {
+    if (e.name.endsWith(".ts") && !e.name.endsWith("_test.ts")) scripts.push(e.name);
+  }
+  const tasks = Object.keys(JSON.parse(await Deno.readTextFile("deno.json")).tasks);
+  const arch = src.pages.architecture;
+  const pipe = src.pages.pipeline;
+  assertEquals(
+    scripts.filter((f) => !arch.includes(`\`${f}\``)),
+    [],
+    "missing from architecture.md",
+  );
+  assertEquals(
+    tasks.filter((t) => !`${arch}\n${pipe}`.includes(`deno task ${t}`)),
+    [],
+    "tasks missing from architecture.md or pipeline.md",
+  );
+  const model = src.pages["data-model"];
+  assertEquals(
+    Object.values(NAMES).filter((n) => !model.includes(n)),
+    [],
+    "missing from data-model.md",
+  );
+});
+
+Deno.test("mermaid blocks render as diagrams, and only their pages load the script", () => {
+  const md = renderMarkdown("# t\n\n```mermaid\nflowchart LR\n  a --> b\n```\n");
+  assert(md.html.includes('<pre class="mermaid">flowchart LR\n  a --&gt; b</pre>'), md.html);
+  const files = renderDocs(src, new Map<Kind, Entry[]>());
+  const page = (slug: string) => files.get(`docs/${slug}/index.html`) ?? "";
+  assert(page("architecture").includes("/docs/assets/diagram.js"));
+  assert(!page("intro").includes("/docs/assets/diagram.js"));
+});

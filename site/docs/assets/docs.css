@@ -253,3 +253,10 @@ button { font: inherit; color: inherit; }
   .markdown .fields tr td:last-child:empty { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* mermaid diagrams: source text until diagram.js draws them */
+.markdown pre.mermaid { margin: 0 0 var(--space, 20px); padding: 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); overflow-x: auto; text-align: center; font: 13px/1.5 var(--mono, monospace); color: var(--muted); white-space: pre; }
+.markdown pre.mermaid.drawn { white-space: normal; color: inherit; }
+/* drawn at their own size; a diagram wider than the column scrolls inside its box */
+.markdown pre.mermaid svg { max-width: none !important; height: auto; }
+@media (min-width: 997px) { .markdown pre.mermaid svg { max-width: 100% !important; } }

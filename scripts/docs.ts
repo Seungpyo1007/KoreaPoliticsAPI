@@ -120,7 +120,10 @@ export function renderMarkdown(md: string) {
         }" aria-label="이 제목으로 바로 가는 링크">#</a></h${t.depth}>\n`;
       },
       code(t: Tokens.Code) {
-        return codeBlock(t.text, (t.lang ?? "").trim());
+        const lang = (t.lang ?? "").trim();
+        // drawn in the browser by assets/diagram.js; without it the source stays readable
+        if (lang === "mermaid") return `<pre class="mermaid">${esc(t.text)}</pre>\n`;
+        return codeBlock(t.text, lang);
       },
     },
   });
@@ -716,7 +719,11 @@ function layout(src: Sources, pages: Map<string, Page>, order: string[], p: Page
     <div class="search-foot">↑↓ 이동 · Enter 열기 · Esc 닫기</div>
   </div>
 </div>
-<script src="/docs/assets/docs.js" defer></script>
+<script src="/docs/assets/docs.js" defer></script>${
+    p.html.includes('<pre class="mermaid">')
+      ? '\n<script type="module" src="/docs/assets/diagram.js"></script>'
+      : ""
+  }
 </body>
 </html>
 `;
@@ -726,7 +733,9 @@ function searchEntries(p: Page) {
   const out: { t: string; h: string; u: string; x: string }[] = [];
   const text = (s: string) =>
     s.replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ").trim();
-  const parts = p.html.split(/(?=<h[23] id=")/);
+  const parts = p.html.replace(/<pre class="mermaid">[\s\S]*?<\/pre>/g, "").split(
+    /(?=<h[23] id=")/,
+  );
   for (const part of parts) {
     const m = part.match(/^<h[23] id="([^"]+)">([\s\S]*?)<a class="anchor"/);
     out.push({
