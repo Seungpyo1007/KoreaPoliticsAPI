@@ -185,3 +185,42 @@ Deno.test("an office with seats allows that many terms at once", () => {
     1,
   );
 });
+
+Deno.test("an affiliation list matches the members sitting on its day", () => {
+  const asm: Rec = {
+    path: "asm",
+    kind: "assembly",
+    data: { id: "22", starts_on: "2024-05-30", ends_on: null, seats: 3 },
+  };
+  const party: Rec = {
+    path: "p",
+    kind: "party",
+    data: { id: "x", colors: [], period: { starts_on: "2020-01-01", ends_on: "2026-01-01" } },
+  };
+  const term = (person_id: string, starts_on: string, ends_on: string | null): Rec => ({
+    path: person_id,
+    kind: "term",
+    data: { office: `assembly/d-${person_id}`, person_id, starts_on, ends_on, how: "elected" },
+  });
+  const terms = [
+    term("a", "2024-05-30", null),
+    term("b", "2024-05-30", "2025-06-01"),
+    term("c", "2025-10-01", null),
+  ];
+  const list = (as_of: string, members: unknown[]): Rec => ({
+    path: "aff",
+    kind: "affiliation",
+    data: { id: "22", as_of, members },
+  });
+  const m = (person_id: string, party_id: string | null = null) => ({ person_id, party_id });
+  const run = (r: Rec) => checkTime([asm, party, ...terms, r]);
+  assertEquals(run(list("2025-12-01", [m("a", "x"), m("c")])), []);
+  // b left before the day, c is missing, a is listed twice
+  assertEquals(run(list("2025-12-01", [m("a"), m("b")])).length, 2);
+  assertEquals(run(list("2025-12-01", [m("a"), m("a"), m("c")])).length, 1);
+  // party x was gone by then
+  assertEquals(run(list("2026-02-01", [m("a", "x"), m("c")])).length, 1);
+  // a day before the assembly opened
+  assertEquals(run(list("2024-05-29", [m("a")])).length, 1);
+  assertEquals(classify("data/affiliations/22.json"), { kind: "affiliation", parts: ["22"] });
+});

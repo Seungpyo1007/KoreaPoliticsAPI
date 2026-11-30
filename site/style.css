@@ -76,7 +76,7 @@ code { font: .9em var(--mono); }
 .pill { display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 20px; background: var(--pine); color: var(--on-pine); font: 600 14px var(--sans); text-decoration: none; transition: background .2s; }
 .pill:hover { background: var(--pine-hi); }
 
-/* hero: text on the left, the tracker figure on the right */
+/* hero: text on the left, today's seats on the right */
 .hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; align-items: end; padding-top: 24px; }
 .hero > * { min-width: 0; }
 .hero-act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
@@ -120,6 +120,31 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
 .scribble { width: 100%; height: 12px; margin-top: 2px; }
 .scribble path { fill: none; stroke: var(--hand); stroke-width: 2.2; stroke-linecap: round; }
 .intro { margin: 0; color: var(--n700); max-width: 34em; }
+
+/* today's seats: a hemicycle of the current assembly, one dot per seat */
+.hemi { position: relative; margin: 34px 0 0; container-type: inline-size; }
+.hemi svg { display: block; width: 100%; height: auto; overflow: visible; }
+.seat-e { fill: none; stroke: var(--n400); stroke-width: 1.5; }
+.seat-f { transition: opacity .25s; }
+.seat-f.dim { opacity: .14; }
+.seat-v { fill: none; stroke: var(--n500); stroke-width: 1.5; stroke-dasharray: 2.5 2.5; }
+.maj-line { stroke: var(--ink); stroke-width: 1; opacity: .35; }
+.maj { position: absolute; left: 50%; top: -24px; transform: translateX(-50%); font-size: 11px; color: var(--n600); white-space: nowrap; }
+.hemi-mid { position: absolute; left: 0; right: 0; bottom: 0; text-align: center; }
+/* sized to the figure so the number always fits the hollow of the arc */
+.hemi-n { margin: 0; font: 700 9.5cqw/.95 var(--serif); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.hemi-n span { font-size: .3em; letter-spacing: 0; margin-left: 3px; }
+.hemi-mid .small { margin-top: 4px; font-size: clamp(11px, 2.2cqw, 13px); }
+.hemi-legend { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
+.hemi-legend button { width: 100%; min-height: 44px; display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 8px 2px; border: 0; border-top: 1px solid var(--n200); background: none; color: var(--ink); font: 14px var(--sans); text-align: left; cursor: pointer; transition: opacity .25s; }
+.hemi-legend button > span:nth-child(2) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hemi-legend i { width: 12px; height: 12px; border-radius: 50%; }
+.hemi-legend i.vac { border: 1.5px dashed var(--n500); }
+.hemi-legend b { font: 700 17px var(--serif); font-variant-numeric: tabular-nums; }
+.hemi-legend.focus button[aria-pressed="false"] { opacity: .4; }
+.hemi-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; margin-top: 12px; }
+.hemi-foot .small { flex: 1 1 auto; }
+.hemi-foot .ghost { flex: none; }
 
 /* hero figure, as on the tracker */
 .hero-figure { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin: 8px 0 20px; }
@@ -304,6 +329,13 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .intro { font-size: 16px; line-height: 1.7; }
   .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; padding-top: 48px; }
   .figure-hero { font-size: clamp(80px, 9.5vw, 120px); }
+  .hero { align-items: start; }
+  .hemi-legend { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tracker { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 64px; align-items: end; }
+  .tracker > .rule, .tracker > .micro { grid-column: 1 / -1; }
+  .tracker .hero-figure { grid-column: 1; margin-bottom: 0; }
+  .tracker .kind-rows { grid-column: 2; grid-row: 3 / span 2; }
+  .tracker .note-line { grid-column: 1; }
   .sec-top { margin-bottom: 20px; }
   .quick { margin-top: 0; }
   .person { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 64px; align-items: start; }
@@ -393,6 +425,11 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .sec.in .bars li:nth-child(n+5) i { animation-delay: .28s; }
   .sec.in .note-line .hand { animation: up .7s .3s var(--ease) both; }
   .sec.in .note-line .hand::after { animation: wipe .8s .6s var(--ease) both; }
+  /* seats: empty ones rise from both ends and meet at the top, then the colours follow */
+  .house.in .seat-e, .house.in .seat-f, .house.in .seat-v { animation: pop .4s var(--ease) both; animation-delay: var(--d); transform-box: fill-box; transform-origin: center; }
+  .house.in .maj, .house.in .maj-line { animation: up .4s .9s var(--ease) both; }
+  .house.in .hemi-mid { animation: up .6s 2.75s var(--ease) both; }
+  .house.in .hemi-legend li { animation: up .45s var(--ease) both; animation-delay: var(--d); }
   .person.swap > * { animation: up .5s var(--ease) both; }
   .person.swap > :nth-child(2) { animation-delay: .06s; }
   .person.swap > :nth-child(3) { animation-delay: .1s; }

@@ -68,6 +68,7 @@ data/
   parties/<id>.json
   ruling_periods.json
   assemblies/<number>.json
+  affiliations/<number>.json
   events/<date>_<slug>.json
   offices/<type>/<code>.json
   terms/<type>/<code>/<starts-on>.json
@@ -106,7 +107,7 @@ scripts/     검증기
 | `/v1/<type>/<id>/index.json` | 레코드 하나 |
 | `/openapi.json` | API 전체를 적은 OpenAPI 3.1 명세. Swagger, Postman, 코드 생성기에 바로 넣을 수 있음 |
 
-`<type>`은 `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`, `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`, `events`입니다. `ruling_periods`는 목록만 있습니다.
+`<type>`은 `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`, `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`, `affiliations`, `events`입니다. `ruling_periods`는 목록만 있습니다.
 
 `<id>`는 `data/<type>/` 아래 파일 경로에서 `.json`을 뗀 것이라 자리·임기·공약은 id에 `/`가 들어갑니다.
 

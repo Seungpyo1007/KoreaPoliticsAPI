@@ -64,6 +64,11 @@
     "yellow": 0,
     "red": 0
   },
+  "affiliation": {
+    "green": 1,
+    "yellow": 0,
+    "red": 0
+  },
   "event": {
     "green": 19,
     "yellow": 0,

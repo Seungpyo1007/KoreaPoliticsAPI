@@ -17,6 +17,7 @@ export type Kind =
   | "pledge"
   | "tip"
   | "assembly"
+  | "affiliation"
   | "event";
 
 // deno-lint-ignore no-explicit-any
@@ -60,6 +61,7 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
       parties: "party",
       tips: "tip",
       assemblies: "assembly",
+      affiliations: "affiliation",
       events: "event",
     };
     const kind = kinds[rest[0]];
@@ -98,6 +100,7 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
     case "party":
     case "tip":
     case "assembly":
+    case "affiliation":
     case "research_group":
       want.push(["id", d.id, parts[0]]);
       break;
@@ -247,6 +250,7 @@ export function checkRefs(recs: Rec[]): Problem[] {
   const ids = (kind: Kind) => new Set(recs.filter((r) => r.kind === kind).map((r) => r.data.id));
   const people = ids("person");
   const parties = ids("party");
+  const assemblies = ids("assembly");
   const offices = new Set(
     recs.filter((r) => r.kind === "office").map((r) => `${r.data.type}/${r.data.id}`),
   );
@@ -282,6 +286,13 @@ export function checkRefs(recs: Rec[]): Problem[] {
         d.members.forEach((m: Json, i: number) =>
           need(r.path, `members[${i}].person_id`, m.person_id, people)
         );
+        break;
+      case "affiliation":
+        need(r.path, "id", d.id, assemblies);
+        d.members.forEach((m: Json, i: number) => {
+          need(r.path, `members[${i}].person_id`, m.person_id, people);
+          need(r.path, `members[${i}].party_id`, m.party_id, parties);
+        });
         break;
       case "term":
         need(r.path, "office", d.office, offices);
@@ -387,10 +398,71 @@ export function checkTime(recs: Rec[]): Problem[] {
       }
     }
   }
+  out.push(...checkAffiliations(recs, periods));
   for (const r of recs.filter((r) => r.kind === "party")) {
     const from = r.data.colors.map((c: Json) => c.from ?? "");
     if (from.some((f: string, i: number) => i > 0 && f <= from[i - 1])) {
       out.push({ path: r.path, message: "colors must be ordered by from, oldest first" });
+    }
+  }
+  return out;
+}
+
+// An affiliation snapshot lists exactly the members whose assembly term is open on as_of,
+// each once, under a party that existed that day.
+export function checkAffiliations(recs: Rec[], periods: Map<string, Json>): Problem[] {
+  const out: Problem[] = [];
+  const assemblies = new Map(
+    recs.filter((r) => r.kind === "assembly").map((r) => [r.data.id, r.data]),
+  );
+  const terms = recs.filter((r) =>
+    r.kind === "term" && r.data.withdrawn !== true && String(r.data.office).startsWith("assembly/")
+  );
+  for (const r of recs.filter((r) => r.kind === "affiliation")) {
+    const d = r.data;
+    const asm = assemblies.get(d.id);
+    if (!asm) continue;
+    const day = d.as_of;
+    if (day < asm.starts_on || (asm.ends_on !== null && day >= asm.ends_on)) {
+      out.push({
+        path: r.path,
+        message: `as_of ${day} is outside assembly ${d.id} (${asm.starts_on} to ${asm.ends_on})`,
+      });
+      continue;
+    }
+    const sitting = new Set(
+      terms.filter((t) =>
+        t.data.starts_on >= asm.starts_on && t.data.starts_on <= day &&
+        (t.data.ends_on === null || t.data.ends_on > day)
+      ).map((t) => t.data.person_id),
+    );
+    const seen = new Set<string>();
+    d.members.forEach((m: Json, i: number) => {
+      if (seen.has(m.person_id)) {
+        out.push({ path: r.path, message: `members[${i}]: ${m.person_id} is listed twice` });
+      }
+      seen.add(m.person_id);
+      if (!sitting.has(m.person_id)) {
+        out.push({
+          path: r.path,
+          message: `members[${i}]: ${m.person_id} has no assembly term open on ${day}`,
+        });
+      }
+      const p = m.party_id && periods.get(m.party_id);
+      if (p && (day < p.starts_on || (p.ends_on !== null && day >= p.ends_on))) {
+        out.push({
+          path: r.path,
+          message: `members[${i}]: party ${m.party_id} did not exist on ${day}`,
+        });
+      }
+    });
+    for (const id of sitting) {
+      if (!seen.has(id)) {
+        out.push({ path: r.path, message: `${id} sits on ${day} but is not in members` });
+      }
+    }
+    if (d.members.length > asm.seats) {
+      out.push({ path: r.path, message: `more members than the ${asm.seats} seats` });
     }
   }
   return out;

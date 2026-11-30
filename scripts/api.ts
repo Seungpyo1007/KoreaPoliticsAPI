@@ -130,7 +130,50 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
       .map((e) => ({ number: e.data.number, starts_on: e.data.starts_on, seats: e.data.seats }))
       .sort((x, y) => x.number - y.number),
   });
+  const seats = seating(live("affiliation"), live("assembly"), parties, colorOn);
+  if (seats) out.set("site-data/seats.json", seats);
   return out;
+}
+
+// The homepage hemicycle: today's seats of the newest assembly that has an affiliation list,
+// one block per party from left to right. The biggest party takes the left end and the
+// second biggest the right end, so the order says nothing about left and right in politics.
+// Smaller parties fill the middle by size, then independents, then empty seats.
+export function seating(
+  affiliations: Entry[],
+  assemblies: Entry[],
+  parties: Map<string, Json>,
+  colorOn: (party: Json | undefined, day: string) => string | null,
+): Json | null {
+  const latest = affiliations.map((e) => e.data)
+    .sort((a, b) => Number(b.id) - Number(a.id) || b.as_of.localeCompare(a.as_of))[0];
+  if (!latest) return null;
+  const asm = assemblies.find((e) => e.data.id === latest.id)?.data;
+  if (!asm) return null;
+  const groups = new Map<string, { party_id: string | null; name: string; count: number }>();
+  for (const m of latest.members) {
+    const key = m.party_id ?? "";
+    const name = m.party_id ? parties.get(m.party_id)?.name ?? m.party_name : m.party_name;
+    const g = groups.get(key) ?? { party_id: m.party_id, name, count: 0 };
+    g.count++;
+    groups.set(key, g);
+  }
+  const named = [...groups.values()].filter((g) => g.party_id !== null)
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ko"));
+  const order = [named[0], ...named.slice(2), groups.get(""), named[1]]
+    .filter((g): g is NonNullable<typeof g> => g !== undefined);
+  return {
+    assembly: asm.number,
+    as_of: latest.as_of,
+    seats: asm.seats,
+    majority: Math.floor(asm.seats / 2) + 1,
+    vacant: asm.seats - latest.members.length,
+    source: latest.source_urls[0],
+    blocks: order.map((g) => ({
+      ...g,
+      color: g.party_id ? colorOn(parties.get(g.party_id), latest.as_of) : null,
+    })),
+  };
 }
 
 // How a term's seat reads on screen: 서울 종로구 국회의원, 종로구청장, 서울특별시장, 제16대 대통령.

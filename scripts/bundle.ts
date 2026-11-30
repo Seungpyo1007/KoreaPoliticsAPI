@@ -21,6 +21,7 @@ export const NAMES: Record<Kind, string> = {
   pledge: "pledges",
   tip: "tips",
   assembly: "assemblies",
+  affiliation: "affiliations",
   event: "events",
 };
 

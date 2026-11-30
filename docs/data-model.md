@@ -4,7 +4,7 @@ title: 데이터 모델
 
 # 데이터 모델
 
-타입은 14개이고, 가운데에 사람(`people`), 자리(`offices`), 임기(`terms`), 정당(`parties`)이 있습니다.
+타입은 15개이고, 가운데에 사람(`people`), 자리(`offices`), 임기(`terms`), 정당(`parties`)이 있습니다.
 필드 하나하나는 [타입별 레퍼런스](/docs/reference)에 있고, 이 페이지는 타입끼리 어떻게 이어지는지를
 봅니다.
 
@@ -25,6 +25,9 @@ flowchart LR
   overseas_trips -- "person_id" --> people
   research_groups -- "members[].person_id" --> people
   ruling_periods -- "party_id" --> parties
+  affiliations -- "members[].person_id" --> people
+  affiliations -- "members[].party_id" --> parties
+  affiliations -- "id" --> assemblies
   offices -- "successor" --> offices
   parties -- "predecessor" --> parties
   research_groups -. "assembly" .-> assemblies
@@ -41,6 +44,7 @@ flowchart LR
 | `office.successor` → 자리 | 통합되거나 없어진 자치단체가 이어진 자리 |
 | `party.predecessor` → 정당 | 이름을 바꾸기 전 정당. 이름이 바뀌면 파일을 새로 만들고 이 필드로 잇습니다 |
 | `ruling_periods[].party_id` → 정당 | 대통령의 소속 정당. 무소속 기간은 `null` |
+| `affiliation.members[]` → 사람·정당 | 지금 국회 의원의 오늘 소속. 파일 이름이 국회 대수이고, 무소속은 `party_id`가 `null` |
 | 사진·위원회 경력·겸직·국외활동 → 사람 | 한 사람에 파일 하나. 파일 이름이 사람 id입니다 |
 | `research_group.members[].person_id` → 사람 | 연구단체 회원. 국회 자료에서 사람을 하나로 못 정하면 `null` |
 | `pledge.candidate.person_id`, `pledge.office` | 선거 하나, 자리 하나의 당선인 공약 제목 |
@@ -66,6 +70,14 @@ data/terms/president/16/2004-03-12.json             임기: 고건 (권한대행
 자리 하나에 의원 여럿이 임기로 들어가고, 임기 파일 이름 뒤에 사람 id가 붙습니다. id 모양은
 [자리 코드표](/docs/codes)에 있습니다.
 
+## 당선 때 정당과 지금 소속
+
+임기의 `party_id`는 당선된 날의 정당이라 그 뒤에 바뀌지 않습니다. 위성정당이 합당하거나 의원이
+탈당해도 임기 파일은 그대로입니다. 지금 국회의 오늘 소속은 `affiliations/<대수>.json` 하나에 따로
+둡니다. `deno task affiliations`가 국회 열린국회정보의 현역 의원 명단을 받아 국회 의원 코드
+(`external_ids.assembly_mona_cd`)로 사람을 찾고, 정당 이름을 그날 있던 정당 레코드로 바꿔서 이 파일을
+다시 씁니다. 홈페이지 첫 화면의 의석 반원도 이 파일로 그립니다.
+
 ## 레코드 공통 규칙
 
 - **id = 경로**: 레코드 id는 `data/<타입>/` 아래 파일 경로에서 `.json`을 뗀 것이고, API 주소도
@@ -83,8 +95,11 @@ data/terms/president/16/2004-03-12.json             임기: 고건 (권한대행
 
 - 위 관계도의 참조가 실제로 있는 레코드를 가리키는지 (`term.office`, `term.person_id`,
   `term.party_id`, `office.successor`, `party.predecessor`, `ruling_periods`, 사람 묶음 타입, 연구단체
-  회원, 공약)
+  회원, 공약, 현재 소속)
 - 한 자리의 임기가 겹치지 않는지. 권한대행은 겹쳐도 됩니다
 - 임기가 그 선거일보다 먼저 시작하지 않는지, 임기의 정당이 그 선거일에 있던 정당인지
 - `period`가 있는 자리(없어진 자치단체)의 임기가 그 기간 안에 있는지
 - 여당 기간이 빈틈없이 이어지는지
+- 현재 소속 명단이 `as_of` 날 임기 중인 국회의원과 똑같은지. 빠진 사람, 임기가 없는 사람, 두 번
+  나온 사람이 있거나 그날 없던 정당이면 걸립니다. 보궐선거나 사퇴로 임기가 바뀌면
+  `deno task affiliations`를 다시 돌려야 합니다

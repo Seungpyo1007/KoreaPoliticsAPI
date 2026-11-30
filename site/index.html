@@ -53,26 +53,45 @@
       </div>
     </div>
 
-    <div class="sec tracker" aria-labelledby="k-total">
+    <section class="sec house" id="house" aria-labelledby="h-house">
       <div class="rule"></div>
-      <p class="micro" id="k-total">출처가 붙은 임기</p>
-      <div class="hero-figure">
-        <p class="figure-hero"><span data-total="terms">8,705</span><span class="unit">건</span></p>
-        <div class="figure-side">
-          <p class="figure-small"><span data-total="people">4,495</span><span class="unit-s">명</span></p>
-          <p class="micro">정치인</p>
+      <p class="micro" id="house-label">지금 국회 의석</p>
+      <h2 id="h-house">국회 의석</h2>
+      <figure class="hemi" id="hemi">
+        <span class="maj" id="maj" hidden>과반 151</span>
+        <svg viewBox="0 0 674 346" role="img" aria-label="국회 의석 반원"></svg>
+        <div class="hemi-mid" id="hemi-mid" hidden>
+          <p class="hemi-n"><b id="hemi-n"></b><span>석</span></p>
+          <p class="small" id="hemi-sub"></p>
         </div>
+      </figure>
+      <ul class="hemi-legend" id="hemi-legend" aria-label="정당별 의석"></ul>
+      <div class="hemi-foot">
+        <p class="small" id="hemi-basis"></p>
+        <button type="button" class="ghost" id="hemi-replay">다시 보기</button>
       </div>
-      <ul class="kind-rows" id="kinds">
-        <li><span>국회의원</span><span class="kbar"><i style="width:69.8%"></i></span><b>6,077</b></li>
-        <li><span>단체장</span><span class="kbar"><i style="width:27.3%"></i></span><b>2,378</b></li>
-        <li><span>국회의장단</span><span class="kbar"><i style="width:1.6%"></i></span><b>138</b></li>
-        <li><span>대통령·국무총리</span><span class="kbar"><i style="width:1.3%"></i></span><b>112</b></li>
-      </ul>
-      <div class="note-line">
-        <p class="small">값마다 출처 주소가 하나 이상 붙고, 출처에 없는 값은 비워 둡니다.</p>
-        <p class="hand">추측해서 채운 값은 없어요</p>
+    </section>
+  </section>
+
+  <section class="sec tracker" aria-labelledby="k-total">
+    <div class="rule"></div>
+    <p class="micro" id="k-total">출처가 붙은 임기</p>
+    <div class="hero-figure">
+      <p class="figure-hero"><span data-total="terms">8,705</span><span class="unit">건</span></p>
+      <div class="figure-side">
+        <p class="figure-small"><span data-total="people">4,495</span><span class="unit-s">명</span></p>
+        <p class="micro">정치인</p>
       </div>
+    </div>
+    <ul class="kind-rows" id="kinds">
+      <li><span>국회의원</span><span class="kbar"><i style="width:69.8%"></i></span><b>6,077</b></li>
+      <li><span>단체장</span><span class="kbar"><i style="width:27.3%"></i></span><b>2,378</b></li>
+      <li><span>국회의장단</span><span class="kbar"><i style="width:1.6%"></i></span><b>138</b></li>
+      <li><span>대통령·국무총리</span><span class="kbar"><i style="width:1.3%"></i></span><b>112</b></li>
+    </ul>
+    <div class="note-line">
+      <p class="small">값마다 출처 주소가 하나 이상 붙고, 출처에 없는 값은 비워 둡니다.</p>
+      <p class="hand">추측해서 채운 값은 없어요</p>
     </div>
   </section>
 

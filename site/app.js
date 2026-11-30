@@ -173,12 +173,12 @@ $$(".sec").forEach((el) => seen.observe(el));
   // pill follows it, and a section that was current before replays its entry on return.
   const links = new Map($$(".links a").map((a) => [a.getAttribute("href").slice(1), a]));
   const pill = $(".nav-pill");
-  const tracker = $(".tracker");
+  const house = $("#house");
   const marks = [hero, ...$$(".sec[id]")];
   const visited = new Set();
   let active = null, current = null, ticking = false, jump = null;
   const keyOf = (el) => (el === hero ? "top" : el.id);
-  const entryOf = (el) => (el === hero ? tracker : el);
+  const entryOf = (el) => (el === hero ? house : el);
   // a jump from the top menu (or the wordmark) always plays the target's entry
   $$(".links a, .brand").forEach((a) => a.addEventListener("click", () => {
     jump = a.getAttribute("href").slice(1);
@@ -233,6 +233,103 @@ $$(".sec").forEach((el) => seen.observe(el));
     onSeen(sec, run);
     drawSeats(body.assemblies);
   } catch { /* the numbers written in the page stay */ }
+})();
+
+// ---------- today's seats: hemicycle of the current assembly ----------
+// One dot per seat in 10 rows. Seats are ordered left to right by angle and handed out to the
+// parties in the order site-data/seats.json gives. The empty seats rise from both ends and meet
+// at the top, then the party colours follow the same path.
+(async function house() {
+  const { ok, body } = await getJSON("site-data/seats.json");
+  if (!ok) return;
+  const NS = "http://www.w3.org/2000/svg";
+  const svg = $("#hemi svg");
+  const R = 320, size = 17, pad = size, cx = R + pad, cy = R + pad;
+  const rows = 10, r0 = 0.38; // the gap along a row (~24px) stays close to the gap between rows (~22px)
+  const radii = Array.from({ length: rows }, (_, i) => r0 + (1 - r0) * i / (rows - 1));
+  const sum = radii.reduce((a, b) => a + b, 0);
+  const raw = radii.map((r) => (r / sum) * body.seats);
+  const per = raw.map(Math.floor);
+  raw.map((v, i) => [v - Math.floor(v), i]).sort((a, b) => b[0] - a[0])
+    .slice(0, body.seats - per.reduce((a, b) => a + b, 0)).forEach(([, i]) => per[i]++);
+  const seats = radii.flatMap((r, k) =>
+    Array.from({ length: per[k] }, (_, j) => ({ t: Math.PI - (Math.PI * j) / (per[k] - 1), r, k })))
+    .sort((a, b) => b.t - a.t || b.r - a.r);
+
+  // blocks left to right; the empty seats go just before the last block
+  const order = body.blocks.map((b, i) => ({ ...b, key: String(i) }));
+  if (body.vacant > 0) {
+    order.splice(order.length - 1, 0, { key: "vacant", name: "빈자리", count: body.vacant, vacant: true });
+  }
+  const owner = order.flatMap((b) => Array(b.count).fill(b));
+  const colorOf = (b) => b.color ?? "var(--n500)";
+
+  const circle = (cls, x, y, r, d, extra = {}) => {
+    const c = document.createElementNS(NS, "circle");
+    c.setAttribute("class", cls);
+    c.setAttribute("cx", x.toFixed(1));
+    c.setAttribute("cy", y.toFixed(1));
+    c.setAttribute("r", r);
+    c.style.setProperty("--d", `${d}ms`);
+    for (const [k, v] of Object.entries(extra)) c.setAttribute(k, v);
+    return c;
+  };
+  const back = document.createDocumentFragment(), front = document.createDocumentFragment();
+  seats.forEach((s, i) => {
+    const x = cx + s.r * R * Math.cos(s.t), y = cy - s.r * R * Math.sin(s.t);
+    const fromEnd = Math.min(s.t, Math.PI - s.t) / (Math.PI / 2);
+    const b = owner[i];
+    back.append(circle("seat-e", x, y, size / 2 - 0.75, Math.round(fromEnd * 850 + s.k * 12)));
+    const d = Math.round(1300 + fromEnd * 1300 + s.k * 12);
+    front.append(b.vacant
+      ? circle("seat-v", x, y, size / 2 - 0.75, d)
+      : circle("seat-f", x, y, size / 2, d, { fill: colorOf(b), "data-k": b.key }));
+  });
+  const line = document.createElementNS(NS, "line");
+  line.setAttribute("class", "maj-line");
+  line.setAttribute("x1", cx);
+  line.setAttribute("x2", cx);
+  line.setAttribute("y1", 0);
+  line.setAttribute("y2", (cy - r0 * R + pad).toFixed(1));
+  svg.replaceChildren(back, front, line);
+
+  const filled = body.blocks.reduce((a, b) => a + b.count, 0);
+  const [first, second] = body.blocks.filter((b) => b.party_id).sort((a, b) => b.count - a.count);
+  $("#house-label").textContent = `${body.assembly}대 국회 지금 의석`;
+  $("#h-house").textContent = `${first.name} ${first.count}석, ${second.name} ${second.count}석`;
+  $("#hemi-n").textContent = fmt(filled);
+  $("#hemi-sub").textContent = `정원 ${body.seats} · 빈자리 ${body.vacant}`;
+  $("#maj").textContent = `과반 ${body.majority}`;
+  $("#maj").hidden = false;
+  $("#hemi-mid").hidden = false;
+  svg.setAttribute("aria-label", `${body.assembly}대 국회 의석 ${filled}석: ` +
+    order.map((b) => `${b.name} ${b.count}`).join(", "));
+  $("#hemi-basis").innerHTML = `${dot(body.as_of)} 국회 열린국회정보 현역 의원 명단 기준
+    (<a href="/v1/affiliations/${body.assembly}">/v1/affiliations/${body.assembly}</a>).
+    의석이 가장 많은 당을 왼쪽 끝, 두 번째 당을 오른쪽 끝에 둡니다.`;
+
+  // legend: biggest first; pressing a party leaves only its dots
+  const legend = $("#hemi-legend");
+  let focus = null;
+  const dots = $$(".seat-f", svg);
+  const setFocus = (key) => {
+    focus = focus === key ? null : key;
+    legend.classList.toggle("focus", focus !== null);
+    $$("button", legend).forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.k === focus)));
+    dots.forEach((c) => c.classList.toggle("dim", focus !== null && c.dataset.k !== focus));
+  };
+  legend.innerHTML = [...order].sort((a, b) => b.count - a.count).map((b, i) =>
+    `<li style="--d:${2500 + i * 60}ms"><button type="button" aria-pressed="false" data-k="${b.key}"${b.vacant ? " disabled" : ""}>` +
+    `<i${b.vacant ? ' class="vac"' : ` style="background:${colorOf(b)}"`}></i><span>${esc(b.name)}</span><b>${b.count}</b></button></li>`
+  ).join("");
+  legend.addEventListener("click", (e) => {
+    const btn = e.target.closest("button");
+    if (btn && !btn.disabled) setFocus(btn.dataset.k);
+  });
+  $("#hemi-replay").addEventListener("click", () => {
+    if (focus !== null) setFocus(focus);
+    replayEntry($("#house"));
+  });
 })();
 
 // ---------- seats per assembly: the history screen's line chart ----------

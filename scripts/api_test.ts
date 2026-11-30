@@ -1,7 +1,7 @@
 import { assertEquals, assertThrows } from "@std/assert";
 import type { Kind } from "./checks.ts";
 import { type Entry, NAMES } from "./bundle.ts";
-import { build, officeTitle, site } from "./api.ts";
+import { build, officeTitle, seating, site } from "./api.ts";
 
 const groups = new Map<Kind, Entry[]>([
   ["person", [
@@ -141,4 +141,36 @@ Deno.test("site shows a photo only when its licence allows it", () => {
   for (const id of ["b", "c", "d"]) {
     assertEquals(out.get(`site-data/person/${id}.json`).photo, null);
   }
+});
+
+Deno.test("seats put the biggest party left, the second right and the rest between", () => {
+  const aff: Entry = {
+    parts: ["22"],
+    data: {
+      id: "22",
+      as_of: "2026-11-30",
+      source_urls: ["https://open.assembly.go.kr/x"],
+      members: [
+        ...Array(3).fill({ party_id: "big", party_name: "큰당" }),
+        ...Array(2).fill({ party_id: "two", party_name: "둘째당" }),
+        { party_id: "small", party_name: "작은당" },
+        { party_id: null, party_name: "무소속" },
+      ],
+    },
+  };
+  const asm: Entry = { parts: ["22"], data: { id: "22", number: 22, seats: 8 } };
+  const parties = new Map([
+    ["big", { name: "큰당", colors: [{ hex: "#111111" }] }],
+    ["two", { name: "둘째당", colors: [{ hex: "#222222" }] }],
+    ["small", { name: "작은당", colors: [] }],
+  ]);
+  const color = (p: { colors: { hex: string }[] } | undefined) => p?.colors[0]?.hex ?? null;
+  const out = seating([aff], [asm], parties, color);
+  assertEquals(out.blocks.map((b: { name: string }) => b.name), [
+    "큰당",
+    "작은당",
+    "무소속",
+    "둘째당",
+  ]);
+  assertEquals([out.vacant, out.majority, out.blocks[0].color], [1, 5, "#111111"]);
 });

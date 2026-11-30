@@ -43,6 +43,7 @@ flowchart TB
   status --> api
   api --> dist --> vercel
   data --> dump --> rel --> gh
+  assemblyapi["열린국회정보<br>현역 의원 명단"] --> affil["affiliations.ts"] --> data
 ```
 
 - 검증을 통과한 레코드만 `develop`과 `main`에 들어갑니다. 그래서 API와 릴리스를 만드는 스크립트는
@@ -77,6 +78,7 @@ flowchart TB
 | `docs_md.ts` | 데이터에서 숫자를 세는 페이지(`docs/codes.md`, `docs/coverage.md`)를 다시 씁니다 | `deno task docs` |
 | `openapi.ts` | `schema/`를 OpenAPI 3.1 문서로 옮깁니다 | `api.ts`가 씀 |
 | `dump.ts` | 타입마다 JSON 배열 하나와 `manifest.json`(sha256)을 `dist/`에 씁니다 | `deno task dump <태그>` |
+| `affiliations.ts` | 국회 열린국회정보에서 현역 의원의 오늘 소속을 받아 `data/affiliations/<대수>.json`을 다시 씁니다. `.env`의 `ASSEMBLY_API_KEY`가 필요합니다 | `deno task affiliations` |
 | `links.ts` | 레코드의 출처 주소를 모두 열어 보고 응답이 없는 주소를 적습니다 | `deno task links` |
 | `romanize.ts` | 국어 로마자 표기법으로 사람 id를 만듭니다 | 레코드를 만들 때 |
 | `tiers.json` | 사이트 주소별 출처 등급(T1, T2, 안 씀, 막음) | `validate.ts`, `links.ts`가 읽음 |
@@ -100,6 +102,7 @@ dist/api/
 │   ├── people.json                 이름 검색 색인
 │   ├── person/<id>.json            사람 한 명의 임기·사진 묶음
 │   ├── summary.json
+│   ├── seats.json                  첫 화면 의석 반원 (현재 소속 기준)
 │   └── status.json
 ├── docs/<페이지>/index.html         문서 사이트
 ├── index.html, app.js, style.css   홈페이지 (site/ 복사)
