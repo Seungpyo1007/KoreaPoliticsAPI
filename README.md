@@ -78,6 +78,8 @@ schema/      타입별 JSON Schema
 scripts/     검증기
 ```
 
+스크립트별 역할과 빌드·배포 흐름은 [구조](https://koreapoliticsapi.vercel.app/docs/architecture), 타입끼리의 관계는 [데이터 모델](https://koreapoliticsapi.vercel.app/docs/data-model), 지금 모양으로 정한 이유는 [설계 결정](https://koreapoliticsapi.vercel.app/docs/decisions)에 있습니다.
+
 ## Sources
 
 값에는 전부 `source_urls`가 붙어 있고 출처에서 확인하지 못한 값은 채우지 않고 `null`로 둡니다.

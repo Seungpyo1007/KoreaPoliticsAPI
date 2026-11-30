@@ -1,5 +1,7 @@
 # 기여 안내
 
+저장소 구조와 빌드·릴리스 흐름은 문서의 [구조](https://koreapoliticsapi.vercel.app/docs/architecture), [만들고 내보내기](https://koreapoliticsapi.vercel.app/docs/pipeline), [설계 결정](https://koreapoliticsapi.vercel.app/docs/decisions)에 있다.
+
 ## 브랜치
 
 | 브랜치 | 용도 |

@@ -98,6 +98,11 @@ schema/      JSON Schema per type
 scripts/     validator
 ```
 
+What each script does and how the build and deploy run are in
+[Architecture](https://koreapoliticsapi.vercel.app/docs/architecture), how the types connect is in
+[Data model](https://koreapoliticsapi.vercel.app/docs/data-model), and the reasons behind the current
+design are in [Design decisions](https://koreapoliticsapi.vercel.app/docs/decisions) (all in Korean).
+
 ## Sources
 
 Every value carries `source_urls`, and a value that could not be confirmed at its source is left as
