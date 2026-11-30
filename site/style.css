@@ -243,6 +243,7 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
 .sheet[data-state="loading"] #sheet-body { opacity: .45; }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 10px 16px; padding: 14px 0 10px; flex-wrap: wrap; }
 .sheet-tools { display: flex; align-items: center; gap: 8px; }
+#copy { text-align: center; }
 .res-status { margin: 0; display: flex; align-items: baseline; gap: 10px; font-size: 13px; color: var(--n600); font-variant-numeric: tabular-nums; }
 .res-status b { font: 700 22px var(--serif); color: var(--ink); }
 .res-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); align-self: center; flex: none; }
@@ -307,6 +308,9 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .quick { margin-top: 0; }
   .person { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 64px; align-items: start; }
   .person > :not(#p-body) { grid-column: 1; }
+  /* the left column keeps its own heights; whatever the record list adds goes to the empty last row,
+     so switching 연표 and 기간 never moves the numbers or the tabs */
+  .person { grid-template-rows: auto auto auto minmax(0, 1fr); }
   .person > #p-body { grid-column: 2; grid-row: 1 / span 4; }
   .person .seg { margin-top: 24px; }
   .person .tl { margin-top: 0; }
@@ -348,6 +352,8 @@ h2 { font: 700 24px/1.25 var(--serif); margin: 14px 0 6px; }
   .ex::-webkit-scrollbar { display: none; }
   .ex button { flex: none; }
   .info li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  /* the tools sit on their own line, so a longer status ("200 OK · 12 ms") does not push them down */
+  .sheet-tools { flex: 1 0 100%; justify-content: space-between; }
 }
 
 /* loading: skeleton bars that draw in row by row, then the real content streams over them */
