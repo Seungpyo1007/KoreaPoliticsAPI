@@ -98,6 +98,11 @@ schema/      JSON Schema per type
 scripts/     validator
 ```
 
+What each script does and how the build and deploy run are in
+[Architecture](https://koreapoliticsapi.vercel.app/docs/architecture), how the types connect is in
+[Data model](https://koreapoliticsapi.vercel.app/docs/data-model), and the reasons behind the current
+design are in [Design decisions](https://koreapoliticsapi.vercel.app/docs/decisions) (all in Korean).
+
 ## Sources
 
 Every value carries `source_urls`, and a value that could not be confirmed at its source is left as
@@ -119,16 +124,17 @@ renamed or removed. If you need the state before a release, look at `data/` on t
 
 Data merged into `main` is available as JSON at https://koreapoliticsapi.vercel.app. The front page
 is an introduction where you can search for people with this API and send requests yourself, and the
-address rules and field descriptions for each type are in the
-[docs](https://koreapoliticsapi.vercel.app/docs/intro) (in Korean). These are the same records as
-the release snapshots; withdrawn (`withdrawn`) records and internal files such as `data/_verify` are
-not published.
+address rules, field descriptions for each type, office code tables, data coverage and the changelog
+are in the [docs](https://koreapoliticsapi.vercel.app/docs/intro) (in Korean). These are the same
+records as the release snapshots; withdrawn (`withdrawn`) records and internal files such as
+`data/_verify` are not published.
 
-| Path                         | Contents                                                            |
-| ---------------------------- | ------------------------------------------------------------------- |
-| `/v1/index.json`             | `schema_version`, licence, and the count and list URL for each type |
-| `/v1/<type>/index.json`      | Every record of a type, as `{ "count": N, "results": [...] }`       |
-| `/v1/<type>/<id>/index.json` | One record                                                          |
+| Path                         | Contents                                                                                 |
+| ---------------------------- | ---------------------------------------------------------------------------------------- |
+| `/v1/index.json`             | `schema_version`, licence, and the count and list URL for each type                      |
+| `/v1/<type>/index.json`      | Every record of a type, as `{ "count": N, "results": [...] }`                            |
+| `/v1/<type>/<id>/index.json` | One record                                                                               |
+| `/openapi.json`              | OpenAPI 3.1 description of the whole API, ready for Swagger, Postman or a code generator |
 
 `<type>` is one of `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`,
 `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`,

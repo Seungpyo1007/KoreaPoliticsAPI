@@ -78,6 +78,8 @@ schema/      타입별 JSON Schema
 scripts/     검증기
 ```
 
+스크립트별 역할과 빌드·배포 흐름은 [구조](https://koreapoliticsapi.vercel.app/docs/architecture), 타입끼리의 관계는 [데이터 모델](https://koreapoliticsapi.vercel.app/docs/data-model), 지금 모양으로 정한 이유는 [설계 결정](https://koreapoliticsapi.vercel.app/docs/decisions)에 있습니다.
+
 ## Sources
 
 값에는 전부 `source_urls`가 붙어 있고 출처에서 확인하지 못한 값은 채우지 않고 `null`로 둡니다.
@@ -95,13 +97,14 @@ scripts/     검증기
 
 ## Static API
 
-`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있습니다. 첫 화면은 이 API로 인물을 찾고 요청을 직접 보내 보는 소개 페이지이고, 주소 규칙과 타입별 필드 설명은 [문서](https://koreapoliticsapi.vercel.app/docs/intro)에 있습니다. 릴리스 덤프와 같은 레코드이고, 철회(`withdrawn`)된 레코드와 `data/_verify` 같은 내부 파일은 나가지 않습니다.
+`main`에 들어간 데이터를 https://koreapoliticsapi.vercel.app 에서 JSON으로 바로 받을 수 있습니다. 첫 화면은 이 API로 인물을 찾고 요청을 직접 보내 보는 소개 페이지이고, 주소 규칙, 타입별 필드 설명, 자리 코드표, 데이터 범위, 변경 기록은 [문서](https://koreapoliticsapi.vercel.app/docs/intro)에 있습니다. 릴리스 덤프와 같은 레코드이고, 철회(`withdrawn`)된 레코드와 `data/_verify` 같은 내부 파일은 나가지 않습니다.
 
 | 경로 | 내용 |
 |---|---|
 | `/v1/index.json` | `schema_version`, 라이선스, 타입별 개수와 목록 주소 |
 | `/v1/<type>/index.json` | 타입 전체 목록 `{ "count": N, "results": [...] }` |
 | `/v1/<type>/<id>/index.json` | 레코드 하나 |
+| `/openapi.json` | API 전체를 적은 OpenAPI 3.1 명세. Swagger, Postman, 코드 생성기에 바로 넣을 수 있음 |
 
 `<type>`은 `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`, `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`, `events`입니다. `ruling_periods`는 목록만 있습니다.
 

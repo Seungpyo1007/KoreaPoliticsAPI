@@ -13,6 +13,7 @@ export interface Sources {
   sidebar: { label: string; items: string[] }[];
   reference: Json;
   schemas: Record<string, Json>; // file name without .json -> schema
+  status: Json; // data/_verify/status.json
 }
 
 export async function readSources(): Promise<Sources> {
@@ -31,6 +32,7 @@ export async function readSources(): Promise<Sources> {
     sidebar: JSON.parse(await Deno.readTextFile("docs/sidebar.json")),
     reference: JSON.parse(await Deno.readTextFile("docs/reference.json")),
     schemas,
+    status: JSON.parse(await Deno.readTextFile("data/_verify/status.json")),
   };
 }
 
@@ -118,7 +120,10 @@ export function renderMarkdown(md: string) {
         }" aria-label="이 제목으로 바로 가는 링크">#</a></h${t.depth}>\n`;
       },
       code(t: Tokens.Code) {
-        return codeBlock(t.text, (t.lang ?? "").trim());
+        const lang = (t.lang ?? "").trim();
+        // drawn in the browser by assets/diagram.js; without it the source stays readable
+        if (lang === "mermaid") return `<pre class="mermaid">${esc(t.text)}</pre>\n`;
+        return codeBlock(t.text, lang);
       },
     },
   });
@@ -134,7 +139,9 @@ export function renderMarkdown(md: string) {
       return `\n<!--adm-${blocks.length - 1}-->\n`;
     },
   );
-  const html = (marked.parse(body) as string).replace(/<!--adm-(\d+)-->/g, (_m, i) => blocks[+i]);
+  const html = (marked.parse(body) as string)
+    .replace(/<!--adm-(\d+)-->/g, (_m, i) => blocks[+i])
+    .replaceAll('<td align="right">', '<td class="num">');
   const front = md.match(/^---\n([\s\S]*?)\n---\n/)?.[1] ?? "";
   const navTitle = front.match(/^title:\s*(.+)$/m)?.[1].trim() ?? title;
   return { html, toc, title: title || navTitle, navTitle };
@@ -211,6 +218,16 @@ export function fieldRows(schemas: Record<string, Json>, file: string): FieldRow
   return rows;
 }
 
+// Meaning of one enum value, from the values map in docs/reference.json.
+export function valueText(
+  reference: Json,
+  name: string,
+  path: string,
+  value: string,
+): string | undefined {
+  return reference.types[name]?.values?.[path]?.[value];
+}
+
 export function describe(reference: Json, name: string, path: string): string | undefined {
   return reference.types[name]?.fields?.[path] ??
     (path.includes(".") ? undefined : reference.common[path]);
@@ -279,6 +296,20 @@ function referencePage(src: Sources, groups: Map<Kind, Entry[]>, name: string) {
   html +=
     `<p>필수가 아닌 필드는 값이 없으면 아예 빠집니다. 필수인데 출처에서 확인하지 못한 값은 <code>null</code>입니다.</p>`;
 
+  const enums = rows.filter((r) => r.values.length);
+  if (enums.length) {
+    html += h2("값");
+    for (const r of enums) {
+      html += `<p><code>${esc(r.path)}</code>에 들어가는 값입니다.</p>` +
+        `<table><thead><tr><th>값</th><th>뜻</th></tr></thead><tbody>` +
+        r.values.map((v) =>
+          `<tr><td><code>${esc(v)}</code></td><td>${
+            esc(valueText(src.reference, name, r.path, v) ?? "")
+          }</td></tr>`
+        ).join("") + `</tbody></table>`;
+    }
+  }
+
   const entries = groups.get(kind) ?? [];
   const sample = t.example
     ? entries.find((e) => e.parts.join("/") === t.example)?.data
@@ -306,6 +337,221 @@ function referenceIndex(src: Sources, groups: Map<Kind, Entry[]>) {
     navTitle: "타입별 레퍼런스",
   };
 }
+
+// ---- pages built from data: id codes and coverage ----
+// They are written to docs/codes.md and docs/coverage.md by `deno task docs`, so they read on
+// GitHub like the other pages; a test fails when the data has moved on and they are stale.
+
+const n = (x: number) => x.toLocaleString("en-US");
+const cell = (c: string) => c.replaceAll("|", "\\|").replaceAll("\n", " ");
+// Columns where every cell is a number are right-aligned.
+const table = (head: string[], rows: string[][]) => {
+  const num = head.map((_h, i) => rows.length > 0 && rows.every((r) => /^[\d,]+$/.test(r[i])));
+  return [
+    `| ${head.join(" | ")} |`,
+    `| ${head.map((_h, i) => (num[i] ? "---:" : "---")).join(" | ")} |`,
+    ...rows.map((r) => `| ${r.map(cell).join(" | ")} |`),
+  ].join("\n") + "\n";
+};
+const page = (title: string, body: string[]) =>
+  `---\ntitle: ${title}\n---\n\n<!-- deno task docs로 데이터에서 만드는 파일입니다. 고칠 곳은 scripts/docs.ts -->\n\n# ${title}\n\n` +
+  body.join("\n") + "\n";
+
+// Notes that only restate the common rule are left out of the tables.
+const ROUTINE = /^제9회 전국동시지방선거\(\d+\) 기준\. id는 법정동코드 앞 \d자리$/;
+
+const ID_RULE: Record<string, string> = {
+  assembly: "아래 국회의원 선거구 참고",
+  speaker: "대수. 예: `22`",
+  "deputy-speaker": "대수. 예: `22`",
+  president: "대수. 예: `21`",
+  "prime-minister": "`1` 하나",
+  "metro-head": "법정동코드 앞 2자리. 예: `11` 서울특별시",
+  "local-head": "법정동코드 앞 5자리. 예: `11110` 종로구",
+};
+
+export function codesMarkdown(src: Sources, groups: Map<Kind, Entry[]>): string {
+  const offices = records("office", groups.get("office") ?? []);
+  const by = (type: string) =>
+    offices.filter((o) => o.type === type).sort((a, b) =>
+      a.id.localeCompare(b.id, "en", { numeric: true })
+    );
+  const types = src.reference.types.offices.values.type as Record<string, string>;
+  const note = (o: Json) => (ROUTINE.test(o.note ?? "") ? "" : o.note ?? "");
+  const out: string[] = [
+    "자리(office) id가 무엇을 뜻하는지 정리했습니다. 임기의 `office` 값은 `<자리 종류>/<id>` 모양이고, " +
+    "그대로 `/v1/offices/` 뒤에 붙이면 자리 레코드가 나옵니다. 이 페이지의 표와 개수는 데이터에서 바로 만듭니다.\n",
+  ];
+
+  out.push("## 자리 종류\n");
+  out.push(table(
+    ["종류", "뜻", "id 규칙", "개수"],
+    Object.entries(types).map(([t, meaning]) => [
+      `\`${t}\``,
+      meaning,
+      ID_RULE[t] ?? "",
+      n(by(t).length),
+    ]),
+  ));
+
+  out.push("## 국회의원 선거구\n");
+  const asm = by("assembly");
+  const nec = asm.filter((o) => o.id.startsWith("nec-"));
+  const list = asm.filter((o) => /^(jeonguk|proportional)-\d+$/.test(o.id));
+  const named = asm.filter((o) => !nec.includes(o) && !list.includes(o));
+  out.push("선거구 id는 세 가지 모양입니다.\n");
+  out.push(table(["모양", "뜻", "개수"], [
+    [
+      "`nec-xxxxxxxx`",
+      "22대 지역구. 선관위 선거구 코드에서 만든 id입니다. 예: `nec-69f9f6bd` 경기 화성시병",
+      n(nec.length),
+    ],
+    [
+      "`<시·도>-<선거구>-<대수>`",
+      "21대까지 지역구. 시·도와 선거구 이름을 로마자로 쓰고 대수를 붙입니다. 예: `seoul-gwanakgueul-20` 20대 서울 관악구을",
+      n(named.length),
+    ],
+    [
+      "`jeonguk-<대수>`, `proportional-<대수>`",
+      "전국구(6~15대)와 비례대표(16대부터). 대수마다 자리 하나에 의원 여럿이 임기로 들어갑니다",
+      n(list.length),
+    ],
+  ]));
+  const perAssembly = new Map<number, number>();
+  for (const o of named) {
+    const k = Number(o.id.match(/-(\d+)$/)?.[1]);
+    perAssembly.set(k, (perAssembly.get(k) ?? 0) + 1);
+  }
+  perAssembly.set(22, (perAssembly.get(22) ?? 0) + nec.length);
+  out.push(
+    "대수별 지역구 자리 수입니다. 같은 이름의 선거구라도 대수가 다르면 다른 자리입니다. " +
+      `전체 목록은 [/v1/offices](${BASE}/v1/offices)에 있습니다.\n`,
+  );
+  out.push(table(
+    ["대수", "지역구 자리"],
+    [...perAssembly].sort((a, b) => a[0] - b[0]).map(([k, v]) => [`${k}대`, n(v)]),
+  ));
+
+  out.push("## 시·도\n");
+  out.push(
+    table(["id", "이름", "비고"], by("metro-head").map((o) => [`\`${o.id}\``, o.name, note(o)])),
+  );
+
+  out.push("## 구·시·군\n");
+  out.push("시·도별로 접어 두었습니다. 통합되거나 없어진 곳은 옛 코드로 자리를 따로 둡니다.\n");
+  const local = by("local-head");
+  for (const sido of [...new Set(local.map((o) => o.sido ?? "기타"))]) {
+    const rows = local.filter((o) => (o.sido ?? "기타") === sido);
+    out.push(
+      `<details class="codes"><summary>${
+        esc(sido)
+      } <span class="muted">${rows.length}</span></summary>\n`,
+    );
+    out.push(table(["id", "이름", "비고"], rows.map((o) => [`\`${o.id}\``, o.name, note(o)])));
+    out.push("</details>\n");
+  }
+  return page("자리 코드표", out);
+}
+
+export function coverageMarkdown(src: Sources, groups: Map<Kind, Entry[]>): string {
+  const live = (k: Kind) => records(k, groups.get(k) ?? []);
+  const range = (xs: number[]) =>
+    xs.length
+      ? (Math.min(...xs) === Math.max(...xs)
+        ? `${Math.min(...xs)}대`
+        : `${Math.min(...xs)}~${Math.max(...xs)}대`)
+      : "";
+  const types = src.reference.types as Record<string, Json>;
+  const officeTypes = types.offices.values.type as Record<string, string>;
+  const out: string[] = [
+    "타입마다 레코드가 몇 건이고 언제부터 언제까지 들어 있는지 정리했습니다. " +
+    "숫자는 이 문서를 만들 때의 데이터에서 바로 셉니다.\n",
+  ];
+
+  out.push("## 타입별 개수\n");
+  out.push(table(
+    ["타입", "레코드", "green", "yellow"],
+    Object.entries(types).map(([name, t]) => {
+      const st = src.status[t.kind] ?? {};
+      return [
+        `[${t.title}](/docs/reference/${name}) \`${name}\``,
+        n(live(t.kind).length),
+        st.green === undefined ? "" : n(st.green),
+        st.yellow === undefined ? "" : n(st.yellow),
+      ];
+    }),
+  ));
+  out.push(
+    "green, yellow는 [출처와 검증](/docs/sources) 기준입니다. " +
+      "원본 레코드 단위라 API 레코드 수와 조금 다를 수 있습니다.\n",
+  );
+
+  out.push("## 임기\n");
+  const terms = live("term");
+  out.push(table(
+    ["자리 종류", "임기", "첫 시작일", "마지막 시작일"],
+    Object.entries(officeTypes).map(([t, meaning]) => {
+      const ts = terms.filter((x) => x.office.split("/")[0] === t).map((x) => x.starts_on).sort();
+      return [`${meaning.split(".")[0]} \`${t}\``, n(ts.length), ts[0] ?? "", ts.at(-1) ?? ""];
+    }),
+  ));
+  const asm = live("assembly").map((a) => a.number);
+  out.push(`국회는 ${range(asm)} ${asm.length}개가 있습니다.\n`);
+
+  out.push("## 국회의원 활동\n");
+  const nested = (k: Kind, key: string) => live(k).flatMap((r) => r[key] ?? []);
+  const rows: [string, Json[]][] = [
+    ["위원회 경력 `committees`", nested("committee", "memberships")],
+    ["겸직 `outside_posts`", nested("outside_post", "posts")],
+    ["국외활동 `overseas_trips`", nested("overseas_trip", "trips")],
+    ["연구단체 `research_groups`", live("research_group")],
+  ];
+  out.push(table(
+    ["자료", "건수", "대수"],
+    rows.map(([label, xs]) => [label, n(xs.length), range(xs.map((x) => x.assembly))]),
+  ));
+
+  out.push("## 공약\n");
+  const byElection = new Map<string, Map<string, number>>();
+  for (const e of groups.get("pledge") ?? []) {
+    if (e.data.withdrawn === true) continue;
+    const [election, type] = e.parts;
+    const m = byElection.get(election) ?? new Map<string, number>();
+    m.set(type, (m.get(type) ?? 0) + 1);
+    byElection.set(election, m);
+  }
+  out.push(table(
+    ["선거일", "자리", "당선인"],
+    [...byElection].sort().flatMap(([election, m]) =>
+      [...m].map(([type, count]) => [
+        `${election.slice(0, 4)}-${election.slice(4, 6)}-${election.slice(6, 8)}`,
+        (officeTypes[type] ?? type).split(".")[0],
+        n(count),
+      ])
+    ),
+  ));
+  out.push("공약은 선거공보의 제목만 있습니다.\n");
+
+  out.push("## 사진\n");
+  const photos = live("photo");
+  const people = live("person").length;
+  const lic = types.photos.values.license as Record<string, string>;
+  out.push(table(
+    ["라이선스", "건수"],
+    Object.keys(lic).map((l) => [`\`${l}\``, n(photos.filter((p) => p.license === l).length)]),
+  ));
+  out.push(
+    `사람 ${n(people)}명 중 ${n(photos.length)}명(${
+      Math.round(photos.length / people * 100)
+    }%)이 사진 레코드를 갖고 있습니다.`,
+  );
+  return page("데이터 범위", out);
+}
+
+export const GENERATED: Record<string, typeof codesMarkdown> = {
+  codes: codesMarkdown,
+  coverage: coverageMarkdown,
+};
 
 // ---- layout ----
 
@@ -473,7 +719,11 @@ function layout(src: Sources, pages: Map<string, Page>, order: string[], p: Page
     <div class="search-foot">↑↓ 이동 · Enter 열기 · Esc 닫기</div>
   </div>
 </div>
-<script src="/docs/assets/docs.js" defer></script>
+<script src="/docs/assets/docs.js" defer></script>${
+    p.html.includes('<pre class="mermaid">')
+      ? '\n<script type="module" src="/docs/assets/diagram.js"></script>'
+      : ""
+  }
 </body>
 </html>
 `;
@@ -483,7 +733,9 @@ function searchEntries(p: Page) {
   const out: { t: string; h: string; u: string; x: string }[] = [];
   const text = (s: string) =>
     s.replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ").trim();
-  const parts = p.html.split(/(?=<h[23] id=")/);
+  const parts = p.html.replace(/<pre class="mermaid">[\s\S]*?<\/pre>/g, "").split(
+    /(?=<h[23] id=")/,
+  );
   for (const part of parts) {
     const m = part.match(/^<h[23] id="([^"]+)">([\s\S]*?)<a class="anchor"/);
     out.push({
@@ -532,7 +784,9 @@ export function renderDocs(src: Sources, groups: Map<Kind, Entry[]>): Map<string
         ...renderMarkdown(md),
         slug,
         group: g.label,
-        edit: `${REPO}/edit/develop/docs/${slug}.md`,
+        edit: GENERATED[slug]
+          ? `${REPO}/blob/develop/scripts/docs.ts`
+          : `${REPO}/edit/develop/docs/${slug}.md`,
       });
       order.push(slug);
     }
@@ -551,8 +805,8 @@ export function renderDocs(src: Sources, groups: Map<Kind, Entry[]>): Map<string
   return out;
 }
 
-export async function writeDocs(out: string, groups: Map<Kind, Entry[]>) {
-  const files = renderDocs(await readSources(), groups);
+export async function writeDocs(out: string, groups: Map<Kind, Entry[]>, src?: Sources) {
+  const files = renderDocs(src ?? await readSources(), groups);
   for (const [path, body] of files) {
     await Deno.mkdir(`${out}/${path.split("/").slice(0, -1).join("/")}`, { recursive: true });
     await Deno.writeTextFile(`${out}/${path}`, body);
