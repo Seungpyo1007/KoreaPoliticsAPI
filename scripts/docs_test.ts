@@ -1,10 +1,11 @@
 import { assert, assertEquals } from "@std/assert";
 import type { Kind } from "./checks.ts";
 import type { Entry } from "./bundle.ts";
-import { NAMES } from "./bundle.ts";
+import { NAMES, readData } from "./bundle.ts";
 import {
   describe,
   fieldRows,
+  GENERATED,
   highlight,
   readSources,
   renderDocs,
@@ -81,4 +82,14 @@ Deno.test("a // inside a string is not a comment", () => {
   const h = highlight('fetch("https://a.b/c"); // note', "js");
   assert(h.includes('<span class="tk-str">&quot;https://a.b/c&quot;</span>'));
   assert(h.includes('<span class="tk-com"> // note</span>'));
+});
+
+Deno.test("docs built from data are up to date (deno task docs)", async () => {
+  const groups = await readData();
+  for (const [slug, build] of Object.entries(GENERATED)) {
+    assert(
+      src.pages[slug] === build(src, groups),
+      `docs/${slug}.md is stale: run deno task docs`,
+    );
+  }
 });
