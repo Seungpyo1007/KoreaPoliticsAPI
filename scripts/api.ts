@@ -5,6 +5,7 @@
 //
 //   deno task api
 
+import { replay } from "./seats.ts";
 import type { Json, Kind } from "./checks.ts";
 import { type Entry, LICENSE, NAMES, readData, records, SCHEMA_VERSION } from "./bundle.ts";
 import { readSources, writeDocs } from "./docs.ts";
@@ -133,9 +134,23 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
   const seats = seating(live("affiliation"), live("assembly"), parties, colorOn);
   if (seats) out.set("site-data/seats.json", seats);
   const periods = (groups.get("ruling_periods") ?? []).flatMap((e) => e.data.periods ?? []);
+  const senate = new Set(
+    live("office").filter((e) => /참의원/.test(e.data.note ?? "")).map((e) =>
+      `${e.data.type}/${e.data.id}`
+    ),
+  );
   out.set(
     "site-data/history.json",
-    seatHistory(live("assembly"), live("term"), live("affiliation"), parties, periods, colorOn),
+    seatHistory(
+      live("assembly"),
+      // 제5대 참의원 seats are not part of the 민의원 count the results and seats give
+      live("term").filter((e) => !senate.has(e.data.office)),
+      live("affiliation"),
+      parties,
+      periods,
+      colorOn,
+      live("party_change"),
+    ),
   );
   return out;
 }
@@ -194,7 +209,37 @@ export function seatHistory(
   parties: Map<string, Json>,
   periods: Json[],
   colorOn: (party: Json | undefined, day: string) => string | null,
+  changes: Entry[] = [],
 ): Json[] {
+  const termData = terms.map((e) => e.data);
+  const changesOf = new Map(changes.map((e) => [e.data.id, e.data.changes]));
+  // Seats day by day: who sits from the terms, which party from the election party replayed
+  // through party_changes. A step is kept only when some party's count moves.
+  const steps = (a: Json) => {
+    const r = replay(a, termData, changesOf.get(a.id) ?? []);
+    const out: Json[] = [];
+    let last = "";
+    for (const s of r.snapshots) {
+      const counts = [...s.counts.entries()]
+        .map(([id, n]) => [id || null, n] as [string | null, number])
+        .sort((x, y) => y[1] - x[1] || String(x[0]).localeCompare(String(y[0])));
+      const key = JSON.stringify(counts);
+      if (key === last) continue;
+      last = key;
+      out.push({ date: s.date, filled: counts.reduce((t, c) => t + c[1], 0), counts });
+    }
+    return out;
+  };
+  const stepParties = (list: Json[]) => {
+    const ids = new Set<string>();
+    for (const s of list) for (const [id] of s.counts) if (id) ids.add(id);
+    return Object.fromEntries(
+      [...ids].sort().map((id) => {
+        const first = list.find((s: Json) => s.counts.some((c: Json) => c[0] === id)).date;
+        return [id, { name: nameOf(id), color: colorOn(parties.get(id), first) }];
+      }),
+    );
+  };
   const today = new Date().toISOString().slice(0, 10);
   const alive = (p: Json, day: string) =>
     !p.period ||
@@ -258,6 +303,10 @@ export function seatHistory(
     if (e.data.how !== "elected" || !e.data.election_id) continue;
     elected.set(e.data.election_id, [...(elected.get(e.data.election_id) ?? []), e.data]);
   }
+  const withSteps = (a: Json) => {
+    const list = steps(a);
+    return list.length ? { steps: list, step_parties: stepParties(list) } : {};
+  };
   const out: Json[] = [];
   for (const a of assemblies.map((e) => e.data).sort((x, y) => x.number - y.number)) {
     const day = a.elections[0]?.date ?? a.starts_on;
@@ -306,6 +355,7 @@ export function seatHistory(
       president: rulingOn(day)?.president ?? null,
       blocks: tally(rows, day),
       eras: eras(a.starts_on, a.ends_on ?? today),
+      ...withSteps(a),
     });
   }
   const latest = affiliations.map((e) => e.data)

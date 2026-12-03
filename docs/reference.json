@@ -286,6 +286,24 @@
         "members[].party_name": "국회 자료의 정당 표기"
       }
     },
+    "party_changes": {
+      "kind": "party_change",
+      "title": "당적 변동",
+      "summary": "국회 임기 중에 의원이나 정당 전체가 정당을 옮긴 기록입니다. 임기 파일의 당선 때 정당에서 시작해 이 변동을 날짜순으로 적용하면 그 국회의 날짜별 의석이 나옵니다. 한국어 위키백과 각 국회 문서의 의석 변동 표에서 받고, 임기 파일과 맞는 행만 넣습니다.",
+      "example": "13",
+      "fields": {
+        "id": "국회 대수",
+        "changes": "날짜순 변동 목록",
+        "changes[].date": "변동한 날. 선거일과 개원 사이면 개원일부터 반영",
+        "changes[].person_id": "옮긴 의원의 사람 id. 합당이나 당명 변경처럼 정당 전체가 옮기면 null",
+        "changes[].from_party_id": "옮기기 전 정당 id. 무소속이면 null",
+        "changes[].to_party_id": "옮긴 뒤 정당 id. 무소속이면 null",
+        "changes[].from_name": "출처 표의 옮기기 전 정당 표기",
+        "changes[].to_name": "출처 표의 옮긴 뒤 정당 표기",
+        "changes[].reason": "출처 표의 사유 칸. 비어 있을 수 있음",
+        "changes[].note": "이 변동에 붙인 설명. 출처끼리 날짜가 다르거나 손으로 고친 행에 적음"
+      }
+    },
     "ruling_periods": {
       "kind": "ruling_periods",
       "title": "여당 기간",

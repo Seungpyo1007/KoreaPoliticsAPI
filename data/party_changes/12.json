@@ -1,0 +1,3205 @@
+{
+  "id": "12",
+  "changes": [
+    {
+      "date": "1985-02-18",
+      "person_id": "gim-hyeongyu-1937",
+      "from_party_id": null,
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "무소속",
+      "to_name": "신한민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1985-03-22",
+      "person_id": "gim-bongho-1933",
+      "from_party_id": "sinjeong-sahoedang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "신정사회당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-03-25",
+      "person_id": "gim-deuksu-1938",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "한국국민당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "i-geonil-1944",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "mok-yosang-1935",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "jo-jongik-1935",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "i-yeongjun-1933",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "heo-gyeonggu-1942",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "jeong-jaewon-1942",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "i-jaegeun-1937",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "yu-junsang-1942",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "hwang-byeongu-1931",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "i-sangmin-1942",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "hwang-nakju-1928",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "sin-jaehyu-1936",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "jeong-sanggu-1925",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-03",
+      "person_id": "gim-ilyun-1938",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": null,
+      "from_name": "민주한국당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "gim-jeonggil-1945",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "i-yonghui-1931",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "jang-giuk-1943",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "gim-bonguk-1929",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "im-jonggi-1926",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "go-jaecheong-1928",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "i-jinyeon-1932",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "sim-wangu-1938",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "bak-haechung-1928",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "choe-unji-1927",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "song-hyeonseop-1936",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "jo-byeongbong-1930",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "한국국민당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-04",
+      "person_id": "gim-wantae-1931",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "한국국민당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-09",
+      "person_id": "bak-il-1927",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민주한국당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1985-04-14",
+      "person_id": "hwang-daebong-1930",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": null,
+      "from_name": "민주한국당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1985-04-18",
+      "person_id": "gim-hyoyeong-1923",
+      "from_party_id": null,
+      "to_party_id": "hanguk-gungmindang-1981",
+      "from_name": "무소속",
+      "to_name": "한국국민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1985-04-18",
+      "person_id": "gim-ilyun-1938",
+      "from_party_id": null,
+      "to_party_id": "hanguk-gungmindang-1981",
+      "from_name": "무소속",
+      "to_name": "한국국민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1985-04-18",
+      "person_id": "hwang-daebong-1930",
+      "from_party_id": null,
+      "to_party_id": "hanguk-gungmindang-1981",
+      "from_name": "무소속",
+      "to_name": "한국국민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1985-04-30",
+      "person_id": "i-taegu-1920",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": null,
+      "from_name": "민주한국당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1985-05-09",
+      "person_id": "i-taegu-1920",
+      "from_party_id": null,
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "무소속",
+      "to_name": "신한민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1985-06-04",
+      "person_id": "yang-jeonggyu-1933",
+      "from_party_id": null,
+      "to_party_id": "hanguk-gungmindang-1981",
+      "from_name": "무소속",
+      "to_name": "한국국민당",
+      "reason": "탈당"
+    },
+    {
+      "date": "1985-08-24",
+      "person_id": "gim-yeongjak-1941",
+      "from_party_id": "minju-jeonguidang",
+      "to_party_id": null,
+      "from_name": "민주정의당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "i-geonil-1944",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "jeong-jaewon-1942",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "yu-hanyeol-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "im-jonggi-1926",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "hwang-byeongu-1931",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "sin-byeongyeol-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "sin-gyeongseol-1932",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "i-taegu-1920",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-01-01",
+      "person_id": "choe-unji-1927",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "i-geonil-1944",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "jeong-jaewon-1942",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "yu-hanyeol-1938",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "im-jonggi-1926",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "hwang-byeongu-1931",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "sin-byeongyeol-1935",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "sin-gyeongseol-1932",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "i-taegu-1920",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1986-08-16",
+      "person_id": "choe-unji-1927",
+      "from_party_id": null,
+      "to_party_id": "minjung-minjudang",
+      "from_name": "무소속",
+      "to_name": "민중민주당",
+      "reason": "민중민주당 창당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "no-seunghwan-1927",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "bak-yongman-1924",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-cheol-1948",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jo-sunhyeong-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-yeongbae-1932",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "bak-sil-1939",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-suhan-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-hyeongrae-1940",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-donggyu-1932",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-jeonggil-1945",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "bak-chanjong-1939",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "seo-seokjae-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-jeongsu-1937",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "mun-jeongsu-1939",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "yu-seonghwan-1931",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "mok-yosang-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "myeong-hwaseop-1923",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "bak-wangsik-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-hyeonggwang-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jo-byeongbong-1930",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jo-jongik-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-yeongjun-1933",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "heo-gyeonggu-1942",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-hyeonsu-1937",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-yonghui-1931",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-wantae-1931",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "song-cheonyeong-1939",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-taeryong-1934",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-hansu-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jang-giuk-1943",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-bonguk-1929",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-deuksu-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "choe-rakdo-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "sin-giha-1941",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "sin-sunbeom-1933",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "heo-gyeongman-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-jaegeun-1937",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "go-jaecheong-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "yu-junsang-1942",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-yeonggwon-1936",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-bongho-1933",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-jinyeon-1932",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-jaeok-1939",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-hyeongyu-1937",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "hong-sadeok-1943",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gwon-otae-1927",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gang-samjae-1952",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "sim-wangu-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "i-sangmin-1942",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "hwang-nakju-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-bongjo-1939",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jo-hongrae-1940",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "bak-il-1927",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-dongju-1944",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-dongyeong-1936",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-hyeonggyeong-1934",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "yun-yeongtak-1933",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "bak-jongyul-1929",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jo-yeongsu-1941",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-donguk-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "gim-yongo-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "choe-hun-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "sin-jaehyu-1936",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "jeong-sanggu-1925",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-08",
+      "person_id": "song-hyeonseop-1936",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-10",
+      "person_id": "song-wonyeong-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-10",
+      "person_id": "bak-gwanyong-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-10",
+      "person_id": "i-gitaek-1937",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-10",
+      "person_id": "ban-hyeongsik-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-10",
+      "person_id": "jeong-jaemun-1936",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-10",
+      "person_id": "jang-chungjun-1936",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-04-30",
+      "person_id": "gim-hansu-1935",
+      "from_party_id": null,
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "무소속",
+      "to_name": "신한민주당",
+      "reason": "복당"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "i-geonil-1944",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "jeong-jaewon-1942",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "yu-hanyeol-1938",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "im-jonggi-1926",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "hwang-byeongu-1931",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "sin-byeongyeol-1935",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "sin-gyeongseol-1932",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "i-taegu-1920",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-02",
+      "person_id": "choe-unji-1927",
+      "from_party_id": "minjung-minjudang",
+      "to_party_id": "sinhan-minjudang",
+      "from_name": "민중민주당",
+      "to_name": "신한민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "no-seunghwan-1927",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "bak-yongman-1924",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-cheol-1948",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jo-sunhyeong-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-yeongbae-1932",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "bak-sil-1939",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-suhan-1928",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-hyeongrae-1940",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-donggyu-1932",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-jeonggil-1945",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "bak-chanjong-1939",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "seo-seokjae-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-jeongsu-1937",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "mun-jeongsu-1939",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "yu-seonghwan-1931",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "mok-yosang-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "myeong-hwaseop-1923",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "bak-wangsik-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-hyeonggwang-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jo-byeongbong-1930",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jo-jongik-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-yeongjun-1933",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "heo-gyeonggu-1942",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-hyeonsu-1937",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-yonghui-1931",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-wantae-1931",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "song-cheonyeong-1939",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-taeryong-1934",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jang-giuk-1943",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-bonguk-1929",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-deuksu-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "choe-rakdo-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "sin-giha-1941",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "sin-sunbeom-1933",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "heo-gyeongman-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-jaegeun-1937",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "go-jaecheong-1928",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "yu-junsang-1942",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-yeonggwon-1936",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-bongho-1933",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-jinyeon-1932",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-jaeok-1939",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-hyeongyu-1937",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "hong-sadeok-1943",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gwon-otae-1927",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "ban-hyeongsik-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gang-samjae-1952",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "sim-wangu-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "i-sangmin-1942",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "hwang-nakju-1928",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-bongjo-1939",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jo-hongrae-1940",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "bak-il-1927",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-dongju-1944",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-dongyeong-1936",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-hyeonggyeong-1934",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "yun-yeongtak-1933",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "bak-jongyul-1929",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jo-yeongsu-1941",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-donguk-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "gim-yongo-1928",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "choe-hun-1928",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-06",
+      "person_id": "jeong-sanggu-1925",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "통일민주당 창당"
+    },
+    {
+      "date": "1987-05-19",
+      "person_id": "song-wonyeong-1928",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-05-25",
+      "person_id": "bak-gwanyong-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-06-05",
+      "person_id": "gim-jaegwang-1922",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-06-05",
+      "person_id": "jo-yeonha-1924",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-06-05",
+      "person_id": "bak-hansang-1922",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-06-05",
+      "person_id": "im-chunwon-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-06-05",
+      "person_id": "go-hanjun",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-06-05",
+      "person_id": "i-gilbeom-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-07-14",
+      "person_id": "song-hyeonseop-1936",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-08-03",
+      "person_id": "hwang-byeongu-1931",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-08-11",
+      "person_id": "sin-byeongyeol-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-02",
+      "person_id": "gim-yongchae-1932",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-02",
+      "person_id": "sin-cheolgyun-1924",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-02",
+      "person_id": "gim-hyoyeong-1923",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-02",
+      "person_id": "choe-jaegu-1929",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-02",
+      "person_id": "jo-yongjik-1940",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-13",
+      "person_id": "gim-okseon",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-14",
+      "person_id": "gim-hansu-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "no-seunghwan-1927",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-yeongbae-1932",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "heo-gyeonggu-1942",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-hyeonsu-1937",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "i-yonghui-1931",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-bonguk-1929",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-deuksu-1938",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "choe-rakdo-1938",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "sin-giha-1941",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "sin-sunbeom-1933",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "heo-gyeongman-1938",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "i-jaegeun-1937",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "go-jaecheong-1928",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "yu-junsang-1942",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "i-yeonggwon-1936",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-bongho-1933",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "i-jinyeon-1932",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "gim-yongo-1928",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "choe-hun-1928",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-29",
+      "person_id": "song-hyeonseop-1936",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-30",
+      "person_id": "jang-giuk-1943",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-10-31",
+      "person_id": "bak-sil-1939",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-02",
+      "person_id": "gim-hansu-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-03",
+      "person_id": "bak-hansang-1922",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-03",
+      "person_id": "bak-haechung-1928",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "신한민주당",
+      "to_name": "통일민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-05",
+      "person_id": "i-geonil-1944",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "신한민주당",
+      "to_name": "통일민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-05",
+      "person_id": "i-gitaek-1937",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-05",
+      "person_id": "jeong-jaemun-1936",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-05",
+      "person_id": "sin-byeongyeol-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "i-cheol-1948",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "jo-sunhyeong-1935",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "bak-chanjong-1939",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "hong-sadeok-1943",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "ham-jonghan-1944",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "i-bongmo-1930",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "sin-minseon-1939",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "gim-gwangsu-1925",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "choe-yongan-1940",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "gim-ilyun-1938",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "gim-yeongsaeng-1933",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "yang-jeonggyu-1933",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "hwang-daebong-1930",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-06",
+      "person_id": "sin-dalsu-1923",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-08",
+      "person_id": "gim-jaegwang-1922",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-08",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "ham-jonghan-1944",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "i-bongmo-1930",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "sin-minseon-1939",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "gim-gwangsu-1925",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "choe-yongan-1940",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "gim-ilyun-1938",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "gim-yeongsaeng-1933",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-10",
+      "person_id": "yang-jeonggyu-1933",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-11",
+      "person_id": "gim-yongchae-1932",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "신민주공화당 창당"
+    },
+    {
+      "date": "1987-11-11",
+      "person_id": "sin-cheolgyun-1924",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "신민주공화당 창당"
+    },
+    {
+      "date": "1987-11-11",
+      "person_id": "gim-hyoyeong-1923",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "신민주공화당 창당"
+    },
+    {
+      "date": "1987-11-11",
+      "person_id": "choe-jaegu-1929",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "신민주공화당 창당"
+    },
+    {
+      "date": "1987-11-11",
+      "person_id": "jo-yongjik-1940",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "신민주공화당 창당"
+    },
+    {
+      "date": "1987-11-12",
+      "person_id": "jeong-sibong-1916",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "no-seunghwan-1927",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-yeongbae-1932",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "heo-gyeonggu-1942",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-hyeonsu-1937",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "i-yonghui-1931",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-bonguk-1929",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-deuksu-1938",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "choe-rakdo-1938",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "sin-giha-1941",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "sin-sunbeom-1933",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "heo-gyeongman-1938",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "i-jaegeun-1937",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "go-jaecheong-1928",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "yu-junsang-1942",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "i-yeonggwon-1936",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-bongho-1933",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "i-jinyeon-1932",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "im-chunwon-1938",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "i-gilbeom-1938",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "gim-yongo-1928",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "jang-chungjun-1936",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "choe-hun-1928",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "song-hyeonseop-1936",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "평화민주당 창당"
+    },
+    {
+      "date": "1987-11-13",
+      "person_id": "jo-yeonha-1924",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-17",
+      "person_id": "yu-hanyeol-1938",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "신한민주당",
+      "to_name": "통일민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-18",
+      "person_id": "i-taegu-1920",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "jeong-jaewon-1942",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "신한민주당",
+      "to_name": "민주정의당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "sin-gyeongseol-1932",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "신한민주당",
+      "to_name": "민주정의당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "choe-unji-1927",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "신한민주당",
+      "to_name": "민주정의당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "i-yongtaek-1930",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "hwang-byeongu-1931",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "son-taegon-1928",
+      "from_party_id": "minju-hangukdang",
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "민주한국당",
+      "to_name": "민주정의당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1987-11-24",
+      "person_id": "im-jonggi-1926",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-01-18",
+      "person_id": "i-taekdon-1935",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "신한민주당",
+      "to_name": "민주정의당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1988-01-18",
+      "person_id": "i-taekhui-1934",
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "신한민주당",
+      "to_name": "민주정의당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "1988-01-19",
+      "person_id": "i-daeyeop-1935",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-01-19",
+      "person_id": "mun-byeongha-1932",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-01-19",
+      "person_id": "gim-gyuwon-1928",
+      "from_party_id": "hanguk-gungmindang-1981",
+      "to_party_id": null,
+      "from_name": "한국국민당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-01-26",
+      "person_id": "gim-hyeonsu-1937",
+      "from_party_id": "pyeonghwa-minjudang",
+      "to_party_id": null,
+      "from_name": "평화민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-01-26",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": "pyeonghwa-minjudang",
+      "to_party_id": null,
+      "from_name": "평화민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-02-02",
+      "person_id": "i-daeyeop-1935",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-02-02",
+      "person_id": "gim-gyuwon-1928",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-02-02",
+      "person_id": "gim-hyeonsu-1937",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-02-02",
+      "person_id": "gim-seongsik-1938",
+      "from_party_id": null,
+      "to_party_id": "tongil-minjudang-1987",
+      "from_name": "무소속",
+      "to_name": "통일민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-03-15",
+      "person_id": "gim-wantae-1931",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-03-15",
+      "person_id": "go-jaecheong-1928",
+      "from_party_id": "pyeonghwa-minjudang",
+      "to_party_id": null,
+      "from_name": "평화민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-03-18",
+      "person_id": "im-jonggi-1926",
+      "from_party_id": null,
+      "to_party_id": "pyeonghwa-minjudang",
+      "from_name": "무소속",
+      "to_name": "평화민주당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-03-19",
+      "person_id": "choe-yongan-1940",
+      "from_party_id": "minju-jeonguidang",
+      "to_party_id": null,
+      "from_name": "민주정의당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-03-26",
+      "person_id": "gim-wantae-1931",
+      "from_party_id": null,
+      "to_party_id": "minju-jeonguidang",
+      "from_name": "무소속",
+      "to_name": "민주정의당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-03-28",
+      "person_id": "bak-haechung-1928",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-03-29",
+      "person_id": "bak-hansang-1922",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-03-29",
+      "person_id": "i-geonil-1944",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-03-29",
+      "person_id": "seo-jongyeol-1935",
+      "from_party_id": "tongil-minjudang-1987",
+      "to_party_id": null,
+      "from_name": "통일민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-04-02",
+      "person_id": "bak-gyusik-1938",
+      "from_party_id": "minju-jeonguidang",
+      "to_party_id": null,
+      "from_name": "민주정의당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-04-03",
+      "person_id": "i-geonil-1944",
+      "from_party_id": null,
+      "to_party_id": "sin-minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "신민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1988-04-05",
+      "person_id": "jeong-hwidong-1925",
+      "from_party_id": "minju-jeonguidang",
+      "to_party_id": null,
+      "from_name": "민주정의당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-04-21",
+      "person_id": "i-gilbeom-1938",
+      "from_party_id": "pyeonghwa-minjudang",
+      "to_party_id": null,
+      "from_name": "평화민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1988-04-26",
+      "person_id": null,
+      "from_party_id": "sinhan-minjudang",
+      "to_party_id": null,
+      "from_name": "신한민주당",
+      "to_name": "무소속",
+      "reason": "총선 득표율 미달로 정당 등록 취소"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C12%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

@@ -1,0 +1,172 @@
+{
+  "id": "22",
+  "changes": [
+    {
+      "date": "2024-04-22",
+      "person_id": null,
+      "from_party_id": "gungminui-mirae",
+      "to_party_id": "gungminui-him",
+      "from_name": "국민의미래",
+      "to_name": "국민의힘",
+      "reason": "합당"
+    },
+    {
+      "date": "2024-04-25",
+      "person_id": "yong-hyein-1990",
+      "from_party_id": "deobureo-minju-yeonhap",
+      "to_party_id": "gibon-sodeukdang",
+      "from_name": "더불어민주연합",
+      "to_name": "기본소득당",
+      "reason": "더불어민주연합 제명 기본소득당 입당"
+    },
+    {
+      "date": "2024-04-25",
+      "person_id": "han-changmin-1973",
+      "from_party_id": "deobureo-minju-yeonhap",
+      "to_party_id": "sahoe-minjudang",
+      "from_name": "더불어민주연합",
+      "to_name": "사회민주당",
+      "reason": "더불어민주연합 제명 사회민주당 입당"
+    },
+    {
+      "date": "2024-04-25",
+      "person_id": "jeong-hyegyeong-1975",
+      "from_party_id": "deobureo-minju-yeonhap",
+      "to_party_id": "jinbodang",
+      "from_name": "더불어민주연합",
+      "to_name": "진보당",
+      "reason": "더불어시민당 제명 진보당 입당"
+    },
+    {
+      "date": "2024-04-25",
+      "person_id": "jeon-jongdeok-1971",
+      "from_party_id": "deobureo-minju-yeonhap",
+      "to_party_id": "jinbodang",
+      "from_name": "더불어민주연합",
+      "to_name": "진보당",
+      "reason": "더불어시민당 제명 진보당 입당"
+    },
+    {
+      "date": "2024-04-25",
+      "person_id": null,
+      "from_party_id": "deobureo-minju-yeonhap",
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "더불어민주연합",
+      "to_name": "더불어민주당",
+      "reason": "합당"
+    },
+    {
+      "date": "2024-06-05",
+      "person_id": "u-wonsik-1957",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "국회의장 선출 더불어민주당 탈당"
+    },
+    {
+      "date": "2024-09-01",
+      "person_id": "gim-jongmin-1964",
+      "from_party_id": "saeroun-mirae",
+      "to_party_id": null,
+      "from_name": "새로운미래",
+      "to_name": "무소속",
+      "reason": "새로운미래 탈당"
+    },
+    {
+      "date": "2025-05-08",
+      "person_id": "gim-sanguk-1980",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "국민의힘 탈당"
+    },
+    {
+      "date": "2025-05-18",
+      "person_id": "gim-sanguk-1980",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "민주당 입당"
+    },
+    {
+      "date": "2025-06-13",
+      "person_id": "son-sol-1995",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "jinbodang",
+      "from_name": "더불어민주당",
+      "to_name": "진보당",
+      "reason": "복당"
+    },
+    {
+      "date": "2025-06-13",
+      "person_id": "choe-hyeokjin-1970",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "복당"
+    },
+    {
+      "date": "2025-08-05",
+      "person_id": "i-chunseok-1963",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "주식 차명거래 논란으로 탈당"
+    },
+    {
+      "date": "2026-01-01",
+      "person_id": "gang-seonu-1978",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "공천헌금 논란으로 제명"
+    },
+    {
+      "date": "2026-01-19",
+      "person_id": "gim-byeonggi-1961",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "2026-03-20",
+      "person_id": "jang-gyeongtae-1983",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2026-05-30",
+      "person_id": "u-wonsik-1957",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "전반기 국회의장 임기 종료로 복당"
+    },
+    {
+      "date": "2026-06-05",
+      "person_id": "jo-jeongsik-1963",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "국회의장 선출 더불어민주당 탈당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C22%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

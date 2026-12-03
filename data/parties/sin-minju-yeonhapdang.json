@@ -1,0 +1,30 @@
+{
+  "id": "sin-minju-yeonhapdang",
+  "name": "신민주연합당",
+  "predecessor": "pyeonghwa-minjudang",
+  "period": {
+    "starts_on": "1991-04-15",
+    "ends_on": "1991-09-16",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%ED%8F%89%ED%99%94%EB%AF%BC%EC%A3%BC%EB%8B%B9_%281987%EB%85%84%29"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "1991-04-15 평화민주당에서 이름을 바꿈. 1991-09-16 민주당(꼬마민주당)과 합쳐 민주당이 됨"
+  },
+  "colors": [
+    {
+      "hex": "#70BA86",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%ED%8F%89%ED%99%94%EB%AF%BC%EC%A3%BC%EB%8B%B9_%281987%EB%85%84%29"
+      ],
+      "checked_at": "2026-12-04",
+      "note": "한국어 위키백과 정보 상자의 신민주연합당 시절 상징색. 같은 칸에 #0B338E도 같이 적혀 있음"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%ED%8F%89%ED%99%94%EB%AF%BC%EC%A3%BC%EB%8B%B9_%281987%EB%85%84%29"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

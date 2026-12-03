@@ -1,0 +1,91 @@
+{
+  "id": "3",
+  "changes": [
+    {
+      "date": "1954-12-06",
+      "person_id": "son-gwonbae-1916",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "han-dongseok-1909",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "i-taeyong-1909",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "sin-taegwon-1915",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "seong-wongyeong-1894",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "gim-hongsik-1912",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "hyeon-seokho-1907",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "hwang-nampal-1906",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1954-12-08",
+      "person_id": "gim-yeongsam-1927",
+      "from_party_id": "jayudang-1951",
+      "to_party_id": null,
+      "from_name": "자유당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C3%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "1",
+  "changes": [
+    {
+      "date": "1948-08-03",
+      "person_id": "yun-chiyeong-1898",
+      "from_party_id": "hanguk-minjudang",
+      "to_party_id": null,
+      "from_name": "한국민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C%ED%97%8C_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "daean-sindang",
+  "name": "대안신당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2020-01-12",
+    "ends_on": "2020-02-24",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%95%88%EC%8B%A0%EB%8B%B9"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2020-02-24 바른미래당, 민주평화당과 합쳐 민생당이 됨"
+  },
+  "colors": [
+    {
+      "hex": "#236736",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%95%88%EC%8B%A0%EB%8B%B9"
+      ],
+      "checked_at": "2026-12-04",
+      "note": "한국어 위키백과 정보 상자의 상징색. 진녹색"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%EC%95%88%EC%8B%A0%EB%8B%B9"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

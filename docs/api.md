@@ -20,7 +20,7 @@ title: 주소 규칙
 ## 타입
 
 `people`, `terms`, `offices`, `parties`, `photos`, `committees`, `outside_posts`,
-`overseas_trips`, `research_groups`, `pledges`, `assemblies`, `affiliations`, `ruling_periods`,
+`overseas_trips`, `research_groups`, `pledges`, `assemblies`, `affiliations`, `party_changes`, `ruling_periods`,
 `events`, `tips`가 있습니다. 타입마다 필드는 [타입별 레퍼런스](/docs/reference)에 있습니다.
 
 `ruling_periods`는 레코드가 하나뿐이라 목록 주소만 있습니다.

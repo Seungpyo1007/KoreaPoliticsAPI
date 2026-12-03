@@ -28,6 +28,9 @@ flowchart LR
   affiliations -- "members[].person_id" --> people
   affiliations -- "members[].party_id" --> parties
   affiliations -- "id" --> assemblies
+  party_changes -- "changes[].person_id" --> people
+  party_changes -- "changes[].from_party_id, to_party_id" --> parties
+  party_changes -- "id" --> assemblies
   offices -- "successor" --> offices
   parties -- "predecessor" --> parties
   research_groups -. "assembly" .-> assemblies
@@ -46,6 +49,7 @@ flowchart LR
 | `ruling_periods[].party_id` → 정당 | 대통령의 소속 정당. 무소속 기간은 `null` |
 | `ruling_periods[].partner_ids` → 정당 | 연립 여당. 김대중 정부의 자유민주연합처럼 함께 정부를 꾸린 정당이 있던 기간에만 있음 |
 | `affiliation.members[]` → 사람·정당 | 지금 국회 의원의 오늘 소속. 파일 이름이 국회 대수이고, 무소속은 `party_id`가 `null` |
+| `party_change.changes[]` → 사람·정당 | 국회 임기 중 당적 변동. 한 사람의 입당·탈당이면 `person_id`가 있고, 합당이나 당명 변경처럼 정당 전체가 옮기면 `null` |
 | 사진·위원회 경력·겸직·국외활동 → 사람 | 한 사람에 파일 하나. 파일 이름이 사람 id입니다 |
 | `research_group.members[].person_id` → 사람 | 연구단체 회원. 국회 자료에서 사람을 하나로 못 정하면 `null` |
 | `pledge.candidate.person_id`, `pledge.office` | 선거 하나, 자리 하나의 당선인 공약 제목 |
@@ -79,6 +83,14 @@ data/terms/president/16/2004-03-12.json             임기: 고건 (권한대행
 (`external_ids.assembly_mona_cd`)로 사람을 찾고, 정당 이름을 그날 있던 정당 레코드로 바꿔서 이 파일을
 다시 씁니다. 홈페이지 첫 화면의 의석 반원도 이 파일로 그립니다.
 
+지난 국회의 날짜별 의석은 `party_changes/<대수>.json`에 둡니다. 누가 앉아 있는지는 임기 파일이
+정하고(당선, 보궐선거, 비례 승계, 사퇴), 어느 정당인지는 당선 때 정당에서 시작해 이 파일의 변동을
+날짜순으로 적용해서 구합니다. 1990년 3당 합당처럼 정당 전체가 옮기는 변동은 그날 그 정당에 있던
+의원 전부를 옮기고, 그 뒤에 그 정당 명부로 승계한 의원도 합쳐진 정당으로 들어갑니다.
+`deno task party_changes`가 한국어 위키백과 각 국회 문서의 의석 변동 표를 읽어 이 파일을 다시 씁니다.
+사람이나 정당 레코드를 못 찾았거나, 출발 정당이 그날 그 의원의 정당과 다른 행은 넣지 않고 화면에
+찍기만 합니다. `site-data/history.json`의 `steps`가 이 계산 결과입니다.
+
 ## 레코드 공통 규칙
 
 - **id = 경로**: 레코드 id는 `data/<타입>/` 아래 파일 경로에서 `.json`을 뗀 것이고, API 주소도
@@ -104,3 +116,6 @@ data/terms/president/16/2004-03-12.json             임기: 고건 (권한대행
 - 현재 소속 명단이 `as_of` 날 임기 중인 국회의원과 똑같은지. 빠진 사람, 임기가 없는 사람, 두 번
   나온 사람이 있거나 그날 없던 정당이면 걸립니다. 보궐선거나 사퇴로 임기가 바뀌면
   `deno task affiliations`를 다시 돌려야 합니다
+- 당적 변동이 그 국회 기간 안에 있는지(선거일과 개원 사이 포함), 그날 임기 중인 의원인지, 출발 정당이
+  임기 파일과 앞선 변동을 차례로 적용한 그날 정당과 같은지. 정당 전체 변동은 그날 옮길 의원이 있어야
+  합니다

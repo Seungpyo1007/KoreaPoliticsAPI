@@ -89,6 +89,7 @@ data/
   ruling_periods.json
   assemblies/<number>.json
   affiliations/<number>.json
+  party_changes/<number>.json
   events/<date>_<slug>.json
   offices/<type>/<code>.json
   terms/<type>/<code>/<starts-on>.json
@@ -139,7 +140,7 @@ records as the release snapshots; withdrawn (`withdrawn`) records and internal f
 
 `<type>` is one of `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`,
 `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`,
-`affiliations`, `events`. `ruling_periods` only has the list.
+`affiliations`, `party_changes`, `events`. `ruling_periods` only has the list.
 
 `<id>` is the file path under `data/<type>/` without `.json`, so the ids of offices, terms and
 pledges contain `/`.

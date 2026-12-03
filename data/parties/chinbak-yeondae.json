@@ -1,7 +1,7 @@
 {
   "id": "chinbak-yeondae",
   "name": "친박연대",
-  "predecessor": null,
+  "predecessor": "mirae-hangukdang-2008",
   "period": {
     "starts_on": "2008-03-21",
     "ends_on": "2010-02-12",

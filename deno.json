@@ -6,6 +6,7 @@
     "docs": "deno run --allow-read=data,docs,schema --allow-write=docs scripts/docs_md.ts",
     "api": "deno run --allow-read=data,site,docs,schema --allow-write=dist/api scripts/api.ts",
     "affiliations": "deno run --env-file=.env --allow-read=data --allow-write=data/affiliations --allow-net=open.assembly.go.kr --allow-env=ASSEMBLY_API_KEY scripts/affiliations.ts",
+    "party_changes": "deno run --allow-read=data --allow-write=data/party_changes --allow-net=ko.wikipedia.org scripts/party_changes.ts",
     "links": "deno run --allow-read=data --allow-net scripts/links.ts",
     "test": "deno test --allow-read scripts/",
     "ci": "deno fmt --check && deno lint && deno task test && deno task validate"

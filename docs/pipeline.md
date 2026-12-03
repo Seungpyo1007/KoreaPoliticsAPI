@@ -59,7 +59,8 @@ Vercel은 `main`만 배포합니다(`vercel.json`의 `git.deploymentEnabled`). �
 
 ## 릴리스 전에 할 일
 
-1. 국회의원 의석이 바뀌었으면(보궐선거, 사퇴, 합당, 탈당) `deno task affiliations`로 현재 소속을 다시 받습니다
+1. 국회의원 의석이 바뀌었으면(보궐선거, 사퇴, 합당, 탈당) `deno task affiliations`로 현재 소속을 다시 받고,
+   `deno task party_changes 22`로 지금 국회의 당적 변동도 다시 받습니다
 2. 레코드를 바꿨으면 `deno task status`로 `data/_verify/status.json`을 다시 씁니다
 3. `deno task docs`로 [자리 코드표](/docs/codes)와 [데이터 범위](/docs/coverage)를 다시 씁니다
 4. 건수가 바뀌었으면 `README.md`, `README.en.md`, `docs/intro.md`의 숫자를 같이 고칩니다

@@ -1,0 +1,586 @@
+{
+  "id": "21",
+  "changes": [
+    {
+      "date": "2020-04-28",
+      "person_id": "yang-jeongsuk-1965",
+      "from_party_id": "deobureo-simindang",
+      "to_party_id": null,
+      "from_name": "더불어시민당",
+      "to_name": "무소속",
+      "reason": "더불어시민당 제명"
+    },
+    {
+      "date": "2020-05-12",
+      "person_id": "yong-hyein-1990",
+      "from_party_id": "deobureo-simindang",
+      "to_party_id": "gibon-sodeukdang",
+      "from_name": "더불어시민당",
+      "to_name": "기본소득당",
+      "reason": "더불어시민당 제명 기본소득당 입당"
+    },
+    {
+      "date": "2020-05-12",
+      "person_id": "jo-jeonghun-1972",
+      "from_party_id": "deobureo-simindang",
+      "to_party_id": "sidae-jeonhwan",
+      "from_name": "더불어시민당",
+      "to_name": "시대전환",
+      "reason": "더불어시민당 제명 시대전환 입당"
+    },
+    {
+      "date": "2020-05-15",
+      "person_id": null,
+      "from_party_id": "deobureo-simindang",
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "더불어시민당",
+      "to_name": "더불어민주당",
+      "reason": "합당"
+    },
+    {
+      "date": "2020-05-29",
+      "person_id": null,
+      "from_party_id": "mirae-hangukdang",
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "미래한국당",
+      "to_name": "미래통합당",
+      "reason": "합당"
+    },
+    {
+      "date": "2020-06-08",
+      "person_id": "bak-byeongseok-1952",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "국회의장 선출 더불어민주당 탈당"
+    },
+    {
+      "date": "2020-09-02",
+      "person_id": null,
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "gungminui-him",
+      "from_name": "미래통합당",
+      "to_name": "국민의힘",
+      "reason": "당명 변경"
+    },
+    {
+      "date": "2020-09-17",
+      "person_id": "gwon-seongdong-1960",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2020-09-18",
+      "person_id": "gim-honggeol-1963",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 제명"
+    },
+    {
+      "date": "2020-09-23",
+      "person_id": "bak-deokheum-1953",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "국민의힘 탈당"
+    },
+    {
+      "date": "2020-09-24",
+      "person_id": "i-sangjik-1963",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2020-12-22",
+      "person_id": "jeon-bongmin-1972",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "국민의힘 탈당"
+    },
+    {
+      "date": "2021-01-07",
+      "person_id": "gim-taeho-1962",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2021-04-14",
+      "person_id": "song-eonseok-1963",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "국민의힘 탈당"
+    },
+    {
+      "date": "2021-06-08",
+      "person_id": "yang-iwonyeong-1971",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 제명"
+    },
+    {
+      "date": "2021-06-24",
+      "person_id": "hong-junpyo-1954",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2021-07-14",
+      "person_id": "yang-hyangja-1967",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2021-08-05",
+      "person_id": "yun-sanghyeon-1962",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2021-08-27",
+      "person_id": "song-eonseok-1963",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2021-09-26",
+      "person_id": "gwak-sangdo-1959",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "국민의힘 탈당"
+    },
+    {
+      "date": "2021-10-08",
+      "person_id": "yang-iwonyeong-1971",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "더불어민주당 복당"
+    },
+    {
+      "date": "2021-12-07",
+      "person_id": "i-yongho-1960",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 입당"
+    },
+    {
+      "date": "2021-12-07",
+      "person_id": "jeon-bongmin-1972",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2021-12-30",
+      "person_id": "bak-deokheum-1953",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2022-01-18",
+      "person_id": null,
+      "from_party_id": "yeollin-minjudang",
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "열린민주당",
+      "to_name": "더불어민주당",
+      "reason": "합당"
+    },
+    {
+      "date": "2022-04-20",
+      "person_id": "min-hyeongbae-1961",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2022-04-26",
+      "person_id": "min-hyeongbae-1961",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "복당"
+    },
+    {
+      "date": "2022-05-03",
+      "person_id": null,
+      "from_party_id": "gungminui-dang-2020",
+      "to_party_id": "gungminui-him",
+      "from_name": "국민의당",
+      "to_name": "국민의힘",
+      "reason": "합당"
+    },
+    {
+      "date": "2022-05-16",
+      "person_id": "bak-wanju-1966",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 제명"
+    },
+    {
+      "date": "2022-05-30",
+      "person_id": "bak-byeongseok-1952",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "전반기 국회의장 임기 종료로 복당"
+    },
+    {
+      "date": "2022-06-13",
+      "person_id": "im-byeongheon-1953",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "국민의힘 복당"
+    },
+    {
+      "date": "2022-07-04",
+      "person_id": "gim-jinpyo-1947",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "후반기 국회의장 선출로 더불어민주당 탈당"
+    },
+    {
+      "date": "2023-05-03",
+      "person_id": "yun-gwanseok-1960",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "전당대회 돈봉투 의혹으로 탈당"
+    },
+    {
+      "date": "2023-05-03",
+      "person_id": "i-seongman-1961",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "전당대회 돈봉투 의혹으로 탈당"
+    },
+    {
+      "date": "2023-05-14",
+      "person_id": "gim-namguk-1982",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "코인 투기 의혹으로 탈당"
+    },
+    {
+      "date": "2023-05-24",
+      "person_id": "ha-yeongje-1954",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "정치자금법 위반으로 탈당"
+    },
+    {
+      "date": "2023-06-19",
+      "person_id": "hwangbo-seunghui-1976",
+      "from_party_id": "gungminui-him",
+      "to_party_id": null,
+      "from_name": "국민의힘",
+      "to_name": "무소속",
+      "reason": "공천 뇌물수수로 탈당"
+    },
+    {
+      "date": "2023-07-07",
+      "person_id": "gim-honggeol-1963",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "복당"
+    },
+    {
+      "date": "2023-08-28",
+      "person_id": "yang-hyangja-1967",
+      "from_party_id": null,
+      "to_party_id": "hangugui-huimang",
+      "from_name": "무소속",
+      "to_name": "한국의희망",
+      "reason": "창당"
+    },
+    {
+      "date": "2023-11-09",
+      "person_id": "jo-jeonghun-1972",
+      "from_party_id": "sidae-jeonhwan",
+      "to_party_id": "gungminui-him",
+      "from_name": "시대전환",
+      "to_name": "국민의힘",
+      "reason": "흡수합당"
+    },
+    {
+      "date": "2023-12-03",
+      "person_id": "i-sangmin-1958",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-01-08",
+      "person_id": "i-sangmin-1958",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "입당"
+    },
+    {
+      "date": "2024-01-10",
+      "person_id": "jo-eungcheon-1962",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-01-10",
+      "person_id": "i-wonuk-1963",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-01-10",
+      "person_id": "gim-jongmin-1964",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-01-24",
+      "person_id": "yang-hyangja-1967",
+      "from_party_id": "hangugui-huimang",
+      "to_party_id": "gaehyeok-sindang",
+      "from_name": "한국의희망",
+      "to_name": "개혁신당",
+      "reason": "합당"
+    },
+    {
+      "date": "2024-02-03",
+      "person_id": null,
+      "from_party_id": "jeonguidang",
+      "to_party_id": "noksaek-jeonguidang",
+      "from_name": "정의당",
+      "to_name": "녹색정의당",
+      "reason": "당명 변경"
+    },
+    {
+      "date": "2024-02-03",
+      "person_id": "yong-hyein-1990",
+      "from_party_id": "gibon-sodeukdang",
+      "to_party_id": "sae-jinbo-yeonhap",
+      "from_name": "기본소득당",
+      "to_name": "새진보연합",
+      "reason": "당명 변경"
+    },
+    {
+      "date": "2024-02-04",
+      "person_id": "gim-jongmin-1964",
+      "from_party_id": null,
+      "to_party_id": "saeroun-mirae",
+      "from_name": "무소속",
+      "to_name": "새로운미래",
+      "reason": "창당"
+    },
+    {
+      "date": "2024-02-09",
+      "person_id": "jo-eungcheon-1962",
+      "from_party_id": null,
+      "to_party_id": "gaehyeok-sindang",
+      "from_name": "무소속",
+      "to_name": "개혁신당",
+      "reason": "합당"
+    },
+    {
+      "date": "2024-02-09",
+      "person_id": "i-wonuk-1963",
+      "from_party_id": null,
+      "to_party_id": "gaehyeok-sindang",
+      "from_name": "무소속",
+      "to_name": "개혁신당",
+      "reason": "합당"
+    },
+    {
+      "date": "2024-02-09",
+      "person_id": "gim-jongmin-1964",
+      "from_party_id": "saeroun-mirae",
+      "to_party_id": "gaehyeok-sindang",
+      "from_name": "새로운미래",
+      "to_name": "개혁신당",
+      "reason": "합당"
+    },
+    {
+      "date": "2024-02-14",
+      "person_id": "yang-jeongsuk-1965",
+      "from_party_id": null,
+      "to_party_id": "gaehyeok-sindang",
+      "from_name": "무소속",
+      "to_name": "개혁신당",
+      "reason": "입당"
+    },
+    {
+      "date": "2024-02-19",
+      "person_id": "gim-yeongju-1955",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-02-20",
+      "person_id": "gim-jongmin-1964",
+      "from_party_id": "gaehyeok-sindang",
+      "to_party_id": "saeroun-mirae",
+      "from_name": "개혁신당",
+      "to_name": "새로운미래",
+      "reason": "합당 철회"
+    },
+    {
+      "date": "2024-02-27",
+      "person_id": "bak-yeongsun-1964",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "saeroun-mirae",
+      "from_name": "더불어민주당",
+      "to_name": "새로운미래",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2024-02-28",
+      "person_id": "seol-hun-1953",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-02-28",
+      "person_id": "i-sangheon-1954",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-03-04",
+      "person_id": "gim-yeongju-1955",
+      "from_party_id": null,
+      "to_party_id": "gungminui-him",
+      "from_name": "무소속",
+      "to_name": "국민의힘",
+      "reason": "입당"
+    },
+    {
+      "date": "2024-03-07",
+      "person_id": "hong-yeongpyo-1957",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "saeroun-mirae",
+      "from_name": "더불어민주당",
+      "to_name": "새로운미래",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2024-03-08",
+      "person_id": "hwangbo-seunghui-1976",
+      "from_party_id": null,
+      "to_party_id": "jayu-tongildang",
+      "from_name": "무소속",
+      "to_name": "자유통일당",
+      "reason": "입당"
+    },
+    {
+      "date": "2024-03-11",
+      "person_id": "jeon-hyesuk-1955",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2024-03-17",
+      "person_id": "o-yeonghwan-1988",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "saeroun-mirae",
+      "from_name": "더불어민주당",
+      "to_name": "새로운미래",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2024-03-17",
+      "person_id": "seol-hun-1953",
+      "from_party_id": null,
+      "to_party_id": "saeroun-mirae",
+      "from_name": "무소속",
+      "to_name": "새로운미래",
+      "reason": "입당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C21%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

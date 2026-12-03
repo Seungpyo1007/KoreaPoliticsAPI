@@ -1,5 +1,7 @@
 // Checks that need no file system, so the tests can feed them records directly.
 
+import { replay } from "./seats.ts";
+
 export type Tier = "T1" | "T2" | "T3" | "banned";
 export type Tiers = Record<Tier, string[]>;
 export type Status = "green" | "yellow" | "red";
@@ -18,6 +20,7 @@ export type Kind =
   | "tip"
   | "assembly"
   | "affiliation"
+  | "party_change"
   | "event";
 
 // deno-lint-ignore no-explicit-any
@@ -62,6 +65,7 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
       tips: "tip",
       assemblies: "assembly",
       affiliations: "affiliation",
+      party_changes: "party_change",
       events: "event",
     };
     const kind = kinds[rest[0]];
@@ -101,6 +105,7 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
     case "tip":
     case "assembly":
     case "affiliation":
+    case "party_change":
     case "research_group":
       want.push(["id", d.id, parts[0]]);
       break;
@@ -290,6 +295,14 @@ export function checkRefs(recs: Rec[]): Problem[] {
           need(r.path, `members[${i}].person_id`, m.person_id, people)
         );
         break;
+      case "party_change":
+        need(r.path, "id", d.id, assemblies);
+        d.changes.forEach((c: Json, i: number) => {
+          need(r.path, `changes[${i}].person_id`, c.person_id, people);
+          need(r.path, `changes[${i}].from_party_id`, c.from_party_id, parties);
+          need(r.path, `changes[${i}].to_party_id`, c.to_party_id, parties);
+        });
+        break;
       case "affiliation":
         need(r.path, "id", d.id, assemblies);
         d.members.forEach((m: Json, i: number) => {
@@ -420,10 +433,42 @@ export function checkTime(recs: Rec[]): Problem[] {
     }
   }
   out.push(...checkAffiliations(recs, periods));
+  out.push(...checkPartyChanges(recs));
   for (const r of recs.filter((r) => r.kind === "party")) {
     const from = r.data.colors.map((c: Json) => c.from ?? "");
     if (from.some((f: string, i: number) => i > 0 && f <= from[i - 1])) {
       out.push({ path: r.path, message: "colors must be ordered by from, oldest first" });
+    }
+  }
+  return out;
+}
+
+// Party changes replay over the assembly's terms: every move names a member sitting that day
+// who is in the party it starts from, every whole-party move finds members to move, and the
+// moves stay inside the assembly (or between its election and first sitting).
+export function checkPartyChanges(recs: Rec[]): Problem[] {
+  const out: Problem[] = [];
+  const assemblies = new Map(
+    recs.filter((r) => r.kind === "assembly").map((r) => [r.data.id, r.data]),
+  );
+  const terms = recs.filter((r) => r.kind === "term").map((r) => r.data);
+  for (const r of recs.filter((r) => r.kind === "party_change")) {
+    const asm = assemblies.get(r.data.id);
+    if (!asm) continue;
+    const first = asm.elections?.[0]?.date ?? asm.starts_on;
+    r.data.changes.forEach((c: Json, i: number) => {
+      if (c.date < first || (asm.ends_on !== null && c.date >= asm.ends_on)) {
+        out.push({
+          path: r.path,
+          message: `changes[${i}] on ${c.date} is outside assembly ${asm.id}`,
+        });
+      }
+      if (c.from_party_id === c.to_party_id) {
+        out.push({ path: r.path, message: `changes[${i}] moves to the same party` });
+      }
+    });
+    for (const p of replay(asm, terms, r.data.changes).problems) {
+      out.push({ path: r.path, message: `changes[${p.index}]: ${p.message}` });
     }
   }
   return out;

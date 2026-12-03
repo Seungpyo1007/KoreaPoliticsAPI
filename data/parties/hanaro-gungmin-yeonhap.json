@@ -1,0 +1,21 @@
+{
+  "id": "hanaro-gungmin-yeonhap",
+  "name": "하나로국민연합",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2002-11-09",
+    "ends_on": "2004-02-19",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%ED%95%98%EB%82%98%EB%A1%9C%EA%B5%AD%EB%AF%BC%EC%97%B0%ED%95%A9",
+      "https://www.hankookilbo.com/news/article/200211090097303393"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "창당대회는 2002-11-15. 시작일은 창당 전 창당준비위원회 단계로, 한국일보 2002-11-09 기사가 하나로국민연합(대표 이한동)을 창당준비위원회 결성 신고를 한 정당으로 이미 적은 날을 씀. 준비위 결성 날짜 자체는 못 찾음. 2004-02-19 이한동이 자민련에 복당하면서 자진 해산"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%ED%95%98%EB%82%98%EB%A1%9C%EA%B5%AD%EB%AF%BC%EC%97%B0%ED%95%A9"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

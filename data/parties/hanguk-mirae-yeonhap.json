@@ -1,0 +1,30 @@
+{
+  "id": "hanguk-mirae-yeonhap",
+  "name": "한국미래연합",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2002-05-17",
+    "ends_on": "2002-11-23",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%AF%B8%EB%9E%98%EC%97%B0%ED%95%A9"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "위키백과는 2002-11-19 한나라당과 합당했다고 적음. 끝나는 날은 16대 국회 의석 변동 표가 박근혜의 한나라당 이동을 2002-11-23으로 적은 것과 나무위키 정당 목록의 등록 말소일(2002-11-23)을 따름"
+  },
+  "colors": [
+    {
+      "hex": "#FB4B00",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%AF%B8%EB%9E%98%EC%97%B0%ED%95%A9"
+      ],
+      "checked_at": "2026-12-04",
+      "note": "한국어 위키백과 정보 상자의 상징색. 주황"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%AF%B8%EB%9E%98%EC%97%B0%ED%95%A9"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}
