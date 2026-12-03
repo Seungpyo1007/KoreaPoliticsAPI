@@ -204,9 +204,10 @@ Deno.test("seat history counts elected terms, falls back to results and tags 여
     },
   });
   const old = asm(1, {
-    elections: [{ date: "1991-04-01" }],
+    elections: [{ date: "1991-04-01" }, { kind: "통일주체국민회의", date: "1991-04-02" }],
     results: [
-      { chamber: "민의원", party_name: "합계", seats: 3 },
+      { chamber: "민의원", party_name: "합계", seats: 4 },
+      { chamber: "민의원", party_name: "통일주체국민회의", seats: 1 },
       { chamber: "민의원", party_name: "무소속", seats: 2 },
       { chamber: "민의원", party_name: "한나라당", seats: 1 },
       { chamber: "참의원", party_name: "한나라당", seats: 9 },
@@ -227,10 +228,13 @@ Deno.test("seat history counts elected terms, falls back to results and tags 여
   ];
   const out = seatHistory([recent, old], terms, [], parties, periods, color);
   assertEquals(out.map((h) => [h.assembly, h.source, h.seats, h.filled]), [
-    [1, "results", 3, 3],
+    [1, "results", 4, 4],
     [10, "terms", 5, 5],
   ]);
-  assertEquals(out[0].blocks.map((b: { side: string | null }) => b.side), ["무소속", null]);
+  assertEquals(
+    out[0].blocks.map((b: { name: string; side: string | null }) => [b.name, b.side]),
+    [["무소속", "무소속"], ["유신정우회", "대통령 추천"], ["한나라당", null]],
+  );
   assertEquals(
     out[1].blocks.map((
       b: { name: string; count: number; side: string },

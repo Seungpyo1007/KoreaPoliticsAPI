@@ -60,7 +60,7 @@
     },
     {
       "starts_on": "1962-03-24",
-      "ends_on": "1963-12-17",
+      "ends_on": "1963-08-30",
       "party_id": null,
       "president": "박정희 (대통령 권한대행)",
       "acting": true,
@@ -69,6 +69,19 @@
         "https://www.pa.go.kr/online_contents/inauguration/president05.jsp"
       ],
       "note": "윤보선 사임 뒤 국가재건최고회의 의장이 대행"
+    },
+    {
+      "starts_on": "1963-08-30",
+      "ends_on": "1963-12-17",
+      "party_id": "minju-gonghwadang",
+      "president": "박정희 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://www.uljin.go.kr/images/02_tour/sub04/pdf/gunji_90_%EC%A0%9C3%EA%B3%B5%ED%99%94%EA%B5%AD.pdf",
+        "https://www.pa.go.kr/online_contents/inauguration/president05.jsp",
+        "https://theme.archives.go.kr/next/chronology/searchArchive.do?page=194"
+      ],
+      "note": "1963-08-30 박정희가 예편하며 민주공화당에 입당해 대통령 후보가 됨. 대통령 취임 전까지 권한대행"
     },
     {
       "starts_on": "1963-12-17",
@@ -300,13 +313,35 @@
     },
     {
       "starts_on": "2003-09-29",
-      "ends_on": "2004-05-20",
+      "ends_on": "2004-03-12",
       "party_id": null,
       "president": "노무현",
       "source_urls": [
         "https://v.daum.net/v/20160903130105124"
       ],
       "note": "2003-09-29 민주당 탈당"
+    },
+    {
+      "starts_on": "2004-03-12",
+      "ends_on": "2004-05-14",
+      "party_id": null,
+      "president": "고건 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+        "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%8C%80%ED%86%B5%EB%A0%B9_%EB%AA%A9%EB%A1%9D"
+      ],
+      "note": "탄핵소추로 노무현 대통령 직무가 정지된 기간. 국무총리가 대행"
+    },
+    {
+      "starts_on": "2004-05-14",
+      "ends_on": "2004-05-20",
+      "party_id": null,
+      "president": "노무현",
+      "source_urls": [
+        "https://v.daum.net/v/20160903130105124"
+      ],
+      "note": "2004-05-14 헌법재판소 탄핵 기각으로 직무 복귀. 2004-05-20 열린우리당 입당 전까지 소속 정당 없음"
     },
     {
       "starts_on": "2004-05-20",

@@ -199,25 +199,35 @@ export function seatHistory(
   const alive = (p: Json, day: string) =>
     !p.period ||
     (p.period.starts_on <= day && (p.period.ends_on === null || day < p.period.ends_on));
+  // A results table names parties only. Several records share old names (민주당, 한국국민당),
+  // so a record whose period covers the day beats one with no period at all.
   const byName = (name: string, day: string) => {
     const found = [...parties.values()].filter((p) => p.name === name && alive(p, day));
+    const dated = found.filter((p) => p.period);
+    if (dated.length === 1) return dated[0];
     return found.length === 1 ? found[0] : undefined;
   };
   const rulingOn = (day: string) =>
     periods.find((r) => r.starts_on <= day && (r.ends_on === null || day < r.ends_on));
   const nameOf = (id: string) => parties.get(id)?.name ?? id;
-  const tally = (rows: { party_id: string | null; name: string }[], day: string) => {
+  const tally = (
+    rows: { party_id: string | null; name: string; appointed?: boolean }[],
+    day: string,
+  ) => {
     const r = rulingOn(day);
     const groups = new Map<string, Json>();
     for (const row of rows) {
       const key = row.party_id ?? `name:${row.name}`;
-      const g = groups.get(key) ?? { party_id: row.party_id, name: row.name, count: 0 };
+      const g = groups.get(key) ??
+        { party_id: row.party_id, name: row.name, count: 0, appointed: row.appointed ?? false };
       g.count++;
       groups.set(key, g);
     }
     return [...groups.values()].map((g) => {
       const independent = g.party_id === null && g.name === "무소속";
-      const side = independent
+      const side = g.appointed
+        ? "대통령 추천"
+        : independent
         ? "무소속"
         : !g.party_id || !r?.party_id
         ? null
@@ -226,7 +236,8 @@ export function seatHistory(
         : (r.partner_ids ?? []).includes(g.party_id)
         ? "연립 여당"
         : "야당";
-      return { ...g, color: g.party_id ? colorOn(parties.get(g.party_id), day) : null, side };
+      const { appointed: _, ...rest } = g;
+      return { ...rest, color: g.party_id ? colorOn(parties.get(g.party_id), day) : null, side };
     }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ko"));
   };
   const eras = (from: string, to: string) =>
@@ -251,7 +262,7 @@ export function seatHistory(
   for (const a of assemblies.map((e) => e.data).sort((x, y) => x.number - y.number)) {
     const day = a.elections[0]?.date ?? a.starts_on;
     const ids = a.elections.map((x: Json) => x.election_id).filter(Boolean);
-    let rows: { party_id: string | null; name: string }[];
+    let rows: { party_id: string | null; name: string; appointed?: boolean }[];
     let seats = a.seats;
     let source = "terms";
     if (ids.length) {
@@ -263,7 +274,19 @@ export function seatHistory(
       source = "results";
       const table = (a.results ?? []).filter((x: Json) => !x.chamber || x.chamber === "민의원");
       seats = table.find((x: Json) => x.party_name === "합계")?.seats ?? a.seats;
+      // Under the Yushin constitution (9대, 10대) a third of the seats were filled on the
+      // president's list by the 통일주체국민회의, whose row in the results carries that body's
+      // name. Those members sat as 유신정우회, so they show under it, tagged 대통령 추천.
+      const indirect = new Set(a.elections.map((x: Json) => x.kind).filter(Boolean));
       rows = table.filter((x: Json) => x.party_name !== "합계" && x.seats).flatMap((x: Json) => {
+        if (indirect.has(x.party_name) && x.party_name === "통일주체국민회의") {
+          const p = byName("유신정우회", a.starts_on);
+          return Array.from({ length: x.seats }, () => ({
+            party_id: p?.id ?? null,
+            name: "유신정우회",
+            appointed: true,
+          }));
+        }
         const p = x.party_name === "무소속" ? undefined : byName(x.party_name, day);
         return Array.from(
           { length: x.seats },
