@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-04",
   "periods": [
     {
       "starts_on": "1948-07-24",
@@ -212,21 +212,70 @@
       "ends_on": "2000-01-20",
       "party_id": "saejeongchi-gungminhoeui",
       "president": "김대중",
+      "partner_ids": [
+        "jayu-minju-yeonhap"
+      ],
       "source_urls": [
         "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
-        "https://ko.wikipedia.org/wiki/%EC%83%88%EC%A0%95%EC%B9%98%EA%B5%AD%EB%AF%BC%ED%9A%8C%EC%9D%98"
-      ]
+        "https://ko.wikipedia.org/wiki/%EC%83%88%EC%A0%95%EC%B9%98%EA%B5%AD%EB%AF%BC%ED%9A%8C%EC%9D%98",
+        "https://ko.wikipedia.org/wiki/DJP%EC%97%B0%ED%95%A9"
+      ],
+      "note": "김대중 정부는 자유민주연합과 공동정부(DJP 연합)로 출범. 김종필이 국무총리"
     },
     {
       "starts_on": "2000-01-20",
+      "ends_on": "2000-02-24",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "partner_ids": [
+        "jayu-minju-yeonhap"
+      ],
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://ko.wikipedia.org/wiki/DJP%EC%97%B0%ED%95%A9",
+        "https://www.seoul.co.kr/news/2000/02/25/20000225001001"
+      ],
+      "note": "새정치국민회의가 새천년민주당으로 바뀜. 자유민주연합과 공조는 이어짐"
+    },
+    {
+      "starts_on": "2000-02-24",
+      "ends_on": "2001-01-08",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://www.seoul.co.kr/news/2000/02/25/20000225001001"
+      ],
+      "note": "2000-02-24 자유민주연합 이한동 총재가 공조 파기와 야당 전환을 선언"
+    },
+    {
+      "starts_on": "2001-01-08",
+      "ends_on": "2001-09-03",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "partner_ids": [
+        "jayu-minju-yeonhap"
+      ],
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://www.seoul.co.kr/news/2001/01/09/20010109001001"
+      ],
+      "note": "2001-01-08 김대중·김종필 회동으로 공조 복원"
+    },
+    {
+      "starts_on": "2001-09-03",
       "ends_on": "2002-05-06",
       "party_id": "saecheonnyeon-minjudang",
       "president": "김대중",
       "source_urls": [
         "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
-        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp"
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://www.seoul.co.kr/news/2001/09/04/20010904003001"
       ],
-      "note": "새정치국민회의가 새천년민주당으로 바뀜"
+      "note": "2001-09-03 자유민주연합이 찬성한 임동원 통일부장관 해임건의안이 가결되며 공조가 깨짐"
     },
     {
       "starts_on": "2002-05-06",

@@ -24,7 +24,7 @@ flowchart LR
   outside_posts -- "person_id" --> people
   overseas_trips -- "person_id" --> people
   research_groups -- "members[].person_id" --> people
-  ruling_periods -- "party_id" --> parties
+  ruling_periods -- "party_id, partner_ids" --> parties
   affiliations -- "members[].person_id" --> people
   affiliations -- "members[].party_id" --> parties
   affiliations -- "id" --> assemblies
@@ -44,6 +44,7 @@ flowchart LR
 | `office.successor` → 자리 | 통합되거나 없어진 자치단체가 이어진 자리 |
 | `party.predecessor` → 정당 | 이름을 바꾸기 전 정당. 이름이 바뀌면 파일을 새로 만들고 이 필드로 잇습니다 |
 | `ruling_periods[].party_id` → 정당 | 대통령의 소속 정당. 무소속 기간은 `null` |
+| `ruling_periods[].partner_ids` → 정당 | 연립 여당. 김대중 정부의 자유민주연합처럼 함께 정부를 꾸린 정당이 있던 기간에만 있음 |
 | `affiliation.members[]` → 사람·정당 | 지금 국회 의원의 오늘 소속. 파일 이름이 국회 대수이고, 무소속은 `party_id`가 `null` |
 | 사진·위원회 경력·겸직·국외활동 → 사람 | 한 사람에 파일 하나. 파일 이름이 사람 id입니다 |
 | `research_group.members[].person_id` → 사람 | 연구단체 회원. 국회 자료에서 사람을 하나로 못 정하면 `null` |
@@ -99,7 +100,7 @@ data/terms/president/16/2004-03-12.json             임기: 고건 (권한대행
 - 한 자리의 임기가 겹치지 않는지. 권한대행은 겹쳐도 됩니다
 - 임기가 그 선거일보다 먼저 시작하지 않는지, 임기의 정당이 그 선거일에 있던 정당인지
 - `period`가 있는 자리(없어진 자치단체)의 임기가 그 기간 안에 있는지
-- 여당 기간이 빈틈없이 이어지는지
+- 여당 기간이 빈틈없이 이어지는지, 연립 여당이 그 기간 내내 있던 정당이고 대통령 소속 정당과 다른지
 - 현재 소속 명단이 `as_of` 날 임기 중인 국회의원과 똑같은지. 빠진 사람, 임기가 없는 사람, 두 번
   나온 사람이 있거나 그날 없던 정당이면 걸립니다. 보궐선거나 사퇴로 임기가 바뀌면
   `deno task affiliations`를 다시 돌려야 합니다

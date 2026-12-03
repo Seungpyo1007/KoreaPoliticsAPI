@@ -298,6 +298,7 @@
         "periods[].party_id": "여당 정당 id. 여당이 없던 기간(무소속 대통령, 권한대행 등)은 null",
         "periods[].president": "대통령 이름",
         "periods[].acting": "권한대행 기간이면 true",
+        "periods[].partner_ids": "대통령 소속 정당과 함께 정부를 꾸린 연립 여당 정당 id. 없으면 필드가 없음",
         "periods[].source_urls": "출처",
         "periods[].verified": "확인 여부",
         "periods[].note": "메모"

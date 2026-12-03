@@ -7,6 +7,7 @@ import {
   checkTime,
   classify,
   factStatus,
+  type Json,
   type Rec,
   recordStatus,
   tierOf,
@@ -159,6 +160,24 @@ Deno.test("ruling periods leave no gap", () => {
   ];
   assertEquals(checkTime(rp(ok)), []);
   assertEquals(checkTime(rp([{ ...ok[0], ends_on: "2022-05-09" }, ok[1]])).length, 1);
+});
+
+Deno.test("a coalition partner sits beside a ruling party that both existed for the period", () => {
+  const party: Rec = {
+    path: "p",
+    kind: "party",
+    data: { id: "jamin", colors: [], period: { starts_on: "1995-03-30", ends_on: "2006-04-07" } },
+  };
+  const rp = (p: Json): Rec => ({
+    path: "r",
+    kind: "ruling_periods",
+    data: { periods: [{ starts_on: "1998-02-25", ends_on: null, party_id: "gukmin", ...p }] },
+  });
+  const ends = (p: Json) => checkTime([party, rp(p)]).filter((x) => x.message.includes("partner"));
+  assertEquals(ends({ partner_ids: ["jamin"], ends_on: "2000-02-24" }).length, 0);
+  assertEquals(ends({ partner_ids: ["jamin"] }).length, 1); // open period outlives the party
+  assertEquals(ends({ partner_ids: ["jamin"], ends_on: "2000-02-24", party_id: null }).length, 1);
+  assertEquals(ends({ partner_ids: ["gukmin"], ends_on: "2000-02-24" }).length, 1);
 });
 
 Deno.test("an office with seats allows that many terms at once", () => {

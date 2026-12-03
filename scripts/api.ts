@@ -132,6 +132,11 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
   });
   const seats = seating(live("affiliation"), live("assembly"), parties, colorOn);
   if (seats) out.set("site-data/seats.json", seats);
+  const periods = (groups.get("ruling_periods") ?? []).flatMap((e) => e.data.periods ?? []);
+  out.set(
+    "site-data/history.json",
+    seatHistory(live("assembly"), live("term"), live("affiliation"), parties, periods, colorOn),
+  );
   return out;
 }
 
@@ -174,6 +179,135 @@ export function seating(
       color: g.party_id ? colorOn(parties.get(g.party_id), latest.as_of) : null,
     })),
   };
+}
+
+// Every assembly's seats right after its general election, plus today's, for the homepage's
+// assembly picker. From 14대 on the counts come from the elected terms of that election (term
+// records name each member). Earlier elections have no election ids on their terms, so they
+// use the assembly record's results table; 5대 keeps only the 민의원. Each party is tagged by
+// the ruling periods on election day: 여당, 연립 여당 (partner_ids), 야당, or nothing when the
+// president had no party. `eras` follows the ruling party through the whole term.
+export function seatHistory(
+  assemblies: Entry[],
+  terms: Entry[],
+  affiliations: Entry[],
+  parties: Map<string, Json>,
+  periods: Json[],
+  colorOn: (party: Json | undefined, day: string) => string | null,
+): Json[] {
+  const today = new Date().toISOString().slice(0, 10);
+  const alive = (p: Json, day: string) =>
+    !p.period ||
+    (p.period.starts_on <= day && (p.period.ends_on === null || day < p.period.ends_on));
+  const byName = (name: string, day: string) => {
+    const found = [...parties.values()].filter((p) => p.name === name && alive(p, day));
+    return found.length === 1 ? found[0] : undefined;
+  };
+  const rulingOn = (day: string) =>
+    periods.find((r) => r.starts_on <= day && (r.ends_on === null || day < r.ends_on));
+  const nameOf = (id: string) => parties.get(id)?.name ?? id;
+  const tally = (rows: { party_id: string | null; name: string }[], day: string) => {
+    const r = rulingOn(day);
+    const groups = new Map<string, Json>();
+    for (const row of rows) {
+      const key = row.party_id ?? `name:${row.name}`;
+      const g = groups.get(key) ?? { party_id: row.party_id, name: row.name, count: 0 };
+      g.count++;
+      groups.set(key, g);
+    }
+    return [...groups.values()].map((g) => {
+      const independent = g.party_id === null && g.name === "무소속";
+      const side = independent
+        ? "무소속"
+        : !g.party_id || !r?.party_id
+        ? null
+        : g.party_id === r.party_id
+        ? "여당"
+        : (r.partner_ids ?? []).includes(g.party_id)
+        ? "연립 여당"
+        : "야당";
+      return { ...g, color: g.party_id ? colorOn(parties.get(g.party_id), day) : null, side };
+    }).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ko"));
+  };
+  const eras = (from: string, to: string) =>
+    periods.filter((r) => r.starts_on < to && (r.ends_on === null || r.ends_on > from)).map((r) => {
+      const starts_on = r.starts_on > from ? r.starts_on : from;
+      return {
+        starts_on,
+        ends_on: r.ends_on === null || r.ends_on > to ? to : r.ends_on,
+        president: r.president,
+        party_id: r.party_id,
+        party: r.party_id ? nameOf(r.party_id) : null,
+        partners: (r.partner_ids ?? []).map(nameOf),
+        color: r.party_id ? colorOn(parties.get(r.party_id), starts_on) : null,
+      };
+    });
+  const elected = new Map<string, Json[]>();
+  for (const e of terms) {
+    if (e.data.how !== "elected" || !e.data.election_id) continue;
+    elected.set(e.data.election_id, [...(elected.get(e.data.election_id) ?? []), e.data]);
+  }
+  const out: Json[] = [];
+  for (const a of assemblies.map((e) => e.data).sort((x, y) => x.number - y.number)) {
+    const day = a.elections[0]?.date ?? a.starts_on;
+    const ids = a.elections.map((x: Json) => x.election_id).filter(Boolean);
+    let rows: { party_id: string | null; name: string }[];
+    let seats = a.seats;
+    let source = "terms";
+    if (ids.length) {
+      rows = ids.flatMap((id: string) => elected.get(id) ?? []).map((t: Json) => ({
+        party_id: t.party_id,
+        name: t.party_id ? nameOf(t.party_id) : t.party_name ?? "무소속",
+      }));
+    } else {
+      source = "results";
+      const table = (a.results ?? []).filter((x: Json) => !x.chamber || x.chamber === "민의원");
+      seats = table.find((x: Json) => x.party_name === "합계")?.seats ?? a.seats;
+      rows = table.filter((x: Json) => x.party_name !== "합계" && x.seats).flatMap((x: Json) => {
+        const p = x.party_name === "무소속" ? undefined : byName(x.party_name, day);
+        return Array.from(
+          { length: x.seats },
+          () => ({ party_id: p?.id ?? null, name: x.party_name }),
+        );
+      });
+    }
+    out.push({
+      assembly: a.number,
+      when: "election",
+      date: day,
+      starts_on: a.starts_on,
+      ends_on: a.ends_on,
+      seats,
+      filled: rows.length,
+      source,
+      president: rulingOn(day)?.president ?? null,
+      blocks: tally(rows, day),
+      eras: eras(a.starts_on, a.ends_on ?? today),
+    });
+  }
+  const latest = affiliations.map((e) => e.data)
+    .sort((a, b) => Number(b.id) - Number(a.id) || b.as_of.localeCompare(a.as_of))[0];
+  const asm = latest && assemblies.find((e) => e.data.id === latest.id)?.data;
+  if (latest && asm) {
+    const rows = latest.members.map((m: Json) => ({
+      party_id: m.party_id,
+      name: m.party_id ? nameOf(m.party_id) : m.party_name,
+    }));
+    out.push({
+      assembly: asm.number,
+      when: "now",
+      date: latest.as_of,
+      starts_on: asm.starts_on,
+      ends_on: asm.ends_on,
+      seats: asm.seats,
+      filled: rows.length,
+      source: "affiliations",
+      president: rulingOn(latest.as_of)?.president ?? null,
+      blocks: tally(rows, latest.as_of),
+      eras: eras(asm.starts_on, asm.ends_on ?? today),
+    });
+  }
+  return out;
 }
 
 // How a term's seat reads on screen: 서울 종로구 국회의원, 종로구청장, 서울특별시장, 제16대 대통령.

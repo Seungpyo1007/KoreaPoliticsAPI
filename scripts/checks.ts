@@ -272,9 +272,12 @@ export function checkRefs(recs: Rec[]): Problem[] {
         }
         break;
       case "ruling_periods":
-        d.periods.forEach((p: Json, i: number) =>
-          need(r.path, `periods[${i}].party_id`, p.party_id, parties)
-        );
+        d.periods.forEach((p: Json, i: number) => {
+          need(r.path, `periods[${i}].party_id`, p.party_id, parties);
+          (p.partner_ids ?? []).forEach((id: string, j: number) =>
+            need(r.path, `periods[${i}].partner_ids[${j}]`, id, parties)
+          );
+        });
         break;
       case "photo":
       case "committee":
@@ -395,6 +398,24 @@ export function checkTime(recs: Rec[]): Problem[] {
       }
       if (last && ps[i].ends_on !== null) {
         out.push({ path: r.path, message: "the last period should be open (ends_on null)" });
+      }
+      // A coalition partner shares power with the president's party, so it needs one, and it
+      // has to exist from the first day of the period to the last.
+      for (const id of ps[i].partner_ids ?? []) {
+        const at = `periods[${i}].partner_ids`;
+        if (ps[i].party_id === null || id === ps[i].party_id) {
+          out.push({
+            path: r.path,
+            message: `${at} has ${id} but the period's party is ${ps[i].party_id}`,
+          });
+        }
+        const life = periods.get(id);
+        if (
+          life && (ps[i].starts_on < life.starts_on ||
+            (life.ends_on !== null && (ps[i].ends_on === null || ps[i].ends_on > life.ends_on)))
+        ) {
+          out.push({ path: r.path, message: `${at}: ${id} did not exist for the whole period` });
+        }
       }
     }
   }

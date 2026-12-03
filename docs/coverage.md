@@ -24,7 +24,7 @@ title: 데이터 범위
 | [공약](/docs/reference/pledges) `pledges` | 987 | 987 | 0 |
 | [국회](/docs/reference/assemblies) `assemblies` | 22 | 22 | 0 |
 | [현재 소속](/docs/reference/affiliations) `affiliations` | 1 | 1 | 0 |
-| [여당 기간](/docs/reference/ruling_periods) `ruling_periods` | 34 | 0 | 1 |
+| [여당 기간](/docs/reference/ruling_periods) `ruling_periods` | 37 | 0 | 1 |
 | [연표](/docs/reference/events) `events` | 19 | 19 | 0 |
 | [용어 풀이](/docs/reference/tips) `tips` | 16 | 16 | 0 |
 
