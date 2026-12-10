@@ -40,6 +40,7 @@ const KINDS: Kind[] = [
   "assembly",
   "affiliation",
   "party_change",
+  "interim_legislature",
   "event",
 ];
 

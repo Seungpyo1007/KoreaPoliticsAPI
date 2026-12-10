@@ -74,6 +74,11 @@
     "yellow": 20,
     "red": 0
   },
+  "interim_legislature": {
+    "green": 1,
+    "yellow": 2,
+    "red": 0
+  },
   "event": {
     "green": 19,
     "yellow": 0,

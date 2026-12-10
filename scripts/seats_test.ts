@@ -1,5 +1,5 @@
 import { assertEquals } from "@std/assert";
-import { checkPartyChanges, type Rec } from "./checks.ts";
+import { checkInterim, checkPartyChanges, type Rec } from "./checks.ts";
 import { type Change, replay } from "./seats.ts";
 
 const asm = {
@@ -87,5 +87,50 @@ Deno.test("the validator replays party changes and keeps them inside the assembl
     "changes[0] on 1987-01-01 is outside assembly 13",
     "changes[1] moves to the same party",
     "changes[2]: d is in gh on 1989-02-01, not dj",
+  ]);
+});
+
+Deno.test("each member's timeline lists the party only when it changes", () => {
+  const r = replay(asm, terms, [
+    move("1989-06-01", "a", "dj", null),
+    move("1990-02-15", null, "tm", "mj"),
+  ]);
+  assertEquals(r.timelines.get("a"), [["1988-05-30", "dj"], ["1989-06-01", null]]);
+  assertEquals(r.timelines.get("c"), [["1988-05-30", "tm"], ["1990-02-15", "mj"]]);
+  // a list successor of a merged party starts in the party it merged into
+  assertEquals(r.timelines.get("f"), [["1990-04-01", "mj"]]);
+});
+
+Deno.test("a body standing in for the assembly sits in the gap after it", () => {
+  const recs: Rec[] = [
+    { path: "a8", kind: "assembly", data: { id: "8", number: 8, ends_on: "1972-10-18" } },
+    { path: "a9", kind: "assembly", data: { id: "9", number: 9, starts_on: "1973-03-12" } },
+    {
+      path: "ok",
+      kind: "interim_legislature",
+      data: {
+        after_assembly: "8",
+        starts_on: "1972-10-18",
+        ends_on: "1973-03-12",
+        members: 20,
+        max_members: null,
+      },
+    },
+    {
+      path: "bad",
+      kind: "interim_legislature",
+      data: {
+        after_assembly: "8",
+        starts_on: "1972-10-01",
+        ends_on: "1973-04-01",
+        members: null,
+        max_members: null,
+      },
+    },
+  ];
+  assertEquals(checkInterim(recs).map((p) => `${p.path}: ${p.message}`), [
+    "bad: starts 1972-10-01, before assembly 8 ends",
+    "bad: ends 1973-04-01, after assembly 9 starts",
+    "bad: members and max_members are both null",
   ]);
 });

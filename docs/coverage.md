@@ -25,6 +25,7 @@ title: 데이터 범위
 | [국회](/docs/reference/assemblies) `assemblies` | 22 | 22 | 0 |
 | [현재 소속](/docs/reference/affiliations) `affiliations` | 1 | 1 | 0 |
 | [당적 변동](/docs/reference/party_changes) `party_changes` | 20 | 0 | 20 |
+| [국회 대행 기구](/docs/reference/interim_legislatures) `interim_legislatures` | 3 | 1 | 2 |
 | [여당 기간](/docs/reference/ruling_periods) `ruling_periods` | 40 | 0 | 1 |
 | [연표](/docs/reference/events) `events` | 19 | 19 | 0 |
 | [용어 풀이](/docs/reference/tips) `tips` | 16 | 16 | 0 |

@@ -304,6 +304,27 @@
         "changes[].note": "이 변동에 붙인 설명. 출처끼리 날짜가 다르거나 손으로 고친 행에 적음"
       }
     },
+    "interim_legislatures": {
+      "kind": "interim_legislature",
+      "title": "국회 대행 기구",
+      "summary": "국회가 해산되어 없던 기간에 국회 권한을 대신 행사한 기구입니다. 1961년 국가재건최고회의, 1972년 비상국무회의, 1980년 국가보위입법회의 세 개가 있습니다. 선거로 뽑은 기구가 아니어서 정당별 의석은 없습니다.",
+      "example": "legislative-council-1980",
+      "fields": {
+        "id": "기구 id",
+        "name": "기구 이름",
+        "after_assembly": "이 기구 바로 앞에 해산된 국회 대수",
+        "starts_on": "국회 권한을 대신하기 시작한 날",
+        "ends_on": "다음 국회가 열린 날. 이날은 포함하지 않음",
+        "members": "구성원 수. 시기마다 달라 한 숫자로 못 적으면 null",
+        "max_members": "법이 정한 정원 상한. 정원이 따로 없으면 null",
+        "members_note": "구성원이 누구였는지와 숫자의 근거",
+        "summary": "무엇을 했는지 한두 문장",
+        "source_urls": "출처",
+        "verified": "확인 여부",
+        "checked_at": "마지막 확인일",
+        "note": "출처끼리 날짜나 숫자가 다를 때 적는 메모"
+      }
+    },
     "ruling_periods": {
       "kind": "ruling_periods",
       "title": "여당 기간",

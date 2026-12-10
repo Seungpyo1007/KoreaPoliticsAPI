@@ -1,0 +1,19 @@
+{
+  "id": "supreme-council-1961",
+  "name": "국가재건최고회의",
+  "after_assembly": "5",
+  "starts_on": "1961-05-19",
+  "ends_on": "1963-12-17",
+  "members": null,
+  "max_members": 32,
+  "members_note": "국가재건비상조치법은 최고위원을 20명 이상 32명 이내로 정했다(1962년 개정으로 15명 이상). 시기마다 인원이 달라 한 숫자로 적지 않음",
+  "summary": "5·16 군사정변 뒤 군사혁명위원회를 고친 이름. 현역·예비역 장교인 최고위원이 국회 권한을 대신 행사함",
+  "source_urls": [
+    "https://encykorea.aks.ac.kr/Article/E0066238",
+    "https://ko.wikisource.org/wiki/국가재건비상조치법",
+    "https://ko.wikipedia.org/wiki/국가재건최고회의"
+  ],
+  "note": "끝난 날은 민족문화대백과가 1963-12-16까지, 위키백과가 12-17 해체로 적음. 제6대 국회 개원일(12-17)을 끝으로 둠",
+  "verified": false,
+  "checked_at": "2026-12-11"
+}

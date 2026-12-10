@@ -25,6 +25,8 @@ export interface Replay {
   snapshots: Snapshot[];
   // each sitting member's party at the end of a day
   partyOn(day: string): Map<string, string | null>;
+  // each member's party from the first day they sit: [day, party id or null], one entry per change
+  timelines: Map<string, [string, string | null][]>;
 }
 
 // Assembly terms that belong to this assembly: they start inside it.
@@ -126,5 +128,13 @@ export function replay(asm: Json, terms: Json[], changes: Change[]): Replay {
     for (const p of partyOn(date).values()) counts.set(p ?? "", (counts.get(p ?? "") ?? 0) + 1);
     return { date, counts };
   });
-  return { problems, snapshots, partyOn };
+  const timelines = new Map<string, [string, string | null][]>();
+  for (const h of history) {
+    for (const [id, p] of h.party) {
+      const list = timelines.get(id) ?? [];
+      if (list.length === 0 || list[list.length - 1][1] !== p) list.push([h.date, p]);
+      timelines.set(id, list);
+    }
+  }
+  return { problems, snapshots, partyOn, timelines };
 }

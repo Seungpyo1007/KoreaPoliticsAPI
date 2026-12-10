@@ -5,7 +5,7 @@
 //
 //   deno task api
 
-import { replay } from "./seats.ts";
+import { assemblyTerms, replay } from "./seats.ts";
 import type { Json, Kind } from "./checks.ts";
 import { type Entry, LICENSE, NAMES, readData, records, SCHEMA_VERSION } from "./bundle.ts";
 import { readSources, writeDocs } from "./docs.ts";
@@ -150,6 +150,11 @@ export function site(groups: Map<Kind, Entry[]>, status: Json = {}): Map<string,
       periods,
       colorOn,
       live("party_change"),
+      {
+        people: new Map(live("person").map((e) => [e.data.id, e.data])),
+        offices: new Map(live("office").map((e) => [`${e.data.type}/${e.data.id}`, e.data])),
+        interim: live("interim_legislature").map((e) => e.data),
+      },
     ),
   );
   return out;
@@ -210,9 +215,34 @@ export function seatHistory(
   periods: Json[],
   colorOn: (party: Json | undefined, day: string) => string | null,
   changes: Entry[] = [],
+  extra: { people?: Map<string, Json>; offices?: Map<string, Json>; interim?: Json[] } = {},
 ): Json[] {
   const termData = terms.map((e) => e.data);
   const changesOf = new Map(changes.map((e) => [e.data.id, e.data.changes]));
+  // Who sat in each seat, so a dot on the hemicycle can name its member:
+  // [person id, name, name in hanja, seat, how, starts_on, ends_on, [[day, party id], ...]].
+  // The party list starts on the member's first day and has an entry per change.
+  const member = (t: Json, timeline: [string, string | null][]) => {
+    const p = extra.people?.get(t.person_id);
+    const parties = timeline.filter(([d]) => t.ends_on === null || d < t.ends_on);
+    return [
+      t.person_id,
+      p?.name ?? t.person_id,
+      p?.name_hanja ?? null,
+      extra.offices?.get(t.office)?.name ?? null,
+      t.how ?? null,
+      t.starts_on,
+      t.ends_on,
+      parties.map(([d, id], i) => [i === 0 && d < t.starts_on ? t.starts_on : d, id]),
+    ];
+  };
+  const members = (a: Json) => {
+    const r = replay(a, termData, changesOf.get(a.id) ?? []);
+    return assemblyTerms(a, termData).map((t) => member(t, r.timelines.get(t.person_id) ?? []))
+      .sort((x, y) =>
+        String(x[5]).localeCompare(String(y[5])) || String(x[1]).localeCompare(String(y[1]), "ko")
+      );
+  };
   // Seats day by day: who sits from the terms, which party from the election party replayed
   // through party_changes. A step is kept only when some party's count moves.
   const steps = (a: Json) => {
@@ -305,7 +335,23 @@ export function seatHistory(
   }
   const withSteps = (a: Json) => {
     const list = steps(a);
-    return list.length ? { steps: list, step_parties: stepParties(list) } : {};
+    if (!list.length) return {};
+    const who = members(a);
+    const named = stepParties(list);
+    // a party a member passed through between two steps still needs its name and colour
+    for (const m of who) {
+      for (const [d, id] of m[7] as [string, string | null][]) {
+        if (id && !named[id]) named[id] = { name: nameOf(id), color: colorOn(parties.get(id), d) };
+      }
+    }
+    return { steps: list, step_parties: named, members: who };
+  };
+  // the body that stood in for the assembly in the gap after it, if any
+  const interimAfter = (a: Json) => {
+    const b = (extra.interim ?? []).find((x) => x.after_assembly === a.id);
+    if (!b) return {};
+    const { verified: _v, checked_at: _c, after_assembly: _a, ...rest } = b;
+    return { interim: rest };
   };
   const out: Json[] = [];
   for (const a of assemblies.map((e) => e.data).sort((x, y) => x.number - y.number)) {
@@ -356,6 +402,7 @@ export function seatHistory(
       blocks: tally(rows, day),
       eras: eras(a.starts_on, a.ends_on ?? today),
       ...withSteps(a),
+      ...interimAfter(a),
     });
   }
   const latest = affiliations.map((e) => e.data)
@@ -378,6 +425,19 @@ export function seatHistory(
       president: rulingOn(latest.as_of)?.president ?? null,
       blocks: tally(rows, latest.as_of),
       eras: eras(asm.starts_on, asm.ends_on ?? today),
+      // today's members, each with the term they sit on and today's party
+      members: latest.members.map((m: Json) => {
+        const t = assemblyTerms(asm, termData).find((x) =>
+          x.person_id === m.person_id && x.starts_on <= latest.as_of &&
+          (x.ends_on === null || latest.as_of < x.ends_on)
+        );
+        const row = member(
+          t ?? { person_id: m.person_id, starts_on: asm.starts_on, ends_on: null },
+          [[latest.as_of, m.party_id]],
+        );
+        row[7] = [[latest.as_of, m.party_id]];
+        return row;
+      }),
     });
   }
   return out;

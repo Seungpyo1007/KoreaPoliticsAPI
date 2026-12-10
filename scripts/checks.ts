@@ -21,6 +21,7 @@ export type Kind =
   | "assembly"
   | "affiliation"
   | "party_change"
+  | "interim_legislature"
   | "event";
 
 // deno-lint-ignore no-explicit-any
@@ -66,6 +67,7 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
       assemblies: "assembly",
       affiliations: "affiliation",
       party_changes: "party_change",
+      interim_legislatures: "interim_legislature",
       events: "event",
     };
     const kind = kinds[rest[0]];
@@ -106,6 +108,7 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
     case "assembly":
     case "affiliation":
     case "party_change":
+    case "interim_legislature":
     case "research_group":
       want.push(["id", d.id, parts[0]]);
       break;
@@ -295,6 +298,9 @@ export function checkRefs(recs: Rec[]): Problem[] {
           need(r.path, `members[${i}].person_id`, m.person_id, people)
         );
         break;
+      case "interim_legislature":
+        need(r.path, "after_assembly", d.after_assembly, assemblies);
+        break;
       case "party_change":
         need(r.path, "id", d.id, assemblies);
         d.changes.forEach((c: Json, i: number) => {
@@ -434,6 +440,7 @@ export function checkTime(recs: Rec[]): Problem[] {
   }
   out.push(...checkAffiliations(recs, periods));
   out.push(...checkPartyChanges(recs));
+  out.push(...checkInterim(recs));
   for (const r of recs.filter((r) => r.kind === "party")) {
     const from = r.data.colors.map((c: Json) => c.from ?? "");
     if (from.some((f: string, i: number) => i > 0 && f <= from[i - 1])) {
@@ -469,6 +476,39 @@ export function checkPartyChanges(recs: Rec[]): Problem[] {
     });
     for (const p of replay(asm, terms, r.data.changes).problems) {
       out.push({ path: r.path, message: `changes[${p.index}]: ${p.message}` });
+    }
+  }
+  return out;
+}
+
+// A body that made laws while no assembly sat has to fit in the gap after its assembly: from
+// that assembly's end to the next one's start.
+export function checkInterim(recs: Rec[]): Problem[] {
+  const out: Problem[] = [];
+  const list = recs.filter((r) => r.kind === "assembly").map((r) => r.data)
+    .sort((a, b) => a.number - b.number);
+  for (const r of recs.filter((r) => r.kind === "interim_legislature")) {
+    const d = r.data;
+    const i = list.findIndex((a) => a.id === d.after_assembly);
+    if (i < 0) continue;
+    const before = list[i], next = list[i + 1];
+    if (d.starts_on >= d.ends_on) {
+      out.push({
+        path: r.path,
+        message: `starts_on ${d.starts_on} is not before ends_on ${d.ends_on}`,
+      });
+    }
+    if (before.ends_on === null || d.starts_on < before.ends_on) {
+      out.push({
+        path: r.path,
+        message: `starts ${d.starts_on}, before assembly ${before.id} ends`,
+      });
+    }
+    if (next && d.ends_on > next.starts_on) {
+      out.push({ path: r.path, message: `ends ${d.ends_on}, after assembly ${next.id} starts` });
+    }
+    if (d.members === null && d.max_members === null) {
+      out.push({ path: r.path, message: "members and max_members are both null" });
     }
   }
   return out;
