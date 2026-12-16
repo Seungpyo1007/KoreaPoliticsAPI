@@ -1,0 +1,20 @@
+{
+  "id": "jinbo-jeonguidang",
+  "name": "진보정의당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2012-10-21",
+    "ends_on": "2013-07-21",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9D%98%EB%8B%B9_%28%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2012-10-21 창당대회. 2013-07-21 정의당으로 이름을 바꿈"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9D%98%EB%8B%B9_%28%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

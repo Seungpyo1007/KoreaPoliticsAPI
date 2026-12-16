@@ -1,0 +1,18 @@
+{
+  "id": "legislative-council-1980",
+  "name": "국가보위입법회의",
+  "after_assembly": "10",
+  "starts_on": "1980-10-29",
+  "ends_on": "1981-04-11",
+  "members": 81,
+  "max_members": null,
+  "members_note": "대통령이 임명한 입법의원",
+  "summary": "제5공화국 헌법 부칙에 따라 국회 권한을 대신 행사한 임시 입법기구. 법률안 189건을 포함한 215건을 의결함",
+  "source_urls": [
+    "https://encykorea.aks.ac.kr/Article/E0006135",
+    "https://ko.wikipedia.org/wiki/국가보위입법회의"
+  ],
+  "note": "위키백과는 1980-10-27 설치로 적고, 국가보위비상대책위원회를 10-29에 이 회의로 바꾼 것으로 보는 자료도 있음. 제10대 국회 끝 다음 날인 10-29부터 둠. 1981-04-10까지 존속",
+  "verified": false,
+  "checked_at": "2026-12-11"
+}

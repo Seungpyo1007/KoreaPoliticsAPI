@@ -1,0 +1,46 @@
+---
+// API: pick a type, open a record. The type list with its counts is drawn at build time from
+// /v1/index.json and docs/reference.json; scripts/api.js fetches the records.
+import Band from "./Band.astro";
+import { fmt, read } from "../lib/data.js";
+const ref = read("site-data/reference.json");
+const counts = Object.fromEntries(Object.entries(read("v1/index.json").collections).map(([k, v]) => [k, v.count]));
+const first = ref.types.people;
+---
+<section class="screen" id="api" aria-labelledby="h-api">
+  <Band id="h-api" title="API" hand="주소 하나에 레코드 하나">
+    <span class="band-side">가입이나 키 없이 <b>GET</b> · 모든 응답에 CORS 허용</span>
+  </Band>
+  <div class="api-main">
+    <nav class="types" id="types" aria-label="데이터 종류">
+      {Object.entries(ref.types).map(([k, t], n) => (
+        <button type="button" style={`--i:${n}`} data-key={k} data-count={counts[k] ?? 0} aria-pressed={String(k === "people")}><span>{t.title}</span><span class="n">{counts[k] !== undefined ? fmt(counts[k]) : ""}</span></button>
+      ))}
+    </nav>
+    <div class="api-right">
+      <p class="muted api-sum" id="api-sum">{first.summary}</p>
+      <form class="req" id="req">
+        <label class="req-bar">
+          <span class="verb mono">GET</span>
+          <span class="mono path" id="req-prefix">/v1/people/</span>
+          <input class="mono" id="rid" autocomplete="off" spellcheck="false" aria-label="레코드 id" value={first.example}>
+        </label>
+        <button type="submit" class="pill pine big-pill">열어 보기</button>
+      </form>
+      <div class="examples"><span class="micro">예시</span><span id="examples"></span></div>
+      <div class="sheet" id="sheet" aria-live="polite">
+        <div class="sheet-head">
+          <i class="st-dot" id="st-dot"></i><b class="mono" id="st-code"></b><span class="muted" id="st-text"></span>
+          <span class="grow"></span>
+          <span class="seg" role="tablist" aria-label="보기 방식" id="view-seg">
+            <button type="button" role="tab" data-view="table" aria-selected="true">항목</button>
+            <button type="button" role="tab" data-view="json" aria-selected="false">JSON</button>
+          </span>
+          <button type="button" class="chip-btn" id="copy">curl 복사</button>
+        </div>
+        <code class="mono curl" id="curl"></code>
+        <div class="sheet-body" id="sheet-body"></div>
+      </div>
+    </div>
+  </div>
+</section>

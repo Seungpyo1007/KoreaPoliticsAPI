@@ -1,0 +1,26 @@
+---
+// Sticky header: brand, section links (a bar slides under the one in view), docs, theme, release.
+const links = [["person", "인물"], ["top", "국회"], ["api", "API"], ["check", "출처"], ["get", "받는 법"]];
+---
+<header class="top">
+  <a class="brand" href="#top">
+    <svg class="mark" aria-hidden="true" width="30" height="30" viewBox="0 0 512 512">
+      <rect x="8" y="8" width="496" height="496" rx="110" class="mark-box"/>
+      <circle class="mk" pathLength="1" cx="256" cy="256" r="136" transform="rotate(-90 256 256)"/>
+      <path class="mk mk2" pathLength="1" d="M258 160V356"/>
+      <path class="mk mk3" pathLength="1" d="M262 264L334 216"/>
+    </svg>
+    <span>KoreaPoliticsAPI</span>
+  </a>
+  <nav class="links" aria-label="페이지 안 이동">
+    {links.map(([id, label]) => <a href={`#${id}`} data-sec={id}>{label}</a>)}
+  </nav>
+  <span class="grow"></span>
+  <a class="docs" href="/docs/intro">문서</a>
+  <button type="button" class="theme" id="theme" aria-label="테마" data-mode="system">
+    <svg class="t-sys" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" class="fill"/></svg>
+    <svg class="t-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    <svg class="t-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+  </button>
+  <a class="pill pine" href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest">릴리스 받기</a>
+</header>

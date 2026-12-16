@@ -1,0 +1,23 @@
+{
+  "id": "sae-hangukdang",
+  "name": "새한국당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "1992-11-17",
+    "ends_on": "1995-03-07",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%281991%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+      "https://www.hankookilbo.com/news/article/199211180053930295",
+      "https://encykorea.aks.ac.kr/Article/E0027474"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "1992-11-17 잠실 실내체육관에서 창당대회(한국일보 1992-11-18). 1992-10-23 발기인대회. 위키백과 새한국당 글은 1992년 10월 창당, 1995년 3월 합당으로만 적음. 합당일 1995-03-07은 위키백과 민주당(1991년) 글 연표 기준이고, 민주당 전당대회의 통합 선언은 1995-02-24"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EC%83%88%ED%95%9C%EA%B5%AD%EB%8B%B9",
+    "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%281991%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

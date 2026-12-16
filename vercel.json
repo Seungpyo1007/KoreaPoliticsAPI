@@ -1,8 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "curl -fsSL https://deno.land/install.sh | sh -s -- -y v2.9.7",
-  "buildCommand": "$HOME/.deno/bin/deno task api",
+  "installCommand": "curl -fsSL https://deno.land/install.sh | sh -s -- -y v2.9.7 && npm ci --prefix web",
+  "buildCommand": "$HOME/.deno/bin/deno task api && $HOME/.deno/bin/deno task web",
   "outputDirectory": "dist/api",
   "trailingSlash": false,
   "git": {

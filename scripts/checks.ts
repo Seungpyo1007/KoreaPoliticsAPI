@@ -1,5 +1,7 @@
 // Checks that need no file system, so the tests can feed them records directly.
 
+import { replay } from "./seats.ts";
+
 export type Tier = "T1" | "T2" | "T3" | "banned";
 export type Tiers = Record<Tier, string[]>;
 export type Status = "green" | "yellow" | "red";
@@ -17,6 +19,9 @@ export type Kind =
   | "pledge"
   | "tip"
   | "assembly"
+  | "affiliation"
+  | "party_change"
+  | "interim_legislature"
   | "event";
 
 // deno-lint-ignore no-explicit-any
@@ -60,6 +65,9 @@ export function classify(path: string): { kind: Kind; parts: string[] } | null {
       parties: "party",
       tips: "tip",
       assemblies: "assembly",
+      affiliations: "affiliation",
+      party_changes: "party_change",
+      interim_legislatures: "interim_legislature",
       events: "event",
     };
     const kind = kinds[rest[0]];
@@ -98,6 +106,9 @@ export function checkPath(rec: Rec, parts: string[]): string[] {
     case "party":
     case "tip":
     case "assembly":
+    case "affiliation":
+    case "party_change":
+    case "interim_legislature":
     case "research_group":
       want.push(["id", d.id, parts[0]]);
       break;
@@ -247,6 +258,7 @@ export function checkRefs(recs: Rec[]): Problem[] {
   const ids = (kind: Kind) => new Set(recs.filter((r) => r.kind === kind).map((r) => r.data.id));
   const people = ids("person");
   const parties = ids("party");
+  const assemblies = ids("assembly");
   const offices = new Set(
     recs.filter((r) => r.kind === "office").map((r) => `${r.data.type}/${r.data.id}`),
   );
@@ -268,9 +280,12 @@ export function checkRefs(recs: Rec[]): Problem[] {
         }
         break;
       case "ruling_periods":
-        d.periods.forEach((p: Json, i: number) =>
-          need(r.path, `periods[${i}].party_id`, p.party_id, parties)
-        );
+        d.periods.forEach((p: Json, i: number) => {
+          need(r.path, `periods[${i}].party_id`, p.party_id, parties);
+          (p.partner_ids ?? []).forEach((id: string, j: number) =>
+            need(r.path, `periods[${i}].partner_ids[${j}]`, id, parties)
+          );
+        });
         break;
       case "photo":
       case "committee":
@@ -282,6 +297,24 @@ export function checkRefs(recs: Rec[]): Problem[] {
         d.members.forEach((m: Json, i: number) =>
           need(r.path, `members[${i}].person_id`, m.person_id, people)
         );
+        break;
+      case "interim_legislature":
+        need(r.path, "after_assembly", d.after_assembly, assemblies);
+        break;
+      case "party_change":
+        need(r.path, "id", d.id, assemblies);
+        d.changes.forEach((c: Json, i: number) => {
+          need(r.path, `changes[${i}].person_id`, c.person_id, people);
+          need(r.path, `changes[${i}].from_party_id`, c.from_party_id, parties);
+          need(r.path, `changes[${i}].to_party_id`, c.to_party_id, parties);
+        });
+        break;
+      case "affiliation":
+        need(r.path, "id", d.id, assemblies);
+        d.members.forEach((m: Json, i: number) => {
+          need(r.path, `members[${i}].person_id`, m.person_id, people);
+          need(r.path, `members[${i}].party_id`, m.party_id, parties);
+        });
         break;
       case "term":
         need(r.path, "office", d.office, offices);
@@ -385,12 +418,157 @@ export function checkTime(recs: Rec[]): Problem[] {
       if (last && ps[i].ends_on !== null) {
         out.push({ path: r.path, message: "the last period should be open (ends_on null)" });
       }
+      // A coalition partner shares power with the president's party, so it needs one, and it
+      // has to exist from the first day of the period to the last.
+      for (const id of ps[i].partner_ids ?? []) {
+        const at = `periods[${i}].partner_ids`;
+        if (ps[i].party_id === null || id === ps[i].party_id) {
+          out.push({
+            path: r.path,
+            message: `${at} has ${id} but the period's party is ${ps[i].party_id}`,
+          });
+        }
+        const life = periods.get(id);
+        if (
+          life && (ps[i].starts_on < life.starts_on ||
+            (life.ends_on !== null && (ps[i].ends_on === null || ps[i].ends_on > life.ends_on)))
+        ) {
+          out.push({ path: r.path, message: `${at}: ${id} did not exist for the whole period` });
+        }
+      }
     }
   }
+  out.push(...checkAffiliations(recs, periods));
+  out.push(...checkPartyChanges(recs));
+  out.push(...checkInterim(recs));
   for (const r of recs.filter((r) => r.kind === "party")) {
     const from = r.data.colors.map((c: Json) => c.from ?? "");
     if (from.some((f: string, i: number) => i > 0 && f <= from[i - 1])) {
       out.push({ path: r.path, message: "colors must be ordered by from, oldest first" });
+    }
+  }
+  return out;
+}
+
+// Party changes replay over the assembly's terms: every move names a member sitting that day
+// who is in the party it starts from, every whole-party move finds members to move, and the
+// moves stay inside the assembly (or between its election and first sitting).
+export function checkPartyChanges(recs: Rec[]): Problem[] {
+  const out: Problem[] = [];
+  const assemblies = new Map(
+    recs.filter((r) => r.kind === "assembly").map((r) => [r.data.id, r.data]),
+  );
+  const terms = recs.filter((r) => r.kind === "term").map((r) => r.data);
+  for (const r of recs.filter((r) => r.kind === "party_change")) {
+    const asm = assemblies.get(r.data.id);
+    if (!asm) continue;
+    const first = asm.elections?.[0]?.date ?? asm.starts_on;
+    r.data.changes.forEach((c: Json, i: number) => {
+      if (c.date < first || (asm.ends_on !== null && c.date >= asm.ends_on)) {
+        out.push({
+          path: r.path,
+          message: `changes[${i}] on ${c.date} is outside assembly ${asm.id}`,
+        });
+      }
+      if (c.from_party_id === c.to_party_id) {
+        out.push({ path: r.path, message: `changes[${i}] moves to the same party` });
+      }
+    });
+    for (const p of replay(asm, terms, r.data.changes).problems) {
+      out.push({ path: r.path, message: `changes[${p.index}]: ${p.message}` });
+    }
+  }
+  return out;
+}
+
+// A body that made laws while no assembly sat has to fit in the gap after its assembly: from
+// that assembly's end to the next one's start.
+export function checkInterim(recs: Rec[]): Problem[] {
+  const out: Problem[] = [];
+  const list = recs.filter((r) => r.kind === "assembly").map((r) => r.data)
+    .sort((a, b) => a.number - b.number);
+  for (const r of recs.filter((r) => r.kind === "interim_legislature")) {
+    const d = r.data;
+    const i = list.findIndex((a) => a.id === d.after_assembly);
+    if (i < 0) continue;
+    const before = list[i], next = list[i + 1];
+    if (d.starts_on >= d.ends_on) {
+      out.push({
+        path: r.path,
+        message: `starts_on ${d.starts_on} is not before ends_on ${d.ends_on}`,
+      });
+    }
+    if (before.ends_on === null || d.starts_on < before.ends_on) {
+      out.push({
+        path: r.path,
+        message: `starts ${d.starts_on}, before assembly ${before.id} ends`,
+      });
+    }
+    if (next && d.ends_on > next.starts_on) {
+      out.push({ path: r.path, message: `ends ${d.ends_on}, after assembly ${next.id} starts` });
+    }
+    if (d.members === null && d.max_members === null) {
+      out.push({ path: r.path, message: "members and max_members are both null" });
+    }
+  }
+  return out;
+}
+
+// An affiliation snapshot lists exactly the members whose assembly term is open on as_of,
+// each once, under a party that existed that day.
+export function checkAffiliations(recs: Rec[], periods: Map<string, Json>): Problem[] {
+  const out: Problem[] = [];
+  const assemblies = new Map(
+    recs.filter((r) => r.kind === "assembly").map((r) => [r.data.id, r.data]),
+  );
+  const terms = recs.filter((r) =>
+    r.kind === "term" && r.data.withdrawn !== true && String(r.data.office).startsWith("assembly/")
+  );
+  for (const r of recs.filter((r) => r.kind === "affiliation")) {
+    const d = r.data;
+    const asm = assemblies.get(d.id);
+    if (!asm) continue;
+    const day = d.as_of;
+    if (day < asm.starts_on || (asm.ends_on !== null && day >= asm.ends_on)) {
+      out.push({
+        path: r.path,
+        message: `as_of ${day} is outside assembly ${d.id} (${asm.starts_on} to ${asm.ends_on})`,
+      });
+      continue;
+    }
+    const sitting = new Set(
+      terms.filter((t) =>
+        t.data.starts_on >= asm.starts_on && t.data.starts_on <= day &&
+        (t.data.ends_on === null || t.data.ends_on > day)
+      ).map((t) => t.data.person_id),
+    );
+    const seen = new Set<string>();
+    d.members.forEach((m: Json, i: number) => {
+      if (seen.has(m.person_id)) {
+        out.push({ path: r.path, message: `members[${i}]: ${m.person_id} is listed twice` });
+      }
+      seen.add(m.person_id);
+      if (!sitting.has(m.person_id)) {
+        out.push({
+          path: r.path,
+          message: `members[${i}]: ${m.person_id} has no assembly term open on ${day}`,
+        });
+      }
+      const p = m.party_id && periods.get(m.party_id);
+      if (p && (day < p.starts_on || (p.ends_on !== null && day >= p.ends_on))) {
+        out.push({
+          path: r.path,
+          message: `members[${i}]: party ${m.party_id} did not exist on ${day}`,
+        });
+      }
+    });
+    for (const id of sitting) {
+      if (!seen.has(id)) {
+        out.push({ path: r.path, message: `${id} sits on ${day} but is not in members` });
+      }
+    }
+    if (d.members.length > asm.seats) {
+      out.push({ path: r.path, message: `more members than the ${asm.seats} seats` });
     }
   }
   return out;

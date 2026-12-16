@@ -1,0 +1,1144 @@
+{
+  "id": "7",
+  "changes": [
+    {
+      "date": "1967-06-14",
+      "person_id": "yang-dalseung-1928",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-06-16",
+      "person_id": "i-yunyong-1914",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-06-16",
+      "person_id": "i-wonjang-1924",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-06-16",
+      "person_id": "cha-hyeonggeun-1924",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-06-16",
+      "person_id": "sin-yongnam-1917",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-06-16",
+      "person_id": "gi-sepung-1916",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-06-16",
+      "person_id": "i-wonu-1926",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-09-20",
+      "person_id": "bak-byeongseon-1925",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-09-20",
+      "person_id": "i-hobeom-1929",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-09-20",
+      "person_id": "choe-seokrim-1922",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-09-20",
+      "person_id": "yang-chanu-1926",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-10-03",
+      "person_id": "i-dongwon-1926",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-10-03",
+      "person_id": "i-wonyeop-1924",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-10-03",
+      "person_id": "i-byeongju-1912",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-10-03",
+      "person_id": "gim-ikjun-1916",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-10-12",
+      "person_id": "gim-seongyong-1918",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1968-05-25",
+      "person_id": "gim-yongtae-1926",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-04-15",
+      "person_id": "ye-chunho-1928",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-04-15",
+      "person_id": "jeong-taeseong-1926",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-04-15",
+      "person_id": "gim-dalsu-1917",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-04-15",
+      "person_id": "yang-sunjik-1925",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-04-15",
+      "person_id": "bak-jongtae-1920",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "yu-jino-1906",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jeong-ilhyeong-1904",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "song-wonyeong-1928",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jang-junha-1915",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jo-hanbaek-1908",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jo-yunhyeong-1932",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "seo-beomseok-1902",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-jaegwang-1922",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "yun-jesul-1904",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-hongil-1898",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-wonman-1908",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "yu-jinsan-1905",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "bak-hansang-1922",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-eungju-1910",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-yeongsam-1927",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "bak-gichul-1909",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jeong-sanggu-1925",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "im-gapsu-1920",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-eunha-1923",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-hyeongil-1923",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "bak-yeongrok-1922",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "bak-byeongbae-1917",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-okseon",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jeong-seongtae-1915",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-daejung-1925",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "yang-hoesu-1922",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jo-ilhwan-1916",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "u-honggu-1928",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "bak-suncheon-1898",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jeong-haeyeong-1915",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "go-heungmun-1921",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "i-jaehyeong-1914",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-seyeong-1920",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "jeong-ungap-1913",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "han-tongsuk-1906",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "pyeon-yongho-1928",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "bak-jaeu-1918",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "i-gitaek-1937",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-suhan-1928",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-sanghyeon-1935",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-07",
+      "person_id": "gim-hyeongi-1924",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-11",
+      "person_id": "sin-yongnam-1917",
+      "from_party_id": "daejungdang",
+      "to_party_id": null,
+      "from_name": "대중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "yu-jino-1906",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jeong-ilhyeong-1904",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "song-wonyeong-1928",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jang-junha-1915",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jo-hanbaek-1908",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jo-yunhyeong-1932",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "seo-beomseok-1902",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-jaegwang-1922",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "yun-jesul-1904",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-hongil-1898",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-wonman-1908",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "yu-jinsan-1905",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "bak-hansang-1922",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-eungju-1910",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-yeongsam-1927",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "bak-gichul-1909",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jeong-sanggu-1925",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-eunha-1923",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-hyeongil-1923",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "bak-yeongrok-1922",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "bak-byeongbae-1917",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-okseon",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jeong-seongtae-1915",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-daejung-1925",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "yang-hoesu-1922",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "i-jungjae-1925",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jo-ilhwan-1916",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "u-honggu-1928",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "bak-suncheon-1898",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jeong-haeyeong-1915",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "go-heungmun-1921",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "i-jaehyeong-1914",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-seyeong-1920",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "jeong-ungap-1913",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "pyeon-yongho-1928",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "bak-jaeu-1918",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "i-gitaek-1937",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-suhan-1928",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-sanghyeon-1935",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-09-22",
+      "person_id": "gim-hyeongi-1924",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "신민당 창당"
+    },
+    {
+      "date": "1969-10-27",
+      "person_id": "jeong-taeseong-1926",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1969-10-27",
+      "person_id": "gim-yongtae-1926",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1969-10-27",
+      "person_id": "bak-jongtae-1920",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "i-yunyong-1914",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "cha-hyeonggeun-1924",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "sin-yongnam-1917",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "i-wonu-1926",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "yang-chanu-1926",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "i-dongwon-1926",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "i-wonyeop-1924",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "i-byeongju-1912",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "gim-ikjun-1916",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-05",
+      "person_id": "gim-seongyong-1918",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-07",
+      "person_id": "im-gapsu-1920",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-08",
+      "person_id": "ye-chunho-1928",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-01-08",
+      "person_id": "yang-sunjik-1925",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-04-01",
+      "person_id": "jang-junha-1915",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1971-04-01",
+      "person_id": "bak-jaeu-1918",
+      "from_party_id": "sinmindang-1967",
+      "to_party_id": null,
+      "from_name": "신민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1971-04-19",
+      "person_id": "seo-minho-1903",
+      "from_party_id": "daejungdang",
+      "to_party_id": null,
+      "from_name": "대중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1971-04-21",
+      "person_id": "seo-minho-1903",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1971-04-23",
+      "person_id": "bak-jaeu-1918",
+      "from_party_id": null,
+      "to_party_id": "tongil-sahoedang",
+      "from_name": "무소속",
+      "to_name": "통일사회당",
+      "reason": "입당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C7%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

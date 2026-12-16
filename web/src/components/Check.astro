@@ -1,0 +1,67 @@
+---
+// 출처: how well each type is sourced. Everything here is drawn at build time from
+// data/_verify/status.json (via site-data); scripts/check.js adds the filter and detail line.
+import Band from "./Band.astro";
+import { fmt, read } from "../lib/data.js";
+const S = read("site-data/summary.json");
+const status = read("site-data/status.json");
+const ref = read("site-data/reference.json");
+const by = S.terms_by_type;
+const sum = (...k) => k.reduce((a, x) => a + (by[x] ?? 0), 0);
+const kinds = [["국회의원", sum("assembly")], ["단체장", sum("local-head", "metro-head")], ["국회의장단", sum("speaker", "deputy-speaker")], ["대통령·국무총리", sum("president", "prime-minister")]];
+const rows = Object.entries(ref.types).map(([key, t]) => {
+  const c = status[t.kind] ?? { green: 0, yellow: 0, red: 0 };
+  return { key, title: t.title, g: c.green, y: c.yellow, r: c.red };
+});
+const pct = (x, r) => ((x / (r.g + r.y + r.r || 1)) * 100).toFixed(2);
+const sel = rows.find((r) => r.key === "parties") ?? rows[0];
+const total = sel.g + sel.y + sel.r;
+---
+<section class="screen" id="check" aria-labelledby="h-check">
+  <Band id="h-check" title="출처" hand="추측해서 채운 값은 없어요">
+    <span class="band-side mono">data/_verify/status.json</span>
+  </Band>
+  <div class="check-main">
+    <div class="check-left">
+      <p class="micro">출처가 붙은 임기</p>
+      <div class="big">
+        <p class="big-n"><span id="k-terms">{fmt(S.terms)}</span><span class="u">건</span></p>
+        <p class="big-side"><b><span id="k-people">{fmt(S.people)}</span><span class="u">명</span></b>정치인</p>
+      </div>
+      <ul class="kinds" id="kinds">
+        {kinds.map(([n, v], k) => <li style={`--i:${k}`}><span>{n}</span><span class="kbar"><i style={`width:${(v / S.terms * 100).toFixed(1)}%`}></i></span><b>{fmt(v)}</b></li>)}
+      </ul>
+      <p class="muted note">값마다 출처 주소가 하나 이상 붙고, 출처에 없는 값은 비워 둡니다.</p>
+      <span class="grow"></span>
+      <p class="micro">출처 등급</p>
+      <ul class="tiers">
+        <li><span class="tier t1">T1</span><span>국회, 선관위, 정부와 지자체, 정당 공식 사이트. 하나로 충분</span></li>
+        <li><span class="tier t2">T2</span><span>언론 보도, 위키백과, 헌정회 회원 프로필. 서로 다른 곳 두 개</span></li>
+        <li><span class="tier t3">T3</span><span>블로그 같은 곳. 참고만 하고 근거로 쓰지 않음</span></li>
+        <li><span class="tier tx">X</span><span>나무위키와 커뮤니티 게시판. 넣으면 검사에서 걸림</span></li>
+      </ul>
+    </div>
+    <div class="check-right">
+      <div class="check-head">
+        <p class="micro">타입별 출처 상태</p>
+        <span class="grow"></span>
+        <span class="key"><i class="ok"></i>충분</span>
+        <span class="key"><i class="warn"></i>한 곳뿐</span>
+        <span class="key"><i class="bad"></i>없음</span>
+        <button type="button" class="chip-btn" id="only-yellow" aria-pressed="false">노란 것만</button>
+      </div>
+      <div class="st-head"><span>타입</span><span>비율</span><span class="r">충분</span><span class="r">한 곳뿐</span><span class="r">레코드</span></div>
+      <ul class="st-rows" id="st-rows">
+        {rows.map((r, n) => (
+          <li style={`--i:${n}`}><button type="button" data-key={r.key} aria-pressed={String(r.key === sel.key)}><span>{r.title}</span><span class="sbar"><i class="ok" style={`width:${pct(r.g, r)}%`}></i><i class="warn" style={`width:${pct(r.y, r)}%`}></i><i class="bad" style={`width:${pct(r.r, r)}%`}></i></span><span class="n">{fmt(r.g)}</span><span class={`n ${r.y ? "y" : "zero"}`}>{r.y ? fmt(r.y) : "–"}</span><span class="n tot">{fmt(r.g + r.y + r.r)}</span></button></li>
+        ))}
+      </ul>
+      <div class="st-detail" id="st-detail">
+        <p><b>{sel.title}</b>{`${fmt(total)}건 중 ${fmt(sel.g)}건 충분${sel.y ? `, ${fmt(sel.y)}건은 출처가 한 곳뿐` : ""}${sel.r ? `, ${fmt(sel.r)}건 없음` : ""}`}</p>
+        <span class="mono">GET /v1/{sel.key}/</span>
+        <p class="why">{sel.y ? "노란 레코드는 값은 그대로 두고, 두 번째 출처나 공식 출처를 찾는 대로 초록으로 바꿉니다. 그 사이에도 API에는 나가지만 verified는 false입니다." : "모든 값이 공식 출처 하나, 또는 서로 다른 언론·위키 출처 두 곳으로 뒷받침됩니다."}</p>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="check-data" set:html={JSON.stringify({ summary: S, rows }).replaceAll("<", "\\u003c")} />
+</section>

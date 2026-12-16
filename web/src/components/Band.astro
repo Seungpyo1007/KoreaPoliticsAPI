@@ -1,0 +1,13 @@
+---
+// The slim title band every section opens with: title, a handwritten line, and whatever the
+// section puts on the right.
+interface Props { id: string; title: string; hand: string; level?: 1 | 2 }
+const { id, title, hand, level = 2 } = Astro.props;
+const H = level === 1 ? "h1" : "h2";
+---
+<div class="band">
+  <H id={id}>{title}</H>
+  <p class="hand">{hand}</p>
+  <span class="grow"></span>
+  <slot />
+</div>

@@ -31,7 +31,7 @@
   },
   "party": {
     "green": 91,
-    "yellow": 72,
+    "yellow": 93,
     "red": 0
   },
   "ruling_periods": {
@@ -62,6 +62,21 @@
   "assembly": {
     "green": 22,
     "yellow": 0,
+    "red": 0
+  },
+  "affiliation": {
+    "green": 1,
+    "yellow": 0,
+    "red": 0
+  },
+  "party_change": {
+    "green": 0,
+    "yellow": 20,
+    "red": 0
+  },
+  "interim_legislature": {
+    "green": 1,
+    "yellow": 2,
     "red": 0
   },
   "event": {

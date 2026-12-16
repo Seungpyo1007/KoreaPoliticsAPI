@@ -88,6 +88,9 @@ data/
   parties/<id>.json
   ruling_periods.json
   assemblies/<number>.json
+  affiliations/<number>.json
+  party_changes/<number>.json
+  interim_legislatures/<id>.json
   events/<date>_<slug>.json
   offices/<type>/<code>.json
   terms/<type>/<code>/<starts-on>.json
@@ -138,7 +141,8 @@ records as the release snapshots; withdrawn (`withdrawn`) records and internal f
 
 `<type>` is one of `people`, `photos`, `committees`, `outside_posts`, `overseas_trips`,
 `research_groups`, `parties`, `ruling_periods`, `offices`, `terms`, `pledges`, `tips`, `assemblies`,
-`events`. `ruling_periods` only has the list.
+`affiliations`, `party_changes`, `interim_legislatures`, `events`. `ruling_periods` only has the
+list.
 
 `<id>` is the file path under `data/<type>/` without `.json`, so the ids of offices, terms and
 pledges contain `/`.
@@ -156,12 +160,12 @@ time, download a release snapshot instead.
 Files under `/site-data/` are the name list and per-person bundles the introduction page uses. They
 are not part of the API, and their format may change without notice.
 
-Locally, `deno task api` builds everything into `dist/api/`. The introduction page's source is in
-`site/`.
+Locally, `deno task api` builds everything into `dist/api/`. The introduction page is an Astro
+project in `web/`; after `npm ci --prefix web`, `deno task web` builds it into `dist/api/`.
 
 ## License
 
-The code (`schema/`, `scripts/`, `site/`) is [MIT](LICENSE) and the data (`data/`) is
+The code (`schema/`, `scripts/`, `site/`, `web/`) is [MIT](LICENSE) and the data (`data/`) is
 [CC BY 4.0](LICENSE-DATA). When you use it, please credit "Data from KoreaPoliticsAPI" together with
 the original source written in each record. Photos are recorded by address only, so their copyright
 and portrait rights stay with the original rights holders. For election bulletin pledges, I have not

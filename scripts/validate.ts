@@ -38,6 +38,9 @@ const KINDS: Kind[] = [
   "pledge",
   "tip",
   "assembly",
+  "affiliation",
+  "party_change",
+  "interim_legislature",
   "event",
 ];
 

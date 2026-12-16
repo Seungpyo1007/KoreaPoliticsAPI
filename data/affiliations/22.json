@@ -1,0 +1,1506 @@
+{
+  "id": "22",
+  "as_of": "2026-11-30",
+  "members": [
+    {
+      "person_id": "an-cheolsu-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "an-dogeol-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "an-gyubaek-1961",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "an-hoyeong-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "an-sanghun-1969",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "an-taejun-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bae-hyeonjin-1983",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bae-junyeong-1970",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "baek-hyeryeon-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "baek-jongheon-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "baek-seonhui-1968",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "baek-seunga-1985",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-beomgye-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-chunggwon-1986",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-daechul-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-deokheum-1953",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-eunjeong-1972",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "bak-gyuntaek-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-haecheol-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-hongbae-1972",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-honggeun-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-huiseung-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-hyeongsu-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-jeong-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-jeongha-1966",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-jeonghun-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-jeonghyeon-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-jihye-1978",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-jiwon-1942",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-jiwon-1987",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-jumin-1973",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-juntae-1981",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-mingyu-1973",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-sanghyeok-1973",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-sangung-1960",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-seonghun-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-seongjun-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-seongmin-1959",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-seonwon-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bak-sumin-1967",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-suyeong-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "bak-yonggap-1957",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bok-giwang-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "bu-seungchan-1970",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "cha-gyugeun-1968",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "cha-jiho-1980",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "chae-hyeonil-1970",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "cheon-haram-1986",
+      "party_id": "gaehyeok-sindang",
+      "party_name": "개혁신당"
+    },
+    {
+      "person_id": "cheon-junho-1971",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "choe-boyun-1978",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "choe-eunseok-1967",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "choe-gisang-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "choe-hyeokjin-1970",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "choe-hyeongdu-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "choe-minhui-1960",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "choe-sujin-1968",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "eo-gigu-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "eom-taeyeong-1958",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gang-daesik-1959",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gang-deukgu-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gang-gyeongsuk-1967",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "gang-junhyeon-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gang-minguk-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gang-myeonggu-1977",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gang-seonu-1978",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "gang-seonyeong-1966",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gang-seunggyu-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-byeonggi-1961",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "gim-byeongju-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-daesik-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-doeup-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-donga-1987",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-eunhye-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-geon-1966",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-gihyeon-1959",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-gipyo-1972",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-giung-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-gyoheung-1960",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-hangyu-1974",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-huijeong-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-hyeon-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-hyeongdong-1975",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-hyeongyeon-1966",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "gim-hyeonjeong-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-jaeseop-1987",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-jaewon-1975",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "gim-janggyeom-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-jeongho-1960",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-jeongjae-1966",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-jongmin-1964",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "gim-jongyang-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-junhwan-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-junhyeok-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-junhyeong-1963",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "gim-juyeong-1961",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-miae-1969",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-minjeon-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-minseok-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-munsu-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-namgeun-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-namguk-1982",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-namhui-1978",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-namjun-1979",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-sanghun-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-seokgi-1954",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-seongbeom-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-seonghoe-1972",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-seonghwan-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-seongwon-1973",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-seongyo-1960",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-seonmin-1964",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "gim-seungsu-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-seungwon-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-sohui-1973",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-taegyu-1967",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-taeho-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-taenyeon-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-taeseon-1979",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-uigyeom-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-uyeong-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-wisang-1959",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-woni-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yeji-1980",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-yeongbae-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yeongho-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yeonghwan-1971",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yeongjin-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yongman-1986",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yongmin-1976",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yongtae-1990",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gim-yun-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gim-yundeok-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "go-dongjin-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "go-minjeong-1979",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gu-jageun-1967",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gwak-gyutaek-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gwak-sangeon-1971",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gwon-chilseung-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gwon-hyangyeop-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "gwon-yeongjin-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "gwon-yeongse-1959",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "han-byeongdo-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "han-changmin-1973",
+      "party_id": "sahoe-minjudang",
+      "party_name": "사회민주당"
+    },
+    {
+      "person_id": "han-donghun-1973",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "han-giho-1952",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "han-jeongae-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "han-jia-1978",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "han-junho-1974",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "han-minsu-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "heo-jongsik-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "heo-seongmu-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "heo-yeong-1970",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "hong-giwon-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "hwang-hui-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "hwang-jeonga-1977",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "hwang-myeongseon-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "hwang-unha-1962",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "i-cheolgyu-1957",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-chunseok-1963",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "i-dalhui-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-eonju-1972",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-gaeho-1959",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-gangil-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-geontae-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-giheon-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-gwanghui-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-gwangjae-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-haesik-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-hakyeong-1952",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-heonseung-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-hungi-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-inseon-1959",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-inyeong-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-jaegang-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-jaegwan-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-jaejeong-1974",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-jeongheon-1971",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-jeongmun-1973",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-jinsuk-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-jongbae-1957",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-jonguk-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-juhui-1978",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-junseok-1985",
+      "party_id": "gaehyeok-sindang",
+      "party_name": "개혁신당"
+    },
+    {
+      "person_id": "i-juyeong-1982",
+      "party_id": "gaehyeok-sindang",
+      "party_name": "개혁신당"
+    },
+    {
+      "person_id": "i-manhui-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-sanghwi-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-sangsik-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-seonggwon-1968",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-seongyun-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-sohui-1986",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-soyeong-1985",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-sujin-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-yangsu-1967",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "i-yeonhui-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-yongseon-1958",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "i-yongu-1974",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "im-hoseon-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "im-ija-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "im-jongdeuk-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "im-miae-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "im-munyeong-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "im-ogyeong-1971",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jang-cheolmin-1983",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jang-donghyeok-1969",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jang-gyeongtae-1983",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "jang-jongtae-1953",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeon-eunsu-1984",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeon-hyeonhui-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeon-jinsuk-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeon-jongdeok-1971",
+      "party_id": "jinbodang",
+      "party_name": "진보당"
+    },
+    {
+      "person_id": "jeon-yonggi-1991",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-cheongrae-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-chunsaeng-1969",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "jeong-dongman-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jeong-dongyeong-1953",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-huiyong-1976",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jeong-hyegyeong-1975",
+      "party_id": "jinbodang",
+      "party_name": "진보당"
+    },
+    {
+      "person_id": "jeong-ilyeong-1957",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-jeomsik-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jeong-jinuk-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-junho-1980",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-seongguk-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jeong-seongho-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-taeho-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jeong-yeonuk-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jin-jongo-1979",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jin-seongjun-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jin-seonmi-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jo-baesuk-1956",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jo-eunhui-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jo-gyeongtae-1968",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jo-gyewon-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jo-incheol-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "jo-jeonghun-1972",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jo-jeongsik-1963",
+      "party_id": null,
+      "party_name": "무소속"
+    },
+    {
+      "person_id": "jo-jiyeon-1987",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jo-seunghwan-1966",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "jo-seungrae-1968",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "ju-cheolhyeon-1959",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "ju-hoyeong-1960",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "ju-jinu-1975",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "maeng-seonggyu-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "min-byeongdeok-1970",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "min-hongcheol-1961",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "mo-gyeongjong-1989",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "mun-daerim-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "mun-geumju-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "mun-jeongbok-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "mun-jinseok-1962",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "na-gyeongwon-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "nam-insun-1958",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "no-jongmyeon-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "o-gihyeong-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "o-sehui-1955",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "seo-beomsu-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "seo-cheonho-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "seo-iljun-1965",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "seo-jiyeong-1975",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "seo-mihwa-1967",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "seo-myeongok-1960",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "seo-samseok-1959",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "seo-wangjin-1964",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "seo-yeonggyo-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "seo-yeongseok-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "seong-iljong-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "sin-donguk-1967",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "sin-jangsik-1971",
+      "party_id": "joguk-hyeoksindang",
+      "party_name": "조국혁신당"
+    },
+    {
+      "person_id": "sin-jeonghun-1964",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "sin-seongbeom-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "so-byeonghun-1954",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "son-myeongsu-1966",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "son-sol-1995",
+      "party_id": "jinbodang",
+      "party_name": "진보당"
+    },
+    {
+      "person_id": "song-eonseok-1963",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "song-giheon-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "song-jaebong-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "song-okju-1965",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "song-seokjun-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "song-yeonggil-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "u-jaejun-1988",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "u-wonsik-1957",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yang-bunam-1961",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yeom-taeyeong-1960",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yong-hyein-1990",
+      "party_id": "gibon-sodeukdang",
+      "party_name": "기본소득당"
+    },
+    {
+      "person_id": "yu-dongsu-1961",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yu-sangbeom-1966",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yu-uidong-1971",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yu-yeongha-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yu-yongwon-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yun-geonyeong-1969",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yun-hanhong-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yun-hojung-1963",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yun-hudeok-1957",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yun-jaeok-1961",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yun-jonggun-1972",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yun-jongo-1963",
+      "party_id": "jinbodang",
+      "party_name": "진보당"
+    },
+    {
+      "person_id": "yun-junbyeong-1961",
+      "party_id": "deobureo-minjudang",
+      "party_name": "더불어민주당"
+    },
+    {
+      "person_id": "yun-sanghyeon-1962",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yun-yeongseok-1964",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    },
+    {
+      "person_id": "yun-yonggeun-1969",
+      "party_id": "gungminui-him",
+      "party_name": "국민의힘"
+    }
+  ],
+  "source_urls": [
+    "https://open.assembly.go.kr/portal/data/service/selectServicePage.do/OOWY4R001216HX11439"
+  ],
+  "verified": false,
+  "checked_at": "2026-11-30"
+}

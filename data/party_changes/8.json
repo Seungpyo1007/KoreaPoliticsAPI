@@ -1,0 +1,37 @@
+{
+  "id": "8",
+  "changes": [
+    {
+      "date": "1971-07-27",
+      "person_id": "gim-jaechun-1927",
+      "from_party_id": "minjungdang-1967",
+      "to_party_id": null,
+      "from_name": "민중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1971-12-18",
+      "person_id": "jo-jaebong-1930",
+      "from_party_id": "gungmindang-1971",
+      "to_party_id": null,
+      "from_name": "국민당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1972-05-15",
+      "person_id": "gim-jaechun-1927",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C8%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

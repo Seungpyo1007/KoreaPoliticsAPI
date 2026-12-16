@@ -1,0 +1,20 @@
+{
+  "id": "gungmin-saenggak",
+  "name": "국민생각",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2012-02-27",
+    "ends_on": "2012-04-12",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%AF%BC%EC%83%9D%EA%B0%81"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "정보 상자 창당일 2012-02-27은 선관위 등록일. 본문 머리말은 2012-02-13 창당으로 적음. 2012-04-11 총선에서 2% 미만을 얻어 2012-04-12 등록 취소"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%AF%BC%EC%83%9D%EA%B0%81"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

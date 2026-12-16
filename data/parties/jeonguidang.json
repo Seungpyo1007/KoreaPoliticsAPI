@@ -1,7 +1,7 @@
 {
   "id": "jeonguidang",
   "name": "정의당",
-  "predecessor": null,
+  "predecessor": "jinbo-jeonguidang",
   "period": {
     "starts_on": "2013-07-21",
     "ends_on": null,

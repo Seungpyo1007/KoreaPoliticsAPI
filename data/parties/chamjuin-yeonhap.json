@@ -1,0 +1,20 @@
+{
+  "id": "chamjuin-yeonhap",
+  "name": "참주인연합",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2007-09-28",
+    "ends_on": "2008-03-12",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%ED%9D%AC%EB%A7%9D%EC%97%B0%EB%8C%80"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2008-03-12 미래한국당으로 이름을 바꿈(정보 상자 개명전 항목)"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%ED%9D%AC%EB%A7%9D%EC%97%B0%EB%8C%80"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

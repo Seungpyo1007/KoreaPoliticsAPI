@@ -272,6 +272,59 @@
         "regional_seats[].note": "메모"
       }
     },
+    "affiliations": {
+      "kind": "affiliation",
+      "title": "현재 소속",
+      "summary": "지금 국회 의원들이 오늘 어느 정당에 있는지입니다. 임기에는 당선될 때 정당이 남고, 합당·탈당·입당은 여기에 반영됩니다. 국회 열린국회정보의 현역 의원 명단에서 받습니다.",
+      "example": "22",
+      "fields": {
+        "id": "국회 대수",
+        "as_of": "이 명단의 기준일",
+        "members": "그날 임기 중인 의원 전부. 빈자리는 없음",
+        "members[].person_id": "사람 id",
+        "members[].party_id": "정당 id. 무소속이면 null",
+        "members[].party_name": "국회 자료의 정당 표기"
+      }
+    },
+    "party_changes": {
+      "kind": "party_change",
+      "title": "당적 변동",
+      "summary": "국회 임기 중에 의원이나 정당 전체가 정당을 옮긴 기록입니다. 임기 파일의 당선 때 정당에서 시작해 이 변동을 날짜순으로 적용하면 그 국회의 날짜별 의석이 나옵니다. 한국어 위키백과 각 국회 문서의 의석 변동 표에서 받고, 임기 파일과 맞는 행만 넣습니다.",
+      "example": "13",
+      "fields": {
+        "id": "국회 대수",
+        "changes": "날짜순 변동 목록",
+        "changes[].date": "변동한 날. 선거일과 개원 사이면 개원일부터 반영",
+        "changes[].person_id": "옮긴 의원의 사람 id. 합당이나 당명 변경처럼 정당 전체가 옮기면 null",
+        "changes[].from_party_id": "옮기기 전 정당 id. 무소속이면 null",
+        "changes[].to_party_id": "옮긴 뒤 정당 id. 무소속이면 null",
+        "changes[].from_name": "출처 표의 옮기기 전 정당 표기",
+        "changes[].to_name": "출처 표의 옮긴 뒤 정당 표기",
+        "changes[].reason": "출처 표의 사유 칸. 비어 있을 수 있음",
+        "changes[].note": "이 변동에 붙인 설명. 출처끼리 날짜가 다르거나 손으로 고친 행에 적음"
+      }
+    },
+    "interim_legislatures": {
+      "kind": "interim_legislature",
+      "title": "국회 대행 기구",
+      "summary": "국회가 해산되어 없던 기간에 국회 권한을 대신 행사한 기구입니다. 1961년 국가재건최고회의, 1972년 비상국무회의, 1980년 국가보위입법회의 세 개가 있습니다. 선거로 뽑은 기구가 아니어서 정당별 의석은 없습니다.",
+      "example": "legislative-council-1980",
+      "fields": {
+        "id": "기구 id",
+        "name": "기구 이름",
+        "after_assembly": "이 기구 바로 앞에 해산된 국회 대수",
+        "starts_on": "국회 권한을 대신하기 시작한 날",
+        "ends_on": "다음 국회가 열린 날. 이날은 포함하지 않음",
+        "members": "구성원 수. 시기마다 달라 한 숫자로 못 적으면 null",
+        "max_members": "법이 정한 정원 상한. 정원이 따로 없으면 null",
+        "members_note": "구성원이 누구였는지와 숫자의 근거",
+        "summary": "무엇을 했는지 한두 문장",
+        "source_urls": "출처",
+        "verified": "확인 여부",
+        "checked_at": "마지막 확인일",
+        "note": "출처끼리 날짜나 숫자가 다를 때 적는 메모"
+      }
+    },
     "ruling_periods": {
       "kind": "ruling_periods",
       "title": "여당 기간",
@@ -284,6 +337,7 @@
         "periods[].party_id": "여당 정당 id. 여당이 없던 기간(무소속 대통령, 권한대행 등)은 null",
         "periods[].president": "대통령 이름",
         "periods[].acting": "권한대행 기간이면 true",
+        "periods[].partner_ids": "대통령 소속 정당과 함께 정부를 꾸린 연립 여당 정당 id. 없으면 필드가 없음",
         "periods[].source_urls": "출처",
         "periods[].verified": "확인 여부",
         "periods[].note": "메모"

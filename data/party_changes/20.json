@@ -1,0 +1,2557 @@
+{
+  "id": "20",
+  "changes": [
+    {
+      "date": "2016-06-09",
+      "person_id": "jeong-segyun-1950",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "20대 전반기 국회의장 선출로 더불어민주당 탈당"
+    },
+    {
+      "date": "2016-06-16",
+      "person_id": "yu-seungmin-1958",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당 더불어민주당 원내 1당 지위 상실 새누리당 원내 1당 지위 획득"
+    },
+    {
+      "date": "2016-06-16",
+      "person_id": "an-sangsu-1946-2",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당 더불어민주당 원내 1당 지위 상실 새누리당 원내 1당 지위 획득"
+    },
+    {
+      "date": "2016-06-16",
+      "person_id": "yun-sanghyeon-1962",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당 더불어민주당 원내 1당 지위 상실 새누리당 원내 1당 지위 획득"
+    },
+    {
+      "date": "2016-06-16",
+      "person_id": "gang-gilbu-1942",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당 더불어민주당 원내 1당 지위 상실 새누리당 원내 1당 지위 획득"
+    },
+    {
+      "date": "2016-06-20",
+      "person_id": "jang-jewon-1967",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당"
+    },
+    {
+      "date": "2016-06-21",
+      "person_id": "ju-hoyeong-1960",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당"
+    },
+    {
+      "date": "2016-06-21",
+      "person_id": "i-cheolgyu-1957",
+      "from_party_id": null,
+      "to_party_id": "saenuridang",
+      "from_name": "무소속",
+      "to_name": "새누리당",
+      "reason": "새누리당 복당"
+    },
+    {
+      "date": "2016-07-11",
+      "person_id": "seo-yeonggyo-1964",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2016-09-30",
+      "person_id": "i-haechan-1952",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "더불어민주당 복당"
+    },
+    {
+      "date": "2016-10-21",
+      "person_id": "i-chanyeol-1959",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2016-11-22",
+      "person_id": "gim-yongtae-1968",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "jeong-yangseok-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "o-sinhwan-1971",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "i-hyehun-1964",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "bak-seongjung-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "i-jonggu-1950",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "bak-insuk-1948",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gim-museong-1951",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "i-jinbok-1957",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "ha-taegyeong-1968",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gim-seyeon-1972",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "jang-jewon-1967",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "yu-seungmin-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "ju-hoyeong-1960",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "hong-ilpyo-1956",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "i-hakjae-1964",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gang-gilbu-1942",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "yu-uidong-1971",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gim-hakyong-1961",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gim-yeongu-1967",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "jeong-byeongguk-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gwon-seongdong-1960",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "hwang-yeongcheol-1965",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "hong-munpyo-1947",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "jeong-uncheon-1954",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "gim-jaegyeong-1961",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "i-gunhyeon-1952",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2016-12-27",
+      "person_id": "yeo-sanggyu-1948",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당 새누리당 원내 1당 지위 상실 더불어민주당 원내 1당 지위 획득 새누리당 개헌저지선 붕괴"
+    },
+    {
+      "date": "2017-01-02",
+      "person_id": "i-jeonghyeon-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당"
+    },
+    {
+      "date": "2017-01-04",
+      "person_id": "jeong-gapyun-1950",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당"
+    },
+    {
+      "date": "2017-01-23",
+      "person_id": "bak-sunja-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "jeong-yangseok-1958",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gim-yongtae-1968",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "o-sinhwan-1971",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "i-hyehun-1964",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "bak-seongjung-1958",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "i-jonggu-1950",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "bak-insuk-1948",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gim-museong-1951",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "i-jinbok-1957",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "ha-taegyeong-1968",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gim-seyeon-1972",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "jang-jewon-1967",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "yu-seungmin-1958",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "ju-hoyeong-1960",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "hong-ilpyo-1956",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "i-hakjae-1964",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gang-gilbu-1942",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "yu-uidong-1971",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "bak-sunja-1958",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gim-hakyong-1961",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gim-yeongu-1967",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "jeong-byeongguk-1958",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gwon-seongdong-1960",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "hwang-yeongcheol-1965",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "hong-munpyo-1947",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "jeong-uncheon-1954",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "gim-jaegyeong-1961",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "i-gunhyeon-1952",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-24",
+      "person_id": "yeo-sanggyu-1948",
+      "from_party_id": null,
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "무소속",
+      "to_name": "바른정당",
+      "reason": "바른정당 창당 원내 교섭단체 지위 획득 원내 4당 체제 전환"
+    },
+    {
+      "date": "2017-01-26",
+      "person_id": "hong-cheolho-1958",
+      "from_party_id": "saenuridang",
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "새누리당",
+      "to_name": "바른정당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2017-02-13",
+      "person_id": null,
+      "from_party_id": "saenuridang",
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "새누리당",
+      "to_name": "자유한국당",
+      "reason": "당명 변경"
+    },
+    {
+      "date": "2017-02-17",
+      "person_id": "i-chanyeol-1959",
+      "from_party_id": null,
+      "to_party_id": "gungminui-dang",
+      "from_name": "무소속",
+      "to_name": "국민의당",
+      "reason": "국민의당 입당"
+    },
+    {
+      "date": "2017-03-15",
+      "person_id": "ji-sanguk-1965",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "bareun-jeongdang",
+      "from_name": "자유한국당",
+      "to_name": "바른정당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2017-03-29",
+      "person_id": "choe-myeonggil-1961",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2017-04-06",
+      "person_id": "i-eonju-1972",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "gungminui-dang",
+      "from_name": "더불어민주당",
+      "to_name": "국민의당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2017-04-08",
+      "person_id": "jo-wonjin-1959",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "saenuridang",
+      "from_name": "자유한국당",
+      "to_name": "새누리당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2017-04-27",
+      "person_id": "choe-myeonggil-1961",
+      "from_party_id": null,
+      "to_party_id": "gungminui-dang",
+      "from_name": "무소속",
+      "to_name": "국민의당",
+      "reason": "국민의당 입당"
+    },
+    {
+      "date": "2017-04-28",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "바른정당",
+      "to_name": "자유한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "bak-seongjung-1958",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "i-jinbok-1957",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "jang-jewon-1967",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "hong-ilpyo-1956",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "bak-sunja-1958",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "gim-hakyong-1961",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "gwon-seongdong-1960",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "hong-munpyo-1947",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "gim-jaegyeong-1961",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "i-gunhyeon-1952",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-02",
+      "person_id": "yeo-sanggyu-1948",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-05-04",
+      "person_id": "hong-uirak-1955",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "더불어민주당 복당"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "bak-seongjung-1958",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "i-jinbok-1957",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "jang-jewon-1967",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "hong-ilpyo-1956",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "jeong-gapyun-1950",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "bak-sunja-1958",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "gim-hakyong-1961",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "gwon-seongdong-1960",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "hong-munpyo-1947",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "gim-jaegyeong-1961",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "i-gunhyeon-1952",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-05-06",
+      "person_id": "yeo-sanggyu-1948",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당 자유한국당 개헌저지선 확보"
+    },
+    {
+      "date": "2017-08-01",
+      "person_id": "jo-wonjin-1959",
+      "from_party_id": "saenuridang",
+      "to_party_id": null,
+      "from_name": "새누리당",
+      "to_name": "무소속",
+      "reason": "새누리당 탈당"
+    },
+    {
+      "date": "2017-09-04",
+      "person_id": "jo-wonjin-1959",
+      "from_party_id": null,
+      "to_party_id": "daehan-aegukdang",
+      "from_name": "무소속",
+      "to_name": "대한애국당",
+      "reason": "대한애국당 창당"
+    },
+    {
+      "date": "2017-09-04",
+      "person_id": "gim-jonghun-1964",
+      "from_party_id": null,
+      "to_party_id": "sae-minjung-jeongdang",
+      "from_name": "무소속",
+      "to_name": "새민중정당",
+      "reason": "새민중정당 창당"
+    },
+    {
+      "date": "2017-09-04",
+      "person_id": "yun-jongo-1963",
+      "from_party_id": null,
+      "to_party_id": "sae-minjung-jeongdang",
+      "from_name": "무소속",
+      "to_name": "새민중정당",
+      "reason": "새민중정당 창당"
+    },
+    {
+      "date": "2017-09-13",
+      "person_id": "seo-yeonggyo-1964",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "더불어민주당 복당"
+    },
+    {
+      "date": "2017-10-15",
+      "person_id": "gim-jonghun-1964",
+      "from_party_id": "sae-minjung-jeongdang",
+      "to_party_id": "minjungdang",
+      "from_name": "새민중정당",
+      "to_name": "민중당",
+      "reason": "민중당 창당"
+    },
+    {
+      "date": "2017-10-15",
+      "person_id": "yun-jongo-1963",
+      "from_party_id": "sae-minjung-jeongdang",
+      "to_party_id": "minjungdang",
+      "from_name": "새민중정당",
+      "to_name": "민중당",
+      "reason": "민중당 창당"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "jeong-yangseok-1958",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "gim-yongtae-1968",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "i-jonggu-1950",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "gim-museong-1951",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "gang-gilbu-1942",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "hong-cheolho-1958",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "gim-yeongu-1967",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-08",
+      "person_id": "hwang-yeongcheol-1965",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당 바른정당 원내 교섭단체 지위 상실 원내 3당 체제 재편"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "jeong-yangseok-1958",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "gim-yongtae-1968",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "i-jonggu-1950",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "gim-museong-1951",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "gang-gilbu-1942",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "hong-cheolho-1958",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "gim-yeongu-1967",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-09",
+      "person_id": "hwang-yeongcheol-1965",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2017-11-13",
+      "person_id": "ju-hoyeong-1960",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": null,
+      "from_name": "바른정당",
+      "to_name": "무소속",
+      "reason": "바른정당 탈당"
+    },
+    {
+      "date": "2017-11-14",
+      "person_id": "ju-hoyeong-1960",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2018-01-09",
+      "person_id": "gim-seyeon-1972",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "바른정당",
+      "to_name": "자유한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2018-01-16",
+      "person_id": "bak-insuk-1948",
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "바른정당",
+      "to_name": "자유한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2018-02-01",
+      "person_id": "i-yongju-1968",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "gim-gyeongjin-1966",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "gim-gwangsu-1958",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "yu-seongyeop-1960",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "gim-jonghoe-1965",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "bak-jiwon-1942",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "yun-yeongil-1957",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-04",
+      "person_id": "bak-junyeong-1946",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-05",
+      "person_id": "jang-byeongwan-1952",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-05",
+      "person_id": "cheon-jeongbae-1954",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-05",
+      "person_id": "jeong-dongyeong-1953",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-05",
+      "person_id": "jo-baesuk-1956",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-05",
+      "person_id": "jeong-inhwa-1957",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-05",
+      "person_id": "hwang-juhong-1952",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "jang-byeongwan-1952",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "cheon-jeongbae-1954",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "gim-gyeongjin-1966",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "gim-gwangsu-1958",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "jeong-dongyeong-1953",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "jo-baesuk-1956",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "yu-seongyeop-1960",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "gim-jonghoe-1965",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "bak-jiwon-1942",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "i-yongju-1968",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "jeong-inhwa-1957",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "hwang-juhong-1952",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "yun-yeongil-1957",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-06",
+      "person_id": "bak-junyeong-1946",
+      "from_party_id": null,
+      "to_party_id": "minju-pyeonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주평화당",
+      "reason": "민주평화당 창당"
+    },
+    {
+      "date": "2018-02-07",
+      "person_id": "son-geumju-1971",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-11",
+      "person_id": "i-yongho-1960",
+      "from_party_id": "gungminui-dang",
+      "to_party_id": null,
+      "from_name": "국민의당",
+      "to_name": "무소속",
+      "reason": "국민의당 탈당"
+    },
+    {
+      "date": "2018-02-13",
+      "person_id": null,
+      "from_party_id": "gungminui-dang",
+      "to_party_id": "bareun-miraedang",
+      "from_name": "국민의당",
+      "to_name": "바른미래당",
+      "reason": "국민의당과 바른정당의 통합"
+    },
+    {
+      "date": "2018-02-13",
+      "person_id": null,
+      "from_party_id": "bareun-jeongdang",
+      "to_party_id": "bareun-miraedang",
+      "from_name": "바른정당",
+      "to_name": "바른미래당",
+      "reason": "국민의당과 바른정당의 통합"
+    },
+    {
+      "date": "2018-05-06",
+      "person_id": "gang-gilbu-1942",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": null,
+      "from_name": "자유한국당",
+      "to_name": "무소속",
+      "reason": "자유한국당 탈당"
+    },
+    {
+      "date": "2018-06-01",
+      "person_id": "jeong-segyun-1950",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "국회의장 임기 만료로 더불어민주당 복당"
+    },
+    {
+      "date": "2018-06-10",
+      "person_id": "jeong-taeok-1961",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": null,
+      "from_name": "자유한국당",
+      "to_name": "무소속",
+      "reason": "특정지역 비하로 자유한국당 탈당"
+    },
+    {
+      "date": "2018-06-20",
+      "person_id": "seo-cheongwon-1943",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": null,
+      "from_name": "자유한국당",
+      "to_name": "무소속",
+      "reason": "자유한국당 탈당"
+    },
+    {
+      "date": "2018-07-13",
+      "person_id": "mun-huisang-1945",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "국회의장 선출로 더불어민주당 탈당"
+    },
+    {
+      "date": "2018-12-18",
+      "person_id": "i-hakjae-1964",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "바른미래당",
+      "to_name": "자유한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2019-01-21",
+      "person_id": "son-hyewon-1955",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "땅 투기 의혹으로 더불어민주당 탈당"
+    },
+    {
+      "date": "2019-01-22",
+      "person_id": "jeong-taeok-1961",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 복당"
+    },
+    {
+      "date": "2019-04-23",
+      "person_id": "i-eonju-1972",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 탈당"
+    },
+    {
+      "date": "2019-06-17",
+      "person_id": "hong-munjong-1955",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "daehan-aegukdang",
+      "from_name": "자유한국당",
+      "to_name": "대한애국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2019-06-24",
+      "person_id": null,
+      "from_party_id": "daehan-aegukdang",
+      "to_party_id": "uri-gonghwadang",
+      "from_name": "대한애국당",
+      "to_name": "우리공화당",
+      "reason": "당명 변경"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "jang-byeongwan-1952",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "cheon-jeongbae-1954",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "gim-gyeongjin-1966",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "yu-seongyeop-1960",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "gim-jonghoe-1965",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "bak-jiwon-1942",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "i-yongju-1968",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "jeong-inhwa-1957",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-08-16",
+      "person_id": "yun-yeongil-1957",
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": null,
+      "from_name": "민주평화당",
+      "to_name": "무소속",
+      "reason": "민주평화당 탈당"
+    },
+    {
+      "date": "2019-11-15",
+      "person_id": "son-geumju-1971",
+      "from_party_id": null,
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "무소속",
+      "to_name": "더불어민주당",
+      "reason": "더불어민주당 입당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "ji-sanguk-1965",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "o-sinhwan-1971",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "i-hyehun-1964",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "ha-taegyeong-1968",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "yu-seungmin-1958",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "yu-uidong-1971",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "jeong-byeongguk-1958",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-03",
+      "person_id": "jeong-uncheon-1954",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "saeroun-bosudang",
+      "from_name": "바른미래당",
+      "to_name": "새로운보수당",
+      "reason": "바른미래당 탈당 후 새로운보수당 창당"
+    },
+    {
+      "date": "2020-01-12",
+      "person_id": "jang-byeongwan-1952",
+      "from_party_id": null,
+      "to_party_id": "daean-sindang",
+      "from_name": "무소속",
+      "to_name": "대안신당",
+      "reason": "대안신당 창당"
+    },
+    {
+      "date": "2020-01-12",
+      "person_id": "cheon-jeongbae-1954",
+      "from_party_id": null,
+      "to_party_id": "daean-sindang",
+      "from_name": "무소속",
+      "to_name": "대안신당",
+      "reason": "대안신당 창당"
+    },
+    {
+      "date": "2020-01-12",
+      "person_id": "yu-seongyeop-1960",
+      "from_party_id": null,
+      "to_party_id": "daean-sindang",
+      "from_name": "무소속",
+      "to_name": "대안신당",
+      "reason": "대안신당 창당"
+    },
+    {
+      "date": "2020-01-12",
+      "person_id": "gim-jonghoe-1965",
+      "from_party_id": null,
+      "to_party_id": "daean-sindang",
+      "from_name": "무소속",
+      "to_name": "대안신당",
+      "reason": "대안신당 창당"
+    },
+    {
+      "date": "2020-01-12",
+      "person_id": "bak-jiwon-1942",
+      "from_party_id": null,
+      "to_party_id": "daean-sindang",
+      "from_name": "무소속",
+      "to_name": "대안신당",
+      "reason": "대안신당 창당"
+    },
+    {
+      "date": "2020-01-12",
+      "person_id": "yun-yeongil-1957",
+      "from_party_id": null,
+      "to_party_id": "daean-sindang",
+      "from_name": "무소속",
+      "to_name": "대안신당",
+      "reason": "대안신당 창당"
+    },
+    {
+      "date": "2020-01-19",
+      "person_id": "i-eonju-1972",
+      "from_party_id": null,
+      "to_party_id": "miraereul-hyanghan-jeonjin-4-0",
+      "from_name": "무소속",
+      "to_name": "미래를향한전진4.0",
+      "reason": "미래를향한전진4.0 창당"
+    },
+    {
+      "date": "2020-02-04",
+      "person_id": "i-chanyeol-1959",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 탈당 바른미래당 원내 교섭단체 지위 상실 원내 교섭단체 양당체제 전환"
+    },
+    {
+      "date": "2020-02-05",
+      "person_id": "han-seongyo-1959",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "자유한국당",
+      "to_name": "미래한국당",
+      "reason": "자유한국당 탈당 미래한국당 창당"
+    },
+    {
+      "date": "2020-02-06",
+      "person_id": "jo-hunhyeon-1953",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "자유한국당",
+      "to_name": "미래한국당",
+      "reason": "위성정당 이적을 위한 자유한국당 제명"
+    },
+    {
+      "date": "2020-02-06",
+      "person_id": "i-chanyeol-1959",
+      "from_party_id": null,
+      "to_party_id": "jayu-hangukdang",
+      "from_name": "무소속",
+      "to_name": "자유한국당",
+      "reason": "자유한국당 입당"
+    },
+    {
+      "date": "2020-02-06",
+      "person_id": "gim-seongsik-1958",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 탈당"
+    },
+    {
+      "date": "2020-02-06",
+      "person_id": "gim-gwanyeong-1969",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 탈당"
+    },
+    {
+      "date": "2020-02-10",
+      "person_id": "hong-munjong-1955",
+      "from_party_id": "uri-gonghwadang",
+      "to_party_id": null,
+      "from_name": "우리공화당",
+      "to_name": "무소속",
+      "reason": "우리공화당 제명"
+    },
+    {
+      "date": "2020-02-13",
+      "person_id": "gim-seongchan-1954",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "자유한국당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-02-13",
+      "person_id": "i-jongmyeong-1959",
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "자유한국당",
+      "to_name": "미래한국당",
+      "reason": "위성정당 이적을 위한 자유한국당 제명"
+    },
+    {
+      "date": "2020-02-14",
+      "person_id": "jeong-uncheon-1954",
+      "from_party_id": "saeroun-bosudang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "새로운보수당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-02-17",
+      "person_id": null,
+      "from_party_id": "jayu-hangukdang",
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "자유한국당",
+      "to_name": "미래통합당",
+      "reason": "자유한국당, 새로운보수당, 미래를향한전진4.0 합당"
+    },
+    {
+      "date": "2020-02-17",
+      "person_id": null,
+      "from_party_id": "saeroun-bosudang",
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "새로운보수당",
+      "to_name": "미래통합당",
+      "reason": "자유한국당, 새로운보수당, 미래를향한전진4.0 합당"
+    },
+    {
+      "date": "2020-02-17",
+      "person_id": "i-eonju-1972",
+      "from_party_id": "miraereul-hyanghan-jeonjin-4-0",
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "미래를향한전진4.0",
+      "to_name": "미래통합당",
+      "reason": "자유한국당, 새로운보수당, 미래를향한전진4.0 합당"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "sin-yonghyeon-1961",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "i-sangdon-1951",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "gim-sumin-1986",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "i-taegyu-1964",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "gim-samhwa-1962",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "i-dongseop-1956",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "im-jaehun-1966",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 제명"
+    },
+    {
+      "date": "2020-02-18",
+      "person_id": "gim-jungro-1950",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "바른미래당",
+      "to_name": "미래통합당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2020-02-21",
+      "person_id": "gwon-eunhui-1974",
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": null,
+      "from_name": "바른미래당",
+      "to_name": "무소속",
+      "reason": "바른미래당 탈당"
+    },
+    {
+      "date": "2020-02-21",
+      "person_id": "i-dongseop-1956",
+      "from_party_id": null,
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "무소속",
+      "to_name": "미래통합당",
+      "reason": "미래통합당 입당"
+    },
+    {
+      "date": "2020-02-24",
+      "person_id": "im-jaehun-1966",
+      "from_party_id": null,
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "무소속",
+      "to_name": "미래통합당",
+      "reason": "미래통합당 입당"
+    },
+    {
+      "date": "2020-02-24",
+      "person_id": null,
+      "from_party_id": "bareun-miraedang",
+      "to_party_id": "minsaengdang",
+      "from_name": "바른미래당",
+      "to_name": "민생당",
+      "reason": "바른미래당, 대안신당, 민주평화당 합당"
+    },
+    {
+      "date": "2020-02-24",
+      "person_id": null,
+      "from_party_id": "daean-sindang",
+      "to_party_id": "minsaengdang",
+      "from_name": "대안신당",
+      "to_name": "민생당",
+      "reason": "바른미래당, 대안신당, 민주평화당 합당"
+    },
+    {
+      "date": "2020-02-24",
+      "person_id": null,
+      "from_party_id": "minju-pyeonghwadang",
+      "to_party_id": "minsaengdang",
+      "from_name": "민주평화당",
+      "to_name": "민생당",
+      "reason": "바른미래당, 대안신당, 민주평화당 합당"
+    },
+    {
+      "date": "2020-02-25",
+      "person_id": "hong-munjong-1955",
+      "from_party_id": null,
+      "to_party_id": "chinbak-sindang",
+      "from_name": "무소속",
+      "to_name": "친박신당",
+      "reason": "친박신당 창당"
+    },
+    {
+      "date": "2020-02-27",
+      "person_id": "gwon-eunhui-1974",
+      "from_party_id": null,
+      "to_party_id": "gungminui-dang-2020",
+      "from_name": "무소속",
+      "to_name": "국민의당",
+      "reason": "국민의당 입당"
+    },
+    {
+      "date": "2020-02-28",
+      "person_id": "sin-yonghyeon-1961",
+      "from_party_id": null,
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "무소속",
+      "to_name": "미래통합당",
+      "reason": "미래통합당 입당"
+    },
+    {
+      "date": "2020-02-28",
+      "person_id": "gim-sumin-1986",
+      "from_party_id": null,
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "무소속",
+      "to_name": "미래통합당",
+      "reason": "미래통합당 입당"
+    },
+    {
+      "date": "2020-02-28",
+      "person_id": "gim-samhwa-1962",
+      "from_party_id": null,
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "무소속",
+      "to_name": "미래통합당",
+      "reason": "미래통합당 입당"
+    },
+    {
+      "date": "2020-03-01",
+      "person_id": "i-taegyu-1964",
+      "from_party_id": null,
+      "to_party_id": "gungminui-dang-2020",
+      "from_name": "무소속",
+      "to_name": "국민의당",
+      "reason": "국민의당 입당"
+    },
+    {
+      "date": "2020-03-03",
+      "person_id": "jo-wonjin-1959",
+      "from_party_id": "uri-gonghwadang",
+      "to_party_id": "jayu-gonghwadang",
+      "from_name": "우리공화당",
+      "to_name": "자유공화당",
+      "reason": "신설합당"
+    },
+    {
+      "date": "2020-03-03",
+      "person_id": "seo-cheongwon-1943",
+      "from_party_id": null,
+      "to_party_id": "jayu-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "자유공화당",
+      "reason": "자유공화당 입당"
+    },
+    {
+      "date": "2020-03-04",
+      "person_id": "i-hyeonjae-1949",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": null,
+      "from_name": "미래통합당",
+      "to_name": "무소속",
+      "reason": "미래통합당 탈당"
+    },
+    {
+      "date": "2020-03-04",
+      "person_id": "yun-sanghyeon-1962",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": null,
+      "from_name": "미래통합당",
+      "to_name": "무소속",
+      "reason": "미래통합당 탈당"
+    },
+    {
+      "date": "2020-03-08",
+      "person_id": "son-hyewon-1955",
+      "from_party_id": null,
+      "to_party_id": "yeollin-minjudang",
+      "from_name": "무소속",
+      "to_name": "열린민주당",
+      "reason": "열린민주당 창당"
+    },
+    {
+      "date": "2020-03-09",
+      "person_id": "gim-jonghoe-1965",
+      "from_party_id": "minsaengdang",
+      "to_party_id": null,
+      "from_name": "민생당",
+      "to_name": "무소속",
+      "reason": "민생당 탈당"
+    },
+    {
+      "date": "2020-03-12",
+      "person_id": "gim-giseon-1952",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-13",
+      "person_id": "gwak-daehun-1955",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": null,
+      "from_name": "미래통합당",
+      "to_name": "무소속",
+      "reason": "미래통합당 탈당"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "sin-yonghyeon-1961",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "minsaengdang",
+      "from_name": "미래통합당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "gim-sumin-1986",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "minsaengdang",
+      "from_name": "미래통합당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "gim-samhwa-1962",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "minsaengdang",
+      "from_name": "미래통합당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "gim-jungro-1950",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "minsaengdang",
+      "from_name": "미래통합당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "i-dongseop-1956",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "minsaengdang",
+      "from_name": "미래통합당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "im-jaehun-1966",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "minsaengdang",
+      "from_name": "미래통합당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "i-taegyu-1964",
+      "from_party_id": "gungminui-dang-2020",
+      "to_party_id": "minsaengdang",
+      "from_name": "국민의당",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "i-sangdon-1951",
+      "from_party_id": null,
+      "to_party_id": "minsaengdang",
+      "from_name": "무소속",
+      "to_name": "민생당",
+      "reason": "2020.2.24. 바른미래당 제명 무효 가처분신청 인용 민생당 원내 교섭단체 지위 획득 원내 교섭단체 3당 체제 재편"
+    },
+    {
+      "date": "2020-03-16",
+      "person_id": "gwon-seongdong-1960",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": null,
+      "from_name": "미래통합당",
+      "to_name": "무소속",
+      "reason": "미래통합당 탈당"
+    },
+    {
+      "date": "2020-03-18",
+      "person_id": "jeong-taeok-1961",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": null,
+      "from_name": "미래통합당",
+      "to_name": "무소속",
+      "reason": "미래통합당 탈당"
+    },
+    {
+      "date": "2020-03-19",
+      "person_id": "jeong-gapyun-1950",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-19",
+      "person_id": "won-yucheol-1962",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-19",
+      "person_id": "yeom-dongyeol-1961",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-19",
+      "person_id": "jang-seokchun-1957",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-19",
+      "person_id": "min-byeongdu-1958",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": null,
+      "from_name": "더불어민주당",
+      "to_name": "무소속",
+      "reason": "더불어민주당 탈당"
+    },
+    {
+      "date": "2020-03-23",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "gidok-jayu-tongildang",
+      "from_name": "미래통합당",
+      "to_name": "기독자유통일당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-23",
+      "person_id": null,
+      "from_party_id": "jayu-gonghwadang",
+      "to_party_id": "uri-gonghwadang",
+      "from_name": "자유공화당",
+      "to_name": "우리공화당",
+      "reason": "당명 변경"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "i-hun-1965",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "i-jonggeol-1957",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "sin-changhyeon-1953",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "i-gyuhui-1961",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "je-yungyeong-1971",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "더불어민주당 제명 후 더불어시민당 입당"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "sim-gijun-1961",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "더불어민주당 제명 후 더불어시민당 입당"
+    },
+    {
+      "date": "2020-03-25",
+      "person_id": "jeong-eunhye-1983",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "더불어민주당 제명 후 더불어시민당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "song-huigyeong-1964",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "mun-jinguk-1949",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "gim-gyuhwan-1956",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "gim-jongseok-1955",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "gim-seunghui-1954",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "yun-jongpil-1953",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "gim-sunrye-1955",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "미래통합당 제명 후 미래한국당 입당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "gim-gwangsu-1958",
+      "from_party_id": "minsaengdang",
+      "to_party_id": null,
+      "from_name": "민생당",
+      "to_name": "무소속",
+      "reason": "민생당 탈당"
+    },
+    {
+      "date": "2020-03-26",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": "gidok-jayu-tongildang",
+      "to_party_id": null,
+      "from_name": "기독자유통일당",
+      "to_name": "무소속",
+      "reason": "기독자유통일당 제명"
+    },
+    {
+      "date": "2020-03-27",
+      "person_id": "yun-ilgyu-1950",
+      "from_party_id": "deobureo-minjudang",
+      "to_party_id": "deobureo-simindang",
+      "from_name": "더불어민주당",
+      "to_name": "더불어시민당",
+      "reason": "당적 변경"
+    },
+    {
+      "date": "2020-03-27",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": null,
+      "to_party_id": "hanguk-gyeongjedang",
+      "from_name": "무소속",
+      "to_name": "한국경제당",
+      "reason": "한국경제당 창당"
+    },
+    {
+      "date": "2020-03-30",
+      "person_id": "yeo-sanggyu-1948",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적변경 미래한국당 원내 교섭단체 지위 획득 원내 교섭단체 4당 체제 재편"
+    },
+    {
+      "date": "2020-03-30",
+      "person_id": "bak-maengu-1951",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적변경 미래한국당 원내 교섭단체 지위 획득 원내 교섭단체 4당 체제 재편"
+    },
+    {
+      "date": "2020-03-30",
+      "person_id": "baek-seungju-1961",
+      "from_party_id": "mirae-tonghapdang",
+      "to_party_id": "mirae-hangukdang",
+      "from_name": "미래통합당",
+      "to_name": "미래한국당",
+      "reason": "당적변경 미래한국당 원내 교섭단체 지위 획득 원내 교섭단체 4당 체제 재편"
+    },
+    {
+      "date": "2020-04-27",
+      "person_id": "i-eunjae-1952",
+      "from_party_id": "hanguk-gyeongjedang",
+      "to_party_id": null,
+      "from_name": "한국경제당",
+      "to_name": "무소속",
+      "reason": "한국경제당 탈당"
+    },
+    {
+      "date": "2020-05-15",
+      "person_id": null,
+      "from_party_id": "deobureo-simindang",
+      "to_party_id": "deobureo-minjudang",
+      "from_name": "더불어시민당",
+      "to_name": "더불어민주당",
+      "reason": "더불어민주당과 더불어시민당의 합당"
+    },
+    {
+      "date": "2020-05-29",
+      "person_id": null,
+      "from_party_id": "mirae-hangukdang",
+      "to_party_id": "mirae-tonghapdang",
+      "from_name": "미래한국당",
+      "to_name": "미래통합당",
+      "reason": "미래통합당과 미래한국당의 합당 원내 교섭단체 3당 체제 재편"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C20%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

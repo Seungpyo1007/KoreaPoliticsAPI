@@ -1,0 +1,20 @@
+{
+  "id": "jungdo-gaehyeok-tonghap-sindang",
+  "name": "중도개혁통합신당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2007-05-07",
+    "ends_on": "2007-06-27",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282007%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "본문의 창당일은 2007-05-07인데 같은 글 머리말은 2007-05-09로 적음. 2007-06-27 민주당과 합쳐 중도통합민주당이 됨"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282007%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

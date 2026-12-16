@@ -1,0 +1,136 @@
+{
+  "id": "9",
+  "changes": [
+    {
+      "date": "1973-03-08",
+      "person_id": "gang-sanguk-1927",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1973-03-08",
+      "person_id": "gang-gicheon-1927",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1974-08-29",
+      "person_id": "gim-jaegwang-1922",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1974-08-29",
+      "person_id": "gim-ingi-1922",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1974-08-29",
+      "person_id": "i-yonghui-1931",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1974-08-29",
+      "person_id": "han-yeongsu-1934",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1974-08-29",
+      "person_id": "jin-uijong-1921",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1974-08-29",
+      "person_id": "han-byeongchae-1933",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1976-04-23",
+      "person_id": "gang-sanguk-1927",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "복당"
+    },
+    {
+      "date": "1976-04-23",
+      "person_id": "gang-gicheon-1927",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "복당"
+    },
+    {
+      "date": "1977-02-24",
+      "person_id": "hong-byeongcheol-1929",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1978-07-18",
+      "person_id": "bak-samcheol-1929",
+      "from_party_id": "minju-gonghwadang",
+      "to_party_id": null,
+      "from_name": "민주공화당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "1978-08-25",
+      "person_id": "jeong-daecheol-1944",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    },
+    {
+      "date": "1978-09-06",
+      "person_id": "gim-gwangsu-1925",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C9%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

@@ -1,0 +1,56 @@
+---
+// 받는 법: release files, the API, the repository. The release listing counts come from the build.
+import Band from "./Band.astro";
+import { fmt, read } from "../lib/data.js";
+const idx = read("v1/index.json").collections;
+const row = (k) => `  ${(k + ".json").padEnd(16)}${fmt(idx[k]?.count ?? 0).padStart(6)}`;
+const release = `<날짜 태그>/\n  manifest.json\n${["people", "terms", "parties"].map(row).join("\n")}\n  …`;
+---
+<section class="screen" id="get" aria-labelledby="h-get">
+  <Band id="h-get" title="받는 법" hand="파일로 받거나, 주소로 부르거나">
+    <span class="band-side">데이터 <b>CC BY 4.0</b> · 코드 <b>MIT</b></span>
+  </Band>
+  <div class="ways">
+      <article class="way">
+        <p class="micro"><span class="num">1</span>릴리스</p>
+        <h3>파일로 한 번에</h3>
+        <p class="muted">날짜 태그마다 타입별 JSON과 sha256이 적힌 manifest.json을 올립니다. 오프라인 분석이나 데이터베이스에 넣을 때.</p>
+        <span class="grow"></span>
+        <pre class="code mono" id="code-release">{release}</pre>
+        <p class="way-foot"><a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI/releases/latest">GitHub Releases</a><span class="grow"></span><span class="muted">zip 하나</span></p>
+      </article>
+      <article class="way on">
+        <p class="micro"><span class="num">2</span>API</p>
+        <h3>주소로 부르기</h3>
+        <p class="muted"><code>/v1/&lt;종류&gt;/&lt;id&gt;</code>로 레코드 하나, <code>/v1/&lt;종류&gt;/</code>로 목록을 받습니다. 가입이나 키가 없고 모든 응답에 CORS를 허용합니다.</p>
+        <span class="grow"></span>
+        <div class="langs" role="tablist" aria-label="코드 예시 언어">
+          <button type="button" role="tab" data-lang="0" aria-selected="true">curl</button>
+          <button type="button" role="tab" data-lang="1" aria-selected="false">JavaScript</button>
+          <button type="button" role="tab" data-lang="2" aria-selected="false">Python</button>
+        </div>
+        <pre class="code mono wrap" id="code-api"></pre>
+        <p class="way-foot"><a href="/docs/quickstart">빠른 시작</a><span class="grow"></span><span class="muted">정적 JSON</span></p>
+      </article>
+      <article class="way">
+        <p class="micro"><span class="num">3</span>저장소</p>
+        <h3>원본 그대로</h3>
+        <p class="muted">develop 브랜치의 data/ 폴더입니다. 레코드 하나가 파일 하나라서 고친 이력을 git으로 그대로 따라갈 수 있습니다.</p>
+        <span class="grow"></span>
+        <pre class="code mono">git clone https://github.com/\
+  Seungpyo1007/KoreaPoliticsAPI
+
+data/
+  people/go-geon-1938.json
+  terms/assembly/…</pre>
+        <p class="way-foot"><a href="https://github.com/Seungpyo1007/KoreaPoliticsAPI">Seungpyo1007/KoreaPoliticsAPI</a><span class="grow"></span><span class="muted">deno task ci</span></p>
+      </article>
+    </div>
+    <div class="get-foot">
+      <div>
+        <p class="micro">넣지 않는 것</p>
+        <p>법안, 표결, 출석, 개표. 국회와 선관위 API에서 바로 받는 편이 정확합니다. 사진은 싣지 않고 주소만 적어 두며, 선거공보 공약은 제목만 넣습니다.</p>
+      </div>
+      <div class="dashed">코드는 MIT, 데이터는 CC BY 4.0입니다. 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요.</div>
+    </div>
+  </section>

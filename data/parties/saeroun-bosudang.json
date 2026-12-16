@@ -1,0 +1,21 @@
+{
+  "id": "saeroun-bosudang",
+  "name": "새로운보수당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2019-12-12",
+    "ends_on": "2020-02-17",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4%EB%B3%B4%EC%88%98%EB%8B%B9",
+      "https://www.hankyung.com/politics/article/2019121203967"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2019-12-12 창당준비위원회 때 당명을 새로운보수당으로 정함. 중앙당 창당은 2020-01-05. 2020-02-17 미래통합당으로 합쳐짐"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4%EB%B3%B4%EC%88%98%EB%8B%B9"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

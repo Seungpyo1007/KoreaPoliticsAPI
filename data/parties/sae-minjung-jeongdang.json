@@ -1,0 +1,20 @@
+{
+  "id": "sae-minjung-jeongdang",
+  "name": "새민중정당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2017-09-03",
+    "ends_on": "2017-10-15",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EC%83%88%EB%AF%BC%EC%A4%91%EC%A0%95%EB%8B%B9"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2017-09-03 창당, 2017-09-04 선관위 등록. 2017-10-15 민중연합당과 합쳐 민중당이 됨"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EC%83%88%EB%AF%BC%EC%A4%91%EC%A0%95%EB%8B%B9"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

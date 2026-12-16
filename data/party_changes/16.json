@@ -1,0 +1,1702 @@
+{
+  "id": "16",
+  "changes": [
+    {
+      "date": "2000-05-22",
+      "person_id": "gang-untae-1948",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 입당"
+    },
+    {
+      "date": "2000-05-22",
+      "person_id": "i-gangrae-1953",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 입당"
+    },
+    {
+      "date": "2000-05-22",
+      "person_id": "bak-juseon-1949",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 입당"
+    },
+    {
+      "date": "2000-05-22",
+      "person_id": "i-jeongil-1947",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 입당"
+    },
+    {
+      "date": "2000-12-30",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "새천년민주당",
+      "to_name": "자유민주연합",
+      "reason": "자민련 교섭단체 구성 위한 당적 변경"
+    },
+    {
+      "date": "2000-12-30",
+      "person_id": "bae-giseon-1950",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "새천년민주당",
+      "to_name": "자유민주연합",
+      "reason": "자민련 교섭단체 구성 위한 당적 변경"
+    },
+    {
+      "date": "2000-12-30",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "새천년민주당",
+      "to_name": "자유민주연합",
+      "reason": "자민련 교섭단체 구성 위한 당적 변경"
+    },
+    {
+      "date": "2001-01-08",
+      "person_id": "gang-changhui-1946",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "의원꿔주기 반대로 제명되어 자민련 탈당"
+    },
+    {
+      "date": "2001-01-10",
+      "person_id": "jang-jaesik-1935",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "새천년민주당",
+      "to_name": "자유민주연합",
+      "reason": "자민련 교섭단체 구성 위한 당적 변경 자민련 원내 교섭단체 지위 획득 원내교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2001-09-04",
+      "person_id": "jang-jaesik-1935",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당 자민련 원내 교섭단체 지위권 상실 원내교섭단체 양당체제 전환"
+    },
+    {
+      "date": "2001-09-04",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당 자민련 원내 교섭단체 지위권 상실 원내교섭단체 양당체제 전환"
+    },
+    {
+      "date": "2001-09-04",
+      "person_id": "bae-giseon-1950",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당 자민련 원내 교섭단체 지위권 상실 원내교섭단체 양당체제 전환"
+    },
+    {
+      "date": "2001-09-04",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당 자민련 원내 교섭단체 지위권 상실 원내교섭단체 양당체제 전환"
+    },
+    {
+      "date": "2001-09-07",
+      "person_id": "i-handong-1934",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "연립정부 붕괴에도 국무총리직 유임해 제명"
+    },
+    {
+      "date": "2001-09-10",
+      "person_id": "jang-jaesik-1935",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2001-09-10",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2001-09-10",
+      "person_id": "bae-giseon-1950",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2001-09-10",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2001-10-20",
+      "person_id": "gang-changhui-1946",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "입당"
+    },
+    {
+      "date": "2001-10-20",
+      "person_id": "gim-yonghwan-1932",
+      "from_party_id": "huimangui-hanguk-sindang",
+      "to_party_id": "hannaradang-1997",
+      "from_name": "희망의한국신당",
+      "to_name": "한나라당",
+      "reason": "입당"
+    },
+    {
+      "date": "2002-02-26",
+      "person_id": "han-seungsu-1936",
+      "from_party_id": "minju-gungmindang-2000",
+      "to_party_id": null,
+      "from_name": "민주국민당",
+      "to_name": "무소속",
+      "reason": "민주국민당 탈당"
+    },
+    {
+      "date": "2002-02-28",
+      "person_id": "bak-geunhye-1952",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2002-03-08",
+      "person_id": "i-manseop-1932",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "국회법 개정으로 국회의장 당적보유 금지되어 민주당 탈당"
+    },
+    {
+      "date": "2002-05-16",
+      "person_id": "ham-seokjae-1938",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당"
+    },
+    {
+      "date": "2002-05-17",
+      "person_id": "bak-geunhye-1952",
+      "from_party_id": null,
+      "to_party_id": "hanguk-mirae-yeonhap",
+      "from_name": "무소속",
+      "to_name": "한국미래연합",
+      "reason": "한국미래연합 창당"
+    },
+    {
+      "date": "2002-05-30",
+      "person_id": "ham-seokjae-1938",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-06-29",
+      "person_id": "i-manseop-1932",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "국회의장 임기 만료으로 민주당 복당"
+    },
+    {
+      "date": "2002-06-29",
+      "person_id": "bak-gwanyong-1938",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "국회의장 선출되어 한나라당 탈당"
+    },
+    {
+      "date": "2002-08-16",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-10-09",
+      "person_id": "han-seungsu-1936",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-10-14",
+      "person_id": "jeon-yonghak-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": "hannaradang-1997",
+      "from_name": "새천년민주당",
+      "to_name": "한나라당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2002-10-14",
+      "person_id": "i-wangu-1950",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": "hannaradang-1997",
+      "from_name": "자유민주연합",
+      "to_name": "한나라당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2002-11-01",
+      "person_id": "gim-myeongseop-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-01",
+      "person_id": "gang-seonggu-1940",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-03",
+      "person_id": "i-geunjin-1942",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-03",
+      "person_id": "gim-yunsik-1947",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "seol-songung-1942",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "gim-wongil-1943",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "gim-yeongbae-1932",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "bak-sanggyu-1936",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "yu-jaegyu-1933",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "i-yunsu-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "choe-seonyeong-1940",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "gim-deokbae-1954",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "i-huigyu-1955",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-04",
+      "person_id": "bak-jongu-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-08",
+      "person_id": "won-yucheol-1962",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-09",
+      "person_id": "yu-yongtae-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-09",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-09",
+      "person_id": "jang-seongwon-1939",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-11-11",
+      "person_id": "jeong-mongjun-1951",
+      "from_party_id": null,
+      "to_party_id": "gungmin-tonghap-21",
+      "from_name": "무소속",
+      "to_name": "국민통합21",
+      "reason": "국민통합21 창당"
+    },
+    {
+      "date": "2002-11-11",
+      "person_id": "won-yucheol-1962",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-11-11",
+      "person_id": "i-geunjin-1942",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-11-11",
+      "person_id": "gim-yunsik-1947",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-11-11",
+      "person_id": "i-handong-1934",
+      "from_party_id": null,
+      "to_party_id": "hanaro-gungmin-yeonhap",
+      "from_name": "무소속",
+      "to_name": "하나로국민연합",
+      "reason": "하나로국민연합 창당"
+    },
+    {
+      "date": "2002-11-14",
+      "person_id": "i-yanghui-1945",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": "hannaradang-1997",
+      "from_name": "자유민주연합",
+      "to_name": "한나라당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2002-11-14",
+      "person_id": "i-jaeseon-1956",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": "hannaradang-1997",
+      "from_name": "자유민주연합",
+      "to_name": "한나라당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2002-11-14",
+      "person_id": "o-jangseop-1947",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당"
+    },
+    {
+      "date": "2002-11-20",
+      "person_id": "gang-seonggu-1940",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-11-23",
+      "person_id": "bak-geunhye-1952",
+      "from_party_id": "hanguk-mirae-yeonhap",
+      "to_party_id": "hannaradang-1997",
+      "from_name": "한국미래연합",
+      "to_name": "한나라당",
+      "reason": "한나라당 복당"
+    },
+    {
+      "date": "2002-11-25",
+      "person_id": "gim-wonung-1944",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": "gaehyeok-gungmin-jeongdang",
+      "from_name": "한나라당",
+      "to_name": "개혁국민정당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "seol-songung-1942",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "gim-yeongbae-1932",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "gim-myeongseop-1938",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "yu-yongtae-1938",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "yu-jaegyu-1933",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "i-yunsu-1938",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "choe-seonyeong-1940",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "gim-deokbae-1954",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "bak-jongu-1938",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "jang-seongwon-1939",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "gim-wongil-1943",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-11-26",
+      "person_id": "bak-sanggyu-1936",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2002-12-01",
+      "person_id": "i-inje-1948",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2002-12-03",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": null,
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "무소속",
+      "to_name": "자유민주연합",
+      "reason": "자민련 입당"
+    },
+    {
+      "date": "2002-12-03",
+      "person_id": "i-inje-1948",
+      "from_party_id": null,
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "무소속",
+      "to_name": "자유민주연합",
+      "reason": "자민련 입당"
+    },
+    {
+      "date": "2002-12-27",
+      "person_id": "i-huigyu-1955",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2003-06-10",
+      "person_id": "song-gwangho-1942",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": null,
+      "from_name": "자유민주연합",
+      "to_name": "무소속",
+      "reason": "자민련 탈당"
+    },
+    {
+      "date": "2003-07-07",
+      "person_id": "song-gwangho-1942",
+      "from_party_id": null,
+      "to_party_id": "hannaradang-1997",
+      "from_name": "무소속",
+      "to_name": "한나라당",
+      "reason": "한나라당 입당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "seol-songung-1942",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "im-jongseok-1966",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-huiseon-1943",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-sangsu-1946",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "yu-jaegeon-1937",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "sin-gyeryun-1954",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-geuntae-1947",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "im-chaejeong-1941",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "sin-ginam-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-seongho-1962",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-myeongseop-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-haechan-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-houng-1949",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "song-yeonggil-1963",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "jeong-dongchae-1950",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-taehong-1942",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "bak-byeongseok-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-jonggeol-1957",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "bae-giseon-1950",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "jeong-jangseon-1958",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "cheon-jeongbae-1954",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-deokbae-1954",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "namgung-seok-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-changbok-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-taekgi-1950",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "hong-jaehyeong-1938",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-wonseong-1941",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "mun-seokho-1959",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "jang-yeongdal-1948",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "jeong-dongyeong-1953",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gang-bonggyun-1943",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "gim-wongi-1937",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "i-gangrae-1953",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "jeong-segyun-1950",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-20",
+      "person_id": "cheon-yongtaek-1937",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-09-23",
+      "person_id": "gim-deokgyu-1941",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-10-14",
+      "person_id": "jeong-daecheol-1944",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-11-01",
+      "person_id": "choe-yonggyu-1956",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2003-11-03",
+      "person_id": "gim-wonung-1944",
+      "from_party_id": "gaehyeok-gungmin-jeongdang",
+      "to_party_id": null,
+      "from_name": "개혁국민정당",
+      "to_name": "무소속",
+      "reason": "개혁국민정당 탈당"
+    },
+    {
+      "date": "2003-11-03",
+      "person_id": "yu-simin-1959",
+      "from_party_id": "gaehyeok-gungmin-jeongdang",
+      "to_party_id": null,
+      "from_name": "개혁국민정당",
+      "to_name": "무소속",
+      "reason": "개혁국민정당 탈당"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jeong-daecheol-1944",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "seol-songung-1942",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "im-jongseok-1966",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-huiseon-1943",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-sangsu-1946",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-deokgyu-1941",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "yu-jaegeon-1937",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "sin-gyeryun-1954",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-geuntae-1947",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "im-chaejeong-1941",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "sin-ginam-1952",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-seongho-1962",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-myeongseop-1938",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-haechan-1952",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-houng-1949",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "choe-yonggyu-1956",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "song-yeonggil-1963",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jeong-dongchae-1950",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-taehong-1942",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "bak-byeongseok-1952",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "song-seokchan-1952",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-wonung-1944",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-jonggeol-1957",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "bae-giseon-1950",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jeong-jangseon-1958",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "cheon-jeongbae-1954",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "yu-simin-1959",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-deokbae-1954",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "namgung-seok-1938",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-changbok-1938",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-taekgi-1950",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "hong-jaehyeong-1938",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-wonseong-1941",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "mun-seokho-1959",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "song-yeongjin-1947",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jang-yeongdal-1948",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jeong-dongyeong-1953",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gang-bonggyun-1943",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "gim-wongi-1937",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "i-gangrae-1953",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jeong-segyun-1950",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "cheon-yongtaek-1937",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 창당 열린우리당 원내교섭단체 지위 획득 원내 교섭단체 3당 체제 전환"
+    },
+    {
+      "date": "2003-11-11",
+      "person_id": "jeong-beomgu-1954",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "탈당"
+    },
+    {
+      "date": "2004-01-14",
+      "person_id": "baek-seunghong-1943",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-01-16",
+      "person_id": "an-dongseon-1935",
+      "from_party_id": "jayu-minju-yeonhap",
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "자유민주연합",
+      "to_name": "새천년민주당",
+      "reason": "당적변경"
+    },
+    {
+      "date": "2004-01-20",
+      "person_id": "gim-hongil-1948",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2004-01-30",
+      "person_id": "jeong-beomgu-1954",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2004-02-01",
+      "person_id": "gim-hongil-1948",
+      "from_party_id": null,
+      "to_party_id": "saecheonnyeon-minjudang",
+      "from_name": "무소속",
+      "to_name": "새천년민주당",
+      "reason": "민주당 복당"
+    },
+    {
+      "date": "2004-02-19",
+      "person_id": "i-handong-1934",
+      "from_party_id": "hanaro-gungmin-yeonhap",
+      "to_party_id": "jayu-minju-yeonhap",
+      "from_name": "하나로국민연합",
+      "to_name": "자유민주연합",
+      "reason": "자민련 복당"
+    },
+    {
+      "date": "2004-02-23",
+      "person_id": "bak-sigyun-1938",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-02-26",
+      "person_id": "bak-jongung-1953",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-02",
+      "person_id": "gim-ilyun-1938",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-02",
+      "person_id": "seo-cheongwon-1943",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-02",
+      "person_id": "ha-sunbong-1941",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-02",
+      "person_id": "yun-hando-1937",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-08",
+      "person_id": "bak-seungguk-1940",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-16",
+      "person_id": "jo-seongjun-1948",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2004-03-19",
+      "person_id": "bak-juseon-1949",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2004-03-19",
+      "person_id": "gim-gibae-1936",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-21",
+      "person_id": "bak-wonhong-1942",
+      "from_party_id": "hannaradang-1997",
+      "to_party_id": null,
+      "from_name": "한나라당",
+      "to_name": "무소속",
+      "reason": "한나라당 탈당"
+    },
+    {
+      "date": "2004-03-23",
+      "person_id": "bak-seungguk-1940",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 입당"
+    },
+    {
+      "date": "2004-03-26",
+      "person_id": "jo-seongjun-1948",
+      "from_party_id": null,
+      "to_party_id": "yeollin-uridang",
+      "from_name": "무소속",
+      "to_name": "열린우리당",
+      "reason": "열린우리당 입당"
+    },
+    {
+      "date": "2004-03-29",
+      "person_id": "seol-hun-1953",
+      "from_party_id": "saecheonnyeon-minjudang",
+      "to_party_id": null,
+      "from_name": "새천년민주당",
+      "to_name": "무소속",
+      "reason": "민주당 탈당"
+    },
+    {
+      "date": "2004-04-20",
+      "person_id": "gang-sukja-1945",
+      "from_party_id": "minju-gungmindang-2000",
+      "to_party_id": null,
+      "from_name": "민주국민당",
+      "to_name": "무소속",
+      "reason": "총선 득표율 미달로 정당 등록 취소"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C16%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}
