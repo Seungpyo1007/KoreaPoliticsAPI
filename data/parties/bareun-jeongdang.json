@@ -1,0 +1,30 @@
+{
+  "id": "bareun-jeongdang",
+  "name": "바른정당",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2017-01-24",
+    "ends_on": "2018-02-13",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B8%EC%A0%95%EB%8B%B9"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2018-02-13 국민의당과 합쳐 바른미래당이 됨"
+  },
+  "colors": [
+    {
+      "hex": "#00B1EB",
+      "from": null,
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B8%EC%A0%95%EB%8B%B9"
+      ],
+      "checked_at": "2026-12-04",
+      "note": "한국어 위키백과 정보 상자의 상징색. 스카이블루"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A5%B8%EC%A0%95%EB%8B%B9"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

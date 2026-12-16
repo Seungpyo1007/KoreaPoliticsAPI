@@ -1,0 +1,154 @@
+{
+  "id": "6",
+  "changes": [
+    {
+      "date": "1964-08-08",
+      "person_id": "min-yeongnam-1907",
+      "from_party_id": "jayu-minjudang-1963",
+      "to_party_id": null,
+      "from_name": "자유민주당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1964-10-05",
+      "person_id": null,
+      "from_party_id": "gungminui-dang-1963",
+      "to_party_id": "minjudang-1963",
+      "from_name": "국민의당",
+      "to_name": "민주당",
+      "reason": "흡수합당"
+    },
+    {
+      "date": "1964-10-08",
+      "person_id": "yu-jinsan-1905",
+      "from_party_id": "minjeongdang-1963",
+      "to_party_id": null,
+      "from_name": "민정당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1964-11-27",
+      "person_id": null,
+      "from_party_id": "jayu-minjudang-1963",
+      "to_party_id": "minjeongdang-1963",
+      "from_name": "자유민주당",
+      "to_name": "민정당",
+      "reason": "흡수합당"
+    },
+    {
+      "date": "1965-05-11",
+      "person_id": null,
+      "from_party_id": "minjeongdang-1963",
+      "to_party_id": "minjungdang-1965",
+      "from_name": "민정당",
+      "to_name": "민중당",
+      "reason": "합당"
+    },
+    {
+      "date": "1965-05-11",
+      "person_id": null,
+      "from_party_id": "minjudang-1963",
+      "to_party_id": "minjungdang-1965",
+      "from_name": "민주당",
+      "to_name": "민중당",
+      "reason": "합당"
+    },
+    {
+      "date": "1965-08-09",
+      "person_id": "yu-jinsan-1905",
+      "from_party_id": null,
+      "to_party_id": "minjungdang-1965",
+      "from_name": "무소속",
+      "to_name": "민중당",
+      "reason": "입당"
+    },
+    {
+      "date": "1965-08-12",
+      "person_id": "gang-munbong-1923",
+      "from_party_id": "minjungdang-1965",
+      "to_party_id": null,
+      "from_name": "민중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1965-08-12",
+      "person_id": "choe-huisong-1894",
+      "from_party_id": "minjungdang-1965",
+      "to_party_id": null,
+      "from_name": "민중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1966-06-16",
+      "person_id": "gang-munbong-1923",
+      "from_party_id": null,
+      "to_party_id": "minjungdang-1965",
+      "from_name": "무소속",
+      "to_name": "민중당",
+      "reason": "입당"
+    },
+    {
+      "date": "1966-08-16",
+      "person_id": "yu-suhyeon-1915",
+      "from_party_id": "jeongminhoe",
+      "to_party_id": null,
+      "from_name": "정민회",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1966-10-08",
+      "person_id": "ryu-hong-1899",
+      "from_party_id": "minjungdang-1965",
+      "to_party_id": null,
+      "from_name": "민중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1966-10-08",
+      "person_id": "gim-seongyong-1918",
+      "from_party_id": "minjungdang-1965",
+      "to_party_id": null,
+      "from_name": "민중당",
+      "to_name": "무소속",
+      "reason": "제명"
+    },
+    {
+      "date": "1967-01-23",
+      "person_id": "choe-huisong-1894",
+      "from_party_id": null,
+      "to_party_id": "minju-gonghwadang",
+      "from_name": "무소속",
+      "to_name": "민주공화당",
+      "reason": "입당"
+    },
+    {
+      "date": "1967-02-11",
+      "person_id": null,
+      "from_party_id": "minjungdang-1965",
+      "to_party_id": "sinmindang-1967",
+      "from_name": "민중당",
+      "to_name": "신민당",
+      "reason": "신한당과 합당"
+    },
+    {
+      "date": "1967-02-11",
+      "person_id": "yu-suhyeon-1915",
+      "from_party_id": null,
+      "to_party_id": "sinmindang-1967",
+      "from_name": "무소속",
+      "to_name": "신민당",
+      "reason": "입당"
+    }
+  ],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A0%9C6%EB%8C%80_%EA%B5%AD%ED%9A%8C"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

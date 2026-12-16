@@ -1,0 +1,20 @@
+{
+  "id": "mirae-hangukdang-2008",
+  "name": "미래한국당",
+  "predecessor": "chamjuin-yeonhap",
+  "period": {
+    "starts_on": "2008-03-12",
+    "ends_on": "2008-03-21",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%ED%9D%AC%EB%A7%9D%EC%97%B0%EB%8C%80"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "참주인연합에서 이름을 바꿈. 2008-03-21 친박연대로 다시 바꿈(정보 상자 개명전 항목)"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%ED%9D%AC%EB%A7%9D%EC%97%B0%EB%8C%80"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

@@ -40,16 +40,16 @@ flowchart TB
 
 1. 태그가 `main` 위의 커밋인지 확인합니다. 다른 브랜치에 단 태그는 실패합니다
 2. `deno task validate`로 전체를 다시 검증합니다
-3. `deno task dump <태그>`가 타입별 JSON 14개와 `manifest.json`을 만듭니다
-4. `gh release create`로 15개 파일을 릴리스에 올립니다
+3. `deno task dump <태그>`가 타입별 JSON 15개와 `manifest.json`을 만듭니다
+4. `gh release create`로 16개 파일을 릴리스에 올립니다
 
 태그 이름은 날짜이고, 같은 날 다시 내면 `.2`, `.3`을 붙입니다. 데이터가 바뀌지 않은 `main` 반영
 (문서만 고친 경우 등)에는 태그를 달지 않습니다.
 
 ## 배포: Vercel
 
-Vercel은 `main`만 배포합니다(`vercel.json`의 `git.deploymentEnabled`). 빌드 명령은 `deno task api`이고
-`dist/api/`를 그대로 올립니다. 그래서 `develop`에 들어간 변경은 `main`에 들어갈 때까지 사이트에 보이지
+Vercel은 `main`만 배포합니다(`vercel.json`의 `git.deploymentEnabled`). 빌드 명령은 `deno task api`와 `deno task web`이고
+`dist/api/`를 그대로 올립니다. 설치 단계에서 Deno와 함께 `npm ci --prefix web`으로 Astro를 받습니다. 그래서 `develop`에 들어간 변경은 `main`에 들어갈 때까지 사이트에 보이지
 않습니다.
 
 ## 주간 링크 검사: links
@@ -59,8 +59,10 @@ Vercel은 `main`만 배포합니다(`vercel.json`의 `git.deploymentEnabled`). �
 
 ## 릴리스 전에 할 일
 
-1. 레코드를 바꿨으면 `deno task status`로 `data/_verify/status.json`을 다시 씁니다
-2. `deno task docs`로 [자리 코드표](/docs/codes)와 [데이터 범위](/docs/coverage)를 다시 씁니다
-3. 건수가 바뀌었으면 `README.md`, `README.en.md`, `docs/intro.md`의 숫자를 같이 고칩니다
-4. [변경 기록](/docs/changelog)에 이번 태그를 적습니다
-5. `deno task ci`가 통과하는지 봅니다
+1. 국회의원 의석이 바뀌었으면(보궐선거, 사퇴, 합당, 탈당) `deno task affiliations`로 현재 소속을 다시 받고,
+   `deno task party_changes 22`로 지금 국회의 당적 변동도 다시 받습니다
+2. 레코드를 바꿨으면 `deno task status`로 `data/_verify/status.json`을 다시 씁니다
+3. `deno task docs`로 [자리 코드표](/docs/codes)와 [데이터 범위](/docs/coverage)를 다시 씁니다
+4. 건수가 바뀌었으면 `README.md`, `README.en.md`, `docs/intro.md`의 숫자를 같이 고칩니다
+5. [변경 기록](/docs/changelog)에 이번 태그를 적습니다
+6. `deno task ci`가 통과하는지 봅니다

@@ -1,7 +1,7 @@
 {
   "id": "uri-gonghwadang",
   "name": "우리공화당",
-  "predecessor": null,
+  "predecessor": "daehan-aegukdang",
   "colors": [
     {
       "hex": "#009944",

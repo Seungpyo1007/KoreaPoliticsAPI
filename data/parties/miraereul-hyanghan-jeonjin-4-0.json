@@ -1,0 +1,20 @@
+{
+  "id": "miraereul-hyanghan-jeonjin-4-0",
+  "name": "미래를향한전진4.0",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2020-01-19",
+    "ends_on": "2020-02-17",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%EB%A5%BC%ED%96%A5%ED%95%9C%EC%A0%84%EC%A7%844.0"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2020-01-19 중앙당 창당대회. 2020-02-17 미래통합당으로 합쳐짐"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%9E%98%EB%A5%BC%ED%96%A5%ED%95%9C%EC%A0%84%EC%A7%844.0"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04"
+}

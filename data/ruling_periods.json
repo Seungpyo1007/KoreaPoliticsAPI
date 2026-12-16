@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-04",
   "periods": [
     {
       "starts_on": "1948-07-24",
@@ -60,7 +60,7 @@
     },
     {
       "starts_on": "1962-03-24",
-      "ends_on": "1963-12-17",
+      "ends_on": "1963-08-30",
       "party_id": null,
       "president": "박정희 (대통령 권한대행)",
       "acting": true,
@@ -69,6 +69,19 @@
         "https://www.pa.go.kr/online_contents/inauguration/president05.jsp"
       ],
       "note": "윤보선 사임 뒤 국가재건최고회의 의장이 대행"
+    },
+    {
+      "starts_on": "1963-08-30",
+      "ends_on": "1963-12-17",
+      "party_id": "minju-gonghwadang",
+      "president": "박정희 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://www.uljin.go.kr/images/02_tour/sub04/pdf/gunji_90_%EC%A0%9C3%EA%B3%B5%ED%99%94%EA%B5%AD.pdf",
+        "https://www.pa.go.kr/online_contents/inauguration/president05.jsp",
+        "https://theme.archives.go.kr/next/chronology/searchArchive.do?page=194"
+      ],
+      "note": "1963-08-30 박정희가 예편하며 민주공화당에 입당해 대통령 후보가 됨. 대통령 취임 전까지 권한대행"
     },
     {
       "starts_on": "1963-12-17",
@@ -212,21 +225,70 @@
       "ends_on": "2000-01-20",
       "party_id": "saejeongchi-gungminhoeui",
       "president": "김대중",
+      "partner_ids": [
+        "jayu-minju-yeonhap"
+      ],
       "source_urls": [
         "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
-        "https://ko.wikipedia.org/wiki/%EC%83%88%EC%A0%95%EC%B9%98%EA%B5%AD%EB%AF%BC%ED%9A%8C%EC%9D%98"
-      ]
+        "https://ko.wikipedia.org/wiki/%EC%83%88%EC%A0%95%EC%B9%98%EA%B5%AD%EB%AF%BC%ED%9A%8C%EC%9D%98",
+        "https://ko.wikipedia.org/wiki/DJP%EC%97%B0%ED%95%A9"
+      ],
+      "note": "김대중 정부는 자유민주연합과 공동정부(DJP 연합)로 출범. 김종필이 국무총리"
     },
     {
       "starts_on": "2000-01-20",
+      "ends_on": "2000-02-24",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "partner_ids": [
+        "jayu-minju-yeonhap"
+      ],
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://ko.wikipedia.org/wiki/DJP%EC%97%B0%ED%95%A9",
+        "https://www.seoul.co.kr/news/2000/02/25/20000225001001"
+      ],
+      "note": "새정치국민회의가 새천년민주당으로 바뀜. 자유민주연합과 공조는 이어짐"
+    },
+    {
+      "starts_on": "2000-02-24",
+      "ends_on": "2001-01-08",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://www.seoul.co.kr/news/2000/02/25/20000225001001"
+      ],
+      "note": "2000-02-24 자유민주연합 이한동 총재가 공조 파기와 야당 전환을 선언"
+    },
+    {
+      "starts_on": "2001-01-08",
+      "ends_on": "2001-09-03",
+      "party_id": "saecheonnyeon-minjudang",
+      "president": "김대중",
+      "partner_ids": [
+        "jayu-minju-yeonhap"
+      ],
+      "source_urls": [
+        "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://www.seoul.co.kr/news/2001/01/09/20010109001001"
+      ],
+      "note": "2001-01-08 김대중·김종필 회동으로 공조 복원"
+    },
+    {
+      "starts_on": "2001-09-03",
       "ends_on": "2002-05-06",
       "party_id": "saecheonnyeon-minjudang",
       "president": "김대중",
       "source_urls": [
         "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282000%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29",
-        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp"
+        "https://www.pa.go.kr/online_contents/inauguration/president15.jsp",
+        "https://www.seoul.co.kr/news/2001/09/04/20010904003001"
       ],
-      "note": "새정치국민회의가 새천년민주당으로 바뀜"
+      "note": "2001-09-03 자유민주연합이 찬성한 임동원 통일부장관 해임건의안이 가결되며 공조가 깨짐"
     },
     {
       "starts_on": "2002-05-06",
@@ -251,13 +313,35 @@
     },
     {
       "starts_on": "2003-09-29",
-      "ends_on": "2004-05-20",
+      "ends_on": "2004-03-12",
       "party_id": null,
       "president": "노무현",
       "source_urls": [
         "https://v.daum.net/v/20160903130105124"
       ],
       "note": "2003-09-29 민주당 탈당"
+    },
+    {
+      "starts_on": "2004-03-12",
+      "ends_on": "2004-05-14",
+      "party_id": null,
+      "president": "고건 (대통령 권한대행)",
+      "acting": true,
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_presidents_of_South_Korea",
+        "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%8C%80%ED%86%B5%EB%A0%B9_%EB%AA%A9%EB%A1%9D"
+      ],
+      "note": "탄핵소추로 노무현 대통령 직무가 정지된 기간. 국무총리가 대행"
+    },
+    {
+      "starts_on": "2004-05-14",
+      "ends_on": "2004-05-20",
+      "party_id": null,
+      "president": "노무현",
+      "source_urls": [
+        "https://v.daum.net/v/20160903130105124"
+      ],
+      "note": "2004-05-14 헌법재판소 탄핵 기각으로 직무 복귀. 2004-05-20 열린우리당 입당 전까지 소속 정당 없음"
     },
     {
       "starts_on": "2004-05-20",

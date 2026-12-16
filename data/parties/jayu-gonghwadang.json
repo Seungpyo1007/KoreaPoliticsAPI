@@ -1,0 +1,23 @@
+{
+  "id": "jayu-gonghwadang",
+  "name": "자유공화당",
+  "predecessor": "uri-gonghwadang",
+  "period": {
+    "starts_on": "2020-03-03",
+    "ends_on": "2020-03-22",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A6%AC%EA%B3%B5%ED%99%94%EB%8B%B9_%282020%EB%85%84%29",
+      "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A6%AC%EA%B3%B5%ED%99%94%EB%8B%B9_%282017%EB%85%84%29"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2020-03-03 우리공화당과 자유통일당이 합쳐 자유공화당 출범. 2020-03-22 김문수 탈당 뒤 당명을 우리공화당으로 되돌림. 의석 변동 표는 당명 환원을 2020-03-23으로 적음"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A6%AC%EA%B3%B5%ED%99%94%EB%8B%B9_%282020%EB%85%84%29",
+    "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A6%AC%EA%B3%B5%ED%99%94%EB%8B%B9_%282017%EB%85%84%29"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04",
+  "note": "되돌린 우리공화당은 uri-gonghwadang 기록(기간 없음)이 같이 받음"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hangugui-huimang",
+  "name": "한국의희망",
+  "predecessor": null,
+  "period": {
+    "starts_on": "2023-08-28",
+    "ends_on": "2024-02-06",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98%ED%9D%AC%EB%A7%9D",
+      "https://www.yna.co.kr/view/AKR20240124095700001"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "2023-08-28 창당대회. 2024-01-24 개혁신당과 합당 선언, 정보 상자의 해산일은 2024-02-06"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%98%ED%9D%AC%EB%A7%9D"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04",
+  "note": "정보 상자 상징색 칸은 #EA5405를 네이비, #004A7F를 오렌지로 이름이 뒤바뀌어 있어 색은 넣지 않음"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "emergency-cabinet-1972",
+  "name": "비상국무회의",
+  "after_assembly": "8",
+  "starts_on": "1972-10-18",
+  "ends_on": "1973-03-12",
+  "members": 20,
+  "max_members": null,
+  "members_note": "국무총리와 국무위원. 위키백과 문서의 비상국무회의 국무위원 목록(국무총리 김종필 포함)을 센 수",
+  "summary": "10월 유신으로 국회가 해산된 뒤 국무회의가 국회 권한을 대신 행사함. 유신헌법 개정안을 의결함",
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/비상국무회의",
+    "https://theme.archives.go.kr/next/rule/sub2_08.do"
+  ],
+  "note": "위키백과는 1972-10-18부터 1973-03-11까지로 적음. 제9대 국회 개원일(03-12)을 끝으로 둠. 국무위원 목록이 어느 날 기준인지는 문서에 없음",
+  "verified": false,
+  "checked_at": "2026-12-11"
+}

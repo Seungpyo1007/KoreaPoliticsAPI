@@ -1,0 +1,21 @@
+{
+  "id": "jungdo-tonghap-minjudang",
+  "name": "중도통합민주당",
+  "predecessor": "minjudang-2005",
+  "period": {
+    "starts_on": "2007-06-27",
+    "ends_on": "2007-08-13",
+    "source_urls": [
+      "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282007%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+    ],
+    "checked_at": "2026-12-04",
+    "note": "본문은 2007-06-27 민주당과 중도개혁통합신당이 합쳐 생겼다고 적고 정보 상자는 창당일을 2007-06-29로 적음. 2007-08-13 당명을 민주당으로 되돌림"
+  },
+  "colors": [],
+  "source_urls": [
+    "https://ko.wikipedia.org/wiki/%EB%AF%BC%EC%A3%BC%EB%8B%B9_%282007%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%29"
+  ],
+  "verified": false,
+  "checked_at": "2026-12-04",
+  "note": "민주당과 중도개혁통합신당이 합친 당. predecessor는 이름을 이어받은 민주당 쪽으로 둠"
+}

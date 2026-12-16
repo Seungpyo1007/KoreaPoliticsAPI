@@ -7,6 +7,7 @@ import {
   checkTime,
   classify,
   factStatus,
+  type Json,
   type Rec,
   recordStatus,
   tierOf,
@@ -161,6 +162,24 @@ Deno.test("ruling periods leave no gap", () => {
   assertEquals(checkTime(rp([{ ...ok[0], ends_on: "2022-05-09" }, ok[1]])).length, 1);
 });
 
+Deno.test("a coalition partner sits beside a ruling party that both existed for the period", () => {
+  const party: Rec = {
+    path: "p",
+    kind: "party",
+    data: { id: "jamin", colors: [], period: { starts_on: "1995-03-30", ends_on: "2006-04-07" } },
+  };
+  const rp = (p: Json): Rec => ({
+    path: "r",
+    kind: "ruling_periods",
+    data: { periods: [{ starts_on: "1998-02-25", ends_on: null, party_id: "gukmin", ...p }] },
+  });
+  const ends = (p: Json) => checkTime([party, rp(p)]).filter((x) => x.message.includes("partner"));
+  assertEquals(ends({ partner_ids: ["jamin"], ends_on: "2000-02-24" }).length, 0);
+  assertEquals(ends({ partner_ids: ["jamin"] }).length, 1); // open period outlives the party
+  assertEquals(ends({ partner_ids: ["jamin"], ends_on: "2000-02-24", party_id: null }).length, 1);
+  assertEquals(ends({ partner_ids: ["gukmin"], ends_on: "2000-02-24" }).length, 1);
+});
+
 Deno.test("an office with seats allows that many terms at once", () => {
   const office: Rec = {
     path: "o",
@@ -184,4 +203,43 @@ Deno.test("an office with seats allows that many terms at once", () => {
       .length,
     1,
   );
+});
+
+Deno.test("an affiliation list matches the members sitting on its day", () => {
+  const asm: Rec = {
+    path: "asm",
+    kind: "assembly",
+    data: { id: "22", starts_on: "2024-05-30", ends_on: null, seats: 3 },
+  };
+  const party: Rec = {
+    path: "p",
+    kind: "party",
+    data: { id: "x", colors: [], period: { starts_on: "2020-01-01", ends_on: "2026-01-01" } },
+  };
+  const term = (person_id: string, starts_on: string, ends_on: string | null): Rec => ({
+    path: person_id,
+    kind: "term",
+    data: { office: `assembly/d-${person_id}`, person_id, starts_on, ends_on, how: "elected" },
+  });
+  const terms = [
+    term("a", "2024-05-30", null),
+    term("b", "2024-05-30", "2025-06-01"),
+    term("c", "2025-10-01", null),
+  ];
+  const list = (as_of: string, members: unknown[]): Rec => ({
+    path: "aff",
+    kind: "affiliation",
+    data: { id: "22", as_of, members },
+  });
+  const m = (person_id: string, party_id: string | null = null) => ({ person_id, party_id });
+  const run = (r: Rec) => checkTime([asm, party, ...terms, r]);
+  assertEquals(run(list("2025-12-01", [m("a", "x"), m("c")])), []);
+  // b left before the day, c is missing, a is listed twice
+  assertEquals(run(list("2025-12-01", [m("a"), m("b")])).length, 2);
+  assertEquals(run(list("2025-12-01", [m("a"), m("a"), m("c")])).length, 1);
+  // party x was gone by then
+  assertEquals(run(list("2026-02-01", [m("a", "x"), m("c")])).length, 1);
+  // a day before the assembly opened
+  assertEquals(run(list("2024-05-29", [m("a")])).length, 1);
+  assertEquals(classify("data/affiliations/22.json"), { kind: "affiliation", parts: ["22"] });
 });

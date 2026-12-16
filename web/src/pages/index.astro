@@ -1,0 +1,19 @@
+---
+// The homepage. Built by Astro into web/dist, then copied next to the static API in dist/api.
+import Base from "../layouts/Base.astro";
+import Hero from "../components/Hero.astro";
+import Person from "../components/Person.astro";
+import Check from "../components/Check.astro";
+import Api from "../components/Api.astro";
+import Get from "../components/Get.astro";
+---
+<Base>
+  <Hero />
+  <Person />
+  <Check />
+  <Api />
+  <Get />
+</Base>
+<script>
+  import "../scripts/page.js";
+</script>

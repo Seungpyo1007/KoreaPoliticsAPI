@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Seungpyo1007/KoreaPoliticsAPI/schema/interim_legislature.json",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "after_assembly",
+    "starts_on",
+    "ends_on",
+    "members",
+    "max_members",
+    "members_note",
+    "summary",
+    "source_urls",
+    "verified",
+    "checked_at"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "$ref": "common.json#/$defs/id" },
+    "name": { "$ref": "common.json#/$defs/text" },
+    "after_assembly": { "$ref": "assembly.json#/properties/id" },
+    "starts_on": { "$ref": "common.json#/$defs/date" },
+    "ends_on": { "$ref": "common.json#/$defs/date" },
+    "members": { "oneOf": [{ "type": "integer", "minimum": 1 }, { "type": "null" }] },
+    "max_members": { "oneOf": [{ "type": "integer", "minimum": 1 }, { "type": "null" }] },
+    "members_note": { "$ref": "common.json#/$defs/text" },
+    "summary": { "$ref": "common.json#/$defs/text" },
+    "source_urls": { "$ref": "common.json#/$defs/source_urls" },
+    "verified": { "$ref": "common.json#/$defs/verified" },
+    "checked_at": { "$ref": "common.json#/$defs/checked_at" },
+    "note": { "$ref": "common.json#/$defs/note" }
+  }
+}

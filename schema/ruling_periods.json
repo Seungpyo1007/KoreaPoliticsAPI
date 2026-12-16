@@ -19,6 +19,12 @@
           "party_id": { "oneOf": [{ "$ref": "common.json#/$defs/id" }, { "type": "null" }] },
           "president": { "$ref": "common.json#/$defs/text" },
           "acting": { "type": "boolean" },
+          "partner_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "$ref": "common.json#/$defs/id" }
+          },
           "source_urls": { "$ref": "common.json#/$defs/source_urls" },
           "verified": { "$ref": "common.json#/$defs/verified" },
           "note": { "$ref": "common.json#/$defs/note" }
