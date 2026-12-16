@@ -7,7 +7,7 @@ title: 라이선스와 정정
 ## 라이선스
 
 - 데이터(`data/`): [CC BY 4.0](https://github.com/Seungpyo1007/KoreaPoliticsAPI/blob/develop/LICENSE-DATA)
-- 코드(`schema/`, `scripts/`, `site/`): [MIT](https://github.com/Seungpyo1007/KoreaPoliticsAPI/blob/develop/LICENSE)
+- 코드(`schema/`, `scripts/`, `site/`, `web/`): [MIT](https://github.com/Seungpyo1007/KoreaPoliticsAPI/blob/develop/LICENSE)
 
 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요.
 

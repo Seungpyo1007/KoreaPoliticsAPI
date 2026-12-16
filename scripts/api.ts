@@ -472,6 +472,8 @@ if (import.meta.main) {
   const groups = await readData();
   const status = JSON.parse(await Deno.readTextFile("data/_verify/status.json"));
   const files = new Map([...build(groups), ...site(groups, status)]);
+  // field notes for the homepage's record viewer
+  files.set("site-data/reference.json", JSON.parse(await Deno.readTextFile("docs/reference.json")));
   await Deno.remove(OUT, { recursive: true }).catch(() => {});
   let bytes = 0;
   for (const [path, body] of files) {

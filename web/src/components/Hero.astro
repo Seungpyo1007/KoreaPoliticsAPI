@@ -1,0 +1,63 @@
+---
+// 국회: the seat hemicycle. The party list for today is in the HTML from the build; the
+// hemicycle, the time axis and the member cards are drawn by scripts/hero.js.
+import Band from "./Band.astro";
+import { read } from "../lib/data.js";
+const now = read("site-data/seats.json");
+---
+<section class="screen hero" id="top" aria-labelledby="h-top">
+  <Band id="h-top" title="한국 정치 기록" hand="누가, 어느 자리에, 언제까지 있었는지" level={1}>
+    <div class="band-act">
+      <a class="pill pine" href="#api">API 열어 보기</a>
+      <a class="pill line" href="#person">인물 찾기</a>
+    </div>
+  </Band>
+    <div class="hero-main">
+      <div class="chart-col" id="chart-col">
+        <span class="ghost" id="ghost" aria-hidden="true"></span>
+        <p class="micro" id="h-label">지금 의석 · {now.as_of.replaceAll("-", ".")}</p>
+        <div class="hemi" id="hemi" role="img" aria-label="국회 의석">
+          <span class="maj-line" id="maj-line" aria-hidden="true"></span>
+          <span class="maj" id="maj"></span>
+          <div class="centre" id="centre">
+            <p class="ctag" id="c-tag"></p>
+            <p class="cn"><span id="c-n"></span><span class="cu" id="c-u">석</span></p>
+            <p class="csub" id="c-sub"></p>
+          </div>
+          <div class="pop" id="pop" role="dialog" aria-label="의원" hidden>
+            <div class="pop-head">
+              <b id="pop-name"></b><span id="pop-hanja" class="muted"></span>
+              <span class="grow"></span>
+              <button type="button" class="round" id="pop-prev" aria-label="같은 정당 앞 의원">‹</button>
+              <span class="pop-count" id="pop-count"></span>
+              <button type="button" class="round" id="pop-next" aria-label="같은 정당 다음 의원">›</button>
+              <button type="button" class="round x" id="pop-close" aria-label="닫기">×</button>
+            </div>
+            <p class="pop-party"><i id="pop-dot"></i><span id="pop-party"></span><span class="tag" id="pop-tag"></span></p>
+            <p class="pop-seat" id="pop-seat"></p>
+            <p class="pop-seat" id="pop-moved"></p>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="asm">
+          <div class="asm-nav">
+            <button type="button" class="round" id="asm-prev" aria-label="이전 국회">‹</button>
+            <b id="asm-title">{now.assembly}대 국회 지금</b>
+            <button type="button" class="round" id="asm-next" aria-label="다음 국회">›</button>
+            <span class="grow"></span>
+            <button type="button" class="link" id="asm-now">지금으로</button>
+          </div>
+          <p class="asm-when" id="asm-when"></p>
+          <p class="asm-ruling" id="asm-ruling"></p>
+          <ul class="lg" id="legend" aria-label="정당별 의석">
+            {now.blocks.slice(0, 8).map((p) => (
+              <li><button type="button" data-name={p.name} aria-pressed="false"><span class="bar" aria-hidden="true" style={`width:${(p.count / now.seats * 100).toFixed(1)}%;background:${p.color ?? "#8A938E"}`}></span><span class="dot" aria-hidden="true" style={`background:${p.color ?? "#8A938E"}`}></span><span class="nm"><span>{p.name}</span></span><b>{p.count}<small>석</small></b></button></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="axis" id="axis" aria-label="시점 고르기"></div>
+    <p class="axis-note">줄을 끌면 그때의 국회로 바뀝니다 · 위 띠는 그때 여당(빈칸은 대통령 소속 정당 없음, 빗금은 연립 여당) · 아래 칸은 국회 임기, 색은 선거 직후 1당 · 점을 누르면 그 자리 의원이 나옵니다</p>
+  </section>

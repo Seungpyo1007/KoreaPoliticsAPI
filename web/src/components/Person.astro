@@ -1,0 +1,38 @@
+---
+// 인물: name search and the card of offices held. Totals and the people offered before any
+// search are drawn at build time; scripts/person.js does the search and the cards.
+import Band from "./Band.astro";
+import { fmt, read } from "../lib/data.js";
+import { QUICK } from "../lib/quick.js";
+const people = read("site-data/people.json").results;
+const terms = people.reduce((a, r) => a + r[4], 0);
+const byId = new Map(people.map((r) => [r[0], r]));
+const quick = QUICK.map((id) => {
+  const [, name, birth, hanja] = byId.get(id);
+  const last = read(`site-data/person/${id}.json`).terms.at(-1)?.title ?? "";
+  return { id, name, birth, hanja, last };
+});
+---
+<section class="screen" id="person" aria-labelledby="h-person">
+  <Band id="h-person" title="인물" hand="맡았던 자리가 차례로 나와요">
+    <span class="band-side" id="person-count">정치인 <b>{fmt(people.length)}</b>명 · 임기 <b>{fmt(terms)}</b>건</span>
+  </Band>
+  <div class="person-main">
+    <div class="finder">
+      <label class="search">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="이름이나 한자로 찾기" aria-label="이름이나 한자로 찾기" aria-controls="hits">
+      </label>
+      <p class="micro row-label"><span id="hits-label">자주 찾는 사람</span><span class="grow"></span><span class="plain" id="hits-more"></span></p>
+      <ul class="hits" id="hits" aria-label="찾은 사람">
+        {quick.map((p, n) => (
+          <li style={`--i:${n}`}><button type="button" data-id={p.id} aria-pressed={String(p.id === "gim-daejung-1925")}><span class="nm"><b>{p.name}</b><span>{p.hanja ?? ""}</span><span>{p.birth ? `${p.birth}년생` : ""}</span></span><span class="last">{p.last}</span></button></li>
+        ))}
+      </ul>
+      <p class="hand small-hand">동명이인은 태어난 해로 나눠요</p>
+    </div>
+    <article class="card" id="card" aria-live="polite">
+      <p class="muted">불러오는 중</p>
+    </article>
+  </div>
+</section>

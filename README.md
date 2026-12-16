@@ -123,11 +123,11 @@ scripts/     검증기
 
 `/site-data/`에 있는 파일은 소개 페이지가 쓰는 이름 목록과 인물별 묶음입니다. API의 일부가 아니라서 형식이 예고 없이 바뀔 수 있습니다.
 
-로컬에서는 `deno task api`로 `dist/api/`에 만들어 볼 수 있습니다. 소개 페이지 소스는 `site/`에 있습니다.
+로컬에서는 `deno task api`로 `dist/api/`에 만들어 볼 수 있습니다. 소개 페이지는 `web/`의 Astro 프로젝트이고, `npm ci --prefix web` 다음 `deno task web`으로 빌드해서 `dist/api/`에 넣습니다.
 
 ## License
 
-코드(`schema/`, `scripts/`, `site/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
+코드(`schema/`, `scripts/`, `site/`, `web/`)는 [MIT](LICENSE), 데이터(`data/`)는 [CC BY 4.0](LICENSE-DATA)입니다.
 가져다 쓸 때 "Data from KoreaPoliticsAPI"와 레코드에 적힌 원 출처를 같이 밝혀 주세요. 사진은 주소만
 적어 둔 것이라 사진의 저작권과 초상권은 원 권리자에게 그대로 있습니다. 선거공보 공약은 본문을 실어도
 되는지 아직 확인하지 못해서 제목만 넣었습니다.

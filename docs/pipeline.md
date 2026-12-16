@@ -48,8 +48,8 @@ flowchart TB
 
 ## 배포: Vercel
 
-Vercel은 `main`만 배포합니다(`vercel.json`의 `git.deploymentEnabled`). 빌드 명령은 `deno task api`이고
-`dist/api/`를 그대로 올립니다. 그래서 `develop`에 들어간 변경은 `main`에 들어갈 때까지 사이트에 보이지
+Vercel은 `main`만 배포합니다(`vercel.json`의 `git.deploymentEnabled`). 빌드 명령은 `deno task api`와 `deno task web`이고
+`dist/api/`를 그대로 올립니다. 설치 단계에서 Deno와 함께 `npm ci --prefix web`으로 Astro를 받습니다. 그래서 `develop`에 들어간 변경은 `main`에 들어갈 때까지 사이트에 보이지
 않습니다.
 
 ## 주간 링크 검사: links
